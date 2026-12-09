@@ -111,3 +111,13 @@ checks:
   month_min_share: 0.30            # a month under 30% of the trailing 12-month median is a gap
   pack_ratio: [0.80, 1.30]         # DLD off-plan sales vs the area pack's registrations, per quarter
   jump_points: 1.5                 # a score moving more than this since the last run gets a watch flag
+
+publish:                           # `python3 -m atlas_engine publish`: the files the app (Lens, Desk, 3D map) reads
+  to: ../atlas-lens                # the app repo, cloned next to this one
+  dir: data/engine                 # the app loads these from GitHub main, so they go live once pushed to main
+  files:
+    creek-island-map.geojson: out/creek/creek-island-map.geojson
+    business-bay-map.geojson: out/bb/business-bay-map.geojson
+    jvc-map.geojson: out/jvc/jvc-map.geojson
+    forward-scores-dubai.csv: out/forward_scores.csv
+    engine-accuracy.json: out/engine-accuracy.json

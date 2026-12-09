@@ -1,4 +1,4 @@
-# Atlas Engine 2.0.0-beta.1
+# Atlas Engine 2.0.0-beta.2
 
 One pipeline for every area: load -> link -> score -> check -> publish. Every weight is in `atlas_engine/config/engine.yaml`;
 areas are in `atlas_engine/config/areas.yaml`. Python 3.10+, pandas, numpy, pyarrow, pyyaml.
@@ -23,8 +23,18 @@ areas are in `atlas_engine/config/areas.yaml`. Python 3.10+, pandas, numpy, pyar
     python3 -m atlas_engine forward [--rebuild]             # Forward v2 (model + rule + look-alikes, per-project band, stage path, learned Timing)
                                                             #   -> out/forward_scores.csv; records predictions and reviews old ones (health/learning_log.csv)
     python3 -m atlas_engine learn                           # learning loop: test alternative set-ups; a proven winner is written into engine.yaml `forward:`
+    python3 -m atlas_engine publish [--to ../atlas-lens]    # copy the app's files + engine-manifest.json -> <app>/data/engine/
 Each run writes runs/<area>/<stamp>/ (scores.csv, project_signals.csv, checks.json, summary.json).
 
+
+## Where things live (9 Dec 2026)
+- Code and outputs: this repo, GitHub `RAADZOUBI/atlas-engine` (private).
+- Raw data (DLD sales, Ejari rents, developers, area packs): Google Drive, Atlas / Atlas Engine v2 - data / DLD sources.
+  Copy them back under `data/` to run. Cached models (`models/`) are rebuilt on the first run.
+- The app (Lens, Desk, 3D map): GitHub `RAADZOUBI/atlas-lens`. It reads `data/engine/` from its own `main`, so files
+  pushed to that branch's `main` go live. `publish` checks every file (same engine version, same data date, not empty)
+  and copies nothing if one fails. The app reads dates and versions from `engine-manifest.json`.
+- Order for new data: build-store -> forward -> score/success/map per area -> health -> publish -> commit and push both repos.
 
 ## v2 intelligence layers (Dec 2026)
 - Fair price (atlas_engine/value.py): trained model on every Dubai flat sale, 70/30 with the comparable ladder; Customer Success
