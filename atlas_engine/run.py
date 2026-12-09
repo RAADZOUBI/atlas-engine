@@ -5,6 +5,7 @@
   python3 -m atlas_engine add-project AREA --pn N [--lat .. --lon .. --name ..]
   python3 -m atlas_engine add-area-pins AREA          key every pinned project in the area's pack
   python3 -m atlas_engine score AREA [--legacy] [--as-of YYYY-MM-DD] [--no-publish]
+  python3 -m atlas_engine today                       Yesterday / Today / Tomorrow for the Desk -> out/engine-today.json
   python3 -m atlas_engine publish [--to APP_REPO]     copy the app's files (maps, Forward list, accuracy) + manifest
 
 A scoring run writes runs/AREA/<stamp>/ (scores.csv, project_signals.csv, checks.json, summary.json). If no check
@@ -35,7 +36,7 @@ def pack_hist(B, pack):
     return h
 
 def score(B, area_id, legacy=False, as_of=None, publish=True, run_date=None, version=None, quiet=False, ctx=None, keys=None, areas_override=None,
-          record=None):
+          record=None, forward=None):
     cfg, areas = load_cfg(B)
     areas = areas_override or areas
     record = (publish and not legacy) if record is None else record
@@ -55,8 +56,8 @@ def score(B, area_id, legacy=False, as_of=None, publish=True, run_date=None, ver
             out["developer_registered"] = dn.map(dvd.registration_date).fillna("")
             out["developer_licence_expiry"] = dn.map(dvd.license_expiry_date).fillna("")
         ff = f"{B}/out/forward_scores.csv"
-        if os.path.exists(ff):      # Forward Score (project level): expected 12-month change vs its area
-            F = pd.read_csv(ff).set_index("pn")
+        if forward is not None or os.path.exists(ff):      # Forward Score (project level): expected 12-month change vs its area
+            F = forward.set_index("pn") if forward is not None else pd.read_csv(ff).set_index("pn")   # `forward`: Forward at another date
             pn = pd.to_numeric(out.dld_project_no, errors="coerce")
             shown = out.market_atlas_conf_pct.notna()
             for c in FORWARD_COLS:
@@ -159,6 +160,7 @@ def main(argv=None):
     a = sp.add_parser("map"); a.add_argument("area")
     a = sp.add_parser("forward"); a.add_argument("--rebuild", action="store_true", help="rebuild the Dubai-wide panel from the store")
     sp.add_parser("learn")
+    sp.add_parser("today")
     a = sp.add_parser("publish"); a.add_argument("--to", help="the app repo (default: publish.to in engine.yaml)")
     x = ap.parse_args(argv)
     cfg, areas = load_cfg(B)
@@ -208,6 +210,10 @@ def main(argv=None):
         print("promoted:", d["promoted"] or "none (the current set-up stays)")
     elif x.cmd == "map":
         print(mapfile.build(B, x.area, areas))
+    elif x.cmd == "today":
+        from . import today
+        d = today.build(B, cfg, areas)
+        print(f"engine-today.json: compared with {d['today']['compared_with']}; changes {d['today']['counts']}")
     elif x.cmd == "publish":
         from . import publish
         if publish.run(B, cfg, to=x.to) is None:
