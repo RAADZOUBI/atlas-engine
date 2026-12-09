@@ -113,6 +113,15 @@ checks:
   pack_ratio: [0.80, 1.30]         # DLD off-plan sales vs the area pack's registrations, per quarter
   jump_points: 1.5                 # a score moving more than this since the last run gets a watch flag
 
+phase:                              # market phase and the phase reading (atlas_engine/phase.py), tested 10 Dec 2026
+  min_sales: 30                    # home sales this year for an area to be read
+  yield_pct_range: [2, 12]         # gross yields outside this are left out: the area rent table mixes in offices and warehouses
+  model: price level and momentum, 3-year price change, learned on 2008-2020 and frozen 10 Dec 2026
+  weights_up: {const: 0.477, price: -0.048, momentum: 0.095}      # backtest: rising years (Rising, Peak)
+  weights_down: {const: 0.519, price: 0.150, momentum: -0.139}    # backtest: falling years (Falling, Bottom)
+  tested: "2021-2023, frozen: rank correlation +0.25, right 3 of 3 years (one model for all years: -0.41)"
+  study: studies/gravity_layers_2026-12-10.py
+
 publish:                           # `python3 -m atlas_engine publish`: the files the app (Lens, Desk, 3D map) reads
   to: ../atlas-lens                # the app repo, cloned next to this one
   dir: data/engine                 # the app loads these from GitHub main, so they go live once pushed to main

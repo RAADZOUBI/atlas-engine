@@ -7,6 +7,7 @@ Yesterday  the market behind the engine: Dubai flat sales by month (count, off-p
 Today      what changed in the engine's calls since the previous quarter end. Both dates are scored with the same
            engine settings and the same data, so only the data date differs: rating up or down, new Buy and
            Buy dropped, newly Severe handover risk, newly scored projects.
+Phase      the Dubai market phase and each area's phase reading (atlas_engine/phase.py).
 Tomorrow   the Forward Score leaders and laggards across Dubai, filed handovers due in the next 6 months
            (engine areas with their late-handover risk, Dubai counts from the DLD project register) and new launches.
 
@@ -215,5 +216,9 @@ def build(B, cfg, areas, today_date=None):
                note="Written by the Atlas Engine for the Desk. Every number comes from the engine's files or the DLD data behind them; "
                     "the Desk shows it as written.",
                yesterday=yesterday(B, cfg, areas), today=today(B, cfg, areas), tomorrow=tomorrow(B, cfg, areas))
+    if cfg.get("phase"):
+        from . import phase
+        p = phase.build(B, cfg)
+        doc["phase"] = {k: v for k, v in p.items() if k not in ("engine", "data_as_of")}
     json.dump(doc, open(f"{B}/out/engine-today.json", "w"), indent=1, ensure_ascii=False, default=str)
     return doc

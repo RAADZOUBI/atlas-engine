@@ -5,7 +5,8 @@
   python3 -m atlas_engine add-project AREA --pn N [--lat .. --lon .. --name ..]
   python3 -m atlas_engine add-area-pins AREA          key every pinned project in the area's pack
   python3 -m atlas_engine score AREA [--legacy] [--as-of YYYY-MM-DD] [--no-publish]
-  python3 -m atlas_engine today                       Yesterday / Today / Tomorrow for the Desk -> out/engine-today.json
+  python3 -m atlas_engine phase                       Dubai market phase and each area's phase reading -> out/engine-phase.json
+  python3 -m atlas_engine today                       Yesterday / Today / Tomorrow (and the phase) for the Desk -> out/engine-today.json
   python3 -m atlas_engine publish [--to APP_REPO]     copy the app's files (maps, Forward list, accuracy) + manifest
 
 A scoring run writes runs/AREA/<stamp>/ (scores.csv, project_signals.csv, checks.json, summary.json). If no check
@@ -162,6 +163,7 @@ def main(argv=None):
     a = sp.add_parser("map"); a.add_argument("area")
     a = sp.add_parser("forward"); a.add_argument("--rebuild", action="store_true", help="rebuild the Dubai-wide panel from the store")
     sp.add_parser("learn")
+    sp.add_parser("phase")
     sp.add_parser("today")
     a = sp.add_parser("publish"); a.add_argument("--to", help="the app repo (default: publish.to in engine.yaml)")
     x = ap.parse_args(argv)
@@ -212,6 +214,11 @@ def main(argv=None):
         print("promoted:", d["promoted"] or "none (the current set-up stays)")
     elif x.cmd == "map":
         print(mapfile.build(B, x.area, areas))
+    elif x.cmd == "phase":
+        from . import phase
+        d = phase.build(B, cfg)
+        n = d["now"]
+        print(f"phase {n['phase']} ({n['year']} to {n['to_date']}): price {n['price_change_pct']}%, sales {n['sales_change_pct']}%; {len(d['areas'])} areas read")
     elif x.cmd == "today":
         from . import today
         d = today.build(B, cfg, areas)
