@@ -1,0 +1,1143 @@
+{
+ "engine": "2.0.0-beta.2",
+ "data_as_of": "2026-11-30",
+ "now": {
+  "phase": "Peak",
+  "side": "rising",
+  "year": 2026,
+  "to_date": "2026-11-30",
+  "price_change_pct": 0.4,
+  "sales_change_pct": -23.6,
+  "offplan_share_pct": 73.0,
+  "last_3_months": {
+   "months": "2026-08-31 to 2026-11-30",
+   "home_sales": 28849,
+   "vs_last_year_pct": -44.5
+  },
+  "if_turns": "Falling"
+ },
+ "rule": "Each year: price = same-building change in median AED/m2 against last year (Dubai, all areas); sales = home sales against the same months last year. Rising: both up. Peak: price up, sales down. Falling: both down. Bottom: price down, sales up. Rising and Peak use the rising-market reading; Falling and Bottom the falling-market one.",
+ "history": [
+  {
+   "year": 2008,
+   "phase": "Bottom",
+   "price_change_pct": -0.8,
+   "sales_change_pct": 187.2,
+   "offplan_share_pct": 0.0,
+   "to_date": null
+  },
+  {
+   "year": 2009,
+   "phase": "Bottom",
+   "price_change_pct": -0.8,
+   "sales_change_pct": 213.0,
+   "offplan_share_pct": 50.0,
+   "to_date": null
+  },
+  {
+   "year": 2010,
+   "phase": "Falling",
+   "price_change_pct": -3.7,
+   "sales_change_pct": -45.0,
+   "offplan_share_pct": 32.0,
+   "to_date": null
+  },
+  {
+   "year": 2011,
+   "phase": "Falling",
+   "price_change_pct": -2.3,
+   "sales_change_pct": -22.4,
+   "offplan_share_pct": 9.0,
+   "to_date": null
+  },
+  {
+   "year": 2012,
+   "phase": "Rising",
+   "price_change_pct": 1.9,
+   "sales_change_pct": 19.5,
+   "offplan_share_pct": 11.0,
+   "to_date": null
+  },
+  {
+   "year": 2013,
+   "phase": "Rising",
+   "price_change_pct": 8.2,
+   "sales_change_pct": 81.4,
+   "offplan_share_pct": 18.0,
+   "to_date": null
+  },
+  {
+   "year": 2014,
+   "phase": "Peak",
+   "price_change_pct": 15.3,
+   "sales_change_pct": -12.9,
+   "offplan_share_pct": 27.0,
+   "to_date": null
+  },
+  {
+   "year": 2015,
+   "phase": "Falling",
+   "price_change_pct": -0.5,
+   "sales_change_pct": -24.0,
+   "offplan_share_pct": 38.0,
+   "to_date": null
+  },
+  {
+   "year": 2016,
+   "phase": "Falling",
+   "price_change_pct": -2.3,
+   "sales_change_pct": -2.3,
+   "offplan_share_pct": 48.0,
+   "to_date": null
+  },
+  {
+   "year": 2017,
+   "phase": "Rising",
+   "price_change_pct": 0.1,
+   "sales_change_pct": 14.2,
+   "offplan_share_pct": 55.0,
+   "to_date": null
+  },
+  {
+   "year": 2018,
+   "phase": "Falling",
+   "price_change_pct": -5.4,
+   "sales_change_pct": -29.6,
+   "offplan_share_pct": 55.0,
+   "to_date": null
+  },
+  {
+   "year": 2019,
+   "phase": "Bottom",
+   "price_change_pct": -8.1,
+   "sales_change_pct": 23.5,
+   "offplan_share_pct": 62.0,
+   "to_date": null
+  },
+  {
+   "year": 2020,
+   "phase": "Falling",
+   "price_change_pct": -4.3,
+   "sales_change_pct": -14.4,
+   "offplan_share_pct": 50.0,
+   "to_date": null
+  },
+  {
+   "year": 2021,
+   "phase": "Rising",
+   "price_change_pct": 1.7,
+   "sales_change_pct": 77.2,
+   "offplan_share_pct": 47.0,
+   "to_date": null
+  },
+  {
+   "year": 2022,
+   "phase": "Rising",
+   "price_change_pct": 9.0,
+   "sales_change_pct": 58.7,
+   "offplan_share_pct": 55.0,
+   "to_date": null
+  },
+  {
+   "year": 2023,
+   "phase": "Rising",
+   "price_change_pct": 11.8,
+   "sales_change_pct": 45.2,
+   "offplan_share_pct": 60.0,
+   "to_date": null
+  },
+  {
+   "year": 2024,
+   "phase": "Rising",
+   "price_change_pct": 9.9,
+   "sales_change_pct": 42.7,
+   "offplan_share_pct": 68.0,
+   "to_date": null
+  },
+  {
+   "year": 2025,
+   "phase": "Rising",
+   "price_change_pct": 6.8,
+   "sales_change_pct": 17.7,
+   "offplan_share_pct": 72.0,
+   "to_date": null
+  },
+  {
+   "year": 2026,
+   "phase": "Peak",
+   "price_change_pct": 0.4,
+   "sales_change_pct": -23.6,
+   "offplan_share_pct": 73.0,
+   "to_date": "2026-11-30"
+  }
+ ],
+ "model": {
+  "name": "price level and momentum, 3-year price change, learned on 2008-2020 and frozen 10 Dec 2026",
+  "horizon_years": 3,
+  "weights_rising": {
+   "const": 0.477,
+   "price": -0.048,
+   "momentum": 0.095
+  },
+  "weights_falling": {
+   "const": 0.519,
+   "price": 0.15,
+   "momentum": -0.139
+  },
+  "tested": "2021-2023, frozen: rank correlation +0.25, right 3 of 3 years (one model for all years: -0.41)",
+  "study": "studies/gravity_layers_2026-12-10.py"
+ },
+ "reading": "Where the area should rank among these areas for price change over the next 3 years, 0 to 100 (100 = best), from its price level and last year's same-building price change. In a rising market cheaper areas with momentum led; in a falling market expensive, established areas held.",
+ "layers": "Ranks among the same areas, 0 to 100. People: holding (few resales of ready homes per finished home), occupancy (leases per finished home) and renewals. Yield: rent per m2 against sale price per m2.",
+ "labels": {
+  "held_up_in_last_fall": "People in the top third: such areas lost least in the 2015-2020 fall (4 of 5 years)",
+  "led_last_rise": "Yield in the top third: such areas led the 2021-2023 rise",
+  "fell_most_in_last_fall": "Yield in the top third: such areas fell most in the 2015-2020 fall (0 of 5 years held)"
+ },
+ "areas": [
+  {
+   "area": "Al Goze Fourth",
+   "home_sales_ytd": 84,
+   "price_aed_sqm": 10094.0,
+   "momentum_pct": 11.6,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 100.0,
+   "reading_if_turns": 2.0,
+   "people": 73.0,
+   "holding": 60.0,
+   "yield_rank": null,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Dubai Investment Park First",
+   "home_sales_ytd": 1357,
+   "price_aed_sqm": 11260.0,
+   "momentum_pct": 10.5,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 98.0,
+   "reading_if_turns": 3.0,
+   "people": 92.0,
+   "holding": 98.0,
+   "yield_rank": null,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Al Warsan First",
+   "home_sales_ytd": 951,
+   "price_aed_sqm": 12777.0,
+   "momentum_pct": 6.4,
+   "rent_aed_sqm": 858.0,
+   "yield_pct": 6.72,
+   "reading_now": 97.0,
+   "reading_if_turns": 5.0,
+   "people": 78.0,
+   "holding": 73.0,
+   "yield_rank": 82.0,
+   "labels": [
+    "held_up_in_last_fall",
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Wadi Al Safa 2",
+   "home_sales_ytd": 1066,
+   "price_aed_sqm": 13463.0,
+   "momentum_pct": 5.0,
+   "rent_aed_sqm": 806.0,
+   "yield_pct": 5.99,
+   "reading_now": 95.0,
+   "reading_if_turns": 8.0,
+   "people": 32.0,
+   "holding": 8.0,
+   "yield_rank": 71.0,
+   "labels": [
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Nadd Hessa",
+   "home_sales_ytd": 1163,
+   "price_aed_sqm": 12452.0,
+   "momentum_pct": 4.1,
+   "rent_aed_sqm": 793.0,
+   "yield_pct": 6.37,
+   "reading_now": 93.0,
+   "reading_if_turns": 7.0,
+   "people": 67.0,
+   "holding": 46.0,
+   "yield_rank": 73.0,
+   "labels": [
+    "held_up_in_last_fall",
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Wadi Al Safa 7",
+   "home_sales_ytd": 92,
+   "price_aed_sqm": 12749.0,
+   "momentum_pct": 4.1,
+   "rent_aed_sqm": 711.0,
+   "yield_pct": 5.58,
+   "reading_now": 92.0,
+   "reading_if_turns": 10.0,
+   "people": 58.0,
+   "holding": 13.0,
+   "yield_rank": 67.0,
+   "labels": [
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Madinat Hind 4",
+   "home_sales_ytd": 112,
+   "price_aed_sqm": 12802.0,
+   "momentum_pct": 3.8,
+   "rent_aed_sqm": 718.0,
+   "yield_pct": 5.61,
+   "reading_now": 90.0,
+   "reading_if_turns": 11.0,
+   "people": 65.0,
+   "holding": 75.0,
+   "yield_rank": 69.0,
+   "labels": [
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Warsan Fourth",
+   "home_sales_ytd": 1152,
+   "price_aed_sqm": 13045.0,
+   "momentum_pct": 3.7,
+   "rent_aed_sqm": 1177.0,
+   "yield_pct": 9.02,
+   "reading_now": 89.0,
+   "reading_if_turns": 15.0,
+   "people": 68.0,
+   "holding": 42.0,
+   "yield_rank": 98.0,
+   "labels": [
+    "held_up_in_last_fall",
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Al Yelayiss 2",
+   "home_sales_ytd": 1438,
+   "price_aed_sqm": 16243.0,
+   "momentum_pct": 4.2,
+   "rent_aed_sqm": 808.0,
+   "yield_pct": 4.97,
+   "reading_now": 87.0,
+   "reading_if_turns": 16.0,
+   "people": 35.0,
+   "holding": 12.0,
+   "yield_rank": 44.0,
+   "labels": []
+  },
+  {
+   "area": "Al Thanyah First",
+   "home_sales_ytd": 40,
+   "price_aed_sqm": 12066.0,
+   "momentum_pct": 2.7,
+   "rent_aed_sqm": 1060.0,
+   "yield_pct": 8.78,
+   "reading_now": 85.0,
+   "reading_if_turns": 13.0,
+   "people": 80.0,
+   "holding": 94.0,
+   "yield_rank": 93.0,
+   "labels": [
+    "held_up_in_last_fall",
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Jabal Ali Industrial Second",
+   "home_sales_ytd": 2702,
+   "price_aed_sqm": 18406.0,
+   "momentum_pct": 4.9,
+   "rent_aed_sqm": 979.0,
+   "yield_pct": 5.32,
+   "reading_now": 84.0,
+   "reading_if_turns": 20.0,
+   "people": 8.0,
+   "holding": 10.0,
+   "yield_rank": 56.0,
+   "labels": []
+  },
+  {
+   "area": "Al Barshaa South Second",
+   "home_sales_ytd": 1190,
+   "price_aed_sqm": 18654.0,
+   "momentum_pct": 4.3,
+   "rent_aed_sqm": 764.0,
+   "yield_pct": 4.09,
+   "reading_now": 82.0,
+   "reading_if_turns": 23.0,
+   "people": 25.0,
+   "holding": 79.0,
+   "yield_rank": 27.0,
+   "labels": []
+  },
+  {
+   "area": "Ras Al Khor Industrial First",
+   "home_sales_ytd": 434,
+   "price_aed_sqm": 25550.0,
+   "momentum_pct": 6.3,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 80.0,
+   "reading_if_turns": 28.0,
+   "people": 87.0,
+   "holding": null,
+   "yield_rank": null,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Al Thanyah Third",
+   "home_sales_ytd": 104,
+   "price_aed_sqm": 24808.0,
+   "momentum_pct": 5.0,
+   "rent_aed_sqm": 1113.0,
+   "yield_pct": 4.49,
+   "reading_now": 79.0,
+   "reading_if_turns": 30.0,
+   "people": 70.0,
+   "holding": 67.0,
+   "yield_rank": 36.0,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Al Hebiah Fourth",
+   "home_sales_ytd": 2147,
+   "price_aed_sqm": 13836.0,
+   "momentum_pct": 2.6,
+   "rent_aed_sqm": 911.0,
+   "yield_pct": 6.58,
+   "reading_now": 77.0,
+   "reading_if_turns": 18.0,
+   "people": 45.0,
+   "holding": 50.0,
+   "yield_rank": 78.0,
+   "labels": [
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Al Barshaa South Third",
+   "home_sales_ytd": 2832,
+   "price_aed_sqm": 17021.0,
+   "momentum_pct": 2.9,
+   "rent_aed_sqm": 1184.0,
+   "yield_pct": 6.95,
+   "reading_now": 75.0,
+   "reading_if_turns": 26.0,
+   "people": 42.0,
+   "holding": 21.0,
+   "yield_rank": 87.0,
+   "labels": [
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Al Hebiah Fifth",
+   "home_sales_ytd": 2447,
+   "price_aed_sqm": 19173.0,
+   "momentum_pct": 3.3,
+   "rent_aed_sqm": 841.0,
+   "yield_pct": 4.38,
+   "reading_now": 74.0,
+   "reading_if_turns": 31.0,
+   "people": 47.0,
+   "holding": 90.0,
+   "yield_rank": 33.0,
+   "labels": []
+  },
+  {
+   "area": "Al Hebiah First",
+   "home_sales_ytd": 2419,
+   "price_aed_sqm": 18854.0,
+   "momentum_pct": 3.1,
+   "rent_aed_sqm": 735.0,
+   "yield_pct": 3.9,
+   "reading_now": 72.0,
+   "reading_if_turns": 33.0,
+   "people": 43.0,
+   "holding": 19.0,
+   "yield_rank": 22.0,
+   "labels": []
+  },
+  {
+   "area": "Al Safouh Second",
+   "home_sales_ytd": 95,
+   "price_aed_sqm": 36385.0,
+   "momentum_pct": 5.2,
+   "rent_aed_sqm": 1948.0,
+   "yield_pct": 5.35,
+   "reading_now": 70.0,
+   "reading_if_turns": 46.0,
+   "people": 82.0,
+   "holding": 88.0,
+   "yield_rank": 60.0,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Jumeirah Second",
+   "home_sales_ytd": 68,
+   "price_aed_sqm": 83663.0,
+   "momentum_pct": 8.6,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 69.0,
+   "reading_if_turns": 56.0,
+   "people": 88.0,
+   "holding": null,
+   "yield_rank": null,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Me'Aisem First",
+   "home_sales_ytd": 2691,
+   "price_aed_sqm": 14665.0,
+   "momentum_pct": 1.6,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 67.0,
+   "reading_if_turns": 25.0,
+   "people": 30.0,
+   "holding": 29.0,
+   "yield_rank": null,
+   "labels": []
+  },
+  {
+   "area": "Nad Al Hamar",
+   "home_sales_ytd": 32,
+   "price_aed_sqm": 13217.0,
+   "momentum_pct": null,
+   "rent_aed_sqm": 554.0,
+   "yield_pct": 4.19,
+   "reading_now": 66.0,
+   "reading_if_turns": 21.0,
+   "people": 95.0,
+   "holding": null,
+   "yield_rank": 29.0,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Madinat Al Mataar",
+   "home_sales_ytd": 13495,
+   "price_aed_sqm": 18091.0,
+   "momentum_pct": 2.1,
+   "rent_aed_sqm": 1499.0,
+   "yield_pct": 8.29,
+   "reading_now": 64.0,
+   "reading_if_turns": 34.0,
+   "people": 57.0,
+   "holding": 81.0,
+   "yield_rank": 91.0,
+   "labels": [
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Al Hebiah Second",
+   "home_sales_ytd": 1033,
+   "price_aed_sqm": 16269.0,
+   "momentum_pct": 1.4,
+   "rent_aed_sqm": 1059.0,
+   "yield_pct": 6.51,
+   "reading_now": 62.0,
+   "reading_if_turns": 36.0,
+   "people": 10.0,
+   "holding": 15.0,
+   "yield_rank": 76.0,
+   "labels": [
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Jabal Ali First",
+   "home_sales_ytd": 4190,
+   "price_aed_sqm": 17558.0,
+   "momentum_pct": 1.2,
+   "rent_aed_sqm": 1218.0,
+   "yield_pct": 6.93,
+   "reading_now": 61.0,
+   "reading_if_turns": 38.0,
+   "people": 72.0,
+   "holding": 56.0,
+   "yield_rank": 84.0,
+   "labels": [
+    "held_up_in_last_fall",
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Wadi Al Safa 4",
+   "home_sales_ytd": 3575,
+   "price_aed_sqm": 18496.0,
+   "momentum_pct": 1.5,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 59.0,
+   "reading_if_turns": 41.0,
+   "people": 13.0,
+   "holding": 63.0,
+   "yield_rank": null,
+   "labels": []
+  },
+  {
+   "area": "Al Barsha South Fifth",
+   "home_sales_ytd": 2416,
+   "price_aed_sqm": 17885.0,
+   "momentum_pct": 1.1,
+   "rent_aed_sqm": 689.0,
+   "yield_pct": 3.85,
+   "reading_now": 57.0,
+   "reading_if_turns": 39.0,
+   "people": 27.0,
+   "holding": 65.0,
+   "yield_rank": 18.0,
+   "labels": []
+  },
+  {
+   "area": "Al Barsha First",
+   "home_sales_ytd": 67,
+   "price_aed_sqm": 19375.0,
+   "momentum_pct": null,
+   "rent_aed_sqm": 766.0,
+   "yield_pct": 3.95,
+   "reading_now": 56.0,
+   "reading_if_turns": 48.0,
+   "people": 90.0,
+   "holding": 98.0,
+   "yield_rank": 24.0,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Al Yufrah 1",
+   "home_sales_ytd": 358,
+   "price_aed_sqm": 20774.0,
+   "momentum_pct": null,
+   "rent_aed_sqm": 733.0,
+   "yield_pct": 3.53,
+   "reading_now": 54.0,
+   "reading_if_turns": 49.0,
+   "people": 2.0,
+   "holding": null,
+   "yield_rank": 13.0,
+   "labels": []
+  },
+  {
+   "area": "Bukadra",
+   "home_sales_ytd": 1786,
+   "price_aed_sqm": 27078.0,
+   "momentum_pct": 2.1,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 52.0,
+   "reading_if_turns": 61.0,
+   "people": 100.0,
+   "holding": null,
+   "yield_rank": null,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Saih Shuaib 1",
+   "home_sales_ytd": 137,
+   "price_aed_sqm": 20967.0,
+   "momentum_pct": null,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 51.0,
+   "reading_if_turns": 51.0,
+   "people": 52.0,
+   "holding": null,
+   "yield_rank": null,
+   "labels": []
+  },
+  {
+   "area": "Um Suqaim Third",
+   "home_sales_ytd": 399,
+   "price_aed_sqm": 29580.0,
+   "momentum_pct": 1.8,
+   "rent_aed_sqm": 1284.0,
+   "yield_pct": 4.34,
+   "reading_now": 49.0,
+   "reading_if_turns": 66.0,
+   "people": 20.0,
+   "holding": 35.0,
+   "yield_rank": 31.0,
+   "labels": []
+  },
+  {
+   "area": "Saih Shuaib 2",
+   "home_sales_ytd": 697,
+   "price_aed_sqm": 15538.0,
+   "momentum_pct": -0.0,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 48.0,
+   "reading_if_turns": 43.0,
+   "people": 97.0,
+   "holding": null,
+   "yield_rank": null,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Dubai Investment Park Second",
+   "home_sales_ytd": 841,
+   "price_aed_sqm": 15463.0,
+   "momentum_pct": -0.2,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 46.0,
+   "reading_if_turns": 44.0,
+   "people": 55.0,
+   "holding": 2.0,
+   "yield_rank": null,
+   "labels": []
+  },
+  {
+   "area": "Al Safouh First",
+   "home_sales_ytd": 79,
+   "price_aed_sqm": 26350.0,
+   "momentum_pct": null,
+   "rent_aed_sqm": 874.0,
+   "yield_pct": 3.32,
+   "reading_now": 44.0,
+   "reading_if_turns": 69.0,
+   "people": 75.0,
+   "holding": 87.0,
+   "yield_rank": 9.0,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Palm Jumeirah",
+   "home_sales_ytd": 701,
+   "price_aed_sqm": 42787.0,
+   "momentum_pct": 2.6,
+   "rent_aed_sqm": 1930.0,
+   "yield_pct": 4.51,
+   "reading_now": 43.0,
+   "reading_if_turns": 74.0,
+   "people": 37.0,
+   "holding": 69.0,
+   "yield_rank": 38.0,
+   "labels": []
+  },
+  {
+   "area": "Al Satwa",
+   "home_sales_ytd": 1203,
+   "price_aed_sqm": 24626.0,
+   "momentum_pct": 0.8,
+   "rent_aed_sqm": 957.0,
+   "yield_pct": 3.89,
+   "reading_now": 41.0,
+   "reading_if_turns": 64.0,
+   "people": 83.0,
+   "holding": 83.0,
+   "yield_rank": 20.0,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Hadaeq Sheikh Mohammed Bin Rashid",
+   "home_sales_ytd": 1809,
+   "price_aed_sqm": 25469.0,
+   "momentum_pct": 1.0,
+   "rent_aed_sqm": 1381.0,
+   "yield_pct": 5.42,
+   "reading_now": 39.0,
+   "reading_if_turns": 67.0,
+   "people": 12.0,
+   "holding": 6.0,
+   "yield_rank": 62.0,
+   "labels": []
+  },
+  {
+   "area": "Al Kifaf",
+   "home_sales_ytd": 393,
+   "price_aed_sqm": 23909.0,
+   "momentum_pct": 0.5,
+   "rent_aed_sqm": 1177.0,
+   "yield_pct": 4.92,
+   "reading_now": 38.0,
+   "reading_if_turns": 70.0,
+   "people": 15.0,
+   "holding": 44.0,
+   "yield_rank": 42.0,
+   "labels": []
+  },
+  {
+   "area": "Wadi Al Safa 3",
+   "home_sales_ytd": 5230,
+   "price_aed_sqm": 15690.0,
+   "momentum_pct": -1.2,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 36.0,
+   "reading_if_turns": 52.0,
+   "people": 22.0,
+   "holding": 4.0,
+   "yield_rank": null,
+   "labels": []
+  },
+  {
+   "area": "Wadi Al Safa 5",
+   "home_sales_ytd": 5900,
+   "price_aed_sqm": 15616.0,
+   "momentum_pct": -1.8,
+   "rent_aed_sqm": 834.0,
+   "yield_pct": 5.34,
+   "reading_now": 34.0,
+   "reading_if_turns": 54.0,
+   "people": 60.0,
+   "holding": 40.0,
+   "yield_rank": 58.0,
+   "labels": []
+  },
+  {
+   "area": "Trade Center First",
+   "home_sales_ytd": 115,
+   "price_aed_sqm": 37835.0,
+   "momentum_pct": null,
+   "rent_aed_sqm": 4309.0,
+   "yield_pct": 11.39,
+   "reading_now": 33.0,
+   "reading_if_turns": 77.0,
+   "people": 93.0,
+   "holding": 98.0,
+   "yield_rank": 100.0,
+   "labels": [
+    "held_up_in_last_fall",
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Al Hebiah Third",
+   "home_sales_ytd": 1080,
+   "price_aed_sqm": 18068.0,
+   "momentum_pct": -0.5,
+   "rent_aed_sqm": 913.0,
+   "yield_pct": 5.05,
+   "reading_now": 31.0,
+   "reading_if_turns": 59.0,
+   "people": 18.0,
+   "holding": 33.0,
+   "yield_rank": 49.0,
+   "labels": []
+  },
+  {
+   "area": "Al Thanyah Fifth",
+   "home_sales_ytd": 1981,
+   "price_aed_sqm": 24733.0,
+   "momentum_pct": 0.3,
+   "rent_aed_sqm": 882.0,
+   "yield_pct": 3.56,
+   "reading_now": 30.0,
+   "reading_if_turns": 72.0,
+   "people": 53.0,
+   "holding": 85.0,
+   "yield_rank": 16.0,
+   "labels": []
+  },
+  {
+   "area": "Madinat Dubai Almelaheyah",
+   "home_sales_ytd": 2187,
+   "price_aed_sqm": 33102.0,
+   "momentum_pct": 0.7,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 28.0,
+   "reading_if_turns": 79.0,
+   "people": 77.0,
+   "holding": 77.0,
+   "yield_rank": null,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Trade Center Second",
+   "home_sales_ytd": 44,
+   "price_aed_sqm": 59464.0,
+   "momentum_pct": null,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 26.0,
+   "reading_if_turns": 87.0,
+   "people": 98.0,
+   "holding": null,
+   "yield_rank": null,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Palm Deira",
+   "home_sales_ytd": 3557,
+   "price_aed_sqm": 30017.0,
+   "momentum_pct": 0.6,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 25.0,
+   "reading_if_turns": 75.0,
+   "people": 23.0,
+   "holding": 92.0,
+   "yield_rank": null,
+   "labels": []
+  },
+  {
+   "area": "Al Wasl",
+   "home_sales_ytd": 1119,
+   "price_aed_sqm": 34341.0,
+   "momentum_pct": 0.6,
+   "rent_aed_sqm": 1155.0,
+   "yield_pct": 3.36,
+   "reading_now": 23.0,
+   "reading_if_turns": 84.0,
+   "people": 48.0,
+   "holding": 37.0,
+   "yield_rank": 11.0,
+   "labels": []
+  },
+  {
+   "area": "Al Barsha South Fourth",
+   "home_sales_ytd": 8463,
+   "price_aed_sqm": 15815.0,
+   "momentum_pct": -2.4,
+   "rent_aed_sqm": 1118.0,
+   "yield_pct": 7.07,
+   "reading_now": 21.0,
+   "reading_if_turns": 62.0,
+   "people": 17.0,
+   "holding": 25.0,
+   "yield_rank": 89.0,
+   "labels": [
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Mirdif",
+   "home_sales_ytd": 108,
+   "price_aed_sqm": 13950.0,
+   "momentum_pct": -4.0,
+   "rent_aed_sqm": 388.0,
+   "yield_pct": 2.78,
+   "reading_now": 20.0,
+   "reading_if_turns": 57.0,
+   "people": 85.0,
+   "holding": 62.0,
+   "yield_rank": 7.0,
+   "labels": [
+    "held_up_in_last_fall"
+   ]
+  },
+  {
+   "area": "Nad Al Shiba First",
+   "home_sales_ytd": 2132,
+   "price_aed_sqm": 37865.0,
+   "momentum_pct": 0.4,
+   "rent_aed_sqm": 961.0,
+   "yield_pct": 2.54,
+   "reading_now": 18.0,
+   "reading_if_turns": 90.0,
+   "people": 38.0,
+   "holding": 38.0,
+   "yield_rank": 4.0,
+   "labels": []
+  },
+  {
+   "area": "Al Khairan First",
+   "home_sales_ytd": 3265,
+   "price_aed_sqm": 27481.0,
+   "momentum_pct": -0.2,
+   "rent_aed_sqm": 1416.0,
+   "yield_pct": 5.15,
+   "reading_now": 16.0,
+   "reading_if_turns": 85.0,
+   "people": 7.0,
+   "holding": 17.0,
+   "yield_rank": 51.0,
+   "labels": []
+  },
+  {
+   "area": "Business Bay",
+   "home_sales_ytd": 4048,
+   "price_aed_sqm": 25939.0,
+   "momentum_pct": -0.9,
+   "rent_aed_sqm": 2336.0,
+   "yield_pct": 9.01,
+   "reading_now": 15.0,
+   "reading_if_turns": 82.0,
+   "people": 33.0,
+   "holding": 71.0,
+   "yield_rank": 96.0,
+   "labels": [
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Al Merkadh",
+   "home_sales_ytd": 2293,
+   "price_aed_sqm": 21719.0,
+   "momentum_pct": -2.2,
+   "rent_aed_sqm": 1432.0,
+   "yield_pct": 6.59,
+   "reading_now": 13.0,
+   "reading_if_turns": 80.0,
+   "people": 5.0,
+   "holding": 23.0,
+   "yield_rank": 80.0,
+   "labels": [
+    "led_last_rise",
+    "fell_most_in_last_fall"
+   ]
+  },
+  {
+   "area": "Palm Jabal Ali",
+   "home_sales_ytd": 341,
+   "price_aed_sqm": 37900.0,
+   "momentum_pct": -0.2,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 11.0,
+   "reading_if_turns": 93.0,
+   "people": null,
+   "holding": null,
+   "yield_rank": null,
+   "labels": []
+  },
+  {
+   "area": "Al Jadaf",
+   "home_sales_ytd": 2116,
+   "price_aed_sqm": 21514.0,
+   "momentum_pct": -4.5,
+   "rent_aed_sqm": 1196.0,
+   "yield_pct": 5.56,
+   "reading_now": 10.0,
+   "reading_if_turns": 89.0,
+   "people": 62.0,
+   "holding": 48.0,
+   "yield_rank": 64.0,
+   "labels": []
+  },
+  {
+   "area": "Marsa Dubai",
+   "home_sales_ytd": 1829,
+   "price_aed_sqm": 30135.0,
+   "momentum_pct": -1.9,
+   "rent_aed_sqm": 1565.0,
+   "yield_pct": 5.19,
+   "reading_now": 8.0,
+   "reading_if_turns": 92.0,
+   "people": 50.0,
+   "holding": 58.0,
+   "yield_rank": 53.0,
+   "labels": []
+  },
+  {
+   "area": "Burj Khalifa",
+   "home_sales_ytd": 1427,
+   "price_aed_sqm": 30638.0,
+   "momentum_pct": -2.5,
+   "rent_aed_sqm": 1526.0,
+   "yield_pct": 4.98,
+   "reading_now": 7.0,
+   "reading_if_turns": 95.0,
+   "people": 28.0,
+   "holding": 52.0,
+   "yield_rank": 47.0,
+   "labels": []
+  },
+  {
+   "area": "Jumeirah First",
+   "home_sales_ytd": 166,
+   "price_aed_sqm": 41069.0,
+   "momentum_pct": -1.8,
+   "rent_aed_sqm": 913.0,
+   "yield_pct": 2.22,
+   "reading_now": 5.0,
+   "reading_if_turns": 98.0,
+   "people": 63.0,
+   "holding": 27.0,
+   "yield_rank": 2.0,
+   "labels": []
+  },
+  {
+   "area": "Zaabeel First",
+   "home_sales_ytd": 115,
+   "price_aed_sqm": 31737.0,
+   "momentum_pct": -2.8,
+   "rent_aed_sqm": null,
+   "yield_pct": null,
+   "reading_now": 3.0,
+   "reading_if_turns": 97.0,
+   "people": 3.0,
+   "holding": 31.0,
+   "yield_rank": null,
+   "labels": []
+  },
+  {
+   "area": "Zaabeel Second",
+   "home_sales_ytd": 711,
+   "price_aed_sqm": 33857.0,
+   "momentum_pct": -7.4,
+   "rent_aed_sqm": 1625.0,
+   "yield_pct": 4.8,
+   "reading_now": 2.0,
+   "reading_if_turns": 100.0,
+   "people": 40.0,
+   "holding": 54.0,
+   "yield_rank": 40.0,
+   "labels": []
+  }
+ ],
+ "notes": [
+  "Areas with 30+ home sales this year to 2026-11-30 (61 areas). Momentum is the same-building change in median AED/m2 from last year; areas without enough repeat buildings are read as middling.",
+  "Rents come from the Dubai area rent table, which mixes in offices and warehouses; areas whose yield falls outside 2-12% get none (10 this run). This year's rents are a part year. A homes-only rent table from the Ejari export will replace it.",
+  "Only one past fall (2015-2020) has enough data to test; 2008-2011 is too thin.",
+  "The model is fixed. Each run is recorded in registry/phase_readings.csv and will be checked against what happens."
+ ]
+}

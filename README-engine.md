@@ -23,7 +23,8 @@ areas are in `atlas_engine/config/areas.yaml`. Python 3.10+, pandas, numpy, pyar
     python3 -m atlas_engine forward [--rebuild]             # Forward v2 (model + rule + look-alikes, per-project band, stage path, learned Timing)
                                                             #   -> out/forward_scores.csv; records predictions and reviews old ones (health/learning_log.csv)
     python3 -m atlas_engine learn                           # learning loop: test alternative set-ups; a proven winner is written into engine.yaml `forward:`
-    python3 -m atlas_engine today                           # the Desk's Yesterday / Today / Tomorrow -> out/engine-today.json
+    python3 -m atlas_engine phase                           # Dubai market phase and each area's phase reading -> out/engine-phase.json
+    python3 -m atlas_engine today                           # the Desk's Yesterday / Today / Tomorrow, with the phase -> out/engine-today.json
     python3 -m atlas_engine publish [--to ../atlas-lens]    # copy the app's files + engine-manifest.json -> <app>/data/engine/
 Each run writes runs/<area>/<stamp>/ (scores.csv, project_signals.csv, checks.json, summary.json).
 
@@ -36,6 +37,7 @@ Each run writes runs/<area>/<stamp>/ (scores.csv, project_signals.csv, checks.js
   pushed to that branch's `main` go live. `publish` checks every file (same engine version, same data date, not empty)
   and copies nothing if one fails. The app reads dates and versions from `engine-manifest.json`.
 - Order for new data: build-store -> forward -> score/success/map per area -> health -> today -> publish -> commit and push both repos.
+- `today` also runs `phase` (10 Dec 2026): the Dubai phase rule and the frozen phase reading, recorded in registry/phase_readings.csv.
 - `today` (the Desk's Yesterday / Today / Tomorrow) compares with the previous quarter end, rescored with today's settings and
   data, so a change it lists comes from the market. Ratings move a lot over two months (186 of 400 changed band from 30 Sep
   to 30 Nov, mostly by one notch): a candidate for smoothing.
