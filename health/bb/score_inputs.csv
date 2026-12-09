@@ -1,0 +1,536 @@
+engine_building_key,dld_project_no,name,basis,score,value,conf_pct,shown,coverage,sample_n,freshness,trust,signals,sources
+ATL-B-thrr1xcfs,1483,The Atria 2,own building,asset,2.9,66,True,1.0,19.0,1.0,1.0,"price level 16,702 AED/sq m; 3-year growth +5.3%/yr",DLD sales
+ATL-B-thrr1xcfs,1483,The Atria 2,own building,pulse,8.6,66,True,1.0,19.0,1.0,1.0,activity 0.98 (90-day sales vs a quarter of the year); price change -8.2%,DLD sales
+ATL-B-thrr1xcfs,1483,The Atria 2,own building,alpha,2.4,20,True,0.42,19.0,1.0,1.0,yield 5.92%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1xcfs,1483,The Atria 2,own building,gravity,7.7,46,True,0.633,54.0,1.0,1.0,gift_rate 0.038; renewal 0.515; formation -0.523; mortgage_share 0.685,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1xcfs,1483,The Atria 2,own building,market_atlas,4.5,55,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1xrbb,448,Breeze,own building,asset,3.6,74,True,1.0,38.0,1.0,1.0,"price level 13,787 AED/sq m; 3-year growth +10.0%/yr",DLD sales
+ATL-B-thrr1xrbb,448,Breeze,own building,pulse,1.0,74,True,1.0,38.0,1.0,1.0,activity 0.48 (90-day sales vs a quarter of the year); price change -13.4%,DLD sales
+ATL-B-thrr1xrbb,448,Breeze,own building,alpha,,17,False,0.42,13.0,1.0,1.0,yield 6.87%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1xrbb,448,Breeze,own building,gravity,4.8,43,True,0.633,43.0,1.0,1.0,gift_rate 0.030; renewal 0.329; formation -0.774; mortgage_share 0.233,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1xrbb,448,Breeze,own building,market_atlas,3.5,60,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1z26v,1506,Avanti,own building,asset,2.0,58,True,1.0,8.0,1.0,1.0,"price level 17,543 AED/sq m; 3-year growth +1.3%/yr",DLD sales
+ATL-B-thrr1z26v,1506,Avanti,own building,pulse,4.2,58,True,1.0,8.0,1.0,1.0,activity 0.64 (90-day sales vs a quarter of the year); price change -11.2%,DLD sales
+ATL-B-thrr1z26v,1506,Avanti,own building,alpha,,12,False,0.42,8.0,1.0,1.0,yield 6.75%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1z26v,1506,Avanti,own building,gravity,6.2,38,True,0.633,31.0,1.0,1.0,gift_rate 0.325; renewal 0.365; formation -0.952; mortgage_share 0.387,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1z26v,1506,Avanti,own building,market_atlas,3.6,47,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1xg4q,1868,Elite Business Bay Residences,own building,asset,1.5,77,True,1.0,48.0,1.0,1.0,"price level 13,631 AED/sq m; 3-year growth +1.4%/yr",DLD sales
+ATL-B-thrr1xg4q,1868,Elite Business Bay Residences,own building,pulse,8.7,77,True,1.0,48.0,1.0,1.0,activity 0.98 (90-day sales vs a quarter of the year); price change -6.0%,DLD sales
+ATL-B-thrr1xg4q,1868,Elite Business Bay Residences,own building,alpha,8.4,30,True,0.42,48.0,1.0,1.0,yield 7.46%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1xg4q,1868,Elite Business Bay Residences,own building,gravity,6.0,71,True,0.883,82.0,1.0,1.0,gift_rate 0.015; renewal 0.381; formation 0.454; mortgage_share 0.439; resist_2020 -0.175,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1xg4q,1868,Elite Business Bay Residences,own building,market_atlas,5.4,65,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1xzgv,2448,Mama Shelter,own building,asset,3.5,64,True,1.0,15.0,1.0,1.0,"price level 21,545 AED/sq m; 3-year growth -5.0%/yr",DLD sales
+ATL-B-thrr1xzgv,2448,Mama Shelter,own building,pulse,1.5,64,True,1.0,15.0,1.0,1.0,activity 0.43 (90-day sales vs a quarter of the year); price change -12.7%,DLD sales
+ATL-B-thrr1xzgv,2448,Mama Shelter,own building,alpha,,18,False,0.42,15.0,1.0,1.0,yield 6.64%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1xzgv,2448,Mama Shelter,own building,gravity,5.5,43,True,0.633,42.0,1.0,1.0,gift_rate 0.021; renewal 0.071; formation -0.433; mortgage_share 0.619,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1xzgv,2448,Mama Shelter,own building,market_atlas,3.3,52,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1zb8e,630,Sol Bay Tower,own building,asset,5.8,71,True,1.0,29.0,1.0,1.0,"price level 19,345 AED/sq m; 3-year growth +31.0%/yr",DLD sales
+ATL-B-thrr1zb8e,630,Sol Bay Tower,own building,pulse,0.4,71,True,1.0,29.0,1.0,1.0,activity 0.36 (90-day sales vs a quarter of the year); price change -14.8%,DLD sales
+ATL-B-thrr1zb8e,630,Sol Bay Tower,own building,alpha,1.0,25,True,0.42,29.0,1.0,1.0,yield 5.05%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1zb8e,630,Sol Bay Tower,own building,gravity,6.7,49,True,0.633,66.0,1.0,1.0,gift_rate 0.285; renewal 0.302; formation 0.320; mortgage_share 0.045,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1zb8e,630,Sol Bay Tower,own building,market_atlas,3.0,59,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1zcmx,2402,Paragon,own building,asset,4.2,71,True,1.0,29.0,1.0,1.0,"price level 19,109 AED/sq m; 3-year growth +5.1%/yr",DLD sales
+ATL-B-thrr1zcmx,2402,Paragon,own building,pulse,0.9,71,True,1.0,29.0,1.0,1.0,activity 0.47 (90-day sales vs a quarter of the year); price change -13.4%,DLD sales
+ATL-B-thrr1zcmx,2402,Paragon,own building,alpha,3.9,25,True,0.42,29.0,1.0,1.0,yield 6.40%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1zcmx,2402,Paragon,own building,gravity,5.1,50,True,0.633,76.0,1.0,1.0,gift_rate 0.013; renewal 0.037; formation -0.432; mortgage_share 0.618,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1zcmx,2402,Paragon,own building,market_atlas,3.2,59,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1z97s,3052,Onda,own building,asset,0.3,47,True,0.6,55.0,1.0,1.0,"price level 16,008 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr1z97s,3052,Onda,own building,pulse,3.2,79,True,1.0,55.0,1.0,1.0,activity 0.46 (90-day sales vs a quarter of the year); price change -6.5%,DLD sales
+ATL-B-thrr1z97s,3052,Onda,own building,alpha,7.2,50,True,0.68,55.0,1.0,1.0,yield none; fair-value gap +9.8%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1z97s,3052,Onda,own building,gravity,1.8,48,True,0.517,303.0,1.0,1.0,gift_rate 0.013; formation -1.380; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1z97s,3052,Onda,own building,market_atlas,2.9,57,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1xxnq,429,Park Central,own building,asset,2.8,66,True,1.0,19.0,1.0,1.0,"price level 14,113 AED/sq m; 3-year growth +5.7%/yr",DLD sales
+ATL-B-thrr1xxnq,429,Park Central,own building,pulse,5.0,66,True,1.0,19.0,1.0,1.0,activity 0.67 (90-day sales vs a quarter of the year); price change -9.6%,DLD sales
+ATL-B-thrr1xxnq,429,Park Central,own building,alpha,9.8,20,True,0.42,19.0,1.0,1.0,yield 8.89%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1xxnq,429,Park Central,own building,gravity,7.3,43,True,0.633,43.0,1.0,1.0,gift_rate 0.021; renewal 0.344; formation -0.068; mortgage_share 0.721,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1xxnq,429,Park Central,own building,market_atlas,5.2,55,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1xrqm,3041,Urban Life,own building,asset,3.8,50,True,0.6,79.0,1.0,1.0,"price level 19,978 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr1xrqm,3041,Urban Life,own building,pulse,3.3,83,True,1.0,79.0,1.0,1.0,activity 0.47 (90-day sales vs a quarter of the year); price change -6.0%,DLD sales
+ATL-B-thrr1xrqm,3041,Urban Life,own building,alpha,2.1,54,True,0.68,79.0,1.0,1.0,yield none; fair-value gap -22.1%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1xrqm,3041,Urban Life,own building,gravity,3.9,44,True,0.517,117.0,1.0,1.0,gift_rate 0.008; formation 0.726; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1xrqm,3041,Urban Life,own building,market_atlas,3.2,61,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1xtuj,4253,House of Tenet,inherited: area (2788 off-plan sales in 12 months),asset,8.1,24,True,0.6,2788.0,1.0,0.4,"price level 24,153 AED/sq m; 3-year growth none",DLD sales (parent)
+ATL-B-thrr1xtuj,4253,House of Tenet,inherited: area (2788 off-plan sales in 12 months),pulse,,0,False,0.0,2788.0,1.0,0.4,waits for own sales,DLD sales
+ATL-B-thrr1xtuj,4253,House of Tenet,inherited: area (2788 off-plan sales in 12 months),alpha,,0,False,0.1,,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1xtuj,4253,House of Tenet,inherited: area (2788 off-plan sales in 12 months),gravity,,0,False,0.117,0.0,1.0,1.0,gift_rate 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1xtuj,4253,House of Tenet,inherited: area (2788 off-plan sales in 12 months),market_atlas,,11,False,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1z2yw,2727,VYB,own building,asset,3.0,67,True,1.0,21.0,1.0,1.0,"price level 18,859 AED/sq m; 3-year growth +1.8%/yr",DLD sales
+ATL-B-thrr1z2yw,2727,VYB,own building,pulse,6.2,67,True,1.0,21.0,1.0,1.0,activity 1.05 (90-day sales vs a quarter of the year); price change -16.3%,DLD sales
+ATL-B-thrr1z2yw,2727,VYB,own building,alpha,1.6,22,True,0.42,21.0,1.0,1.0,yield 5.77%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1z2yw,2727,VYB,own building,gravity,2.6,50,True,0.633,72.0,1.0,1.0,gift_rate 0.010; renewal 0.000; formation -0.704; mortgage_share 0.069,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1z2yw,2727,VYB,own building,market_atlas,3.6,56,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1zem0,2792,Royal Regency Suites Business Bay,own building,asset,3.3,47,True,0.6,49.0,1.0,1.0,"price level 19,560 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr1zem0,2792,Royal Regency Suites Business Bay,own building,pulse,9.4,78,True,1.0,49.0,1.0,1.0,activity 1.19 (90-day sales vs a quarter of the year); price change +5.2%,DLD sales
+ATL-B-thrr1zem0,2792,Royal Regency Suites Business Bay,own building,alpha,4.6,48,True,0.68,49.0,1.0,1.0,yield none; fair-value gap +0.1%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1zem0,2792,Royal Regency Suites Business Bay,own building,gravity,3.0,44,True,0.517,112.0,1.0,1.0,gift_rate 0.007; formation -0.301; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1zem0,2792,Royal Regency Suites Business Bay,own building,market_atlas,5.4,56,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1zenb,2654,Royal Regency,own building,asset,2.8,42,True,0.6,25.0,1.0,1.0,"price level 19,194 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr1zenb,2654,Royal Regency,own building,pulse,4.6,69,True,1.0,25.0,1.0,1.0,activity 0.79 (90-day sales vs a quarter of the year); price change -14.5%,DLD sales
+ATL-B-thrr1zenb,2654,Royal Regency,own building,alpha,0.6,23,True,0.42,25.0,1.0,1.0,yield 5.03%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1zenb,2654,Royal Regency,own building,gravity,2.1,50,True,0.633,76.0,1.0,1.0,gift_rate 0.000; renewal 0.000; formation -0.700; mortgage_share 0.053,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1zenb,2654,Royal Regency,own building,market_atlas,2.8,45,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr321f4,1726,Aykon City,own building,asset,0.3,92,True,1.0,217.0,1.0,1.0,"price level 16,137 AED/sq m; 3-year growth -7.7%/yr",DLD sales
+ATL-B-thrr321f4,1726,Aykon City,own building,pulse,8.5,92,True,1.0,217.0,1.0,1.0,activity 0.96 (90-day sales vs a quarter of the year); price change -7.9%,DLD sales
+ATL-B-thrr321f4,1726,Aykon City,own building,alpha,,8,False,0.1,100.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr321f4,1726,Aykon City,own building,gravity,4.2,70,True,0.767,228.0,1.0,1.0,gift_rate 0.015; formation -0.171; mortgage_share 0.254; resist_2020 -0.197,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr321f4,1726,Aykon City,own building,market_atlas,3.6,71,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr32eu9,1670,Hilton Dubai Al Habtoor City,own building,asset,0.9,82,True,1.0,71.0,1.0,1.0,"price level 17,341 AED/sq m; 3-year growth -4.7%/yr",DLD sales
+ATL-B-thrr32eu9,1670,Hilton Dubai Al Habtoor City,own building,pulse,5.0,82,True,1.0,71.0,1.0,1.0,activity 0.63 (90-day sales vs a quarter of the year); price change -7.4%,DLD sales
+ATL-B-thrr32eu9,1670,Hilton Dubai Al Habtoor City,own building,alpha,1.8,33,True,0.42,71.0,1.0,1.0,yield 5.68%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr32eu9,1670,Hilton Dubai Al Habtoor City,own building,gravity,7.1,80,True,0.883,182.0,1.0,1.0,gift_rate 0.039; renewal 0.466; formation -0.458; mortgage_share 0.989; resist_2020 -0.109,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr32eu9,1670,Hilton Dubai Al Habtoor City,own building,market_atlas,2.3,70,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3260m,2656,Al Habtoor Tower,own building,asset,5.6,91,True,1.0,187.0,1.0,1.0,"price level 24,333 AED/sq m; 3-year growth -0.2%/yr",DLD sales
+ATL-B-thrr3260m,2656,Al Habtoor Tower,own building,pulse,3.0,91,True,1.0,187.0,1.0,1.0,activity 0.37 (90-day sales vs a quarter of the year); price change -7.5%,DLD sales
+ATL-B-thrr3260m,2656,Al Habtoor Tower,own building,alpha,4.7,61,True,0.68,187.0,1.0,1.0,yield none; fair-value gap +1.2%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3260m,2656,Al Habtoor Tower,own building,gravity,1.5,50,True,0.517,758.0,1.0,1.0,gift_rate 0.008; formation -1.168; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3260m,2656,Al Habtoor Tower,own building,market_atlas,4.6,84,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr32wp5,488,The Court,own building,asset,1.3,59,True,1.0,9.0,1.0,1.0,"price level 18,201 AED/sq m; 3-year growth -5.1%/yr",DLD sales
+ATL-B-thrr32wp5,488,The Court,own building,pulse,5.2,59,True,1.0,9.0,1.0,1.0,activity 0.83 (90-day sales vs a quarter of the year); price change -13.8%,DLD sales
+ATL-B-thrr32wp5,488,The Court,own building,alpha,,13,False,0.42,9.0,1.0,1.0,yield 7.46%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr32wp5,488,The Court,own building,gravity,5.1,70,True,0.883,79.0,1.0,1.0,gift_rate 0.029; renewal 0.212; formation -0.191; mortgage_share 0.367; resist_2020 -0.111,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr32wp5,488,The Court,own building,market_atlas,4.1,48,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr380g3,1178,Churchill Residency,own building,asset,3.7,71,True,1.0,29.0,1.0,1.0,"price level 15,191 AED/sq m; 3-year growth +10.2%/yr",DLD sales
+ATL-B-thrr380g3,1178,Churchill Residency,own building,pulse,3.5,71,True,1.0,29.0,1.0,1.0,activity 0.59 (90-day sales vs a quarter of the year); price change -11.1%,DLD sales
+ATL-B-thrr380g3,1178,Churchill Residency,own building,alpha,1.6,25,True,0.42,29.0,1.0,1.0,yield 5.67%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr380g3,1178,Churchill Residency,own building,gravity,5.7,80,True,0.883,198.0,1.0,1.0,gift_rate 0.039; renewal 0.497; formation -0.642; mortgage_share 0.359; resist_2020 -0.175,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr380g3,1178,Churchill Residency,own building,market_atlas,3.1,59,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr388qd,2155,Damac Zada Tower,own building,asset,4.1,76,True,1.0,43.0,1.0,1.0,"price level 19,295 AED/sq m; 3-year growth +4.5%/yr",DLD sales
+ATL-B-thrr388qd,2155,Damac Zada Tower,own building,pulse,3.6,76,True,1.0,43.0,1.0,1.0,activity 0.58 (90-day sales vs a quarter of the year); price change -10.8%,DLD sales
+ATL-B-thrr388qd,2155,Damac Zada Tower,own building,alpha,6.5,29,True,0.42,43.0,1.0,1.0,yield 7.01%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr388qd,2155,Damac Zada Tower,own building,gravity,4.7,78,True,0.883,147.0,1.0,1.0,gift_rate 0.016; renewal 0.221; formation -0.786; mortgage_share 0.361; resist_2020 -0.012,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr388qd,2155,Damac Zada Tower,own building,market_atlas,4.5,64,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr32z3u,1680,Damac Merano Tower,own building,asset,1.0,72,True,1.0,32.0,1.0,1.0,"price level 15,226 AED/sq m; 3-year growth +0.4%/yr",DLD sales
+ATL-B-thrr32z3u,1680,Damac Merano Tower,own building,pulse,8.7,72,True,1.0,32.0,1.0,1.0,activity 1.07 (90-day sales vs a quarter of the year); price change -8.5%,DLD sales
+ATL-B-thrr32z3u,1680,Damac Merano Tower,own building,alpha,7.3,26,True,0.42,32.0,1.0,1.0,yield 7.18%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr32z3u,1680,Damac Merano Tower,own building,gravity,5.5,73,True,0.883,98.0,1.0,1.0,gift_rate 0.022; renewal 0.327; formation -0.657; mortgage_share 0.449; resist_2020 -0.089,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr32z3u,1680,Damac Merano Tower,own building,market_atlas,4.9,61,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr38807,2460,Chic Tower,own building,asset,4.6,69,True,1.0,24.0,1.0,1.0,"price level 21,455 AED/sq m; 3-year growth +1.0%/yr",DLD sales
+ATL-B-thrr38807,2460,Chic Tower,own building,pulse,6.8,69,True,1.0,24.0,1.0,1.0,activity 0.82 (90-day sales vs a quarter of the year); price change -10.6%,DLD sales
+ATL-B-thrr38807,2460,Chic Tower,own building,alpha,8.5,37,True,0.68,24.0,1.0,1.0,yield none; fair-value gap +12.6%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr38807,2460,Chic Tower,own building,gravity,3.4,40,True,0.517,66.0,1.0,1.0,gift_rate 0.009; formation -0.562; mortgage_share 0.076,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr38807,2460,Chic Tower,own building,market_atlas,6.2,61,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr38bqz,349,Ontario Tower,own building,asset,3.7,72,True,1.0,31.0,1.0,1.0,"price level 13,431 AED/sq m; 3-year growth +10.6%/yr",DLD sales
+ATL-B-thrr38bqz,349,Ontario Tower,own building,pulse,8.7,72,True,1.0,31.0,1.0,1.0,activity 1.32 (90-day sales vs a quarter of the year); price change -10.8%,DLD sales
+ATL-B-thrr38bqz,349,Ontario Tower,own building,alpha,9.3,26,True,0.42,31.0,1.0,1.0,yield 8.01%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr38bqz,349,Ontario Tower,own building,gravity,5.9,54,True,0.633,118.0,1.0,1.0,gift_rate 0.050; renewal 0.293; formation -0.197; mortgage_share 0.246,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr38bqz,349,Ontario Tower,own building,market_atlas,6.6,60,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr32wtb,2007,Urban Oasis,own building,asset,3.5,73,True,1.0,34.0,1.0,1.0,"price level 20,598 AED/sq m; 3-year growth -0.8%/yr",DLD sales
+ATL-B-thrr32wtb,2007,Urban Oasis,own building,pulse,8.9,73,True,1.0,34.0,1.0,1.0,activity 1.12 (90-day sales vs a quarter of the year); price change -8.5%,DLD sales
+ATL-B-thrr32wtb,2007,Urban Oasis,own building,alpha,3.4,26,True,0.42,34.0,1.0,1.0,yield 6.21%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr32wtb,2007,Urban Oasis,own building,gravity,5.8,75,True,0.883,116.0,1.0,1.0,gift_rate 0.032; renewal 0.157; formation -0.834; mortgage_share 0.440; resist_2020 0.096,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr32wtb,2007,Urban Oasis,own building,market_atlas,5.1,61,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr380jg,2929,One River Point,own building,asset,8.1,51,True,0.6,95.0,1.0,1.0,"price level 24,309 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr380jg,2929,One River Point,own building,pulse,4.1,85,True,1.0,95.0,1.0,1.0,activity 0.55 (90-day sales vs a quarter of the year); price change -3.0%,DLD sales
+ATL-B-thrr380jg,2929,One River Point,own building,alpha,5.1,56,True,0.68,95.0,1.0,1.0,yield none; fair-value gap +1.9%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr380jg,2929,One River Point,own building,gravity,3.3,46,True,0.517,171.0,1.0,1.0,gift_rate 0.003; formation 0.243; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr380jg,2929,One River Point,own building,market_atlas,6.2,63,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr381gj,2616,DG1 Living,own building,asset,5.0,65,True,1.0,17.0,1.0,1.0,"price level 23,161 AED/sq m; 3-year growth +0.2%/yr",DLD sales
+ATL-B-thrr381gj,2616,DG1 Living,own building,pulse,7.9,65,True,1.0,17.0,1.0,1.0,activity 0.89 (90-day sales vs a quarter of the year); price change -8.2%,DLD sales
+ATL-B-thrr381gj,2616,DG1 Living,own building,alpha,9.0,31,True,0.68,17.0,1.0,1.0,yield none; fair-value gap +16.2%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr381gj,2616,DG1 Living,own building,gravity,1.1,39,True,0.517,64.0,1.0,1.0,gift_rate 0.000; formation -0.947; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr381gj,2616,DG1 Living,own building,market_atlas,6.9,56,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr389ch,3107,One by Binghatti,own building,asset,8.7,55,True,0.6,202.0,1.0,1.0,"price level 25,282 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr389ch,3107,One by Binghatti,own building,pulse,2.6,92,True,1.0,202.0,1.0,1.0,activity 0.65 (90-day sales vs a quarter of the year); price change -23.2%,DLD sales
+ATL-B-thrr389ch,3107,One by Binghatti,own building,alpha,1.1,62,True,0.68,202.0,1.0,1.0,yield none; fair-value gap -54.6%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr389ch,3107,One by Binghatti,own building,gravity,1.9,50,True,0.517,529.0,1.0,1.0,gift_rate 0.003; formation -0.694; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr389ch,3107,One by Binghatti,own building,market_atlas,5.0,68,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr386y5,2436,Jumeirah Living Business Bay,own building,asset,6.8,60,True,1.0,10.0,1.0,1.0,"price level 32,894 AED/sq m; 3-year growth +0.4%/yr",DLD sales
+ATL-B-thrr386y5,2436,Jumeirah Living Business Bay,own building,pulse,8.6,60,True,1.0,10.0,1.0,1.0,activity 1.45 (90-day sales vs a quarter of the year); price change -11.3%,DLD sales
+ATL-B-thrr386y5,2436,Jumeirah Living Business Bay,own building,alpha,,14,False,0.42,10.0,1.0,1.0,yield 5.58%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr386y5,2436,Jumeirah Living Business Bay,own building,gravity,4.9,32,True,0.633,21.0,1.0,1.0,gift_rate 0.032; renewal 0.000; formation -0.095; mortgage_share 0.286,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr386y5,2436,Jumeirah Living Business Bay,own building,market_atlas,5.9,48,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr396b7,2547,Bugatti Residences,own building,asset,7.8,73,True,1.0,35.0,1.0,1.0,"price level 58,809 AED/sq m; 3-year growth +3.0%/yr",DLD sales
+ATL-B-thrr396b7,2547,Bugatti Residences,own building,pulse,4.5,73,True,1.0,35.0,1.0,1.0,activity 0.80 (90-day sales vs a quarter of the year); price change -16.4%,DLD sales
+ATL-B-thrr396b7,2547,Bugatti Residences,own building,alpha,2.5,43,True,0.68,35.0,1.0,1.0,yield none; fair-value gap -6.0%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr396b7,2547,Bugatti Residences,own building,gravity,2.8,42,True,0.517,90.0,1.0,1.0,gift_rate 0.017; formation -0.880; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr396b7,2547,Bugatti Residences,own building,market_atlas,5.5,66,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3811n,1178,Churchill Executive,project,asset,4.1,71,True,1.0,29.0,1.0,1.0,"price level 17,238 AED/sq m; 3-year growth +10.2%/yr",DLD sales
+ATL-B-thrr3811n,1178,Churchill Executive,project,pulse,3.9,71,True,1.0,29.0,1.0,1.0,activity 0.64 (90-day sales vs a quarter of the year); price change -11.9%,DLD sales
+ATL-B-thrr3811n,1178,Churchill Executive,project,alpha,1.6,25,True,0.42,29.0,1.0,1.0,yield 5.67%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3811n,1178,Churchill Executive,project,gravity,5.7,80,True,0.883,198.0,1.0,1.0,gift_rate 0.039; renewal 0.497; formation -0.642; mortgage_share 0.359; resist_2020 -0.175,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3811n,1178,Churchill Executive,project,market_atlas,3.4,59,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr38p0z,516,U-Bora Tower 1,own building,asset,3.4,62,True,1.0,12.0,1.0,1.0,"price level 15,140 AED/sq m; 3-year growth +8.9%/yr",DLD sales
+ATL-B-thrr38p0z,516,U-Bora Tower 1,own building,pulse,2.8,62,True,1.0,12.0,1.0,1.0,activity 0.50 (90-day sales vs a quarter of the year); price change -10.8%,DLD sales
+ATL-B-thrr38p0z,516,U-Bora Tower 1,own building,alpha,,16,False,0.42,12.0,1.0,1.0,yield 7.48%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr38p0z,516,U-Bora Tower 1,own building,gravity,7.1,45,True,0.633,51.0,1.0,1.0,gift_rate 0.063; renewal 0.419; formation -0.956; mortgage_share 0.725,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr38p0z,516,U-Bora Tower 1,own building,market_atlas,4.5,50,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr39hw0,421,,own building,asset,1.6,68,True,1.0,23.0,1.0,1.0,"price level 16,180 AED/sq m; 3-year growth +1.3%/yr",DLD sales
+ATL-B-thrr39hw0,421,,own building,pulse,6.8,68,True,1.0,23.0,1.0,1.0,activity 0.85 (90-day sales vs a quarter of the year); price change -11.4%,DLD sales
+ATL-B-thrr39hw0,421,,own building,alpha,9.1,22,True,0.42,23.0,1.0,1.0,yield 7.59%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr39hw0,421,,own building,gravity,6.1,49,True,0.633,70.0,1.0,1.0,gift_rate 0.051; renewal 0.339; formation -0.458; mortgage_share 0.329,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr39hw0,421,,own building,market_atlas,5.0,57,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr39q0r,1345,Bay's Edge Tower,own building,asset,4.1,59,True,1.0,9.0,1.0,1.0,"price level 18,983 AED/sq m; 3-year growth +5.4%/yr",DLD sales
+ATL-B-thrr39q0r,1345,Bay's Edge Tower,own building,pulse,2.3,59,True,1.0,9.0,1.0,1.0,activity 0.60 (90-day sales vs a quarter of the year); price change -13.4%,DLD sales
+ATL-B-thrr39q0r,1345,Bay's Edge Tower,own building,alpha,,13,False,0.42,9.0,1.0,1.0,yield 6.46%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr39q0r,1345,Bay's Edge Tower,own building,gravity,6.3,39,True,0.633,32.0,1.0,1.0,gift_rate 0.045; renewal 0.371; formation -0.856; mortgage_share 0.469,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr39q0r,1345,Bay's Edge Tower,own building,market_atlas,3.7,48,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3bdnc,1371,Damac Maison Prive,own building,asset,4.0,83,True,1.0,81.0,1.0,1.0,"price level 20,734 AED/sq m; 3-year growth +0.6%/yr",DLD sales
+ATL-B-thrr3bdnc,1371,Damac Maison Prive,own building,pulse,5.8,83,True,1.0,81.0,1.0,1.0,activity 0.69 (90-day sales vs a quarter of the year); price change -8.5%,DLD sales
+ATL-B-thrr3bdnc,1371,Damac Maison Prive,own building,alpha,4.6,34,True,0.42,81.0,1.0,1.0,yield 6.58%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3bdnc,1371,Damac Maison Prive,own building,gravity,4.5,80,True,0.883,203.0,1.0,1.0,gift_rate 0.024; renewal 0.309; formation -0.284; mortgage_share 0.256; resist_2020 -0.247,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3bdnc,1371,Damac Maison Prive,own building,market_atlas,4.7,71,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr38jbb,2014,Millennium Binghatti Residence,own building,asset,3.0,65,True,1.0,17.0,1.0,1.0,"price level 15,609 AED/sq m; 3-year growth +6.5%/yr",DLD sales
+ATL-B-thrr38jbb,2014,Millennium Binghatti Residence,own building,pulse,1.6,65,True,1.0,17.0,1.0,1.0,activity 0.56 (90-day sales vs a quarter of the year); price change -14.0%,DLD sales
+ATL-B-thrr38jbb,2014,Millennium Binghatti Residence,own building,alpha,,19,False,0.42,17.0,1.0,1.0,yield 8.17%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr38jbb,2014,Millennium Binghatti Residence,own building,gravity,6.2,59,True,0.883,40.0,1.0,1.0,gift_rate 0.027; renewal 0.282; formation -0.139; mortgage_share 0.500; resist_2020 -0.080,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr38jbb,2014,Millennium Binghatti Residence,own building,market_atlas,4.2,54,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr38exh,2284,Peninsula One,project,asset,7.9,78,True,1.0,49.0,1.0,1.0,"price level 23,912 AED/sq m; 3-year growth +7.8%/yr",DLD sales
+ATL-B-thrr38exh,2284,Peninsula One,project,pulse,6.0,78,True,1.0,49.0,1.0,1.0,activity 0.75 (90-day sales vs a quarter of the year); price change -10.3%,DLD sales
+ATL-B-thrr38exh,2284,Peninsula One,project,alpha,5.0,30,True,0.42,49.0,1.0,1.0,yield 6.70%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr38exh,2284,Peninsula One,project,gravity,3.2,57,True,0.633,183.0,1.0,1.0,gift_rate 0.018; renewal 0.057; formation -0.980; mortgage_share 0.344,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr38exh,2284,Peninsula One,project,market_atlas,6.6,66,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr38gv6,2318,Two,own building,asset,7.8,81,True,1.0,63.0,1.0,1.0,"price level 25,010 AED/sq m; 3-year growth +5.6%/yr",DLD sales
+ATL-B-thrr38gv6,2318,Two,own building,pulse,9.6,81,True,1.0,63.0,1.0,1.0,activity 1.30 (90-day sales vs a quarter of the year); price change -3.7%,DLD sales
+ATL-B-thrr38gv6,2318,Two,own building,alpha,2.2,32,True,0.42,63.0,1.0,1.0,yield 6.00%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr38gv6,2318,Two,own building,gravity,3.2,57,True,0.633,173.0,1.0,1.0,gift_rate 0.011; renewal 0.000; formation -0.534; mortgage_share 0.162,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr38gv6,2318,Two,own building,market_atlas,7.0,68,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr38syr,2461,Four,project,asset,5.6,93,True,1.0,242.0,1.0,1.0,"price level 23,111 AED/sq m; 3-year growth +2.1%/yr",DLD sales
+ATL-B-thrr38syr,2461,Four,project,pulse,9.4,93,True,1.0,242.0,1.0,1.0,activity 1.23 (90-day sales vs a quarter of the year); price change -1.4%,DLD sales
+ATL-B-thrr38syr,2461,Four,project,alpha,2.6,39,True,0.42,242.0,1.0,1.0,yield 6.08%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr38syr,2461,Four,project,gravity,4.5,60,True,0.633,354.0,1.0,1.0,gift_rate 0.014; renewal 0.000; formation 0.798; mortgage_share 0.136,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr38syr,2461,Four,project,market_atlas,6.0,79,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr38e9n,2344,Five,project,asset,8.4,80,True,1.0,58.0,1.0,1.0,"price level 24,593 AED/sq m; 3-year growth +7.8%/yr",DLD sales
+ATL-B-thrr38e9n,2344,Five,project,pulse,8.5,80,True,1.0,58.0,1.0,1.0,activity 0.97 (90-day sales vs a quarter of the year); price change -8.4%,DLD sales
+ATL-B-thrr38e9n,2344,Five,project,alpha,2.9,31,True,0.42,58.0,1.0,1.0,yield 6.18%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr38e9n,2344,Five,project,gravity,4.5,57,True,0.633,170.0,1.0,1.0,gift_rate 0.034; renewal 0.148; formation -0.659; mortgage_share 0.347,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr38e9n,2344,Five,project,market_atlas,7.0,68,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr38vsm,2372,Three,own building,asset,8.0,89,True,1.0,150.0,1.0,1.0,"price level 24,801 AED/sq m; 3-year growth +6.0%/yr",DLD sales
+ATL-B-thrr38vsm,2372,Three,own building,pulse,4.0,89,True,1.0,150.0,1.0,1.0,activity 0.54 (90-day sales vs a quarter of the year); price change -1.9%,DLD sales
+ATL-B-thrr38vsm,2372,Three,own building,alpha,2.6,37,True,0.42,150.0,1.0,1.0,yield 6.10%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr38vsm,2372,Three,own building,gravity,4.2,59,True,0.633,293.0,1.0,1.0,gift_rate 0.013; renewal 0.000; formation 0.042; mortgage_share 0.232,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr38vsm,2372,Three,own building,market_atlas,5.4,76,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3b0yb,3349,Skyrise,own building,asset,8.9,55,True,0.6,196.0,1.0,1.0,"price level 25,798 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr3b0yb,3349,Skyrise,own building,pulse,0.5,92,True,1.0,196.0,1.0,1.0,activity 0.43 (90-day sales vs a quarter of the year); price change -17.6%,DLD sales
+ATL-B-thrr3b0yb,3349,Skyrise,own building,alpha,,9,False,0.1,196.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3b0yb,3349,Skyrise,own building,gravity,1.3,51,True,0.517,3319.0,1.0,1.0,gift_rate 0.005; formation -2.909; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3b0yb,3349,Skyrise,own building,market_atlas,5.6,54,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr395e4,2302,,own building,asset,6.4,68,True,1.0,23.0,1.0,1.0,"price level 21,527 AED/sq m; 3-year growth +7.4%/yr",DLD sales
+ATL-B-thrr395e4,2302,,own building,pulse,5.5,68,True,1.0,23.0,1.0,1.0,activity 0.71 (90-day sales vs a quarter of the year); price change -10.6%,DLD sales
+ATL-B-thrr395e4,2302,,own building,alpha,3.8,22,True,0.42,23.0,1.0,1.0,yield 6.34%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr395e4,2302,,own building,gravity,8.3,45,True,0.633,50.0,1.0,1.0,gift_rate 0.082; renewal 0.334; formation 0.254; mortgage_share 0.580,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr395e4,2302,,own building,market_atlas,5.5,57,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3b2wp,2621,Eywa,own building,asset,8.1,31,True,0.6,1.0,1.0,1.0,"price level 24,204 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr3b2wp,2621,Eywa,own building,pulse,4.1,51,True,1.0,1.0,1.0,1.0,activity 0.70 (90-day sales vs a quarter of the year); price change -12.8%,DLD sales
+ATL-B-thrr3b2wp,2621,Eywa,own building,alpha,,0,False,0.1,1.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3b2wp,2621,Eywa,own building,gravity,,3,False,0.117,6.0,1.0,1.0,gift_rate 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3b2wp,2621,Eywa,own building,market_atlas,6.5,29,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3850c,2815,The Quayside,own building,asset,6.5,36,True,0.6,9.0,1.0,1.0,"price level 22,485 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr3850c,2815,The Quayside,own building,pulse,3.8,59,True,1.0,9.0,1.0,1.0,activity 0.60 (90-day sales vs a quarter of the year); price change -11.3%,DLD sales
+ATL-B-thrr3850c,2815,The Quayside,own building,alpha,,3,False,0.1,9.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3850c,2815,The Quayside,own building,gravity,3.9,30,True,0.517,28.0,1.0,1.0,gift_rate 0.024; formation -0.650; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3850c,2815,The Quayside,own building,market_atlas,5.4,35,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr39t23,2611,The Edge,project,asset,5.9,91,True,1.0,173.0,1.0,1.0,"price level 23,208 AED/sq m; 3-year growth +2.7%/yr",DLD sales
+ATL-B-thrr39t23,2611,The Edge,project,pulse,9.7,91,True,1.0,173.0,1.0,1.0,activity 1.53 (90-day sales vs a quarter of the year); price change -6.1%,DLD sales
+ATL-B-thrr39t23,2611,The Edge,project,alpha,,14,False,0.42,10.0,1.0,1.0,yield 7.48%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr39t23,2611,The Edge,project,gravity,5.4,48,True,0.517,291.0,1.0,1.0,gift_rate 0.018; formation 0.386; mortgage_share 0.055,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr39t23,2611,The Edge,project,market_atlas,7.6,71,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr1zfvh,1545,Safeer Tower 2,own building,asset,4.6,57,True,1.0,7.0,1.0,1.0,"price level 18,084 AED/sq m; 3-year growth +9.5%/yr",DLD sales
+ATL-B-thrr1zfvh,1545,Safeer Tower 2,own building,pulse,4.1,57,True,1.0,7.0,1.0,1.0,activity 0.68 (90-day sales vs a quarter of the year); price change -12.7%,DLD sales
+ATL-B-thrr1zfvh,1545,Safeer Tower 2,own building,alpha,,11,False,0.42,7.0,1.0,1.0,yield 7.00%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr1zfvh,1545,Safeer Tower 2,own building,gravity,5.9,40,True,0.633,35.0,1.0,1.0,gift_rate 0.052; renewal 0.451; formation -1.289; mortgage_share 0.400,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr1zfvh,1545,Safeer Tower 2,own building,market_atlas,4.9,46,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3crgn,2018,Reva Residences,own building,asset,3.6,72,True,1.0,32.0,1.0,1.0,"price level 19,231 AED/sq m; 3-year growth +3.2%/yr",DLD sales
+ATL-B-thrr3crgn,2018,Reva Residences,own building,pulse,9.5,72,True,1.0,32.0,1.0,1.0,activity 1.50 (90-day sales vs a quarter of the year); price change -8.1%,DLD sales
+ATL-B-thrr3crgn,2018,Reva Residences,own building,alpha,7.0,26,True,0.42,32.0,1.0,1.0,yield 7.13%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3crgn,2018,Reva Residences,own building,gravity,5.5,75,True,0.883,114.0,1.0,1.0,gift_rate 0.022; renewal 0.293; formation -0.743; mortgage_share 0.386; resist_2020 0.006,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3crgn,2018,Reva Residences,own building,market_atlas,6.2,61,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3bvmu,1280,Bay Square 3,own building,asset,2.0,72,True,1.0,32.0,1.0,1.0,"price level 14,634 AED/sq m; 3-year growth +3.3%/yr",DLD sales
+ATL-B-thrr3bvmu,1280,Bay Square 3,own building,pulse,7.0,72,True,1.0,32.0,1.0,1.0,activity 1.82 (90-day sales vs a quarter of the year); price change -19.5%,DLD sales
+ATL-B-thrr3bvmu,1280,Bay Square 3,own building,alpha,9.0,26,True,0.42,32.0,1.0,1.0,yield 7.56%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3bvmu,1280,Bay Square 3,own building,gravity,7.2,58,True,0.633,221.0,1.0,1.0,gift_rate 0.068; renewal 0.354; formation -0.503; mortgage_share 0.543,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3bvmu,1280,Bay Square 3,own building,market_atlas,5.2,61,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3brsd,60,Clayton Residency,own building,asset,2.5,58,True,1.0,8.0,1.0,1.0,"price level 16,836 AED/sq m; 3-year growth +4.2%/yr",DLD sales
+ATL-B-thrr3brsd,60,Clayton Residency,own building,pulse,4.7,58,True,1.0,8.0,1.0,1.0,activity 0.64 (90-day sales vs a quarter of the year); price change -10.0%,DLD sales
+ATL-B-thrr3brsd,60,Clayton Residency,own building,alpha,,12,False,0.42,8.0,1.0,1.0,yield 7.58%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3brsd,60,Clayton Residency,own building,gravity,8.2,45,True,0.883,21.0,1.0,1.0,gift_rate 0.093; renewal 0.389; formation -0.252; mortgage_share 0.429; resist_2020 0.236,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3brsd,60,Clayton Residency,own building,market_atlas,4.8,47,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3b5wv,52,Mayfair Residency,own building,asset,3.3,67,True,1.0,20.0,1.0,1.0,"price level 15,845 AED/sq m; 3-year growth +7.7%/yr",DLD sales
+ATL-B-thrr3b5wv,52,Mayfair Residency,own building,pulse,4.2,67,True,1.0,20.0,1.0,1.0,activity 0.64 (90-day sales vs a quarter of the year); price change -11.5%,DLD sales
+ATL-B-thrr3b5wv,52,Mayfair Residency,own building,alpha,7.5,21,True,0.42,20.0,1.0,1.0,yield 7.19%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3b5wv,52,Mayfair Residency,own building,gravity,8.0,43,True,0.633,41.0,1.0,1.0,gift_rate 0.039; renewal 0.398; formation 0.177; mortgage_share 0.512,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3b5wv,52,Mayfair Residency,own building,market_atlas,4.6,55,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3bfft,1750,Marquise Square Tower,own building,asset,4.8,67,True,1.0,21.0,1.0,1.0,"price level 20,207 AED/sq m; 3-year growth +4.2%/yr",DLD sales
+ATL-B-thrr3bfft,1750,Marquise Square Tower,own building,pulse,3.6,67,True,1.0,21.0,1.0,1.0,activity 0.62 (90-day sales vs a quarter of the year); price change -12.1%,DLD sales
+ATL-B-thrr3bfft,1750,Marquise Square Tower,own building,alpha,3.2,22,True,0.42,21.0,1.0,1.0,yield 6.19%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3bfft,1750,Marquise Square Tower,own building,gravity,5.4,70,True,0.883,79.0,1.0,1.0,gift_rate 0.047; renewal 0.411; formation -0.692; mortgage_share 0.557; resist_2020 -0.305,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3bfft,1750,Marquise Square Tower,own building,market_atlas,4.0,56,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3cnfx,1518,Damac Maison Majestine,own building,asset,0.5,71,True,1.0,30.0,1.0,1.0,"price level 15,847 AED/sq m; 3-year growth -3.2%/yr",DLD sales
+ATL-B-thrr3cnfx,1518,Damac Maison Majestine,own building,pulse,5.8,71,True,1.0,30.0,1.0,1.0,activity 0.68 (90-day sales vs a quarter of the year); price change -8.3%,DLD sales
+ATL-B-thrr3cnfx,1518,Damac Maison Majestine,own building,alpha,7.0,25,True,0.42,30.0,1.0,1.0,yield 7.03%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3cnfx,1518,Damac Maison Majestine,own building,gravity,5.8,51,True,0.633,80.0,1.0,1.0,gift_rate 0.045; renewal 0.305; formation -0.415; mortgage_share 0.275,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3cnfx,1518,Damac Maison Majestine,own building,market_atlas,3.7,60,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3bxp1,1173,The Pad by Omniyat,own building,asset,6.4,66,True,1.0,19.0,1.0,1.0,"price level 20,827 AED/sq m; 3-year growth +9.2%/yr",DLD sales
+ATL-B-thrr3bxp1,1173,The Pad by Omniyat,own building,pulse,1.9,66,True,1.0,19.0,1.0,1.0,activity 0.36 (90-day sales vs a quarter of the year); price change -11.7%,DLD sales
+ATL-B-thrr3bxp1,1173,The Pad by Omniyat,own building,alpha,2.3,20,True,0.42,19.0,1.0,1.0,yield 5.92%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3bxp1,1173,The Pad by Omniyat,own building,gravity,6.1,47,True,0.633,57.0,1.0,1.0,gift_rate 0.050; renewal 0.294; formation -0.441; mortgage_share 0.404,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3bxp1,1173,The Pad by Omniyat,own building,market_atlas,4.0,55,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr6100q,1913,J ONE,own building,asset,2.5,70,True,1.0,26.0,1.0,1.0,"price level 19,350 AED/sq m; 3-year growth -0.4%/yr",DLD sales
+ATL-B-thrr6100q,1913,J ONE,own building,pulse,5.4,70,True,1.0,26.0,1.0,1.0,activity 0.65 (90-day sales vs a quarter of the year); price change +24.7%,DLD sales
+ATL-B-thrr6100q,1913,J ONE,own building,alpha,4.9,24,True,0.42,26.0,1.0,1.0,yield 6.59%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr6100q,1913,J ONE,own building,gravity,6.9,45,True,0.633,51.0,1.0,1.0,gift_rate 0.119; renewal 0.150; formation 0.252; mortgage_share 0.412,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr6100q,1913,J ONE,own building,market_atlas,4.0,58,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3bw5t,2643,Trillionaire Residences,own building,asset,3.5,72,True,1.0,31.0,1.0,1.0,"price level 21,268 AED/sq m; 3-year growth -4.9%/yr",DLD sales
+ATL-B-thrr3bw5t,2643,Trillionaire Residences,own building,pulse,6.4,72,True,1.0,31.0,1.0,1.0,activity 0.77 (90-day sales vs a quarter of the year); price change -10.3%,DLD sales
+ATL-B-thrr3bw5t,2643,Trillionaire Residences,own building,alpha,5.3,26,True,0.42,31.0,1.0,1.0,yield 6.70%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3bw5t,2643,Trillionaire Residences,own building,gravity,4.4,50,True,0.633,75.0,1.0,1.0,gift_rate 0.017; renewal 0.129; formation -0.184; mortgage_share 0.160,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3bw5t,2643,Trillionaire Residences,own building,market_atlas,4.8,60,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3cxe4,266,Burj Pacific,own building,asset,1.4,57,True,1.0,6.0,1.0,1.0,"price level 17,393 AED/sq m; 3-year growth +0.0%/yr",DLD sales
+ATL-B-thrr3cxe4,266,Burj Pacific,own building,pulse,4.1,57,True,1.0,6.0,1.0,1.0,activity 0.73 (90-day sales vs a quarter of the year); price change -13.1%,DLD sales
+ATL-B-thrr3cxe4,266,Burj Pacific,own building,alpha,,16,False,0.68,6.0,1.0,1.0,yield none; fair-value gap -5.3%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3cxe4,266,Burj Pacific,own building,gravity,3.6,29,True,0.517,26.0,1.0,1.0,gift_rate 0.025; formation -0.876; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3cxe4,266,Burj Pacific,own building,market_atlas,2.7,46,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3crrs,621,,own building,asset,3.2,68,True,1.0,23.0,1.0,1.0,"price level 19,555 AED/sq m; 3-year growth +0.7%/yr",DLD sales
+ATL-B-thrr3crrs,621,,own building,pulse,2.0,68,True,1.0,23.0,1.0,1.0,activity 0.44 (90-day sales vs a quarter of the year); price change -11.8%,DLD sales
+ATL-B-thrr3crrs,621,,own building,alpha,6.0,22,True,0.42,23.0,1.0,1.0,yield 6.82%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3crrs,621,,own building,gravity,6.4,45,True,0.633,51.0,1.0,1.0,gift_rate 0.070; renewal 0.217; formation -0.089; mortgage_share 0.373,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3crrs,621,,own building,market_atlas,3.5,57,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3cps7,1786,Vera Residences,own building,asset,5.4,68,True,1.0,22.0,1.0,1.0,"price level 20,193 AED/sq m; 3-year growth +5.5%/yr",DLD sales
+ATL-B-thrr3cps7,1786,Vera Residences,own building,pulse,6.6,68,True,1.0,22.0,1.0,1.0,activity 1.02 (90-day sales vs a quarter of the year); price change -13.0%,DLD sales
+ATL-B-thrr3cps7,1786,Vera Residences,own building,alpha,2.4,22,True,0.42,22.0,1.0,1.0,yield 5.99%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3cps7,1786,Vera Residences,own building,gravity,5.6,49,True,0.633,69.0,1.0,1.0,gift_rate 0.023; renewal 0.289; formation -0.601; mortgage_share 0.536,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3cps7,1786,Vera Residences,own building,market_atlas,5.0,56,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3bhny,53,,own building,asset,3.9,59,True,1.0,9.0,1.0,1.0,"price level 17,750 AED/sq m; 3-year growth +7.7%/yr",DLD sales
+ATL-B-thrr3bhny,53,,own building,pulse,3.0,59,True,1.0,9.0,1.0,1.0,activity 0.60 (90-day sales vs a quarter of the year); price change -12.7%,DLD sales
+ATL-B-thrr3bhny,53,,own building,alpha,,13,False,0.42,9.0,1.0,1.0,yield 7.50%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3bhny,53,,own building,gravity,7.2,35,True,0.633,24.0,1.0,1.0,gift_rate 0.039; renewal 0.359; formation -0.386; mortgage_share 0.542,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3bhny,53,,own building,market_atlas,4.8,48,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3cmzt,3777,W Downtown The Residences,own building,asset,7.6,56,True,0.6,229.0,1.0,1.0,"price level 23,801 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr3cmzt,3777,W Downtown The Residences,own building,pulse,3.0,93,True,1.0,229.0,1.0,1.0,activity 0.23 (90-day sales vs a quarter of the year); price change -1.7%,DLD sales
+ATL-B-thrr3cmzt,3777,W Downtown The Residences,own building,alpha,3.7,63,True,0.68,229.0,1.0,1.0,yield none; fair-value gap -0.7%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3cmzt,3777,W Downtown The Residences,own building,gravity,3.0,49,True,0.517,405.0,1.0,1.0,gift_rate 0.000; formation 0.270; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3cmzt,3777,W Downtown The Residences,own building,market_atlas,5.3,68,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3bjz3,2626,Canal Crown,own building,asset,8.1,43,True,0.6,31.0,1.0,1.0,"price level 24,433 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr3bjz3,2626,Canal Crown,own building,pulse,3.5,72,True,1.0,31.0,1.0,1.0,activity 0.62 (90-day sales vs a quarter of the year); price change -12.2%,DLD sales
+ATL-B-thrr3bjz3,2626,Canal Crown,own building,alpha,,4,False,0.1,13.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3bjz3,2626,Canal Crown,own building,gravity,1.2,38,True,0.517,55.0,1.0,1.0,gift_rate 0.003; formation -1.118; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3bjz3,2626,Canal Crown,own building,market_atlas,6.3,42,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr3b4c5,3504,Skyhall,own building,asset,5.7,51,True,0.6,98.0,1.0,1.0,"price level 21,683 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr3b4c5,3504,Skyhall,own building,pulse,3.4,86,True,1.0,98.0,1.0,1.0,activity 0.42 (90-day sales vs a quarter of the year); price change -1.5%,DLD sales
+ATL-B-thrr3b4c5,3504,Skyhall,own building,alpha,7.3,56,True,0.68,98.0,1.0,1.0,yield none; fair-value gap +9.9%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr3b4c5,3504,Skyhall,own building,gravity,1.1,50,True,0.517,619.0,1.0,1.0,gift_rate 0.005; formation -1.534; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr3b4c5,3504,Skyhall,own building,market_atlas,5.4,63,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr610t2,2832,The Crestmark,own building,asset,6.3,39,True,0.6,18.0,1.0,1.0,"price level 22,065 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr610t2,2832,The Crestmark,own building,pulse,0.8,66,True,1.0,18.0,1.0,1.0,activity 0.21 (90-day sales vs a quarter of the year); price change -12.8%,DLD sales
+ATL-B-thrr610t2,2832,The Crestmark,own building,alpha,,5,False,0.1,18.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr610t2,2832,The Crestmark,own building,gravity,2.3,42,True,0.517,83.0,1.0,1.0,gift_rate 0.010; formation -1.189; mortgage_share 0.024,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr610t2,2832,The Crestmark,own building,market_atlas,4.1,39,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr60ynw,443,DAMAC Paramount Hotel & Residence Towers,own building,asset,0.4,89,True,1.0,142.0,1.0,1.0,"price level 13,971 AED/sq m; 3-year growth -4.1%/yr",DLD sales
+ATL-B-thrr60ynw,443,DAMAC Paramount Hotel & Residence Towers,own building,pulse,9.2,89,True,1.0,142.0,1.0,1.0,activity 1.10 (90-day sales vs a quarter of the year); price change -2.9%,DLD sales
+ATL-B-thrr60ynw,443,DAMAC Paramount Hotel & Residence Towers,own building,alpha,5.2,36,True,0.42,116.0,1.0,1.0,yield 6.63%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr60ynw,443,DAMAC Paramount Hotel & Residence Towers,own building,gravity,5.3,83,True,0.883,322.0,1.0,1.0,gift_rate 0.234; renewal 0.255; formation -0.128; mortgage_share 0.307; resist_2020 -0.224,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr60ynw,443,DAMAC Paramount Hotel & Residence Towers,own building,market_atlas,4.2,76,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr6146h,2214,15 Northside,own building,asset,6.1,72,True,1.0,31.0,1.0,1.0,"price level 21,886 AED/sq m; 3-year growth +4.6%/yr",DLD sales
+ATL-B-thrr6146h,2214,15 Northside,own building,pulse,6.2,72,True,1.0,31.0,1.0,1.0,activity 0.77 (90-day sales vs a quarter of the year); price change -10.6%,DLD sales
+ATL-B-thrr6146h,2214,15 Northside,own building,alpha,3.5,26,True,0.42,31.0,1.0,1.0,yield 6.28%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr6146h,2214,15 Northside,own building,gravity,5.8,52,True,0.633,94.0,1.0,1.0,gift_rate 0.027; renewal 0.241; formation -0.381; mortgage_share 0.447,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr6146h,2214,15 Northside,own building,market_atlas,5.5,60,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr60wtx,1886,SLS Dubai Hotel & Residences,own building,asset,1.4,81,True,1.0,64.0,1.0,1.0,"price level 18,629 AED/sq m; 3-year growth -23.0%/yr",DLD sales
+ATL-B-thrr60wtx,1886,SLS Dubai Hotel & Residences,own building,pulse,7.0,81,True,1.0,64.0,1.0,1.0,activity 1.64 (90-day sales vs a quarter of the year); price change -18.2%,DLD sales
+ATL-B-thrr60wtx,1886,SLS Dubai Hotel & Residences,own building,alpha,8.0,32,True,0.42,64.0,1.0,1.0,yield 7.42%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr60wtx,1886,SLS Dubai Hotel & Residences,own building,gravity,6.6,54,True,0.633,123.0,1.0,1.0,gift_rate 0.017; renewal 0.302; formation 0.309; mortgage_share 0.488,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr60wtx,1886,SLS Dubai Hotel & Residences,own building,market_atlas,4.7,69,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr60cvn,56,Hamilton Residency,own building,asset,4.3,60,True,1.0,10.0,1.0,1.0,"price level 17,377 AED/sq m; 3-year growth +11.3%/yr",DLD sales
+ATL-B-thrr60cvn,56,Hamilton Residency,own building,pulse,1.1,60,True,1.0,10.0,1.0,1.0,activity 0.34 (90-day sales vs a quarter of the year); price change -12.8%,DLD sales
+ATL-B-thrr60cvn,56,Hamilton Residency,own building,alpha,,14,False,0.42,10.0,1.0,1.0,yield 6.36%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr60cvn,56,Hamilton Residency,own building,gravity,6.4,40,True,0.633,34.0,1.0,1.0,gift_rate 0.047; renewal 0.328; formation -0.899; mortgage_share 0.765,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr60cvn,56,Hamilton Residency,own building,market_atlas,3.3,48,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr60u8w,2164,UPSIDE Living by SRG,own building,asset,7.3,75,True,1.0,40.0,1.0,1.0,"price level 28,458 AED/sq m; 3-year growth +2.1%/yr",DLD sales
+ATL-B-thrr60u8w,2164,UPSIDE Living by SRG,own building,pulse,1.3,75,True,1.0,40.0,1.0,1.0,activity 0.53 (90-day sales vs a quarter of the year); price change -13.7%,DLD sales
+ATL-B-thrr60u8w,2164,UPSIDE Living by SRG,own building,alpha,0.6,28,True,0.42,40.0,1.0,1.0,yield 5.31%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr60u8w,2164,UPSIDE Living by SRG,own building,gravity,2.7,57,True,0.633,168.0,1.0,1.0,gift_rate 0.009; renewal 0.240; formation -1.103; mortgage_share 0.137,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr60u8w,2164,UPSIDE Living by SRG,own building,market_atlas,3.8,63,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr60fpw,2366,Binghatti Canal,own building,asset,4.0,71,True,1.0,29.0,1.0,1.0,"price level 19,326 AED/sq m; 3-year growth +4.3%/yr",DLD sales
+ATL-B-thrr60fpw,2366,Binghatti Canal,own building,pulse,8.3,71,True,1.0,29.0,1.0,1.0,activity 0.93 (90-day sales vs a quarter of the year); price change -7.8%,DLD sales
+ATL-B-thrr60fpw,2366,Binghatti Canal,own building,alpha,6.8,25,True,0.42,29.0,1.0,1.0,yield 7.01%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr60fpw,2366,Binghatti Canal,own building,gravity,6.0,48,True,0.633,65.0,1.0,1.0,gift_rate 0.025; renewal 0.296; formation -0.049; mortgage_share 0.354,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr60fpw,2366,Binghatti Canal,own building,market_atlas,6.0,59,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr60tng,2208,Nobles Tower,own building,asset,1.9,76,True,1.0,45.0,1.0,1.0,"price level 16,280 AED/sq m; 3-year growth +2.5%/yr",DLD sales
+ATL-B-thrr60tng,2208,Nobles Tower,own building,pulse,6.3,76,True,1.0,45.0,1.0,1.0,activity 0.72 (90-day sales vs a quarter of the year); price change -6.0%,DLD sales
+ATL-B-thrr60tng,2208,Nobles Tower,own building,alpha,6.5,29,True,0.42,45.0,1.0,1.0,yield 6.95%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr60tng,2208,Nobles Tower,own building,gravity,5.4,57,True,0.633,183.0,1.0,1.0,gift_rate 0.119; renewal 0.079; formation -1.066; mortgage_share 0.623,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr60tng,2208,Nobles Tower,own building,market_atlas,4.4,65,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr60z02,2270,Regalia By Deyaar,own building,asset,3.6,88,True,1.0,130.0,1.0,1.0,"price level 18,551 AED/sq m; 3-year growth +4.4%/yr",DLD sales
+ATL-B-thrr60z02,2270,Regalia By Deyaar,own building,pulse,9.9,88,True,1.0,130.0,1.0,1.0,activity 2.04 (90-day sales vs a quarter of the year); price change -1.9%,DLD sales
+ATL-B-thrr60z02,2270,Regalia By Deyaar,own building,alpha,5.0,36,True,0.42,130.0,1.0,1.0,yield 6.59%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr60z02,2270,Regalia By Deyaar,own building,gravity,5.7,58,True,0.633,216.0,1.0,1.0,gift_rate 0.016; renewal 0.000; formation 0.416; mortgage_share 0.491,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr60z02,2270,Regalia By Deyaar,own building,market_atlas,5.8,75,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr61p56,2480,Burj Binghatti Jacob & Co Residences,own building,asset,9.6,73,True,1.0,35.0,1.0,1.0,"price level 29,250 AED/sq m; 3-year growth +11.7%/yr",DLD sales
+ATL-B-thrr61p56,2480,Burj Binghatti Jacob & Co Residences,own building,pulse,3.2,73,True,1.0,35.0,1.0,1.0,activity 0.40 (90-day sales vs a quarter of the year); price change -4.6%,DLD sales
+ATL-B-thrr61p56,2480,Burj Binghatti Jacob & Co Residences,own building,alpha,,6,False,0.1,35.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr61p56,2480,Burj Binghatti Jacob & Co Residences,own building,gravity,2.5,43,True,0.517,94.0,1.0,1.0,gift_rate 0.009; formation -0.909; mortgage_share 0.011,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr61p56,2480,Burj Binghatti Jacob & Co Residences,own building,market_atlas,7.0,57,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr61sjz,2653,Vela,own building,asset,9.9,33,True,0.6,4.0,1.0,1.0,"price level 34,634 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr61sjz,2653,Vela,own building,pulse,6.2,55,True,1.0,4.0,1.0,1.0,activity 0.84 (90-day sales vs a quarter of the year); price change -12.5%,DLD sales
+ATL-B-thrr61sjz,2653,Vela,own building,alpha,,11,False,0.68,4.0,1.0,1.0,yield none; fair-value gap -36.4%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr61sjz,2653,Vela,own building,gravity,,2,False,0.117,5.0,1.0,1.0,gift_rate 0.071,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr61sjz,2653,Vela,own building,market_atlas,6.8,34,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr60z70,3030,Century Tower,own building,asset,3.1,38,True,0.6,15.0,1.0,1.0,"price level 19,459 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr60z70,3030,Century Tower,own building,pulse,6.1,64,True,1.0,15.0,1.0,1.0,activity 0.97 (90-day sales vs a quarter of the year); price change -13.5%,DLD sales
+ATL-B-thrr60z70,3030,Century Tower,own building,alpha,,18,False,0.42,15.0,1.0,1.0,yield 6.01%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr60z70,3030,Century Tower,own building,gravity,3.0,45,True,0.633,51.0,1.0,1.0,gift_rate 0.022; renewal 0.000; formation -0.867; mortgage_share 0.118,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr60z70,3030,Century Tower,own building,market_atlas,3.9,41,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr614xk,2876,Regent Residences Dubai Sankari Place,own building,asset,8.7,31,True,0.6,1.0,1.0,1.0,"price level 25,215 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr614xk,2876,Regent Residences Dubai Sankari Place,own building,pulse,6.9,51,True,1.0,1.0,1.0,1.0,activity 1.07 (90-day sales vs a quarter of the year); price change -12.8%,DLD sales
+ATL-B-thrr614xk,2876,Regent Residences Dubai Sankari Place,own building,alpha,,0,False,0.1,1.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr614xk,2876,Regent Residences Dubai Sankari Place,own building,gravity,,1,False,0.117,2.0,1.0,1.0,gift_rate 0.333,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr614xk,2876,Regent Residences Dubai Sankari Place,own building,market_atlas,8.0,29,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr61b17,1891,MAG 318,own building,asset,4.7,69,True,1.0,25.0,1.0,1.0,"price level 21,626 AED/sq m; 3-year growth +1.1%/yr",DLD sales
+ATL-B-thrr61b17,1891,MAG 318,own building,pulse,1.6,69,True,1.0,25.0,1.0,1.0,activity 0.54 (90-day sales vs a quarter of the year); price change -13.2%,DLD sales
+ATL-B-thrr61b17,1891,MAG 318,own building,alpha,3.0,23,True,0.42,25.0,1.0,1.0,yield 6.15%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr61b17,1891,MAG 318,own building,gravity,6.1,70,True,0.883,74.0,1.0,1.0,gift_rate 0.037; renewal 0.230; formation -0.481; mortgage_share 0.338; resist_2020 0.158,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr61b17,1891,MAG 318,own building,market_atlas,3.3,58,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-B-thrr61v1c,2885,Vela Viento,own building,asset,9.9,36,True,0.6,10.0,1.0,1.0,"price level 41,326 AED/sq m; 3-year growth none",DLD sales
+ATL-B-thrr61v1c,2885,Vela Viento,own building,pulse,2.6,60,True,1.0,10.0,1.0,1.0,activity 0.57 (90-day sales vs a quarter of the year); price change -12.6%,DLD sales
+ATL-B-thrr61v1c,2885,Vela Viento,own building,alpha,0.6,23,True,0.68,10.0,1.0,1.0,yield none; fair-value gap -72.0%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-B-thrr61v1c,2885,Vela Viento,own building,gravity,6.3,26,True,0.517,20.0,1.0,1.0,gift_rate 0.053; formation -0.005; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-B-thrr61v1c,2885,Vela Viento,own building,market_atlas,5.4,40,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr33jpq,4137,Sobha Skyparks,project,asset,9.8,50,True,0.6,82.0,1.0,1.0,"price level 33,289 AED/sq m; 3-year growth none",DLD sales
+ATL-P-thrr33jpq,4137,Sobha Skyparks,project,pulse,0.8,84,True,1.0,82.0,1.0,1.0,activity 0.15 (90-day sales vs a quarter of the year); price change -12.8%,DLD sales
+ATL-P-thrr33jpq,4137,Sobha Skyparks,project,alpha,3.8,55,True,0.68,82.0,1.0,1.0,yield none; fair-value gap -0.5%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr33jpq,4137,Sobha Skyparks,project,gravity,0.8,26,True,0.317,83.0,1.0,1.0,gift_rate 0.000; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr33jpq,4137,Sobha Skyparks,project,market_atlas,5.6,61,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr3bjqj,57,FAIRVIEW,project,asset,3.2,62,True,1.0,12.0,1.0,1.0,"price level 18,789 AED/sq m; 3-year growth +2.7%/yr",DLD sales
+ATL-P-thrr3bjqj,57,FAIRVIEW,project,pulse,3.5,62,True,1.0,12.0,1.0,1.0,activity 0.61 (90-day sales vs a quarter of the year); price change -11.9%,DLD sales
+ATL-P-thrr3bjqj,57,FAIRVIEW,project,alpha,,16,False,0.42,12.0,1.0,1.0,yield 6.55%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr3bjqj,57,FAIRVIEW,project,gravity,7.8,34,True,0.633,23.0,1.0,1.0,gift_rate 0.017; renewal 0.482; formation 0.045; mortgage_share 0.609,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr3bjqj,57,FAIRVIEW,project,market_atlas,3.7,50,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr60ccz,184,THE SCALA TOWER,project,asset,4.6,64,True,1.0,16.0,1.0,1.0,"price level 17,704 AED/sq m; 3-year growth +15.0%/yr",DLD sales
+ATL-P-thrr60ccz,184,THE SCALA TOWER,project,pulse,1.5,64,True,1.0,16.0,1.0,1.0,activity 0.54 (90-day sales vs a quarter of the year); price change -13.3%,DLD sales
+ATL-P-thrr60ccz,184,THE SCALA TOWER,project,alpha,,19,False,0.42,16.0,1.0,1.0,yield 6.81%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr60ccz,184,THE SCALA TOWER,project,gravity,4.9,49,True,0.633,67.0,1.0,1.0,gift_rate 0.051; renewal 0.322; formation -1.146; mortgage_share 0.343,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr60ccz,184,THE SCALA TOWER,project,market_atlas,4.0,53,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr64jb9,316,WINDSOR MANOR,project,asset,4.6,60,True,1.0,10.0,1.0,1.0,"price level 19,028 AED/sq m; 3-year growth +6.6%/yr",DLD sales
+ATL-P-thrr64jb9,316,WINDSOR MANOR,project,pulse,8.1,60,True,1.0,10.0,1.0,1.0,activity 0.92 (90-day sales vs a quarter of the year); price change -8.5%,DLD sales
+ATL-P-thrr64jb9,316,WINDSOR MANOR,project,alpha,,14,False,0.42,10.0,1.0,1.0,yield 5.89%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr64jb9,316,WINDSOR MANOR,project,gravity,8.9,35,True,0.633,25.0,1.0,1.0,gift_rate 0.220; renewal 0.756; formation -0.355; mortgage_share 0.880,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr64jb9,316,WINDSOR MANOR,project,market_atlas,5.1,48,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr61298,418,WATER'S EDGE,project,asset,3.2,64,True,1.0,16.0,1.0,1.0,"price level 18,078 AED/sq m; 3-year growth +4.2%/yr",DLD sales
+ATL-P-thrr61298,418,WATER'S EDGE,project,pulse,4.3,64,True,1.0,16.0,1.0,1.0,activity 0.65 (90-day sales vs a quarter of the year); price change -11.4%,DLD sales
+ATL-P-thrr61298,418,WATER'S EDGE,project,alpha,,19,False,0.42,16.0,1.0,1.0,yield 7.24%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr61298,418,WATER'S EDGE,project,gravity,7.9,41,True,0.633,38.0,1.0,1.0,gift_rate 0.086; renewal 0.358; formation -0.029; mortgage_share 0.447,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr61298,418,WATER'S EDGE,project,market_atlas,4.6,53,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr64hne,444,THE VOGUE,project,asset,2.9,64,True,1.0,15.0,1.0,1.0,"price level 18,409 AED/sq m; 3-year growth +2.2%/yr",DLD sales
+ATL-P-thrr64hne,444,THE VOGUE,project,pulse,7.8,64,True,1.0,15.0,1.0,1.0,activity 0.90 (90-day sales vs a quarter of the year); price change -9.3%,DLD sales
+ATL-P-thrr64hne,444,THE VOGUE,project,alpha,,18,False,0.42,15.0,1.0,1.0,yield 8.35%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr64hne,444,THE VOGUE,project,gravity,7.4,44,True,0.633,45.0,1.0,1.0,gift_rate 0.042; renewal 0.413; formation -0.436; mortgage_share 0.533,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr64hne,444,THE VOGUE,project,market_atlas,6.0,52,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr61s6v,449,THE RESIDENCES AT BUSINESS CENTRAL,project,asset,5.3,57,True,1.0,7.0,1.0,1.0,"price level 19,914 AED/sq m; 3-year growth +7.5%/yr",DLD sales
+ATL-P-thrr61s6v,449,THE RESIDENCES AT BUSINESS CENTRAL,project,pulse,2.3,57,True,1.0,7.0,1.0,1.0,activity 0.57 (90-day sales vs a quarter of the year); price change -12.8%,DLD sales
+ATL-P-thrr61s6v,449,THE RESIDENCES AT BUSINESS CENTRAL,project,alpha,,11,False,0.42,7.0,1.0,1.0,yield 6.43%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr61s6v,449,THE RESIDENCES AT BUSINESS CENTRAL,project,gravity,5.8,43,True,0.633,41.0,1.0,1.0,gift_rate 0.053; renewal 0.456; formation -1.012; mortgage_share 0.293,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr61s6v,449,THE RESIDENCES AT BUSINESS CENTRAL,project,market_atlas,4.1,46,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr384cb,503,West Wharf,project,asset,5.3,62,True,1.0,12.0,1.0,1.0,"price level 19,303 AED/sq m; 3-year growth +9.5%/yr",DLD sales
+ATL-P-thrr384cb,503,West Wharf,project,pulse,6.2,62,True,1.0,12.0,1.0,1.0,activity 0.98 (90-day sales vs a quarter of the year); price change -13.6%,DLD sales
+ATL-P-thrr384cb,503,West Wharf,project,alpha,,16,False,0.42,12.0,1.0,1.0,yield 6.81%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr384cb,503,West Wharf,project,gravity,7.4,40,True,0.633,34.0,1.0,1.0,gift_rate 0.039; renewal 0.414; formation -0.394; mortgage_share 0.529,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr384cb,503,West Wharf,project,market_atlas,5.7,50,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr39kr0,1177,The Opus By Omniyat,project,asset,6.5,61,True,1.0,11.0,1.0,1.0,"price level 27,769 AED/sq m; 3-year growth -0.1%/yr",DLD sales
+ATL-P-thrr39kr0,1177,The Opus By Omniyat,project,pulse,8.6,61,True,1.0,11.0,1.0,1.0,activity 1.27 (90-day sales vs a quarter of the year); price change -10.9%,DLD sales
+ATL-P-thrr39kr0,1177,The Opus By Omniyat,project,alpha,,15,False,0.42,11.0,1.0,1.0,yield 4.46%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr39kr0,1177,The Opus By Omniyat,project,gravity,4.7,52,True,0.633,89.0,1.0,1.0,gift_rate 0.354; renewal 0.094; formation -1.154; mortgage_share 0.382,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr39kr0,1177,The Opus By Omniyat,project,market_atlas,5.6,49,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr38bwv,1263,Executive Bay-A,project,asset,3.9,62,True,1.0,12.0,1.0,1.0,"price level 18,739 AED/sq m; 3-year growth +4.9%/yr",DLD sales
+ATL-P-thrr38bwv,1263,Executive Bay-A,project,pulse,7.1,62,True,1.0,12.0,1.0,1.0,activity 0.98 (90-day sales vs a quarter of the year); price change -12.5%,DLD sales
+ATL-P-thrr38bwv,1263,Executive Bay-A,project,alpha,,16,False,0.42,12.0,1.0,1.0,yield 7.32%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr38bwv,1263,Executive Bay-A,project,gravity,5.5,50,True,0.633,78.0,1.0,1.0,gift_rate 0.039; renewal 0.365; formation -0.929; mortgage_share 0.385,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr38bwv,1263,Executive Bay-A,project,market_atlas,5.8,50,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr3crph,1309,THE STERLING EAST HOUSE,project,asset,5.7,64,True,1.0,15.0,1.0,1.0,"price level 21,836 AED/sq m; 3-year growth +3.5%/yr",DLD sales
+ATL-P-thrr3crph,1309,THE STERLING EAST HOUSE,project,pulse,4.6,64,True,1.0,15.0,1.0,1.0,activity 0.67 (90-day sales vs a quarter of the year); price change -11.4%,DLD sales
+ATL-P-thrr3crph,1309,THE STERLING EAST HOUSE,project,alpha,,18,False,0.42,15.0,1.0,1.0,yield 5.44%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr3crph,1309,THE STERLING EAST HOUSE,project,gravity,5.4,47,True,0.633,58.0,1.0,1.0,gift_rate 0.237; renewal 0.279; formation -1.036; mortgage_share 0.414,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr3crph,1309,THE STERLING EAST HOUSE,project,market_atlas,4.2,52,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr1xr5m,1546,SAFEER TOWER 1,project,asset,5.3,60,True,1.0,10.0,1.0,1.0,"price level 18,967 AED/sq m; 3-year growth +14.4%/yr",DLD sales
+ATL-P-thrr1xr5m,1546,SAFEER TOWER 1,project,pulse,1.7,60,True,1.0,10.0,1.0,1.0,activity 0.52 (90-day sales vs a quarter of the year); price change -12.8%,DLD sales
+ATL-P-thrr1xr5m,1546,SAFEER TOWER 1,project,alpha,,14,False,0.42,10.0,1.0,1.0,yield 8.62%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr1xr5m,1546,SAFEER TOWER 1,project,gravity,5.7,39,True,0.633,33.0,1.0,1.0,gift_rate 0.032; renewal 0.311; formation -0.934; mortgage_share 0.576,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr1xr5m,1546,SAFEER TOWER 1,project,market_atlas,5.3,48,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr1xvub,1656,AG TOWER,project,asset,1.4,74,True,1.0,38.0,1.0,1.0,"price level 16,671 AED/sq m; 3-year growth +0.6%/yr",DLD sales
+ATL-P-thrr1xvub,1656,AG TOWER,project,pulse,7.5,74,True,1.0,38.0,1.0,1.0,activity 1.16 (90-day sales vs a quarter of the year); price change -12.5%,DLD sales
+ATL-P-thrr1xvub,1656,AG TOWER,project,alpha,7.8,28,True,0.42,38.0,1.0,1.0,yield 7.26%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr1xvub,1656,AG TOWER,project,gravity,6.4,72,True,0.883,91.0,1.0,1.0,gift_rate 0.020; renewal 0.398; formation -0.265; mortgage_share 0.352; resist_2020 -0.035,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr1xvub,1656,AG TOWER,project,market_atlas,4.8,63,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr32ygt,1701,WEST BAY TOWER,project,asset,4.5,70,True,1.0,26.0,1.0,1.0,"price level 17,517 AED/sq m; 3-year growth +15.9%/yr",DLD sales
+ATL-P-thrr32ygt,1701,WEST BAY TOWER,project,pulse,2.8,70,True,1.0,26.0,1.0,1.0,activity 0.51 (90-day sales vs a quarter of the year); price change -10.9%,DLD sales
+ATL-P-thrr32ygt,1701,WEST BAY TOWER,project,alpha,,6,False,0.1,26.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr32ygt,1701,WEST BAY TOWER,project,gravity,7.0,38,True,0.517,57.0,1.0,1.0,gift_rate 0.275; formation -0.432; mortgage_share 0.088,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr32ygt,1701,WEST BAY TOWER,project,market_atlas,3.8,54,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr3bj3m,1889,BAYZ TOWER,project,asset,4.3,73,True,1.0,33.0,1.0,1.0,"price level 18,574 AED/sq m; 3-year growth +7.0%/yr",DLD sales
+ATL-P-thrr3bj3m,1889,BAYZ TOWER,project,pulse,6.7,73,True,1.0,33.0,1.0,1.0,activity 0.82 (90-day sales vs a quarter of the year); price change -10.8%,DLD sales
+ATL-P-thrr3bj3m,1889,BAYZ TOWER,project,alpha,4.5,26,True,0.42,33.0,1.0,1.0,yield 6.46%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr3bj3m,1889,BAYZ TOWER,project,gravity,6.7,73,True,0.883,94.0,1.0,1.0,gift_rate 0.055; renewal 0.309; formation -0.267; mortgage_share 0.426; resist_2020 -0.077,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr3bj3m,1889,BAYZ TOWER,project,market_atlas,5.1,61,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr61ufu,2052,Dorchester Collection Dubai,project,asset,9.1,32,True,0.6,3.0,1.0,1.0,"price level 26,645 AED/sq m; 3-year growth none",DLD sales
+ATL-P-thrr61ufu,2052,Dorchester Collection Dubai,project,pulse,3.8,53,True,1.0,3.0,1.0,1.0,activity 0.67 (90-day sales vs a quarter of the year); price change -12.8%,DLD sales
+ATL-P-thrr61ufu,2052,Dorchester Collection Dubai,project,alpha,,1,False,0.1,2.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr61ufu,2052,Dorchester Collection Dubai,project,gravity,,3,False,0.117,6.0,1.0,1.0,gift_rate 0.254,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr61ufu,2052,Dorchester Collection Dubai,project,market_atlas,7.0,31,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr6uf5t,2477,Luxury Family Residence III,project,asset,5.4,56,True,1.0,5.0,1.0,1.0,"price level 24,435 AED/sq m; 3-year growth -0.8%/yr",DLD sales
+ATL-P-thrr6uf5t,2477,Luxury Family Residence III,project,pulse,5.3,56,True,1.0,5.0,1.0,1.0,activity 0.78 (90-day sales vs a quarter of the year); price change -12.6%,DLD sales
+ATL-P-thrr6uf5t,2477,Luxury Family Residence III,project,alpha,,2,False,0.1,5.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr6uf5t,2477,Luxury Family Residence III,project,gravity,,3,False,0.117,6.0,1.0,1.0,gift_rate 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr6uf5t,2477,Luxury Family Residence III,project,market_atlas,5.4,42,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr60c0r,2568,Terraces Marasi Drive,project,asset,5.3,64,True,1.0,15.0,1.0,1.0,"price level 20,138 AED/sq m; 3-year growth +5.8%/yr",DLD sales
+ATL-P-thrr60c0r,2568,Terraces Marasi Drive,project,pulse,2.4,64,True,1.0,15.0,1.0,1.0,activity 0.56 (90-day sales vs a quarter of the year); price change -12.6%,DLD sales
+ATL-P-thrr60c0r,2568,Terraces Marasi Drive,project,alpha,,18,False,0.42,15.0,1.0,1.0,yield 5.82%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr60c0r,2568,Terraces Marasi Drive,project,gravity,4.4,43,True,0.633,42.0,1.0,1.0,gift_rate 0.019; renewal 0.129; formation -0.543; mortgage_share 0.357,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr60c0r,2568,Terraces Marasi Drive,project,market_atlas,3.6,52,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr61ny3,2579,TIGER SKY TOWER,project,asset,6.6,48,True,0.6,61.0,1.0,1.0,"price level 22,853 AED/sq m; 3-year growth none",DLD sales
+ATL-P-thrr61ny3,2579,TIGER SKY TOWER,project,pulse,1.6,80,True,1.0,61.0,1.0,1.0,activity 0.34 (90-day sales vs a quarter of the year); price change -12.1%,DLD sales
+ATL-P-thrr61ny3,2579,TIGER SKY TOWER,project,alpha,8.7,51,True,0.68,61.0,1.0,1.0,yield none; fair-value gap +14.3%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr61ny3,2579,TIGER SKY TOWER,project,gravity,1.3,48,True,0.517,294.0,1.0,1.0,gift_rate 0.006; formation -1.362; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr61ny3,2579,TIGER SKY TOWER,project,market_atlas,5.6,59,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr3be13,2602,CANAL HEIGHTS,project,asset,5.1,71,True,1.0,28.0,1.0,1.0,"price level 23,691 AED/sq m; 3-year growth -0.3%/yr",DLD sales
+ATL-P-thrr3be13,2602,CANAL HEIGHTS,project,pulse,1.4,71,True,1.0,28.0,1.0,1.0,activity 0.41 (90-day sales vs a quarter of the year); price change -12.7%,DLD sales
+ATL-P-thrr3be13,2602,CANAL HEIGHTS,project,alpha,,6,False,0.1,28.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr3be13,2602,CANAL HEIGHTS,project,gravity,3.0,40,True,0.517,72.0,1.0,1.0,gift_rate 0.009; formation -0.424; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr3be13,2602,CANAL HEIGHTS,project,market_atlas,3.6,54,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr3bt1g,2615,Canal Heights 2,project,asset,5.5,70,True,1.0,27.0,1.0,1.0,"price level 24,029 AED/sq m; 3-year growth -0.2%/yr",DLD sales
+ATL-P-thrr3bt1g,2615,Canal Heights 2,project,pulse,6.3,70,True,1.0,27.0,1.0,1.0,activity 0.75 (90-day sales vs a quarter of the year); price change -10.2%,DLD sales
+ATL-P-thrr3bt1g,2615,Canal Heights 2,project,alpha,3.3,39,True,0.68,27.0,1.0,1.0,yield none; fair-value gap -3.5%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr3bt1g,2615,Canal Heights 2,project,gravity,2.9,41,True,0.517,81.0,1.0,1.0,gift_rate 0.014; formation -0.692; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr3bt1g,2615,Canal Heights 2,project,market_atlas,5.2,62,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr38pmr,2622,WEST FIVE BUSINESSBAY RESIDENCE,project,asset,4.4,62,True,1.0,13.0,1.0,1.0,"price level 21,198 AED/sq m; 3-year growth +0.7%/yr",DLD sales
+ATL-P-thrr38pmr,2622,WEST FIVE BUSINESSBAY RESIDENCE,project,pulse,2.0,62,True,1.0,13.0,1.0,1.0,activity 0.59 (90-day sales vs a quarter of the year); price change -13.5%,DLD sales
+ATL-P-thrr38pmr,2622,WEST FIVE BUSINESSBAY RESIDENCE,project,alpha,,17,False,0.42,13.0,1.0,1.0,yield 5.75%; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr38pmr,2622,WEST FIVE BUSINESSBAY RESIDENCE,project,gravity,6.4,38,True,0.633,31.0,1.0,1.0,gift_rate 0.051; renewal 0.000; formation -0.319; mortgage_share 1.710,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr38pmr,2622,WEST FIVE BUSINESSBAY RESIDENCE,project,market_atlas,3.0,51,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr3b44r,2776,VENTO TOWER,project,asset,8.7,37,True,0.6,13.0,1.0,1.0,"price level 25,354 AED/sq m; 3-year growth none",DLD sales
+ATL-P-thrr3b44r,2776,VENTO TOWER,project,pulse,2.1,62,True,1.0,13.0,1.0,1.0,activity 0.59 (90-day sales vs a quarter of the year); price change -13.5%,DLD sales
+ATL-P-thrr3b44r,2776,VENTO TOWER,project,alpha,5.8,27,True,0.68,13.0,1.0,1.0,yield none; fair-value gap +4.4%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr3b44r,2776,VENTO TOWER,project,gravity,3.6,31,True,0.517,31.0,1.0,1.0,gift_rate 0.018; formation -0.485; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr3b44r,2776,VENTO TOWER,project,market_atlas,6.0,42,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr36p9j,2927,Bayz 101 By Danube,project,asset,9.2,45,True,0.6,42.0,1.0,1.0,"price level 27,062 AED/sq m; 3-year growth none",DLD sales
+ATL-P-thrr36p9j,2927,Bayz 101 By Danube,project,pulse,7.5,76,True,1.0,42.0,1.0,1.0,activity 0.83 (90-day sales vs a quarter of the year); price change -9.0%,DLD sales
+ATL-P-thrr36p9j,2927,Bayz 101 By Danube,project,alpha,,7,False,0.1,42.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr36p9j,2927,Bayz 101 By Danube,project,gravity,2.0,45,True,0.517,138.0,1.0,1.0,gift_rate 0.006; formation -0.842; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr36p9j,2927,Bayz 101 By Danube,project,market_atlas,8.5,45,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr3b45h,2966,Rove Home Marasi Drive,project,asset,8.9,42,True,0.6,26.0,1.0,1.0,"price level 25,728 AED/sq m; 3-year growth none",DLD sales
+ATL-P-thrr3b45h,2966,Rove Home Marasi Drive,project,pulse,1.0,70,True,1.0,26.0,1.0,1.0,activity 0.34 (90-day sales vs a quarter of the year); price change -12.8%,DLD sales
+ATL-P-thrr3b45h,2966,Rove Home Marasi Drive,project,alpha,7.8,38,True,0.68,26.0,1.0,1.0,yield none; fair-value gap +10.4%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr3b45h,2966,Rove Home Marasi Drive,project,gravity,0.8,48,True,0.517,251.0,1.0,1.0,gift_rate 0.003; formation -2.207; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr3b45h,2966,Rove Home Marasi Drive,project,market_atlas,6.3,49,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr33r09,3125,Bayz 102 By Danube,project,asset,9.0,53,True,0.6,130.0,1.0,1.0,"price level 26,003 AED/sq m; 3-year growth none",DLD sales
+ATL-P-thrr33r09,3125,Bayz 102 By Danube,project,pulse,4.4,88,True,1.0,130.0,1.0,1.0,activity 0.56 (90-day sales vs a quarter of the year); price change +0.3%,DLD sales
+ATL-P-thrr33r09,3125,Bayz 102 By Danube,project,alpha,6.0,59,True,0.68,130.0,1.0,1.0,yield none; fair-value gap +8.7%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr33r09,3125,Bayz 102 By Danube,project,gravity,1.1,50,True,0.517,728.0,1.0,1.0,gift_rate 0.004; formation -1.503; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr33r09,3125,Bayz 102 By Danube,project,market_atlas,6.9,65,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr3bzgz,3206,One.B Tower,project,asset,6.9,40,True,0.6,19.0,1.0,1.0,"price level 23,196 AED/sq m; 3-year growth none",DLD sales
+ATL-P-thrr3bzgz,3206,One.B Tower,project,pulse,6.1,66,True,1.0,19.0,1.0,1.0,activity 0.81 (90-day sales vs a quarter of the year); price change -11.7%,DLD sales
+ATL-P-thrr3bzgz,3206,One.B Tower,project,alpha,,5,False,0.1,19.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr3bzgz,3206,One.B Tower,project,gravity,1.2,45,True,0.517,126.0,1.0,1.0,gift_rate 0.006; formation -1.775; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr3bzgz,3206,One.B Tower,project,market_atlas,6.6,39,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr1z0zs,3585,Binghatti Aquarise - TOWER D,project,asset,7.5,57,True,0.6,387.0,1.0,1.0,"price level 23,744 AED/sq m; 3-year growth none",DLD sales
+ATL-P-thrr1z0zs,3585,Binghatti Aquarise - TOWER D,project,pulse,8.2,95,True,1.0,387.0,1.0,1.0,activity 0.96 (90-day sales vs a quarter of the year); price change -9.1%,DLD sales
+ATL-P-thrr1z0zs,3585,Binghatti Aquarise - TOWER D,project,alpha,6.5,65,True,0.68,387.0,1.0,1.0,yield none; fair-value gap +9.5%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr1z0zs,3585,Binghatti Aquarise - TOWER D,project,gravity,1.5,51,True,0.517,1400.0,1.0,1.0,gift_rate 0.000; formation -0.918; mortgage_share 0.001,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr1z0zs,3585,Binghatti Aquarise - TOWER D,project,market_atlas,7.5,70,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr3b2ef,3637,Volante 2,project,asset,8.6,32,True,0.6,3.0,1.0,1.0,"price level 25,145 AED/sq m; 3-year growth none",DLD sales
+ATL-P-thrr3b2ef,3637,Volante 2,project,pulse,3.8,53,True,1.0,3.0,1.0,1.0,activity 0.67 (90-day sales vs a quarter of the year); price change -12.8%,DLD sales
+ATL-P-thrr3b2ef,3637,Volante 2,project,alpha,,1,False,0.1,2.0,1.0,1.0,yield none; fair-value gap none; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr3b2ef,3637,Volante 2,project,gravity,5.5,30,True,0.517,27.0,1.0,1.0,gift_rate 1.222; formation -2.364; mortgage_share 0.037,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr3b2ef,3637,Volante 2,project,market_atlas,6.7,31,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores
+ATL-P-thrr398hc,4227,Avarra by Palace,project,asset,9.6,54,True,0.6,160.0,1.0,1.0,"price level 28,820 AED/sq m; 3-year growth none",DLD sales
+ATL-P-thrr398hc,4227,Avarra by Palace,project,pulse,2.3,90,True,1.0,160.0,1.0,1.0,activity 0.22 (90-day sales vs a quarter of the year); price change -10.3%,DLD sales
+ATL-P-thrr398hc,4227,Avarra by Palace,project,alpha,5.3,60,True,0.68,160.0,1.0,1.0,yield none; fair-value gap +2.7%; gravity gap yes,"DLD sales, Ejari rents, area pack list prices"
+ATL-P-thrr398hc,4227,Avarra by Palace,project,gravity,0.8,28,True,0.317,160.0,1.0,1.0,gift_rate 0.000; mortgage_share 0.000,"DLD sales, gifts, mortgages; Ejari renewals"
+ATL-P-thrr398hc,4227,Avarra by Palace,project,market_atlas,6.3,66,True,,,1.0,,0.45 Asset + 0.30 Pulse + 0.25 Alpha (present parts),engine scores

@@ -1,0 +1,69 @@
+{
+ "run": "20261209-100354",
+ "checks": [
+  {
+   "id": "C1 valued",
+   "level": "ok",
+   "message": "100.0% of deals have a value today"
+  },
+  {
+   "id": "C2 odd prices",
+   "level": "ok",
+   "message": "0.29% of deals priced far from their area and month: kept, not valued"
+  },
+  {
+   "id": "C3 value accuracy",
+   "level": "ok",
+   "message": "value today vs the next real sale (0\u20136 months ahead): median error 10.9%, 77.0% within 20%"
+  },
+  {
+   "id": "C4 ROI range",
+   "level": "ok",
+   "message": "0 deals with a multiple under 0.2x or over 10x"
+  },
+  {
+   "id": "C5 ratings",
+   "level": "ok",
+   "message": "rating classes A\u2013E each hold a fifth of rated deals"
+  },
+  {
+   "id": "C6 keys",
+   "level": "ok",
+   "message": "0 keys missing, 0 duplicated in the map layer"
+  }
+ ],
+ "accuracy": {
+  "sales": 2000,
+  "valued_pct": 100.0,
+  "median_abs_error_pct": 10.9,
+  "ladder_median_abs_error_pct": 9.8,
+  "within_10_pct": 46.7,
+  "within_20_pct": 77.0,
+  "by_basis": {
+   "area, same rooms and status": {
+    "size": 71,
+    "median": 0.17
+   },
+   "trained fair price: area, same rooms and status": {
+    "size": 44,
+    "median": 0.06
+   },
+   "trained fair price: same building, same rooms": {
+    "size": 1135,
+    "median": 0.111
+   },
+   "trained fair price: same project, all rooms, 12 months": {
+    "size": 83,
+    "median": 0.139
+   },
+   "trained fair price: same project, same rooms": {
+    "size": 547,
+    "median": 0.098
+   },
+   "trained fair price: same project, same rooms, 12 months": {
+    "size": 120,
+    "median": 0.113
+   }
+  }
+ }
+}

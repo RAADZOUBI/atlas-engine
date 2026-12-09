@@ -1,0 +1,96 @@
+{
+  "note": "The Atlas Engine's own test results, written by the engine with every run (its health report: Atlas project, claude/atlas-engine-health.md). The Lens shows them; it computes nothing.",
+  "engine": "2.0.0-beta.2",
+  "report": "2026-12-09",
+  "data_as_of": "2026-11-30",
+  "forward": {
+    "measure": "rank correlation with the next 12 months' price change vs its area, Dubai-wide, walk-forward",
+    "years": "2017–2025",
+    "result": 0.249,
+    "bar": 0.15,
+    "status": "ok",
+    "positive_years": 9,
+    "years_tested": 9,
+    "within_area": 0.272,
+    "top_vs_bottom_tenth_pts": 8.2,
+    "band_held_pct": 57,
+    "band_aim_pct": 60,
+    "note": "the market's own move is not predicted",
+    "live": {
+      "predicted_on": "2026-05-20",
+      "checked_on": "2026-11-30",
+      "months": 6,
+      "projects": 773,
+      "result": 0.162,
+      "buy_vs_area_pts": 0.8,
+      "wait_vs_area_pts": -0.2,
+      "note": "interim: the prediction is for 12 months; this is the half-way look, not the test"
+    }
+  },
+  "timing": {
+    "measure": "Buy minus Wait, next 12 months vs area, same Creek/BB/JVC projects at 3 past dates",
+    "result_pts": 10.3,
+    "bar_pts": 2.3,
+    "status": "ok",
+    "dates": 3,
+    "by_date": {
+      "2024-05-20": 10.3,
+      "2024-11-20": 14.2,
+      "2025-05-20": 8.4
+    },
+    "rule_by_date": {
+      "2024-05-20": 11.7,
+      "2024-11-20": 3.2,
+      "2025-05-20": 2.7
+    },
+    "project_dates": 471
+  },
+  "learning": {
+    "dates_reviewed": 35,
+    "from": "2017-03-31",
+    "to": "2025-09-30",
+    "band_held_pct": 57,
+    "buy_minus_wait_pts": 5.2,
+    "recent_rank": 0.35,
+    "status": "ok",
+    "last_challenge": {
+      "date": "2026-12-05",
+      "set_ups_tested": 6,
+      "promoted": null
+    }
+  },
+  "rating": {
+    "measure": "rank correlation of Market Atlas with the next 12 months' price change (May 2025 → May 2026)",
+    "result": -0.148,
+    "bar": 0.1,
+    "status": "below the bar",
+    "note": "does not rise step by step; A and above had the fewest falls (2 of 14, none over 5%)"
+  },
+  "gravity": {
+    "measure": "beats cheapness and momentum in the 2020 test",
+    "status": "below the bar",
+    "note": "held at 10% of Alpha until direct commitment data is tested"
+  },
+  "fair_price": {
+    "measure": "median error vs the next real sale, Dubai-wide, 7 half-years from 2023 (walk-forward, %)",
+    "result_pct": 8.1,
+    "bar_pct": 9.2,
+    "status": "ok",
+    "half_years_better": 6,
+    "half_years": 7,
+    "by_area_pct": {
+      "Creek Island": 6.1,
+      "Business Bay": 10.9,
+      "Jumeirah Village Circle": 8.5
+    },
+    "by_area_window": "sales Jun-Nov 2026, valued with what was known on 30 May 2026",
+    "newest": {
+      "window": "sales Jun–Nov 2026",
+      "sales": 57030,
+      "model_pct": 7.7,
+      "old_method_pct": 7.1,
+      "value_used_pct": 7.3,
+      "note": "first half-year the model lost to the ladder: in a flat, slowing market it overestimated by about 3%"
+    }
+  }
+}

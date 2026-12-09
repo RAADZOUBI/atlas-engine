@@ -1,0 +1,134 @@
+{
+ "test1_2020": {
+  "projects": 52,
+  "by_area": {
+   "Business Bay": 34,
+   "Al Khairan First": 18
+  },
+  "median_change_2019_to_2020_pct": {
+   "bottom": -0.6,
+   "middle": -4.3,
+   "top": -3.8
+  },
+  "median_change_2019_to_2022_pct": {
+   "bottom": 6.6,
+   "middle": 0.4,
+   "top": 11.3
+  },
+  "rank_corr_gravity_vs_2020": -0.111,
+  "rank_corr_gravity_vs_2022": 0.197,
+  "rank_corr_parts_vs_2020": {
+   "mass": 0.059,
+   "velocity": -0.264,
+   "resist": -0.081,
+   "p_gift_rate": 0.022,
+   "p_renewal": 0.458,
+   "p_formation": -0.197,
+   "p_mortgage_share": -0.091
+  }
+ },
+ "test2_walk_forward": {
+  "project_years": 697,
+  "all": {
+   "gravity": {
+    "years_x_areas": 19,
+    "mean_rank_corr": 0.014,
+    "share_positive": 0.58
+   },
+   "mass": {
+    "years_x_areas": 19,
+    "mean_rank_corr": 0.103,
+    "share_positive": 0.53
+   },
+   "velocity": {
+    "years_x_areas": 19,
+    "mean_rank_corr": 0.054,
+    "share_positive": 0.63
+   },
+   "resist": {
+    "years_x_areas": 15,
+    "mean_rank_corr": -0.146,
+    "share_positive": 0.33
+   },
+   "gap": {
+    "years_x_areas": 19,
+    "mean_rank_corr": 0.221,
+    "share_positive": 0.74
+   },
+   "price_pct": {
+    "years_x_areas": 19,
+    "mean_rank_corr": -0.37,
+    "share_positive": 0.16
+   }
+  },
+  "2012\u20132019": {
+   "gravity": {
+    "years_x_areas": 11,
+    "mean_rank_corr": -0.132,
+    "share_positive": 0.36
+   },
+   "mass": {
+    "years_x_areas": 11,
+    "mean_rank_corr": -0.051,
+    "share_positive": 0.27
+   },
+   "velocity": {
+    "years_x_areas": 11,
+    "mean_rank_corr": -0.054,
+    "share_positive": 0.45
+   },
+   "resist": {
+    "years_x_areas": 7,
+    "mean_rank_corr": -0.161,
+    "share_positive": 0.29
+   },
+   "gap": {
+    "years_x_areas": 11,
+    "mean_rank_corr": 0.052,
+    "share_positive": 0.64
+   },
+   "price_pct": {
+    "years_x_areas": 11,
+    "mean_rank_corr": -0.208,
+    "share_positive": 0.27
+   }
+  },
+  "2020\u20132023": {
+   "gravity": {
+    "years_x_areas": 8,
+    "mean_rank_corr": 0.216,
+    "share_positive": 0.88
+   },
+   "mass": {
+    "years_x_areas": 8,
+    "mean_rank_corr": 0.277,
+    "share_positive": 0.88
+   },
+   "velocity": {
+    "years_x_areas": 8,
+    "mean_rank_corr": 0.203,
+    "share_positive": 0.88
+   },
+   "resist": {
+    "years_x_areas": 8,
+    "mean_rank_corr": -0.132,
+    "share_positive": 0.38
+   },
+   "gap": {
+    "years_x_areas": 8,
+    "mean_rank_corr": 0.455,
+    "share_positive": 0.88
+   },
+   "price_pct": {
+    "years_x_areas": 8,
+    "mean_rank_corr": -0.592,
+    "share_positive": 0.0
+   }
+  },
+  "median_24m_price_change_by_third_pct": {
+   "bottom": 6.2,
+   "middle": 7.4,
+   "top": 14.2
+  }
+ }
+}

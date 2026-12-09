@@ -1,0 +1,60 @@
+{
+ "2024-05-20": {
+  "projects": 146,
+  "market_atlas": -0.086,
+  "asset": -0.282,
+  "pulse": 0.093,
+  "alpha": 0.351,
+  "gravity": 0.236,
+  "price_level": -0.415,
+  "by_area": {
+   "bb": {
+    "n": 64,
+    "market": -0.186,
+    "asset": -0.372,
+    "pulse": 0.093
+   },
+   "creek": {
+    "n": 19,
+    "market": 0.128,
+    "asset": -0.278,
+    "pulse": 0.547
+   },
+   "jvc": {
+    "n": 63,
+    "market": -0.122,
+    "asset": -0.345,
+    "pulse": 0.018
+   }
+  }
+ },
+ "2025-05-20": {
+  "projects": 161,
+  "market_atlas": -0.148,
+  "asset": -0.181,
+  "pulse": -0.022,
+  "alpha": 0.041,
+  "gravity": -0.035,
+  "price_level": -0.102,
+  "by_area": {
+   "bb": {
+    "n": 67,
+    "market": 0.003,
+    "asset": -0.063,
+    "pulse": 0.035
+   },
+   "creek": {
+    "n": 21,
+    "market": -0.055,
+    "asset": -0.267,
+    "pulse": 0.159
+   },
+   "jvc": {
+    "n": 73,
+    "market": -0.293,
+    "asset": -0.279,
+    "pulse": -0.144
+   }
+  }
+ }
+}

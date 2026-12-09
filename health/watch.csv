@@ -1,0 +1,412 @@
+flag_id,area,engine_building_key,raised_run,what,cause,status
+20261205-203725-ATL-B-thrr3260m,bb,ATL-B-thrr3260m,20261205-203725,alpha 6.5 → 4.5,engine settings changed since the last run,explained
+20261205-203725-ATL-B-thrr3cmzt,bb,ATL-B-thrr3cmzt,20261205-203725,alpha 5.2 → 3.6,engine settings changed since the last run,explained
+20261205-203725-ATL-P-thrr33jpq,bb,ATL-P-thrr33jpq,20261205-203725,alpha 5.7 → 3.9,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq2pzx4,jvc,ATL-P-thrq2pzx4,20261205-203730,asset 0.9 → 2.6,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq863zu,jvc,ATL-P-thrq863zu,20261205-203730,asset 2.5 → 4.4,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq82sg4,jvc,ATL-P-thrq82sg4,20261205-203730,asset 1.1 → 2.8,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq863sy,jvc,ATL-P-thrq863sy,20261205-203730,asset 1.4 → 3.4,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq89bxx,jvc,ATL-P-thrq89bxx,20261205-203730,asset 3.7 → 5.3,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq8283m,jvc,ATL-P-thrq8283m,20261205-203730,asset 3.3 → 5.1,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq847vf,jvc,ATL-P-thrq847vf,20261205-203730,asset 4.1 → 5.7,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq84md7,jvc,ATL-P-thrq84md7,20261205-203730,asset 3.4 → 5.2,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq837n6,jvc,ATL-P-thrq837n6,20261205-203730,asset 2.7 → 4.6,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq879rb,jvc,ATL-P-thrq879rb,20261205-203730,asset 1.0 → 2.7,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq81m4m,jvc,ATL-P-thrq81m4m,20261205-203730,asset 2.0 → 3.9,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq83zjx,jvc,ATL-P-thrq83zjx,20261205-203730,asset 2.9 → 4.7,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq82x08,jvc,ATL-P-thrq82x08,20261205-203730,asset 3.9 → 5.5,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq806rs,jvc,ATL-P-thrq806rs,20261205-203730,asset 2.2 → 4.0,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq806zz,jvc,ATL-P-thrq806zz,20261205-203730,asset 8.0 → 6.1,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq84ksn,jvc,ATL-P-thrq84ksn,20261205-203730,asset 3.1 → 4.9,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq83vr0,jvc,ATL-P-thrq83vr0,20261205-203730,asset 2.1 → 3.9,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq82tfk,jvc,ATL-P-thrq82tfk,20261205-203730,asset 1.8 → 3.7,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq86cf8,jvc,ATL-P-thrq86cf8,20261205-203730,asset 8.0 → 5.9,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq87f0q,jvc,ATL-P-thrq87f0q,20261205-203730,asset 1.6 → 3.5,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq863dt,jvc,ATL-P-thrq863dt,20261205-203730,asset 3.6 → 5.2,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq87vje,jvc,ATL-P-thrq87vje,20261205-203730,asset 1.3 → 3.3,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq87kd2,jvc,ATL-P-thrq87kd2,20261205-203730,asset 2.3 → 4.1,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq8799h,jvc,ATL-P-thrq8799h,20261205-203730,asset 3.2 → 5.0,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq834vg,jvc,ATL-P-thrq834vg,20261205-203730,asset 2.4 → 4.2,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq87wb4,jvc,ATL-P-thrq87wb4,20261205-203730,asset 2.5 → 4.4,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq883n9,jvc,ATL-P-thrq883n9,20261205-203730,asset 1.3 → 3.1,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq84n91,jvc,ATL-P-thrq84n91,20261205-203730,asset 1.7 → 3.6,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq81x5f,jvc,ATL-P-thrq81x5f,20261205-203730,asset 2.8 → 4.6,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq86se9,jvc,ATL-P-thrq86se9,20261205-203730,asset 2.5 → 4.3,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq87bdf,jvc,ATL-P-thrq87bdf,20261205-203730,asset 3.3 → 5.1,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq837s89,jvc,ATL-P-thrq837s89,20261205-203730,asset 0.8 → 2.6,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq80vjc,jvc,ATL-P-thrq80vjc,20261205-203730,asset 1.5 → 3.5,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq82u7j,jvc,ATL-P-thrq82u7j,20261205-203730,asset 1.9 → 3.8,engine settings changed since the last run,explained
+20261205-203730-ATL-P-thrq821w1,jvc,ATL-P-thrq821w1,20261205-203730,asset 4.0 → 5.6,engine settings changed since the last run,explained
+20261205-204111-ATL-B-thrr1xrbb,bb,ATL-B-thrr1xrbb,20261205-204111,pulse 2.5 → 4.2,"changed since the last run: engine settings, engine version",explained
+20261205-204111-ATL-B-thrr321f4,bb,ATL-B-thrr321f4,20261205-204111,pulse 9.2 → 6.3,"changed since the last run: engine settings, engine version",explained
+20261209-090932-ATL-B-thrr7mq6m,creek,ATL-B-thrr7mq6m,20261209-090932,market atlas 4.0 → 6.1; alpha 3.4 → 7.9; gravity 3.4 → 1.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kysv,creek,ATL-B-thrr7kysv,20261209-090932,market atlas 4.4 → 2.5; pulse 7.0 → 2.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7mn2k,creek,ATL-B-thrr7mn2k,20261209-090932,market atlas 4.6 → 2.3; pulse 8.7 → 2.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7keus,creek,ATL-B-thrr7keus,20261209-090932,market atlas 3.6 → 5.2; pulse 4.3 → 7.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kery,creek,ATL-B-thrr7kery,20261209-090932,market atlas 6.3 → 4.1; asset 7.5 → 5.6; pulse 7.9 → 4.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7ksfp,creek,ATL-B-thrr7ksfp,20261209-090932,market atlas 6.5 → 4.8; pulse 6.9 → 0.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kx4f,creek,ATL-B-thrr7kx4f,20261209-090932,market atlas 7.7 → 5.3; asset 6.2 → 7.8; pulse 9.6 → 3.5; alpha 8.0 → 3.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr77eud,creek,ATL-B-thrr77eud,20261209-090932,market atlas 4.1 → 6.0; pulse 2.7 → 7.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr77f7q,creek,ATL-B-thrr77f7q,20261209-090932,market atlas 4.4 → 6.6; pulse 3.4 → 8.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7mmec,creek,ATL-B-thrr7mmec,20261209-090932,asset 4.4 → 6.4; pulse 6.1 → 0.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7mm33,creek,ATL-B-thrr7mm33,20261209-090932,asset 4.1 → 5.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7mhdw,creek,ATL-B-thrr7mhdw,20261209-090932,asset 5.2 → 7.1; alpha 8.8 → pending; gravity 4.4 → 1.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7k5xz,creek,ATL-B-thrr7k5xz,20261209-090932,asset 3.4 → 5.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7k78b,creek,ATL-B-thrr7k78b,20261209-090932,asset 6.4 → 4.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7khz0,creek,ATL-B-thrr7khz0,20261209-090932,asset 1.6 → 3.6; pulse 3.2 → 5.4; alpha 6.6 → 2.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kht6,creek,ATL-B-thrr7kht6,20261209-090932,asset 1.6 → 3.7; pulse 2.1 → 5.0; alpha 6.6 → 2.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kzev,creek,ATL-B-thrr7kzev,20261209-090932,asset 5.0 → 2.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr77u6f,creek,ATL-B-thrr77u6f,20261209-090932,asset 4.5 → 2.7; pulse 5.1 → 9.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7mk6x,creek,ATL-B-thrr7mk6x,20261209-090932,pulse 1.0 → 6.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7mk0t,creek,ATL-B-thrr7mk0t,20261209-090932,pulse 0.9 → 6.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7m5u8,creek,ATL-B-thrr7m5u8,20261209-090932,pulse 1.5 → 6.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7m53k,creek,ATL-B-thrr7m53k,20261209-090932,pulse 1.0 → 6.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7mjke,creek,ATL-B-thrr7mjke,20261209-090932,pulse 7.3 → 4.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7mjdc,creek,ATL-B-thrr7mjdc,20261209-090932,pulse 6.9 → 2.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kydr,creek,ATL-B-thrr7kydr,20261209-090932,pulse 5.2 → 2.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kfcr,creek,ATL-B-thrr7kfcr,20261209-090932,pulse 4.8 → 8.0; alpha 4.8 → 1.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kg5w,creek,ATL-B-thrr7kg5w,20261209-090932,pulse 4.3 → 7.8; alpha 4.8 → 1.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7ktnt,creek,ATL-B-thrr7ktnt,20261209-090932,pulse 2.2 → 5.7; alpha 6.1 → 4.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7ku9u,creek,ATL-B-thrr7ku9u,20261209-090932,pulse 4.0 → 8.8; alpha 6.1 → 4.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kucx,creek,ATL-B-thrr7kucx,20261209-090932,pulse 2.5 → 6.9; alpha 6.1 → 4.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7k7u7,creek,ATL-B-thrr7k7u7,20261209-090932,pulse 8.0 → 5.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kt0x,creek,ATL-B-thrr7kt0x,20261209-090932,pulse 4.0 → 1.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kk9r,creek,ATL-B-thrr7kk9r,20261209-090932,pulse 4.3 → 6.4; alpha 6.6 → 2.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kjk7,creek,ATL-B-thrr7kjk7,20261209-090932,pulse 5.1 → 9.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kwkv,creek,ATL-B-thrr7kwkv,20261209-090932,pulse 5.9 → 8.5; alpha 2.9 → 6.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kw0j,creek,ATL-B-thrr7kw0j,20261209-090932,pulse 7.0 → 4.4; alpha 2.9 → 6.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7knt2,creek,ATL-B-thrr7knt2,20261209-090932,pulse 5.2 → 2.9; alpha 0.4 → 2.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7knrp,creek,ATL-B-thrr7knrp,20261209-090932,pulse 5.4 → 2.1; alpha 0.4 → 2.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7kjcz,creek,ATL-B-thrr7kjcz,20261209-090932,pulse 3.6 → 0.3; alpha 2.0 → 4.4; gravity 4.0 → 2.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr77v7u,creek,ATL-B-thrr77v7u,20261209-090932,pulse 4.5 → 6.9; alpha 3.3 → 6.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr77ugn,creek,ATL-B-thrr77ugn,20261209-090932,pulse 7.6 → 3.6; alpha 3.3 → 6.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr77s7u,creek,ATL-B-thrr77s7u,20261209-090932,pulse 7.2 → 9.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr77eqh,creek,ATL-B-thrr77eqh,20261209-090932,pulse 6.1 → 8.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr77fbg,creek,ATL-B-thrr77fbg,20261209-090932,pulse 6.4 → 9.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr77ggw,creek,ATL-B-thrr77ggw,20261209-090932,pulse 6.3 → 9.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr77sv4,creek,ATL-B-thrr77sv4,20261209-090932,alpha 3.3 → 6.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090932-ATL-B-thrr7mhfz,creek,ATL-B-thrr7mhfz,20261209-090932,alpha 8.8 → pending; gravity 4.4 → 1.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1xzgv,bb,ATL-B-thrr1xzgv,20261209-090939,market atlas 5.5 → 3.5; pulse 7.4 → 1.5; alpha 7.2 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1zb8e,bb,ATL-B-thrr1zb8e,20261209-090939,market atlas 5.0 → 3.0; pulse 9.0 → 0.4; gravity 4.6 → 6.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1zcmx,bb,ATL-B-thrr1zcmx,20261209-090939,market atlas 5.6 → 3.1; pulse 7.7 → 0.9; alpha 5.4 → 3.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1xrqm,bb,ATL-B-thrr1xrqm,20261209-090939,market atlas 4.8 → 3.2; pulse 9.7 → 3.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3260m,bb,ATL-B-thrr3260m,20261209-090939,market atlas 6.7 → 4.6; asset 8.1 → 5.6; pulse 6.3 → 3.0; gravity 3.1 → 1.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr380g3,bb,ATL-B-thrr380g3,20261209-090939,market atlas 4.8 → 3.2; pulse 8.9 → 3.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr38bqz,bb,ATL-B-thrr38bqz,20261209-090939,market atlas 4.7 → 6.5; pulse 3.4 → 8.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr32wtb,bb,ATL-B-thrr32wtb,20261209-090939,market atlas 2.1 → 4.9; pulse 0.7 → 8.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr386y5,bb,ATL-B-thrr386y5,20261209-090939,market atlas 4.5 → 6.3; pulse 1.9 → 8.6; gravity 3.0 → 6.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr38gv6,bb,ATL-B-thrr38gv6,20261209-090939,market atlas 5.3 → 8.5; pulse 2.7 → 9.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr38e9n,bb,ATL-B-thrr38e9n,20261209-090939,market atlas 4.1 → 6.7; pulse 1.6 → 8.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3b2wp,bb,ATL-B-thrr3b2wp,20261209-090939,market atlas 8.3 → 6.5; pulse 6.5 → 4.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3crrs,bb,ATL-B-thrr3crrs,20261209-090939,market atlas 4.6 → 2.9; pulse 5.7 → 2.0; gravity 4.3 → 6.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr610t2,bb,ATL-B-thrr610t2,20261209-090939,market atlas 6.5 → 4.1; asset 8.4 → 6.3; pulse 6.2 → 0.8; alpha 3.4 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr61sjz,bb,ATL-B-thrr61sjz,20261209-090939,market atlas 9.4 → 6.8; pulse 9.0 → 6.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr39kr0,bb,ATL-P-thrr39kr0,20261209-090939,market atlas 3.7 → 7.3; pulse 3.0 → 8.6; gravity 7.1 → 4.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr32ygt,bb,ATL-P-thrr32ygt,20261209-090939,market atlas 6.0 → 3.8; pulse 8.0 → 2.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr3be13,bb,ATL-P-thrr3be13,20261209-090939,market atlas 7.1 → 3.6; asset 7.5 → 5.1; pulse 6.6 → 1.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr3bt1g,bb,ATL-P-thrr3bt1g,20261209-090939,market atlas 7.2 → 5.2; asset 8.0 → 5.5; alpha 4.9 → 3.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr3b44r,bb,ATL-P-thrr3b44r,20261209-090939,market atlas 8.2 → 6.0; pulse 7.9 → 2.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr3bzgz,bb,ATL-P-thrr3bzgz,20261209-090939,market atlas 5.0 → 6.6; pulse 1.4 → 6.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr398hc,bb,ATL-P-thrr398hc,20261209-090939,market atlas 8.3 → 6.3; pulse 8.0 → 2.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3909z,bb,ATL-B-thrr3909z,20261209-090939,market atlas 4.6 → pending; asset 5.7 → pending; pulse 3.0 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr38rdj,bb,ATL-P-thrr38rdj,20261209-090939,market atlas 5.7 → pending; asset 7.2 → pending; pulse 3.3 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1xrbb,bb,ATL-B-thrr1xrbb,20261209-090939,asset 0.7 → 3.6; pulse 4.2 → 1.0; alpha 9.6 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr38807,bb,ATL-B-thrr38807,20261209-090939,asset 2.6 → 4.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr381gj,bb,ATL-B-thrr381gj,20261209-090939,asset 6.8 → 5.0; pulse 0.9 → 7.9; gravity 3.2 → 1.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr396b7,bb,ATL-B-thrr396b7,20261209-090939,asset 10.0 → 7.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr38vsm,bb,ATL-B-thrr38vsm,20261209-090939,asset 6.0 → 8.0; pulse 9.8 → 4.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3bfft,bb,ATL-B-thrr3bfft,20261209-090939,asset 2.6 → 4.8; pulse 8.8 → 3.6; alpha 4.0 → 2.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr6100q,bb,ATL-B-thrr6100q,20261209-090939,asset 4.8 → 2.5; pulse 9.1 → 5.4; alpha 1.4 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3bw5t,bb,ATL-B-thrr3bw5t,20261209-090939,asset 6.5 → 3.5; pulse 1.0 → 6.4; alpha 2.0 → 5.3; gravity 1.8 → 4.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3cxe4,bb,ATL-B-thrr3cxe4,20261209-090939,asset 4.3 → 1.4; pulse 1.2 → 4.1; alpha 3.3 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr60u8w,bb,ATL-B-thrr60u8w,20261209-090939,asset 8.8 → 7.3; alpha 3.8 → 1.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr6uf5t,bb,ATL-P-thrr6uf5t,20261209-090939,asset 7.8 → 5.4; pulse 2.8 → 5.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1xcfs,bb,ATL-B-thrr1xcfs,20261209-090939,pulse 6.1 → 8.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1z26v,bb,ATL-B-thrr1z26v,20261209-090939,pulse 2.1 → 4.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1xg4q,bb,ATL-B-thrr1xg4q,20261209-090939,pulse 4.3 → 8.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1xxnq,bb,ATL-B-thrr1xxnq,20261209-090939,pulse 6.6 → 5.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1zenb,bb,ATL-B-thrr1zenb,20261209-090939,pulse 2.9 → 4.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr321f4,bb,ATL-B-thrr321f4,20261209-090939,pulse 6.3 → 8.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr32eu9,bb,ATL-B-thrr32eu9,20261209-090939,pulse 9.5 → 5.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr32wp5,bb,ATL-B-thrr32wp5,20261209-090939,pulse 9.2 → 5.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr388qd,bb,ATL-B-thrr388qd,20261209-090939,pulse 6.0 → 3.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr32z3u,bb,ATL-B-thrr32z3u,20261209-090939,pulse 5.5 → 8.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr380jg,bb,ATL-B-thrr380jg,20261209-090939,pulse 8.1 → 4.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr389ch,bb,ATL-B-thrr389ch,20261209-090939,pulse 6.6 → 2.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3811n,bb,ATL-B-thrr3811n,20261209-090939,pulse 8.1 → 3.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr38p0z,bb,ATL-B-thrr38p0z,20261209-090939,pulse 5.3 → 2.8; alpha 7.5 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr38jbb,bb,ATL-B-thrr38jbb,20261209-090939,pulse 5.2 → 1.6; alpha 8.7 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr38exh,bb,ATL-B-thrr38exh,20261209-090939,pulse 3.8 → 6.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr395e4,bb,ATL-B-thrr395e4,20261209-090939,pulse 7.7 → 5.5; gravity 4.7 → 8.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1zfvh,bb,ATL-B-thrr1zfvh,20261209-090939,pulse 1.3 → 4.1; gravity 8.0 → 5.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3crgn,bb,ATL-B-thrr3crgn,20261209-090939,pulse 5.5 → 9.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3bvmu,bb,ATL-B-thrr3bvmu,20261209-090939,pulse 3.4 → 7.0; alpha 6.8 → 9.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3b5wv,bb,ATL-B-thrr3b5wv,20261209-090939,pulse 9.6 → 4.2; alpha 5.9 → 7.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3bxp1,bb,ATL-B-thrr3bxp1,20261209-090939,pulse 5.8 → 1.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3cps7,bb,ATL-B-thrr3cps7,20261209-090939,pulse 9.2 → 6.6; alpha 3.7 → 1.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3cmzt,bb,ATL-B-thrr3cmzt,20261209-090939,pulse 4.7 → 3.0; gravity 1.1 → 3.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3bjz3,bb,ATL-B-thrr3bjz3,20261209-090939,pulse 5.1 → 3.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr60ynw,bb,ATL-B-thrr60ynw,20261209-090939,pulse 6.1 → 9.2; alpha 5.1 → 7.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr60wtx,bb,ATL-B-thrr60wtx,20261209-090939,pulse 9.3 → 7.0; alpha 2.5 → 8.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr60cvn,bb,ATL-B-thrr60cvn,20261209-090939,pulse 3.6 → 1.1; alpha 6.3 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr61p56,bb,ATL-B-thrr61p56,20261209-090939,pulse 5.9 → 3.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr60z70,bb,ATL-B-thrr60z70,20261209-090939,pulse 1.5 → 6.1; gravity 1.4 → 4.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr61b17,bb,ATL-B-thrr61b17,20261209-090939,pulse 4.4 → 1.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr61v1c,bb,ATL-B-thrr61v1c,20261209-090939,pulse 5.9 → 2.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr3bjqj,bb,ATL-P-thrr3bjqj,20261209-090939,pulse 6.6 → 3.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr60ccz,bb,ATL-P-thrr60ccz,20261209-090939,pulse 4.1 → 1.5; alpha 5.6 → pending; gravity 6.6 → 5.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr64jb9,bb,ATL-P-thrr64jb9,20261209-090939,pulse 6.2 → 8.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr64hne,bb,ATL-P-thrr64hne,20261209-090939,pulse 5.7 → 7.8; alpha 9.8 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr61s6v,bb,ATL-P-thrr61s6v,20261209-090939,pulse 5.7 → 2.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr384cb,bb,ATL-P-thrr384cb,20261209-090939,pulse 1.8 → 6.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr1xr5m,bb,ATL-P-thrr1xr5m,20261209-090939,pulse 5.3 → 1.7; alpha 9.4 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr1xvub,bb,ATL-P-thrr1xvub,20261209-090939,pulse 3.5 → 7.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr60c0r,bb,ATL-P-thrr60c0r,20261209-090939,pulse 6.6 → 2.4; alpha 1.8 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr33r09,bb,ATL-P-thrr33r09,20261209-090939,pulse 2.1 → 4.4; gravity 3.6 → 1.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr1z0zs,bb,ATL-P-thrr1z0zs,20261209-090939,pulse 3.0 → 8.2; alpha 8.2 → 6.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr3b2ef,bb,ATL-P-thrr3b2ef,20261209-090939,pulse 1.4 → 3.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1z97s,bb,ATL-B-thrr1z97s,20261209-090939,alpha 3.0 → 7.2; gravity 4.2 → 1.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr1zem0,bb,ATL-B-thrr1zem0,20261209-090939,alpha 2.6 → 4.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3cnfx,bb,ATL-B-thrr3cnfx,20261209-090939,alpha 8.3 → 5.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr3bj3m,bb,ATL-P-thrr3bj3m,20261209-090939,alpha 7.9 → 4.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr61ny3,bb,ATL-P-thrr61ny3,20261209-090939,alpha 5.9 → 8.7; gravity 4.2 → 1.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr39q0r,bb,ATL-B-thrr39q0r,20261209-090939,alpha 3.2 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr61298,bb,ATL-P-thrr61298,20261209-090939,alpha 8.2 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr38bwv,bb,ATL-P-thrr38bwv,20261209-090939,alpha 7.8 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-P-thrr3crph,bb,ATL-P-thrr3crph,20261209-090939,alpha 0.8 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3b0yb,bb,ATL-B-thrr3b0yb,20261209-090939,gravity 4.0 → 1.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr3bhny,bb,ATL-B-thrr3bhny,20261209-090939,gravity 5.5 → 7.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090939-ATL-B-thrr60z02,bb,ATL-B-thrr60z02,20261209-090939,gravity 3.3 → 6.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84wn4,jvc,ATL-P-thrq84wn4,20261209-090947,market atlas 6.6 → 8.5; pulse 2.5 → 6.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq821vz,jvc,ATL-P-thrq821vz,20261209-090947,market atlas 5.3 → 7.1; pulse 3.7 → 6.8; alpha 3.1 → pending; gravity 3.8 → 2.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82sg4,jvc,ATL-P-thrq82sg4,20261209-090947,market atlas 4.5 → 2.9; pulse 6.4 → 3.0; gravity 2.9 → 4.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84md7,jvc,ATL-P-thrq84md7,20261209-090947,market atlas 6.0 → 3.3; asset 5.6 → 2.9; pulse 6.6 → 4.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq85rm6,jvc,ATL-P-thrq85rm6,20261209-090947,market atlas 8.6 → 6.6; pulse 9.1 → 2.4; gravity 1.8 → 5.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8616v,jvc,ATL-P-thrq8616v,20261209-090947,market atlas 4.7 → 6.6; pulse 3.0 → 8.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81m4m,jvc,ATL-P-thrq81m4m,20261209-090947,market atlas 3.5 → 5.2; asset 4.1 → 5.8; pulse 2.5 → 4.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq85z8j,jvc,ATL-P-thrq85z8j,20261209-090947,market atlas 7.3 → 5.7; asset 8.3 → 5.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83z4c,jvc,ATL-P-thrq83z4c,20261209-090947,market atlas 5.4 → 3.6; pulse 7.0 → 1.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84n6d,jvc,ATL-P-thrq84n6d,20261209-090947,market atlas 5.8 → 7.5; pulse 3.7 → 6.5; gravity 1.8 → 3.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82bec,jvc,ATL-P-thrq82bec,20261209-090947,market atlas 6.7 → 8.5; asset 6.8 → 9.2; pulse 7.5 → 9.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82x3r,jvc,ATL-P-thrq82x3r,20261209-090947,market atlas 7.2 → 9.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86n0c,jvc,ATL-P-thrq86n0c,20261209-090947,market atlas 6.6 → 4.4; asset 7.7 → 4.6; alpha 9.0 → 4.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82rn0,jvc,ATL-P-thrq82rn0,20261209-090947,market atlas 7.8 → 4.4; asset 9.3 → 3.9; pulse 5.1 → 1.6; gravity 1.8 → 3.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87f0q,jvc,ATL-P-thrq87f0q,20261209-090947,market atlas 4.5 → 2.5; pulse 6.8 → 0.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8d057,jvc,ATL-P-thrq8d057,20261209-090947,market atlas 5.1 → 7.4; pulse 2.3 → 6.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84jy0,jvc,ATL-P-thrq84jy0,20261209-090947,market atlas 6.9 → 5.2; pulse 6.8 → 0.6; gravity 1.8 → 3.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq867bg,jvc,ATL-P-thrq867bg,20261209-090947,market atlas 7.2 → 5.4; pulse 7.8 → 3.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81ycz,jvc,ATL-P-thrq81ycz,20261209-090947,market atlas 7.7 → 6.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq869ut,jvc,ATL-P-thrq869ut,20261209-090947,market atlas 5.2 → 6.9; pulse 1.7 → 7.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83ukb,jvc,ATL-P-thrq83ukb,20261209-090947,market atlas 7.5 → 5.0; pulse 9.6 → 2.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86se9,jvc,ATL-P-thrq86se9,20261209-090947,market atlas 3.8 → 6.5; asset 4.6 → 6.7; pulse 2.8 → 6.1; alpha 3.7 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86n66,jvc,ATL-P-thrq86n66,20261209-090947,market atlas 7.4 → 5.6; asset 8.2 → 5.5; pulse 5.0 → 6.6; alpha 9.1 → 4.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq837sb,jvc,ATL-P-thrq837sb,20261209-090947,market atlas 6.5 → 4.5; pulse 5.3 → 2.3; alpha 6.3 → 3.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq889sb,jvc,ATL-P-thrq889sb,20261209-090947,market atlas 7.7 → 6.0; pulse 7.7 → 1.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86z9k,jvc,ATL-P-thrq86z9k,20261209-090947,market atlas 4.3 → 5.9; pulse 3.1 → 6.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80v6w,jvc,ATL-P-thrq80v6w,20261209-090947,market atlas 6.0 → 4.4; pulse 7.3 → 3.8; alpha 8.1 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq823k7,jvc,ATL-P-thrq823k7,20261209-090947,market atlas 6.6 → 4.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2pyug,jvc,ATL-P-thrq2pyug,20261209-090947,market atlas 4.3 → 6.5; pulse 3.8 → 8.8; alpha 8.4 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86egv,jvc,ATL-P-thrq86egv,20261209-090947,market atlas 6.3 → 4.3; pulse 7.7 → 3.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8d0jx,jvc,ATL-P-thrq8d0jx,20261209-090947,market atlas 5.9 → 4.1; pulse 6.1 → 3.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80r0m,jvc,ATL-P-thrq80r0m,20261209-090947,market atlas 5.5 → 3.8; pulse 8.4 → 3.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80h1e,jvc,ATL-P-thrq80h1e,20261209-090947,market atlas 5.0 → 7.2; pulse 3.9 → 8.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq894uw,jvc,ATL-P-thrq894uw,20261209-090947,market atlas 3.9 → 5.8; asset 2.7 → 6.0; pulse 3.1 → 4.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81dw7,jvc,ATL-P-thrq81dw7,20261209-090947,market atlas 4.5 → 6.4; pulse 3.2 → 9.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8192w,jvc,ATL-P-thrq8192w,20261209-090947,market atlas 6.1 → 4.3; asset 6.2 → 3.2; pulse 7.1 → 4.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8d8my,jvc,ATL-P-thrq8d8my,20261209-090947,market atlas 3.8 → 5.6; asset 3.9 → 5.7; pulse 3.9 → 6.8; alpha 3.6 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2prps,jvc,ATL-P-thrq2prps,20261209-090947,market atlas 4.4 → 6.1; pulse 3.0 → 7.1; alpha 1.6 → pending; gravity 6.4 → 4.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87w1q,jvc,ATL-P-thrq87w1q,20261209-090947,market atlas 6.5 → 4.4; pulse 7.7 → 2.6; alpha 1.7 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87f1r,jvc,ATL-P-thrq87f1r,20261209-090947,market atlas 2.6 → 4.7; pulse 2.2 → 7.1; alpha 1.7 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86412,jvc,ATL-P-thrq86412,20261209-090947,market atlas 4.3 → 6.3; pulse 3.6 → 8.1; gravity 3.0 → 4.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83x0c,jvc,ATL-P-thrq83x0c,20261209-090947,market atlas 2.5 → 7.3; asset 2.3 → 6.8; pulse 2.8 → 8.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq889kb,jvc,ATL-P-thrq889kb,20261209-090947,market atlas 7.4 → 5.4; pulse 6.2 → 4.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82rkj,jvc,ATL-P-thrq82rkj,20261209-090947,market atlas 7.9 → 5.8; pulse 6.5 → 1.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86nrx,jvc,ATL-P-thrq86nrx,20261209-090947,market atlas 3.1 → 4.8; asset 2.6 → 4.4; pulse 2.1 → 7.3; alpha 5.2 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq861xp,jvc,ATL-P-thrq861xp,20261209-090947,market atlas 5.4 → 7.1; pulse 3.2 → 6.9; gravity 1.7 → 3.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq85heu,jvc,ATL-P-thrq85heu,20261209-090947,market atlas 7.5 → 5.5; gravity 2.2 → 3.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq893k2,jvc,ATL-P-thrq893k2,20261209-090947,market atlas 5.8 → 4.0; asset 9.7 → 5.9; pulse 4.5 → 2.4; alpha 0.3 → 2.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq873vv,jvc,ATL-P-thrq873vv,20261209-090947,market atlas 4.3 → 2.5; pulse 7.2 → 3.3; gravity 3.7 → 6.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8965s,jvc,ATL-P-thrq8965s,20261209-090947,market atlas 3.9 → 2.2; pulse 7.8 → 2.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82jh3,jvc,ATL-P-thrq82jh3,20261209-090947,market atlas 6.5 → 2.8; asset 7.0 → 0.4; alpha 6.8 → 2.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83vr0,jvc,ATL-P-thrq83vr0,20261209-090947,market atlas 4.7 → pending; asset 4.2 → pending; pulse 2.5 → pending; alpha 8.0 → pending; gravity 5.2 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82105,jvc,ATL-P-thrq82105,20261209-090947,market atlas 5.5 → pending; asset 5.3 → pending; pulse 4.4 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq863zu,jvc,ATL-P-thrq863zu,20261209-090947,asset 4.8 → 9.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq89bxx,jvc,ATL-P-thrq89bxx,20261209-090947,asset 5.7 → 3.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq806zz,jvc,ATL-P-thrq806zz,20261209-090947,asset 6.0 → 9.1; alpha 9.1 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2r2pm,jvc,ATL-P-thrq2r2pm,20261209-090947,asset 7.8 → 5.2; pulse 2.2 → 3.8; alpha 3.4 → 6.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83u98,jvc,ATL-P-thrq83u98,20261209-090947,asset 7.5 → 5.4; pulse 0.7 → 4.2; gravity 3.9 → 1.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80pdm,jvc,ATL-P-thrq80pdm,20261209-090947,asset 6.3 → 4.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80yy2,jvc,ATL-P-thrq80yy2,20261209-090947,asset 1.8 → 5.5; alpha 7.4 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82ckr,jvc,ATL-P-thrq82ckr,20261209-090947,asset 1.4 → 3.8; pulse 7.7 → 3.6; alpha 2.3 → 4.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83frv,jvc,ATL-P-thrq83frv,20261209-090947,asset 2.1 → 3.8; alpha 7.6 → pending; gravity 3.8 → 1.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87wb4,jvc,ATL-P-thrq87wb4,20261209-090947,asset 4.8 → 8.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86fc2,jvc,ATL-P-thrq86fc2,20261209-090947,asset 8.9 → 7.2; pulse 3.4 → 7.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq883n9,jvc,ATL-P-thrq883n9,20261209-090947,asset 3.2 → 9.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81x5f,jvc,ATL-P-thrq81x5f,20261209-090947,asset 5.1 → 6.9; pulse 7.4 → 5.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81htg,jvc,ATL-P-thrq81htg,20261209-090947,asset 9.2 → 7.5; pulse 0.4 → 2.9; alpha 9.1 → pending; gravity 3.9 → 1.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87bdf,jvc,ATL-P-thrq87bdf,20261209-090947,asset 5.5 → 1.7; alpha 0.5 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq833k43-2,jvc,ATL-P-thrq833k43-2,20261209-090947,asset 1.3 → 7.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82k3z,jvc,ATL-P-thrq82k3z,20261209-090947,asset 5.5 → 3.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq875dv,jvc,ATL-P-thrq875dv,20261209-090947,asset 1.7 → 3.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq863xe,jvc,ATL-P-thrq863xe,20261209-090947,asset 0.6 → 3.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq875x5,jvc,ATL-P-thrq875x5,20261209-090947,asset 3.0 → 4.7; pulse 3.8 → 7.6; gravity 6.9 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq877ej,jvc,ATL-P-thrq877ej,20261209-090947,asset 5.1 → 2.5; pulse 4.6 → 8.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81jcs,jvc,ATL-P-thrq81jcs,20261209-090947,asset 3.2 → 1.7; alpha 4.4 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87jve,jvc,ATL-P-thrq87jve,20261209-090947,asset 4.9 → 1.5; gravity 6.5 → 8.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81q39,jvc,ATL-P-thrq81q39,20261209-090947,asset 3.1 → 4.9; pulse 8.7 → 7.0; alpha 4.8 → 3.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80zvu,jvc,ATL-P-thrq80zvu,20261209-090947,asset 2.0 → 0.1; pulse 3.8 → 1.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83rxz,jvc,ATL-P-thrq83rxz,20261209-090947,asset 2.4 → 5.6; pulse 2.5 → 5.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8456d,jvc,ATL-P-thrq8456d,20261209-090947,asset 6.2 → 2.9; pulse 6.8 → 3.9; alpha 1.2 → 5.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq88cgt,jvc,ATL-P-thrq88cgt,20261209-090947,asset 6.1 → 4.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq826mk,jvc,ATL-P-thrq826mk,20261209-090947,asset 4.0 → 6.0; pulse 6.3 → 4.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq866xz,jvc,ATL-P-thrq866xz,20261209-090947,asset 8.8 → 7.0; pulse 4.6 → 7.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80z7w,jvc,ATL-P-thrq80z7w,20261209-090947,asset 2.7 → 6.4; pulse 5.0 → 3.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8147y,jvc,ATL-P-thrq8147y,20261209-090947,asset 4.4 → 6.9; pulse 8.8 → 2.8; gravity 2.9 → 5.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87x7e,jvc,ATL-P-thrq87x7e,20261209-090947,asset 7.3 → 5.5; pulse 4.5 → 2.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq846d1,jvc,ATL-P-thrq846d1,20261209-090947,asset 6.4 → 2.7; alpha 1.8 → 4.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2repu,jvc,ATL-P-thrq2repu,20261209-090947,asset 7.7 → 5.8; alpha 2.3 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84ms0,jvc,ATL-P-thrq84ms0,20261209-090947,asset 4.7 → 2.2; alpha 1.1 → 3.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82xpu,jvc,ATL-P-thrq82xpu,20261209-090947,asset 5.9 → 3.3; pulse 6.6 → 9.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87pqt,jvc,ATL-P-thrq87pqt,20261209-090947,asset 0.9 → 5.9; alpha 9.1 → pending; gravity 4.1 → 2.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80k57,jvc,ATL-P-thrq80k57,20261209-090947,asset 5.4 → 7.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83zeh,jvc,ATL-P-thrq83zeh,20261209-090947,asset 8.7 → 7.0; gravity 2.7 → 5.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq815y2,jvc,ATL-P-thrq815y2,20261209-090947,asset 9.4 → 7.8; pulse 0.4 → 2.5; gravity 5.1 → 2.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86n6b,jvc,ATL-P-thrq86n6b,20261209-090947,asset 8.7 → 6.5; pulse 0.9 → 8.4; alpha 6.3 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq863sy,jvc,ATL-P-thrq863sy,20261209-090947,pulse 7.1 → 3.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8283m,jvc,ATL-P-thrq8283m,20261209-090947,pulse 8.4 → 2.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq847vf,jvc,ATL-P-thrq847vf,20261209-090947,pulse 8.8 → 2.7; alpha 1.6 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82fu9,jvc,ATL-P-thrq82fu9,20261209-090947,pulse 9.3 → 4.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84egx,jvc,ATL-P-thrq84egx,20261209-090947,pulse 1.1 → 5.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80kz9,jvc,ATL-P-thrq80kz9,20261209-090947,pulse 2.2 → 6.7; alpha 4.6 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87rxu,jvc,ATL-P-thrq87rxu,20261209-090947,pulse 2.0 → 6.7; alpha 6.8 → 3.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq837n6,jvc,ATL-P-thrq837n6,20261209-090947,pulse 5.3 → 1.5; gravity 1.8 → 3.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81yjk,jvc,ATL-P-thrq81yjk,20261209-090947,pulse 7.5 → 4.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83zjx,jvc,ATL-P-thrq83zjx,20261209-090947,pulse 6.0 → 3.5; alpha 4.3 → 6.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82x08,jvc,ATL-P-thrq82x08,20261209-090947,pulse 6.0 → 4.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83z73,jvc,ATL-P-thrq83z73,20261209-090947,pulse 3.7 → 2.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8db7n,jvc,ATL-P-thrq8db7n,20261209-090947,pulse 5.5 → 8.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84ksn,jvc,ATL-P-thrq84ksn,20261209-090947,pulse 9.0 → 5.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84j8m,jvc,ATL-P-thrq84j8m,20261209-090947,pulse 2.6 → 4.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82tfk,jvc,ATL-P-thrq82tfk,20261209-090947,pulse 2.5 → 5.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8148e,jvc,ATL-P-thrq8148e,20261209-090947,pulse 2.9 → 4.4; gravity 1.8 → 3.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2r9yn,jvc,ATL-P-thrq2r9yn,20261209-090947,pulse 6.3 → 1.2; gravity 3.9 → 2.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80e2d,jvc,ATL-P-thrq80e2d,20261209-090947,pulse 4.7 → 2.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81vyr,jvc,ATL-P-thrq81vyr,20261209-090947,pulse 6.7 → 3.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq863dt,jvc,ATL-P-thrq863dt,20261209-090947,pulse 6.9 → 8.5; gravity 1.8 → 3.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq812bs,jvc,ATL-P-thrq812bs,20261209-090947,pulse 5.8 → 1.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82nrz,jvc,ATL-P-thrq82nrz,20261209-090947,pulse 2.2 → 5.8; alpha 7.3 → 3.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87vje,jvc,ATL-P-thrq87vje,20261209-090947,pulse 5.2 → 1.5; gravity 1.8 → 3.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82rjy,jvc,ATL-P-thrq82rjy,20261209-090947,pulse 8.0 → 3.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84s67,jvc,ATL-P-thrq84s67,20261209-090947,pulse 6.3 → 4.4; gravity 4.8 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82jb5,jvc,ATL-P-thrq82jb5,20261209-090947,pulse 5.9 → 7.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2rvxg,jvc,ATL-P-thrq2rvxg,20261209-090947,pulse 5.6 → 7.2; alpha 5.3 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8799h,jvc,ATL-P-thrq8799h,20261209-090947,pulse 7.1 → 5.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84n91,jvc,ATL-P-thrq84n91,20261209-090947,pulse 3.4 → 5.9; gravity 3.6 → 5.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82q62,jvc,ATL-P-thrq82q62,20261209-090947,pulse 0.6 → 2.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87kvp,jvc,ATL-P-thrq87kvp,20261209-090947,pulse 5.8 → 7.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq841vp,jvc,ATL-P-thrq841vp,20261209-090947,pulse 7.5 → 4.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86vxv,jvc,ATL-P-thrq86vxv,20261209-090947,pulse 4.7 → 2.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80vjc,jvc,ATL-P-thrq80vjc,20261209-090947,pulse 2.9 → 5.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq821w1,jvc,ATL-P-thrq821w1,20261209-090947,pulse 8.5 → 5.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2r9hu,jvc,ATL-P-thrq2r9hu,20261209-090947,pulse 6.3 → 3.9; alpha 7.3 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2rb2j,jvc,ATL-P-thrq2rb2j,20261209-090947,pulse 6.8 → 2.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83sgn,jvc,ATL-P-thrq83sgn,20261209-090947,pulse 6.9 → 4.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq805wf,jvc,ATL-P-thrq805wf,20261209-090947,pulse 5.5 → 3.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq85wde,jvc,ATL-P-thrq85wde,20261209-090947,pulse 6.8 → 3.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81zpq,jvc,ATL-P-thrq81zpq,20261209-090947,pulse 5.1 → 7.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8960j,jvc,ATL-P-thrq8960j,20261209-090947,pulse 7.8 → 5.8; alpha 9.0 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82qwr,jvc,ATL-P-thrq82qwr,20261209-090947,pulse 4.3 → 2.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81vh5,jvc,ATL-P-thrq81vh5,20261209-090947,pulse 4.5 → 8.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86bwz,jvc,ATL-P-thrq86bwz,20261209-090947,pulse 6.9 → 3.0; alpha 3.9 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80f0t,jvc,ATL-P-thrq80f0t,20261209-090947,pulse 2.2 → 4.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82bgd,jvc,ATL-P-thrq82bgd,20261209-090947,pulse 2.2 → 4.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84m9z,jvc,ATL-P-thrq84m9z,20261209-090947,pulse 3.3 → 5.3; alpha 8.3 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2resn,jvc,ATL-P-thrq2resn,20261209-090947,pulse 6.4 → 2.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86h0t,jvc,ATL-P-thrq86h0t,20261209-090947,pulse 4.4 → 7.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq827zb,jvc,ATL-P-thrq827zb,20261209-090947,pulse 4.2 → 7.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86pqe,jvc,ATL-P-thrq86pqe,20261209-090947,pulse 6.0 → 4.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq870dw,jvc,ATL-P-thrq870dw,20261209-090947,pulse 3.9 → 7.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82m44,jvc,ATL-P-thrq82m44,20261209-090947,pulse 6.9 → 4.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq871ee,jvc,ATL-P-thrq871ee,20261209-090947,pulse 4.1 → 7.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq88c7c,jvc,ATL-P-thrq88c7c,20261209-090947,pulse 9.1 → 3.7; alpha 1.2 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2pyn4,jvc,ATL-P-thrq2pyn4,20261209-090947,pulse 3.0 → 5.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82mk8,jvc,ATL-P-thrq82mk8,20261209-090947,pulse 5.8 → 3.7; gravity 6.2 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82012,jvc,ATL-P-thrq82012,20261209-090947,pulse 6.4 → 3.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81ftt,jvc,ATL-P-thrq81ftt,20261209-090947,pulse 4.8 → 8.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84jx4,jvc,ATL-P-thrq84jx4,20261209-090947,pulse 4.3 → 7.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq872ee,jvc,ATL-P-thrq872ee,20261209-090947,pulse 7.8 → 5.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87w1u,jvc,ATL-P-thrq87w1u,20261209-090947,pulse 8.5 → 5.2; gravity 2.5 → 4.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq81yev,jvc,ATL-P-thrq81yev,20261209-090947,pulse 7.1 → 4.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq896ph,jvc,ATL-P-thrq896ph,20261209-090947,pulse 1.8 → 6.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80yvd,jvc,ATL-P-thrq80yvd,20261209-090947,pulse 2.9 → 5.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83t65,jvc,ATL-P-thrq83t65,20261209-090947,pulse 2.8 → 6.8; gravity 1.7 → 5.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80grr,jvc,ATL-P-thrq80grr,20261209-090947,pulse 3.3 → 0.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2rfem,jvc,ATL-P-thrq2rfem,20261209-090947,pulse 8.4 → 2.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87bu0,jvc,ATL-P-thrq87bu0,20261209-090947,pulse 2.0 → 5.8; alpha 0.3 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80uhp,jvc,ATL-P-thrq80uhp,20261209-090947,pulse 0.6 → 2.7; gravity 6.4 → 3.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2rfsb,jvc,ATL-P-thrq2rfsb,20261209-090947,alpha 3.4 → 5.1,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8331b,jvc,ATL-P-thrq8331b,20261209-090947,alpha 3.7 → 5.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq2pqz7,jvc,ATL-P-thrq2pqz7,20261209-090947,alpha 3.1 → 1.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8641c,jvc,ATL-P-thrq8641c,20261209-090947,alpha 1.1 → 2.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq809jx,jvc,ATL-P-thrq809jx,20261209-090947,alpha 5.2 → 8.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84hn9,jvc,ATL-P-thrq84hn9,20261209-090947,alpha 2.4 → 4.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83vp6,jvc,ATL-P-thrq83vp6,20261209-090947,alpha 2.5 → 4.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq879rb,jvc,ATL-P-thrq879rb,20261209-090947,alpha 0.9 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq806rs,jvc,ATL-P-thrq806rs,20261209-090947,alpha 8.1 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq83gch,jvc,ATL-P-thrq83gch,20261209-090947,alpha 5.5 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87jrn,jvc,ATL-P-thrq87jrn,20261209-090947,alpha 5.7 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq86ftf,jvc,ATL-P-thrq86ftf,20261209-090947,alpha 3.0 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq82u9j,jvc,ATL-P-thrq82u9j,20261209-090947,alpha 9.2 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq803ff,jvc,ATL-P-thrq803ff,20261209-090947,alpha 9.5 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq822y7,jvc,ATL-P-thrq822y7,20261209-090947,alpha 6.5 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq817cd,jvc,ATL-P-thrq817cd,20261209-090947,alpha 8.6 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq84hzx,jvc,ATL-P-thrq84hzx,20261209-090947,alpha 6.0 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8d01m,jvc,ATL-P-thrq8d01m,20261209-090947,alpha 2.7 → pending; gravity 4.8 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87v21,jvc,ATL-P-thrq87v21,20261209-090947,alpha 0.4 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq878sm,jvc,ATL-P-thrq878sm,20261209-090947,alpha 4.9 → pending,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8222q,jvc,ATL-P-thrq8222q,20261209-090947,gravity 1.8 → 3.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq8358u,jvc,ATL-P-thrq8358u,20261209-090947,gravity 3.6 → 5.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq87kd2,jvc,ATL-P-thrq87kd2,20261209-090947,gravity 1.3 → 4.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq834vg,jvc,ATL-P-thrq834vg,20261209-090947,gravity 1.4 → 3.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq837s8,jvc,ATL-P-thrq837s8,20261209-090947,gravity 1.3 → 3.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq837s89,jvc,ATL-P-thrq837s89,20261209-090947,gravity 1.8 → 7.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq80r89,jvc,ATL-P-thrq80r89,20261209-090947,gravity 6.2 → 7.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-090947-ATL-P-thrq89c49,jvc,ATL-P-thrq89c49,20261209-090947,gravity 5.3 → 3.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7mq6m,creek,ATL-B-thrr7mq6m,20261209-100335,alpha 7.9 → 5.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7mk6x,creek,ATL-B-thrr7mk6x,20261209-100335,alpha 2.4 → 0.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7mk0t,creek,ATL-B-thrr7mk0t,20261209-100335,alpha 2.4 → 0.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7m5u8,creek,ATL-B-thrr7m5u8,20261209-100335,alpha 2.4 → 0.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7m53k,creek,ATL-B-thrr7m53k,20261209-100335,alpha 2.4 → 0.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kfcr,creek,ATL-B-thrr7kfcr,20261209-100335,alpha 1.1 → 2.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kg5w,creek,ATL-B-thrr7kg5w,20261209-100335,alpha 1.1 → 2.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kg8y,creek,ATL-B-thrr7kg8y,20261209-100335,alpha 1.0 → 2.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7keus,creek,ATL-B-thrr7keus,20261209-100335,alpha 1.0 → 2.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kspb,creek,ATL-B-thrr7kspb,20261209-100335,alpha 1.0 → 2.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kery,creek,ATL-B-thrr7kery,20261209-100335,alpha 1.0 → 2.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7k5xz,creek,ATL-B-thrr7k5xz,20261209-100335,alpha 1.0 → 2.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7k7u7,creek,ATL-B-thrr7k7u7,20261209-100335,alpha 1.0 → 2.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7k7bz,creek,ATL-B-thrr7k7bz,20261209-100335,alpha 1.0 → 2.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7k78b,creek,ATL-B-thrr7k78b,20261209-100335,alpha 1.0 → 2.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kt0x,creek,ATL-B-thrr7kt0x,20261209-100335,alpha 7.0 → 4.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kkvy,creek,ATL-B-thrr7kkvy,20261209-100335,alpha 7.0 → 4.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7ksfp,creek,ATL-B-thrr7ksfp,20261209-100335,alpha 7.0 → 4.3,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7khz0,creek,ATL-B-thrr7khz0,20261209-100335,alpha 2.1 → 7.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kk9r,creek,ATL-B-thrr7kk9r,20261209-100335,alpha 2.1 → 7.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kht6,creek,ATL-B-thrr7kht6,20261209-100335,alpha 2.1 → 7.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kjk7,creek,ATL-B-thrr7kjk7,20261209-100335,alpha 5.6 → 8.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kjcz,creek,ATL-B-thrr7kjcz,20261209-100335,alpha 4.4 → 0.9,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr77v7u,creek,ATL-B-thrr77v7u,20261209-100335,alpha 6.0 → 7.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr77ugn,creek,ATL-B-thrr77ugn,20261209-100335,alpha 6.0 → 7.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr77sv4,creek,ATL-B-thrr77sv4,20261209-100335,alpha 6.0 → 7.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100335-ATL-B-thrr7kjrs,creek,ATL-B-thrr7kjrs,20261209-100335,alpha 5.6 → 8.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100348-ATL-P-thrr39kr0,bb,ATL-P-thrr39kr0,20261209-100348,market atlas 7.3 → 5.6,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100348-ATL-B-thrr3cnfx,bb,ATL-B-thrr3cnfx,20261209-100348,alpha 5.4 → 7.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100348-ATL-B-thrr3crrs,bb,ATL-B-thrr3crrs,20261209-100348,alpha 3.6 → 6.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100348-ATL-B-thrr60ynw,bb,ATL-B-thrr60ynw,20261209-100348,alpha 7.0 → 5.2,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100348-ATL-B-thrr61b17,bb,ATL-B-thrr61b17,20261209-100348,alpha 4.9 → 3.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100348-ATL-P-thrr1xvub,bb,ATL-P-thrr1xvub,20261209-100348,alpha 5.3 → 7.8,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100402-ATL-P-thrq83x0c,jvc,ATL-P-thrq83x0c,20261209-100402,market atlas 7.3 → 5.7,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100402-ATL-P-thrq81yev,jvc,ATL-P-thrq81yev,20261209-100402,alpha 2.3 → 5.5,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100402-ATL-P-thrq83vp6,jvc,ATL-P-thrq83vp6,20261209-100402,alpha 4.4 → 2.0,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100402-ATL-P-thrq893k2,jvc,ATL-P-thrq893k2,20261209-100402,alpha 2.5 → 4.4,"changed since the last run: data (new or corrected transactions), engine settings",explained
+20261209-100402-ATL-P-thrq83t65,jvc,ATL-P-thrq83t65,20261209-100402,gravity 5.4 → 3.7,"changed since the last run: data (new or corrected transactions), engine settings",explained

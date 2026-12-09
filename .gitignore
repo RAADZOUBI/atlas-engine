@@ -1,0 +1,12 @@
+# Raw DLD and rent data live in Google Drive (Atlas Engine v2 - data / DLD sources) and on the Mac
+data/
+# Cached fitted models: rebuilt by the engine on each run
+models/
+__pycache__/
+*.pyc
+.DS_Store
+# Large working files, rebuilt by the engine
+out/rent_bb_creek_linked.csv
+out/backtest_asset_v0_sales.csv
+out/backtest_asset_v1_sales.csv
+out/value_walkforward_sales.parquet

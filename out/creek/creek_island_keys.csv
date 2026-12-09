@@ -1,0 +1,80 @@
+model_id,name,project,kind,floors,height_m,osm_way,engine_building_key,key_rule,key_point_lat,key_point_lon,key_point_basis,key_point_to_edge_m,dld_project_no,dld_plot_no,dld_building,match,match_confidence,plot_note,status,model_confidence,group
+CE-T1,Creek Edge Tower 1,Creek Edge,tower,40,165,1135572310,ATL-B-thrr7mmec,geohash-9,25.2101751,55.3457481,outline,13.7,2083,117,,name,high,,Completed,high,project
+CE-T2,Creek Edge Tower 2,Creek Edge,tower,20,90,1135572311,ATL-B-thrr7mm33,geohash-9,25.2097462,55.3454138,outline,10.0,2083,117,,name,high,,Completed,high,project
+CC-T1,Creek Crescent,Creek Crescent,tower,22,95,1490454304,ATL-B-thrr7mq6m,geohash-9,25.2098916,55.3469434,outline,10.6,2188,145,,name,high,,Completed,high,project
+AHP-PN,Address Harbour Point - north low-rise,Address Harbour Point,podium,5,30,1135572312,ATL-B-thrr7mk6x,geohash-9,25.2099657,55.3442911,outline,18.8,1870,116,,name; this block's link to the project is not confirmed in v1,medium,,Completed,low,project
+AHP-T1,Address Harbour Point Tower 1,Address Harbour Point,tower,55,226,753684736,ATL-B-thrr7mk0t,geohash-9,25.2096253,55.343866,outline,16.4,1870,116,,name,high,,Completed,high,project
+AHP-T2,Address Harbour Point Tower 2,Address Harbour Point,tower,66,266,753684737,ATL-B-thrr7m5u8,geohash-9,25.2089098,55.3432988,outline,18.4,1870,116,,name,high,,Completed,high,project
+AHP-PW,Address Harbour Point - west podium,Address Harbour Point,podium,5,30,1135572313,ATL-B-thrr7m53k,geohash-9,25.2083667,55.3427821,outline,19.8,1870,116,,name,high,,Completed,medium,project
+CR-POD,Creek Rise podium,Creek Rise,podium,3,14,541342452,ATL-B-thrr7mjke,geohash-9,25.2089368,55.345515,outline minus overlapping buildings,20.0,1850,131,,name,high,,Completed,medium,project
+CR-T1,Creek Rise Tower 1,Creek Rise,tower,38,160,1490454286,ATL-B-thrr7mn50,geohash-9,25.2086823,55.346417,outline,14.4,1850,131,,name,high,,Completed,high,project
+CR-T2,Creek Rise Tower 2,Creek Rise,tower,29,125,1490454287,ATL-B-thrr7mjdc,geohash-9,25.2086405,55.3457423,outline,14.4,1850,131,,name,high,,Completed,high,project
+IP1-POD,Island Park I,Island Park I,podium,4,16,541342455,ATL-B-thrr7mhfz,geohash-9,25.2086243,55.3449869,outline minus overlapping buildings,19.9,1895,144,,name,high,,Ready per building directory,medium,project
+IP1-T,Island Park I - main block,Island Park I,midrise,10,45,1490454288,ATL-B-thrr7mhdw,geohash-9,25.208589,55.3446093,outline,10.1,1895,144,,name,high,,Ready per building directory,medium,project
+HG-POD,Harbour Gate podium,Harbour Gate,podium,2,10,541342450,ATL-B-thrr7kysv,geohash-9,25.207601,55.3472925,outline minus overlapping buildings,29.7,1818,128,,name,high,,Completed,high,project
+HG-T1,Harbour Gate Tower 1,Harbour Gate,tower,37,145,1490454291,ATL-B-thrr7mn2k,geohash-9,25.2081909,55.3469195,outline,12.8,1818,128,,name,high,,Completed,high,project
+HG-T2,Harbour Gate Tower 2,Harbour Gate,tower,31,125,1490454290,ATL-B-thrr7kydr,geohash-9,25.2071537,55.347364,outline,12.7,1818,128,,name,high,,Completed,high,project
+IP2,Island Park II,Island Park II,midrise,10,45,618747500,ATL-B-thrr7kumm,geohash-9,25.2076714,55.3442086,outline,31.8,1896,141,,name (DLD spells Island Park Ii),high,,Ready per building directory,high,project
+TG-POD,The Grand podium,The Grand at Dubai Creek Harbour,podium,3,12,570444830,ATL-B-thrr7kfcr,geohash-9,25.2069863,55.342245,outline minus overlapping buildings,28.6,1983,140,,name (DLD: The Grand),high,,Completed,medium,project
+TG-T,The Grand,The Grand at Dubai Creek Harbour,tower,62,255,753684738,ATL-B-thrr7kg5w,geohash-9,25.2073746,55.3425225,outline,16.3,1983,140,,name (DLD: The Grand),high,,Completed,high,project
+CH-T1,Creek Horizon Tower 1,Creek Horizon,tower,43,161,1133800700,ATL-B-thrr7ktnt,geohash-9,25.2065167,55.3452261,outline,12.9,1772,119,,name,high,,Completed,high,project
+CH-T2,Creek Horizon Tower 2,Creek Horizon,tower,40,150,1126854412,ATL-B-thrr7ku9u,geohash-9,25.2070644,55.3445197,outline,11.6,1772,119,,name,high,,Completed,medium,project
+CH-POD,Creek Horizon podium block,Creek Horizon,podium,3,14,1133800701,ATL-B-thrr7kucx,geohash-9,25.207047,55.3449893,outline,7.6,1772,119,,name,high,,Completed,medium,project
+DCRN-POD,DCR North podium,Dubai Creek Residences North,podium,3,12,694283615,ATL-B-thrr7kg8y,geohash-9,25.2068977,55.3432233,outline minus overlapping buildings,26.5,1597,"113, 114",,"name (DLD: The Dubai Creek Residences, one project for North and South)",high,DLD lists two plots for this project; which plot is North and which is South is not in the data,Ready per building directory,medium,project
+DCRN-T1,DCR North Tower 1,Dubai Creek Residences North,tower,44,152,1490454298,ATL-B-thrr7keus,geohash-9,25.2061902,55.3434605,outline,11.2,1597,"113, 114",,"name (DLD: The Dubai Creek Residences, one project for North and South)",high,DLD lists two plots for this project; which plot is North and which is South is not in the data,Ready per building directory,medium,project
+DCRN-T2,DCR North Tower 2,Dubai Creek Residences North,tower,38,129,1150038924,ATL-B-thrr7kspb,geohash-9,25.2067351,55.3436445,outline,11.5,1597,"113, 114",,"name (DLD: The Dubai Creek Residences, one project for North and South)",high,DLD lists two plots for this project; which plot is North and which is South is not in the data,Ready per building directory,high,project
+DCRN-T3,DCR North Tower 3,Dubai Creek Residences North,tower,33,119,1490454299,ATL-B-thrr7kery,geohash-9,25.2067274,55.3428663,outline,11.2,1597,"113, 114",,"name (DLD: The Dubai Creek Residences, one project for North and South)",high,DLD lists two plots for this project; which plot is North and which is South is not in the data,Ready per building directory,high,project
+DCRS-POD,DCR South podium,Dubai Creek Residences South,podium,3,12,694283616,ATL-B-thrr7k5xz,geohash-9,25.2039854,55.3432431,outline minus overlapping buildings,23.4,1597,"113, 114",,"name (DLD: The Dubai Creek Residences, one project for North and South)",high,DLD lists two plots for this project; which plot is North and which is South is not in the data,Ready per building directory,medium,project
+DCRS-T1,DCR South Tower 1,Dubai Creek Residences South,tower,44,152,1490454297,ATL-B-thrr7k7u7,geohash-9,25.2047509,55.3434313,outline,11.2,1597,"113, 114",,"name (DLD: The Dubai Creek Residences, one project for North and South)",high,DLD lists two plots for this project; which plot is North and which is South is not in the data,Ready per building directory,high,project
+DCRS-T2,DCR South Tower 2,Dubai Creek Residences South,tower,38,129,1490454296,ATL-B-thrr7k7bz,geohash-9,25.2041507,55.3436087,outline,11.5,1597,"113, 114",,"name (DLD: The Dubai Creek Residences, one project for North and South)",high,DLD lists two plots for this project; which plot is North and which is South is not in the data,Ready per building directory,high,project
+DCRS-T3,DCR South Tower 3,Dubai Creek Residences South,tower,33,118,1490454300,ATL-B-thrr7k78b,geohash-9,25.2041791,55.3429676,outline,11.2,1597,"113, 114",,"name (DLD: The Dubai Creek Residences, one project for North and South)",high,DLD lists two plots for this project; which plot is North and which is South is not in the data,Ready per building directory,high,project
+VIDA,Vida Creek Harbour (hotel),Vida Creek Harbour,hotel,13,55,498085700,ATL-B-thrr7ks07,geohash-9,25.2054357,55.3437961,outline,32.2,,,,no DLD project (hotel),,,Operating hotel,high,project
+HV-POD,Harbour Views podium,Harbour Views,podium,3,12,498085698,ATL-B-thrr7kt0x,geohash-9,25.2054924,55.3453198,outline minus overlapping buildings,32.6,1710,106,,name,high,,Completed,medium,project
+HV-T1,Harbour Views Tower 1,Harbour Views,tower,51,207,1490454285,ATL-B-thrr7kkvy,geohash-9,25.2049988,55.3449315,outline,8.7,1710,106,,name,high,,Completed,high,project
+HV-T2,Harbour Views Tower 2,Harbour Views,tower,51,207,1490454284,ATL-B-thrr7ksfp,geohash-9,25.2057461,55.3449731,outline,8.7,1710,106,,name,high,,Completed,high,project
+CS18-POD,Creekside 18 podium,Creekside 18,podium,3,12,498085696,ATL-B-thrr7khz0,geohash-9,25.2038748,55.3446943,outline minus overlapping buildings,29.2,1663,115,,name,high,,Completed,medium,project
+CS18-A,Creekside 18 Tower A,Creekside 18,tower,37,140,1490454294,ATL-B-thrr7kk9r,geohash-9,25.2042572,55.3446538,outline,9.5,1663,115,,name,high,,Completed,high,project
+CS18-B,Creekside 18 Tower B,Creekside 18,tower,37,140,1490454295,ATL-B-thrr7kht6,geohash-9,25.2035655,55.3444234,outline,9.5,1663,115,,name,high,,Completed,high,project
+IB17,17 Icon Bay,17 Icon Bay,tower,43,165,1126874641,ATL-B-thrr7kjk7,geohash-9,25.2033961,55.3454926,outline,15.2,1921,143,,name,high,,Completed,high,project
+CG-T1,Creek Gate Tower 1,Dubai Creek Gate,tower,30,114,1126874635,ATL-B-thrr7kwkv,geohash-9,25.206241,55.3469717,outline,9.5,1813,129,,name (DLD: Creek Gate),high,,Completed,medium,project
+CG-T2,Creek Gate Tower 2,Dubai Creek Gate,tower,36,134.4,1126874634,ATL-B-thrr7kw0j,geohash-9,25.2054016,55.3466286,outline,10.1,1813,129,,name (DLD: Creek Gate),high,,Completed,medium,project
+PRN,Palace Residences North,Palace Residences North,tower,35,140,1490454292,ATL-B-thrr7kx4f,geohash-9,25.2058898,55.3478652,outline,10.6,2562,137,,name + v1 table,high,,Completed,high,project
+PAL-POD,Palace complex podium,Palace Residences,podium,3,12,662003493,ATL-B-thrr7knt2,geohash-9,25.203571,55.3470924,outline minus overlapping buildings,16.7,2128,138,,name (DLD: Palace Residences - Dubai Creek Harbour),high,,Completed,medium,project
+PAL-HOTEL,Palace Dubai Creek Harbour (hotel),Palace Dubai Creek Harbour,hotel,12,46,662003493,ATL-B-thrr7kqex,geohash-9,25.2046189,55.3473949,outline,18.8,,138,,no DLD project (hotel),low,assumed: the hotel shares one OSM outline with the Palace Residences podium (plot 138),Operating hotel,medium,project
+PAL-T,Palace Residences Towers 1-2,Palace Residences,tower,44,170,1357210847,ATL-B-thrr7knrp,geohash-9,25.2038608,55.3470209,outline,11.5,2128,138,,name (DLD: Palace Residences - Dubai Creek Harbour),high,,Completed,medium,project
+CP,Creek Palace,Creek Palace Residences,tower,34,116,1490454293,ATL-B-thrr7kjcz,geohash-9,25.2029582,55.3463404,outline,10.4,2191,139,,name (DLD: Creek Palace) + v1 table,high,,Completed,high,project
+COVE-B1,The Cove Building 1,The Cove,tower,22,95,1126837511,ATL-B-thrr77v7u,geohash-9,25.2019334,55.3455498,outline,11.3,1826,132,,name,high,,Completed,high,project
+COVE-B2,The Cove Building 2,The Cove,midrise,9,45,1126837510,ATL-B-thrr77ugn,geohash-9,25.2018071,55.3449172,outline,12.2,1826,132,,name,high,,Completed,high,project
+COVE-B3,The Cove Building 3,The Cove,midrise,7,30,1126837509,ATL-B-thrr77sv4,geohash-9,25.2007567,55.3447749,outline,10.3,1826,132,,name,high,,Completed,high,project
+COVE2-B5,The Cove II Building 5,The Cove II,midrise,8,40,1490454306,ATL-B-thrr77s7u,geohash-9,25.200544,55.3441486,outline,10.1,2450,132,,name (DLD spells The Cove Ll) + v1 table,high,,"100% construction, June 2026",medium,project
+COVE2-B7,The Cove II Building 7,The Cove II,midrise,9,40,1490454307,ATL-B-thrr77eud,geohash-9,25.2006674,55.3433712,outline,10.1,2450,132,,name (DLD spells The Cove Ll) + v1 table,high,,"100% construction, June 2026",high,project
+COVE2-B8,The Cove II Building 8,The Cove II,midrise,9,40,1490454308,ATL-B-thrr77eqh,geohash-9,25.2009301,55.3427774,outline,10.1,2450,132,,name (DLD spells The Cove Ll) + v1 table,high,,"100% construction, June 2026",high,project
+COVE2-B10,The Cove II Building 10,The Cove II,midrise,8,40,1490454309,ATL-B-thrr77fbg,geohash-9,25.2013988,55.3420652,outline,10.0,2450,132,,name (DLD spells The Cove Ll) + v1 table,high,,"100% construction, June 2026",medium,project
+COVE2-B11,The Cove II Building 11,The Cove II,midrise,8,40,1490454310,ATL-B-thrr77f7q,geohash-9,25.2018353,55.3415092,outline,10.0,2450,132,,name (DLD spells The Cove Ll) + v1 table,high,,"100% construction, June 2026",medium,project
+CW1-POD,Creek Waters podium,Creek Waters,podium,3,14,,ATL-B-thrr7mpk6,geohash-9,25.208882,55.3482006,outline minus overlapping buildings,38.5,2614,142,,name + v1 table,high,,Under construction,medium,project
+CW1-T,Creek Waters Tower,Creek Waters,tower,52,194.8,,ATL-B-thrr7mp9b,geohash-9,25.208445,55.3484488,outline,12.0,2614,142,,name + v1 table,high,,Under construction,medium,project
+CW2-POD,Creek Waters 2 podium and B-block,Creek Waters 2,podium,4,15,,ATL-B-thrr7kzev,geohash-9,25.2074252,55.3486914,outline minus overlapping buildings,30.7,2634,147,,name + v1 table,high,,Under construction,medium,project
+CW2-T,Creek Waters 2 Tower,Creek Waters 2,tower,52,194.8,,ATL-B-thrr7kzmu,geohash-9,25.207768,55.34827,outline,12.0,2634,147,,name + v1 table,high,,Under construction,medium,project
+COVE2-B4,The Cove II Building 4,The Cove II,tower,23,84.2,,ATL-B-thrr77u6f,geohash-9,25.2017693,55.3440851,outline,10.5,2450,132,,name (DLD spells The Cove Ll) + v1 table,high,,"100% construction, June 2026",low,project
+COVE2-B6,The Cove II Building 6,The Cove II,midrise,8,31.2,,ATL-B-thrr77ggw,geohash-9,25.2018822,55.3435739,outline,11.0,2450,132,,name (DLD spells The Cove Ll) + v1 table,high,,"100% construction, June 2026",low,project
+COVE2-B9,The Cove II Building 9,The Cove II,tower,20,72,,ATL-B-thrr77gt6,geohash-9,25.2021891,55.3430476,outline,15.0,2450,132,,name (DLD spells The Cove Ll) + v1 table,high,,"100% construction, June 2026",low,project
+SALES,Dubai Creek Harbour Sales Centre,,lowrise,,,521721974,ATL-B-thrr7k53h,geohash-9,25.2028436,55.3428004,outline,12.5,,,,,,,,,other
+MISC-1,Unidentified building (domed in masterplan render),,lowrise,,,1126874637,ATL-B-thrr7kmf7,geohash-9,25.2044211,55.3462019,outline,13.7,,,,,,,,,other
+MISC-2,Unidentified low-rise,,lowrise,,,1126874640,ATL-B-thrr7kjrs,geohash-9,25.203964,55.3455528,outline,10.1,,,,,,,,,other
+MISC-3,Unidentified low-rise,,lowrise,,,549696290,ATL-B-thrr7k56f,geohash-9,25.203146,55.3426975,outline,9.2,,,,,,,,,other
+MISC-4,Pavilion,,lowrise,,,1126837507,ATL-B-thrr77u27,geohash-9,25.201312,55.3441184,outline,5.9,,,,,,,,,other
+MISC-5,Pavilion,,lowrise,,,1126837508,ATL-B-thrr77swd,geohash-9,25.2010266,55.3444273,outline,6.5,,,,,,,,,other
+KIOSK-0,Kiosk / utility,,kiosk,,,1126854407,ATL-B-thrr7kjhd,geohash-9,25.2034218,55.3451139,outline,2.1,,,,,,,,,other
+KIOSK-1,Kiosk / utility,,kiosk,,,1126854408,ATL-B-thrr7kqjy,geohash-9,25.2050132,55.346659,outline,1.3,,,,,,,,,other
+KIOSK-2,Kiosk / utility,,kiosk,,,1126854409,ATL-B-thrr7kqnj,geohash-9,25.205073,55.3465893,outline,1.3,,,,,,,,,other
+KIOSK-3,Kiosk / utility,,kiosk,,,1126854410,ATL-B-thrr7kqnr,geohash-9,25.2050882,55.3467046,outline,2.1,,,,,,,,,other
+KIOSK-4,Kiosk / utility,,kiosk,,,1126854411,ATL-B-thrr7kmsd,geohash-9,25.2047924,55.3457972,outline,2.5,,,,,,,,,other
+KIOSK-5,Kiosk / utility,,kiosk,,,1126854413,ATL-B-thrr7kecs,geohash-9,25.2056606,55.343457,outline,1.5,,,,,,,,,other
+KIOSK-6,Kiosk / utility,,kiosk,,,1126854414,ATL-B-thrr7kec5,geohash-9,25.2055584,55.3434492,outline,1.4,,,,,,,,,other
+KIOSK-7,Kiosk / utility,,kiosk,,,1126854415,ATL-B-thrr7kskm,geohash-9,25.2061521,55.3441904,outline,3.1,,,,,,,,,other
+KIOSK-8,Kiosk / utility,,kiosk,,,1126854419,ATL-B-thrr7kjfh,geohash-9,25.2029848,55.3462277,outline,1.3,,,,,,,,,other
+KIOSK-9,Kiosk / utility,,kiosk,,,1126854426,ATL-B-thrr7k56w,geohash-9,25.2030892,55.3428619,outline,1.7,,,,,,,,,other
+KIOSK-10,Kiosk / utility,,kiosk,,,1126874636,ATL-B-thrr7kmsq,geohash-9,25.2047689,55.3459481,outline,2.9,,,,,,,,,other
+KIOSK-11,Kiosk / utility,,kiosk,,,1126874638,ATL-B-thrr7km3p,geohash-9,25.2041959,55.3456703,outline,4.4,,,,,,,,,other
+KIOSK-12,Kiosk / utility,,kiosk,,,1126874639,ATL-B-thrr7kjq3,geohash-9,25.2037486,55.345418,outline,3.6,,,,,,,,,other
+KIOSK-13,Kiosk / utility,,kiosk,,,1126433757,ATL-B-thrr7kxdf,geohash-9,25.2058575,55.3485534,outline,3.6,,,,,,,,,other

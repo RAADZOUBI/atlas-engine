@@ -1,0 +1,110 @@
+pn,area_l,forward_score,forward_vs_area_pct,forward_low_pct,forward_high_pct,timing_learned,setup
+85.0,me'aisem first,9.4,1.5,-8.4,10.0,Buy,replay
+129.0,marsa dubai,5.2,0.1,-5.9,7.7,Hold,replay
+257.0,marsa dubai,9.9,3.5,-5.2,12.7,Hold,replay
+259.0,marsa dubai,4.8,0.0,-5.7,6.0,Hold,replay
+288.0,al barsha south fourth,9.3,1.0,-8.6,10.5,Buy,replay
+323.0,al hebiah fourth,9.5,2.4,-8.3,12.4,Buy,replay
+336.0,al hebiah fourth,7.9,0.3,-8.7,7.1,Buy,replay
+390.0,palm jumeirah,1.0,-1.4,-8.3,6.9,Wait,replay
+408.0,al thanyah fifth,5.9,0.0,-6.6,6.6,Hold,replay
+430.0,marsa dubai,8.3,0.0,-7.7,6.6,Buy,replay
+436.0,me'aisem first,8.2,0.1,-9.0,8.5,Hold,replay
+439.0,me'aisem first,9.0,0.9,-8.8,9.0,Hold,replay
+443.0,business bay,1.1,-1.5,-3.5,2.3,Wait,replay
+447.0,me'aisem first,9.4,1.9,-8.4,10.3,Hold,replay
+488.0,business bay,9.1,0.9,-8.6,11.0,Buy,replay
+1276.0,burj khalifa,8.3,0.2,-4.5,7.5,Hold,replay
+1288.0,al warsan first,9.7,3.3,-7.0,11.8,Buy,replay
+1297.0,palm jumeirah,7.3,0.1,-7.4,6.6,Buy,replay
+1328.0,burj khalifa,4.4,0.0,-6.4,6.4,Hold,replay
+1340.0,burj khalifa,7.6,0.3,-5.8,8.0,Buy,replay
+1350.0,palm jumeirah,0.1,-1.1,-8.3,5.2,Wait,replay
+1371.0,business bay,1.2,-1.5,-5.1,2.8,Wait,replay
+1404.0,burj khalifa,0.5,-1.2,-8.5,6.0,Wait,replay
+1451.0,burj khalifa,9.2,0.9,-4.9,8.8,Hold,replay
+1462.0,burj khalifa,6.8,0.0,-7.8,6.7,Hold,replay
+1487.0,madinat al mataar,10.0,3.5,-6.9,13.7,Buy,replay
+1489.0,hadaeq sheikh mohammed bin rashid,2.8,-0.2,-4.9,3.9,Hold,replay
+1494.0,burj khalifa,4.1,0.0,-4.8,5.5,Hold,replay
+1508.0,al hebiah third,8.1,0.2,-4.6,3.2,Buy,replay
+1523.0,al hebiah third,5.4,0.1,-3.4,4.8,Hold,replay
+1547.0,marsa dubai,2.9,-0.1,-6.0,5.4,Wait,replay
+1551.0,marsa dubai,4.9,0.0,-5.4,6.7,Hold,replay
+1561.0,burj khalifa,2.3,-0.2,-6.5,5.7,Hold,replay
+1580.0,burj khalifa,7.2,0.0,-6.5,5.8,Buy,replay
+1597.0,al khairan first,1.4,-1.5,-7.0,4.2,Wait,replay
+1607.0,al hebiah fourth,7.1,0.0,-7.9,6.0,Hold,replay
+1620.0,al hebiah third,6.6,0.0,-4.6,2.2,Hold,replay
+1633.0,hadaeq sheikh mohammed bin rashid,5.0,0.1,-4.9,4.5,Hold,replay
+1637.0,al yelayiss 2,8.5,0.5,-6.7,4.3,Buy,replay
+1646.0,al yelayiss 2,1.6,-1.4,-3.8,4.1,Wait,replay
+1660.0,burj khalifa,9.6,2.9,-4.3,9.9,Buy,replay
+1663.0,al khairan first,5.5,0.1,-6.7,5.0,Hold,replay
+1665.0,business bay,2.5,-0.2,-7.1,5.9,Wait,replay
+1670.0,business bay,3.0,-0.1,-4.5,4.0,Hold,replay
+1673.0,madinat al mataar,1.7,-1.3,-6.3,3.8,Wait,replay
+1676.0,marsa dubai,0.4,-1.2,-9.8,5.4,Wait,replay
+1677.0,al yelayiss 2,8.8,0.9,-4.8,5.9,Buy,replay
+1680.0,business bay,7.4,0.2,-6.8,5.7,Buy,replay
+1695.0,burj khalifa,0.6,-1.3,-8.4,4.7,Wait,replay
+1710.0,al khairan first,8.0,0.2,-8.0,6.4,Buy,replay
+1726.0,business bay,3.1,-0.1,-6.2,5.3,Hold,replay
+1743.0,marsa dubai,0.8,-1.4,-7.8,6.1,Wait,replay
+1746.0,business bay,7.5,0.2,-6.6,6.2,Buy,replay
+1772.0,al khairan first,3.4,-0.0,-6.5,5.5,Hold,replay
+1776.0,marsa dubai,8.9,0.9,-4.7,6.7,Buy,replay
+1782.0,al barsha south fifth,5.3,0.1,-3.1,3.5,Hold,replay
+1795.0,marsa dubai,0.7,-1.3,-8.0,3.8,Wait,replay
+1796.0,al barsha south fourth,2.4,-0.2,-7.3,6.2,Wait,replay
+1798.0,al merkadh,5.6,0.0,-6.6,6.0,Hold,replay
+1809.0,al barsha south fourth,4.0,0.0,-4.9,6.9,Hold,replay
+1812.0,hadaeq sheikh mohammed bin rashid,4.5,0.0,-6.0,3.4,Hold,replay
+1813.0,al khairan first,8.6,0.7,-6.0,6.6,Buy,replay
+1818.0,al khairan first,3.9,0.0,-7.2,4.9,Hold,replay
+1826.0,al khairan first,0.9,-1.4,-10.3,4.6,Wait,replay
+1836.0,al yelayiss 2,6.0,0.0,-5.6,4.7,Hold,replay
+1850.0,al khairan first,4.3,0.0,-7.6,5.8,Hold,replay
+1870.0,al khairan first,0.3,-1.1,-8.1,6.7,Hold,replay
+1880.0,madinat al mataar,4.6,0.0,-6.0,6.9,Hold,replay
+1887.0,hadaeq sheikh mohammed bin rashid,7.2,0.0,-5.5,1.7,Buy,replay
+1888.0,al barsha south fourth,1.7,-1.4,-6.9,4.2,Hold,replay
+1891.0,business bay,6.4,0.0,-5.4,4.9,Hold,replay
+1898.0,burj khalifa,3.2,-0.0,-6.9,5.6,Hold,replay
+1907.0,al merkadh,5.1,0.1,-6.5,7.4,Hold,replay
+1919.0,al barsha south fourth,1.9,-1.0,-5.2,6.0,Wait,replay
+1921.0,al khairan first,4.7,0.0,-4.6,5.0,Hold,replay
+1937.0,hadaeq sheikh mohammed bin rashid,5.8,0.0,-1.7,2.8,Hold,replay
+1954.0,al barsha south fourth,1.3,-1.5,-7.6,4.2,Hold,replay
+1960.0,al hebiah fourth,0.6,-1.3,-7.9,6.5,Hold,replay
+1962.0,palm jumeirah,0.2,-1.1,-7.7,4.6,Hold,replay
+1969.0,al barsha south fourth,5.7,0.0,-7.1,8.8,Hold,replay
+1970.0,al merkadh,7.7,0.4,-5.6,7.1,Buy,replay
+1971.0,al barsha south fourth,2.6,-0.2,-5.0,6.2,Wait,replay
+1983.0,al khairan first,3.3,-0.0,-5.9,5.8,Hold,replay
+1987.0,al barsha south fourth,6.7,0.0,-5.0,6.6,Hold,replay
+1997.0,al merkadh,3.5,-0.0,-4.3,6.1,Hold,replay
+1999.0,al merkadh,2.8,-0.2,-4.0,6.6,Wait,replay
+2013.0,al merkadh,6.9,0.0,-5.3,8.8,Hold,replay
+2014.0,business bay,2.2,-0.3,-6.3,6.1,Hold,replay
+2015.0,marsa dubai,9.8,3.5,-4.7,12.1,Buy,replay
+2018.0,business bay,6.2,0.0,-4.5,5.2,Hold,replay
+2024.0,al merkadh,1.8,-1.2,-5.2,6.0,Wait,replay
+2025.0,marsa dubai,3.8,0.0,-5.8,6.1,Hold,replay
+2027.0,al barshaa south third,3.9,0.0,-3.4,4.4,Hold,replay
+2030.0,al barsha south fourth,1.5,-1.4,-8.1,5.0,Wait,replay
+2032.0,al barshaa south third,2.7,-0.2,-1.9,4.4,Hold,replay
+2033.0,hadaeq sheikh mohammed bin rashid,8.7,0.8,-4.9,5.3,Buy,replay
+2044.0,al barshaa south third,5.0,0.0,-1.7,3.5,Hold,replay
+2053.0,burj khalifa,6.1,0.0,-6.1,5.9,Hold,replay
+2065.0,al thanyah fifth,6.5,0.0,-6.9,5.7,Hold,replay
+2066.0,al merkadh,3.7,-0.0,-3.6,4.9,Hold,replay
+2080.0,al barsha south fourth,2.1,-0.5,-6.7,5.6,Wait,replay
+2094.0,marsa dubai,4.2,0.0,-6.0,3.9,Hold,replay
+2096.0,al khairan first,6.1,0.0,-5.6,7.4,Hold,replay
+2100.0,al barsha south fourth,7.0,0.0,-5.1,6.5,Hold,replay
+2107.0,hadaeq sheikh mohammed bin rashid,3.6,-0.0,-1.7,3.4,Hold,replay
+2111.0,al khairan first,6.3,0.0,-5.7,7.7,Hold,replay
+2112.0,burj khalifa,7.8,0.4,-6.8,7.3,Buy,replay
+2135.0,al khairan first,8.4,0.3,-5.4,6.5,Buy,replay
+2152.0,marsa dubai,2.0,-0.8,-6.1,4.5,Wait,replay

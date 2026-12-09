@@ -1,0 +1,81 @@
+{
+ "projects": 161,
+ "by_rating": {
+  "AA": {
+   "size": 5.0,
+   "median": 0.002,
+   "mean": 0.067
+  },
+  "A": {
+   "size": 9.0,
+   "median": 0.056,
+   "mean": 0.057
+  },
+  "BBB": {
+   "size": 32.0,
+   "median": 0.007,
+   "mean": 0.046
+  },
+  "BB": {
+   "size": 34.0,
+   "median": 0.061,
+   "mean": 0.048
+  },
+  "B": {
+   "size": 43.0,
+   "median": 0.006,
+   "mean": 0.059
+  },
+  "C": {
+   "size": 38.0,
+   "median": 0.076,
+   "mean": 0.101
+  }
+ },
+ "grouped": {
+  "A and above": {
+   "size": 14,
+   "median": 0.049,
+   "mean": 0.06
+  },
+  "BBB-BB": {
+   "size": 66,
+   "median": 0.028,
+   "mean": 0.047
+  },
+  "B": {
+   "size": 43,
+   "median": 0.006,
+   "mean": 0.059
+  },
+  "C": {
+   "size": 38,
+   "median": 0.076,
+   "mean": 0.101
+  }
+ },
+ "rank_corr_market_atlas_vs_change": -0.148,
+ "by_area_rank_corr": {
+  "bb": 0.003,
+  "creek": -0.055,
+  "jvc": -0.293
+ },
+ "outlook": {
+  "Negative": {
+   "size": 67,
+   "median": 0.035
+  },
+  "Positive": {
+   "size": 55,
+   "median": 0.043
+  },
+  "Stable": {
+   "size": 21,
+   "median": 0.039
+  },
+  "new": {
+   "size": 18,
+   "median": 0.025
+  }
+ }
+}

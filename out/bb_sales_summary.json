@@ -1,0 +1,60 @@
+{
+  "sales": 95441,
+  "all": {
+    "n": 95441,
+    "building_pct_rows_value": [
+      74.7,
+      61.8
+    ],
+    "any_gps_pct_rows_value": [
+      83.5,
+      75.6
+    ]
+  },
+  "Existing Properties": {
+    "n": 45234,
+    "building_pct_rows_value": [
+      71.6,
+      53.7
+    ],
+    "any_gps_pct_rows_value": [
+      72.3,
+      59.5
+    ]
+  },
+  "Off-Plan Properties": {
+    "n": 50207,
+    "building_pct_rows_value": [
+      77.4,
+      69.7
+    ],
+    "any_gps_pct_rows_value": [
+      93.7,
+      91.1
+    ]
+  },
+  "by_method_rows": {
+    "building name + near project": 39089,
+    "project link": 33902,
+    "unmatched": 15704,
+    "building name alias (checked by hand)": 4276,
+    "building name only": 2470
+  },
+  "top_unlocated_building_names": {
+    "EAST HEIGHTS 4": 961,
+    "WEST HEIGHTS 1": 766,
+    "BAYZ TOWER": 659,
+    "Clover Bay": 636,
+    "SKY BAY HOTEL": 636,
+    "WEST HEIGHTS 4": 615,
+    "THE RESIDENCES AT BUSINESS CENTRAL": 613,
+    "WINDSOR MANOR": 571,
+    "WEST HEIGHTS 3": 535,
+    "The One Hotel": 504,
+    "The Opus By Omniyat": 491,
+    "WEST HEIGHTS 5": 472,
+    "XL Tower": 468,
+    "THE SCALA TOWER": 464,
+    "Business Tower": 439
+  }
+}

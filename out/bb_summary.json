@@ -1,0 +1,42 @@
+{
+  "footprints_named": 202,
+  "footprints_linked": 94,
+  "projects_registered": 203,
+  "projects_by_status": {
+    "Finished": 112,
+    "Active": 50,
+    "Cancelled": 40,
+    "Pending Coming Soon": 1
+  },
+  "projects_by_method": {
+    "unmatched": 74,
+    "A pin inside + name": 39,
+    "C name only": 38,
+    "E pin, no named footprint": 30,
+    "B pin near + name": 12,
+    "D pin inside, name differs": 6,
+    "B pin near + name (complex/phase)": 4
+  },
+  "projects_by_method_excl_cancelled": {
+    "A pin inside + name": 39,
+    "unmatched": 39,
+    "C name only": 33,
+    "E pin, no named footprint": 30,
+    "B pin near + name": 12,
+    "D pin inside, name differs": 6,
+    "B pin near + name (complex/phase)": 4
+  },
+  "offplan_sales_rows": 46217,
+  "sales_on_building_gps_pct_rows_value": [
+    64.5,
+    59.4
+  ],
+  "sales_on_any_gps_pct_rows_value": [
+    88.7,
+    85.0
+  ],
+  "pack_cross_check": {
+    "compared": 43,
+    "agree": 40
+  }
+}

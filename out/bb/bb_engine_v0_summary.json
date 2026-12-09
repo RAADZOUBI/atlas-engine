@@ -1,0 +1,34 @@
+{
+ "as_of": "2026-05-20",
+ "age_days": 199,
+ "freshness": {
+  "dld": 0.4647234803067549,
+  "ejari": 0.6852937908553727
+ },
+ "rows": 4429,
+ "scored": 75,
+ "market_atlas_shown": 66,
+ "timing": {
+  "": 4354,
+  "Hold": 41,
+  "Wait": 22,
+  "pending": 9,
+  "Buy": 3
+ },
+ "conf_median": {
+  "market_atlas_conf_pct": 28.0,
+  "asset_conf_pct": 32.0,
+  "pulse_conf_pct": 35.0,
+  "alpha_conf_pct": 12.0,
+  "gravity_conf_pct": 23.0
+ },
+ "signal_coverage_projects": {
+  "growth3": 49,
+  "rent_mom": 45,
+  "yield": 46,
+  "renewal": 49,
+  "mortgage_share": 97,
+  "formation": 67,
+  "resist_2020": 15
+ }
+}

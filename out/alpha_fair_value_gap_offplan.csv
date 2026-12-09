@@ -1,0 +1,68 @@
+area,dld_project_no,project,developer,asking_from_aed,sold_share,unit_type,unit_sqft,asking_aed_sqft,fair_aed_sqft,fair_from_aed,comparables,n_comps,pack_2026_median_aed_sqft,fair_value_gap_pct,status
+Business Bay,274,77s,77 Shades Of Green Realestate Development L.L.C,1500000.0,0.01,1 B/R,878.0,1708.0,2763.0,2426000.0,same area,1040.0,1541.0,38.2,check data: no recent sales in the project itself
+Business Bay,2656,Al Habtoor Tower,Al Habtoor City Real Estate Development (Br. Of Dubai National Investment Co L.L.C),2433000.0,0.746,1 B/R,866.0,2809.0,2804.0,2428000.0,same project,249.0,2725.0,-0.2,ok
+Business Bay,4227,Avarra By Palace,Emaar Development P.J.S.C.,2700000.0,0.229,1 B/R,790.0,3418.0,3510.0,2773000.0,same project,75.0,3490.0,2.6,ok
+Business Bay,2200,Aykon City 3,Damac Canal One Property Development L.L.C,1420000.0,,Studio,355.0,4000.0,2636.0,936000.0,same project,7.0,2499.0,-51.8,ok
+Business Bay,2927,Bayz 101 By Danube,Danube Properties Development L.L.C,1194000.0,0.887,,,,,,,,,,no asking price or unit sizes
+Business Bay,3125,Bayz 102 By Danube,Danube Properties Development L.L.C,1380000.0,0.668,Studio,404.0,3416.0,3685.0,1489000.0,same project,68.0,3062.0,7.3,ok
+Business Bay,4417,Berkeley Tower,E L P G Real Estate Development L.L.C,,,,,,,,,,,,no asking price or unit sizes
+Business Bay,3585,Binghatti Aquarise,Binghatti Developers Fze,999000.0,0.856,Studio,424.0,2356.0,2598.0,1101000.0,same project,666.0,2547.0,9.3,ok
+Business Bay,3504,Binghatti Skyhall,Binghatti Developers Fze,985000.0,0.893,Studio,399.0,2469.0,2708.0,1080000.0,same project,482.0,2673.0,8.8,ok
+Business Bay,3349,Binghatti Skyrise,Binghatti Developers Fze,975000.0,0.963,,,,,,,,,,no asking price or unit sizes
+Business Bay,2547,Bugatti Residences By Binghatti,Binghatti Developers Fze,19500000.0,,2 B/R,2448.0,7966.0,7107.0,17399000.0,same project,15.0,6417.0,-12.1,ok
+Business Bay,4489,Bureau Lamar,Lamar Development L.L.C,,,,,,,,,,,,no asking price or unit sizes
+Business Bay,2480,Burj Binghatti Jacob & Co. Residences,Binghatti Developers Fze,7200000.0,0.695,1 B/R,22138.0,325.0,2702.0,59822000.0,same developer,1302.0,3523.0,88.0,check data: no recent sales in the project itself
+Business Bay,3659,Burj Capital,Centurion Capital One Properties L.L.C,2000000.0,,,,,,,,,,,no asking price or unit sizes
+Business Bay,266,Burj Pacific,Pacific Ventures Limited,1008000.0,,1 B/R,797.0,1265.0,1201.0,957000.0,same project,7.0,1201.0,-5.3,ok
+Business Bay,2625,Canal Crown,Galaxy Sky Real Estate Development L.L.C,1120000.0,0.979,Studio,433.0,2587.0,2587.0,1120000.0,same project,6.0,2740.0,0.0,ok
+Business Bay,2626,Canal Crown 2,One Quantem Real Estate Development L.L.C,1409000.0,0.974,Studio,370.0,3808.0,2708.0,1002000.0,same area,412.0,2850.0,-40.6,check data: no recent sales in the project itself
+Business Bay,2602,Canal Heights,Vesta Real Estate Development L.L.C,1278000.0,0.983,,,,,,,,,,sold out (98%+): left out
+Business Bay,2615,Canal Heights 2,Resta Real Estate Development L.L.C,1304000.0,0.941,Studio,441.0,2957.0,2955.0,1303000.0,same project,4.0,2852.0,-0.1,ok
+Business Bay,2460,Chic Tower,Pax Investment L.L.C,823000.0,,Studio,430.0,1914.0,2125.0,914000.0,same project,18.0,2224.0,9.9,ok
+Business Bay,4171,Christian A. Rockefeller Tower,Lmd Ventures Buying And Selling Of Real Estate L.L.C,,,,,,,,,,,,no asking price or unit sizes
+Business Bay,2616,Dg1 Living,Dar Dg Global Property Development L.L.C,1720000.0,,1 B/R,797.0,2158.0,2638.0,2102000.0,same project,11.0,2568.0,18.2,ok
+Business Bay,3777,Downtown Residences,Deyaar Development (P.J.S.C),2108000.0,0.771,1 B/R,764.0,2759.0,2740.0,2093000.0,same project,207.0,2775.0,-0.7,ok
+Business Bay,3467,Elire,Qube Development L.L.C,2000000.0,0.03,1 B/R,612.0,3268.0,2763.0,1691000.0,same area,1040.0,4265.0,-18.3,check data: no recent sales in the project itself
+Business Bay,3220,Enara By Omniyat,Forty Two Downtown Real Estate Developments L.L.C,,,,,,,,,,,,no asking price or unit sizes
+Business Bay,2621,Eywa Dubai,Rvl Real Estate L.L.C,2989000.0,0.321,2 B/R,2945.0,1015.0,4478.0,13187000.0,same project,4.0,4915.0,77.3,check data: list price and unit size do not match
+Business Bay,3890,Eywa The Way Of Water,Revolution Palm Real Estate L.L.C,2989000.0,0.031,2 B/R,2164.0,1381.0,2737.0,5923000.0,same area,637.0,3842.0,49.5,check data: no recent sales in the project itself
+Business Bay,4143,Hq By Rove,Irth Urban Development L.L.C,2000000.0,,,,,,,,,,,no asking price or unit sizes
+Business Bay,3758,Lumena By Omniyat,Creek Views Real Estate Development L.L.C,,,,,,,,,,,,no asking price or unit sizes
+Business Bay,4090,Lumena South Tower By Omniyat,Azure Horizon Real Estate Developments L.L.C,,,,,,,,,,,,no asking price or unit sizes
+Business Bay,2477,Luxury Family Residence Iii,Kappa Acca Real Estate Development,5600000.0,0.333,Studio,555.0,10090.0,2708.0,1503000.0,same area,412.0,3736.0,-272.7,check data: no recent sales in the project itself
+Business Bay,287,Niki Lauda Tower,Plt Properties Fzco,2000000.0,,,,,,,,,,,no asking price or unit sizes
+Business Bay,3052,Onda By Kasco,Kasco Real Estate Development L.L.C,1077777.0,0.861,Studio,416.0,2591.0,2457.0,1022000.0,same project,18.0,1831.0,-5.4,ok
+Business Bay,3107,One By Binghatti,Binghatti Developers Fze,2000000.0,0.856,Studio,458.0,4367.0,3593.0,1646000.0,same project,35.0,2618.0,-21.5,ok
+Business Bay,2929,One River Point,Dutco Ellington Canal Front Real Estate L.L.C,1482828.0,0.909,Studio,487.0,3045.0,3103.0,1511000.0,same project,4.0,2640.0,1.9,ok
+Business Bay,3206,One.B Tower,1b Tower Co. L.L.C,2487000.0,0.683,Studio,458.0,5430.0,2708.0,1240000.0,same area,412.0,2564.0,-100.5,check data: no recent sales in the project itself
+Business Bay,2876,Regent Residences Dubai Sankari Place,Marina Sky Villa Downtown L.L.C,4863000.0,0.031,3 B/R,7049.0,690.0,3126.0,22033000.0,same area,135.0,5029.0,77.9,check data: no recent sales in the project itself
+Business Bay,2966,Rove Home Marasi Drive,Irth Signature Development L.L.C,992888.0,0.979,Studio,335.0,2964.0,3232.0,1083000.0,same project,65.0,3316.0,8.3,ok
+Business Bay,2792,Royal Regency Suites,Alseeb Real Estate Development L.L.C,1371000.0,,Studio,553.0,2479.0,2350.0,1300000.0,same project,5.0,2262.0,-5.5,ok
+Business Bay,4137,Sobha Skyparks,Sobha L.L.C,2909000.0,0.121,1 B/R,685.0,4247.0,4225.0,2894000.0,same project,45.0,4250.0,-0.5,ok
+Business Bay,2832,The Crestmark,Ellington Properties Development L.L.C,1500000.0,0.942,Studio,493.0,3043.0,2927.0,1443000.0,same project,3.0,2589.0,-4.0,ok
+Business Bay,2815,The Quayside,Quayside Developers L.L.C,1315828.0,0.924,Studio,542.0,2428.0,2708.0,1468000.0,same area,412.0,2529.0,10.3,check data: no recent sales in the project itself
+Business Bay,2579,Tiger Sky Tower,Tiger Properties,2200000.0,0.372,1 B/R,873.0,2520.0,2567.0,2241000.0,same project,80.0,2820.0,1.8,ok
+Business Bay,3041,Urban Life,Urban Properties Development L.L.C,1346000.0,0.789,Studio,417.0,3228.0,2480.0,1034000.0,same project,21.0,2240.0,-30.2,ok
+Business Bay,2653,Vela By Omniyat,Downtown Creek Real Estate Development L.L.C,38997000.0,0.692,3 B/R,4257.0,9161.0,3126.0,13306000.0,same area,135.0,6743.0,-193.1,check data: no recent sales in the project itself
+Business Bay,2885,Vela Viento By Omniyat,Royal Creek Real Estate Development Llc,27663600.0,0.396,2 B/R,2852.0,9700.0,5853.0,16694000.0,same project,6.0,5973.0,-65.7,ok
+Business Bay,3392,Velor,Ginco Properties L.L.C,82500000.0,,4 B/R,3000.0,27500.0,3138.0,9415000.0,same area,20.0,,-776.3,check data: no recent sales in the project itself
+Business Bay,2776,Vento Tower,Anax Developments L.L.C,1620000.0,0.238,Studio,477.0,3396.0,3546.0,1692000.0,same project,13.0,3500.0,4.2,ok
+Business Bay,4071,Wedyan,Wedyan Al Ghurair Real Estate Development L.L.C,4863000.0,,3 B/R,5881.0,827.0,3126.0,18382000.0,same area,135.0,,73.5,check data: no recent sales in the project itself
+Business Bay,1701,West Bay Tower,Orion Real Estate Development L.L.C,1245000.0,,Studio,431.0,2889.0,2708.0,1167000.0,same area,412.0,1619.0,-6.7,check data: no recent sales in the project itself
+Al Khairan First,3229,Address Residences L Dubai Creek Harbour,Dubai Creek Harbour L.L.C,2056000.0,0.994,,,,,,,,,,sold out (98%+): left out
+Al Khairan First,2882,Aeon,Dubai Creek Harbour L.L.C,1710000.0,0.992,,,,,,,,,,sold out (98%+): left out
+Al Khairan First,3609,Albero,Dubai Creek Harbour L.L.C,1813000.0,0.962,1 B/R,754.0,2405.0,2483.0,1872000.0,same project,59.0,2305.0,3.2,ok
+Al Khairan First,3608,Altan,Dubai Creek Harbour L.L.C,1820000.0,0.944,1 B/R,754.0,2414.0,2530.0,1908000.0,same project,202.0,2300.0,4.6,ok
+Al Khairan First,3184,Altus,Dubai Creek Harbour L.L.C,1592000.0,0.979,1 B/R,665.0,2394.0,2432.0,1618000.0,same project,8.0,2394.0,1.6,ok
+Al Khairan First,3104,Arlo,Dubai Creek Harbour L.L.C,1600000.0,0.993,,,,,,,,,,sold out (98%+): left out
+Al Khairan First,4198,Creek Bay,Dubai Creek Harbour L.L.C,1800000.0,0.924,1 B/R,735.0,2449.0,2659.0,1955000.0,same project,290.0,2739.0,7.9,ok
+Al Khairan First,4225,Creek Haven,Dubai Creek Harbour L.L.C,1860000.0,0.806,1 B/R,730.0,2548.0,2623.0,1915000.0,same project,223.0,2689.0,2.9,ok
+Al Khairan First,2614,Creek Waters,The Lagoons Phase One L.L.C,1780000.0,0.993,,,,,,,,,,sold out (98%+): left out
+Al Khairan First,2634,Creek Waters 2,The Lagoons Phase One L.L.C,1780000.0,0.998,,,,,,,,,,sold out (98%+): left out
+Al Khairan First,4098,Lyvia By Palace,Dubai Creek Harbour L.L.C,1980000.0,0.963,1 B/R,756.0,2619.0,2726.0,2061000.0,same project,227.0,2637.0,3.9,ok
+Al Khairan First,3744,Montiva,Dubai Creek Harbour L.L.C,1910000.0,0.985,,,,,,,,,,sold out (98%+): left out
+Al Khairan First,2941,Oria,Dubai Creek Harbour L.L.C,1779000.0,1.0,,,,,,,,,,sold out (98%+): left out
+Al Khairan First,3147,Palace Residences Creek Blue,Dubai Creek Harbour L.L.C,1956000.0,,1 B/R,727.0,2691.0,2764.0,2009000.0,same project,3.0,2736.0,2.6,ok
+Al Khairan First,3710,Silva,Dubai Creek Harbour L.L.C,1820000.0,0.986,,,,,,,,,,sold out (98%+): left out
+Al Khairan First,4448,Valia,Dubai Creek Harbour L.L.C,2051000.0,0.929,1 B/R,817.0,2510.0,2631.0,2149000.0,same area,737.0,2581.0,4.6,check data: no recent sales in the project itself
+Al Khairan First,3033,Valo,Dubai Creek Harbour L.L.C,1825000.0,0.997,,,,,,,,,,sold out (98%+): left out

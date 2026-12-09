@@ -1,0 +1,404 @@
+{
+ "district_years": 600,
+ "districts": 62,
+ "with_fwd2": 429,
+ "with_leases": 536,
+ "signals": {
+  "renewal_share": {
+   "fit_raw2": [
+    -0.111,
+    0.43,
+    7
+   ],
+   "test_raw2": [
+    0.182,
+    0.8,
+    5
+   ],
+   "fit_beyond2": [
+    -0.109,
+    0.5,
+    6
+   ],
+   "test_beyond2": [
+    0.265,
+    0.8,
+    5
+   ],
+   "fit_beyond3": [
+    -0.06,
+    0.5,
+    6
+   ],
+   "test_beyond3": [
+    0.228,
+    1.0,
+    4
+   ]
+  },
+  "person_share": {
+   "fit_raw2": [
+    -0.09,
+    0.14,
+    7
+   ],
+   "test_raw2": [
+    -0.077,
+    0.4,
+    5
+   ],
+   "fit_beyond2": [
+    -0.028,
+    0.5,
+    6
+   ],
+   "test_beyond2": [
+    -0.073,
+    0.4,
+    5
+   ],
+   "fit_beyond3": [
+    0.04,
+    0.33,
+    6
+   ],
+   "test_beyond3": [
+    -0.118,
+    0.0,
+    4
+   ]
+  },
+  "lease_growth": {
+   "fit_raw2": [
+    0.165,
+    0.57,
+    7
+   ],
+   "test_raw2": [
+    -0.177,
+    0.2,
+    5
+   ],
+   "fit_beyond2": [
+    0.167,
+    0.67,
+    6
+   ],
+   "test_beyond2": [
+    -0.286,
+    0.0,
+    5
+   ],
+   "fit_beyond3": [
+    0.077,
+    0.5,
+    6
+   ],
+   "test_beyond3": [
+    -0.278,
+    0.0,
+    4
+   ]
+  },
+  "mortgage_share": {
+   "fit_raw2": [
+    -0.205,
+    0.29,
+    7
+   ],
+   "test_raw2": [
+    0.16,
+    0.8,
+    5
+   ],
+   "fit_beyond2": [
+    -0.213,
+    0.29,
+    7
+   ],
+   "test_beyond2": [
+    0.125,
+    0.6,
+    5
+   ],
+   "fit_beyond3": [
+    -0.178,
+    0.5,
+    6
+   ],
+   "test_beyond3": [
+    0.167,
+    0.75,
+    4
+   ]
+  },
+  "gift_share": {
+   "fit_raw2": [
+    -0.125,
+    0.29,
+    7
+   ],
+   "test_raw2": [
+    0.17,
+    0.8,
+    5
+   ],
+   "fit_beyond2": [
+    -0.142,
+    0.5,
+    6
+   ],
+   "test_beyond2": [
+    0.146,
+    0.8,
+    5
+   ],
+   "fit_beyond3": [
+    -0.211,
+    0.33,
+    6
+   ],
+   "test_beyond3": [
+    0.202,
+    1.0,
+    4
+   ]
+  },
+  "offplan_share": {
+   "fit_raw2": [
+    0.36,
+    0.88,
+    8
+   ],
+   "test_raw2": [
+    -0.066,
+    0.4,
+    5
+   ],
+   "fit_beyond2": [
+    0.309,
+    0.83,
+    6
+   ],
+   "test_beyond2": [
+    -0.088,
+    0.2,
+    5
+   ],
+   "fit_beyond3": [
+    0.182,
+    0.5,
+    6
+   ],
+   "test_beyond3": [
+    -0.085,
+    0.0,
+    4
+   ]
+  },
+  "volume_growth": {
+   "fit_raw2": [
+    0.287,
+    1.0,
+    8
+   ],
+   "test_raw2": [
+    0.038,
+    0.6,
+    5
+   ],
+   "fit_beyond2": [
+    0.2,
+    0.86,
+    7
+   ],
+   "test_beyond2": [
+    -0.046,
+    0.4,
+    5
+   ],
+   "fit_beyond3": [
+    0.105,
+    0.67,
+    6
+   ],
+   "test_beyond3": [
+    -0.086,
+    0.25,
+    4
+   ]
+  },
+  "formation": {
+   "fit_raw2": [
+    0.278,
+    1.0,
+    7
+   ],
+   "test_raw2": [
+    0.017,
+    0.6,
+    5
+   ],
+   "fit_beyond2": [
+    0.198,
+    0.86,
+    7
+   ],
+   "test_beyond2": [
+    -0.055,
+    0.4,
+    5
+   ],
+   "fit_beyond3": [
+    0.115,
+    0.67,
+    6
+   ],
+   "test_beyond3": [
+    -0.092,
+    0.25,
+    4
+   ]
+  },
+  "yield": {
+   "fit_raw2": [
+    -0.028,
+    0.57,
+    7
+   ],
+   "test_raw2": [
+    0.125,
+    0.6,
+    5
+   ],
+   "fit_beyond2": [
+    0.07,
+    0.67,
+    6
+   ],
+   "test_beyond2": [
+    0.057,
+    0.6,
+    5
+   ],
+   "fit_beyond3": [
+    0.042,
+    0.5,
+    6
+   ],
+   "test_beyond3": [
+    0.036,
+    0.75,
+    4
+   ]
+  },
+  "price_pct": {
+   "fit_raw2": [
+    0.014,
+    0.38,
+    8
+   ],
+   "test_raw2": [
+    -0.072,
+    0.4,
+    5
+   ],
+   "fit_beyond2": [
+    -0.039,
+    0.29,
+    7
+   ],
+   "test_beyond2": [
+    -0.044,
+    0.4,
+    5
+   ],
+   "fit_beyond3": [
+    -0.055,
+    0.17,
+    6
+   ],
+   "test_beyond3": [
+    -0.032,
+    0.5,
+    4
+   ]
+  },
+  "momentum": {
+   "fit_raw2": [
+    0.039,
+    0.57,
+    7
+   ],
+   "test_raw2": [
+    0.113,
+    0.8,
+    5
+   ],
+   "fit_beyond2": [
+    0.089,
+    0.57,
+    7
+   ],
+   "test_beyond2": [
+    -0.001,
+    0.6,
+    5
+   ],
+   "fit_beyond3": [
+    0.036,
+    0.5,
+    6
+   ],
+   "test_beyond3": [
+    -0.001,
+    0.5,
+    4
+   ]
+  }
+ },
+ "downturns": {
+  "2008 crash (2008 -> 2010)": {
+   "districts": 0,
+   "renewal_share": NaN,
+   "person_share": NaN,
+   "lease_growth": NaN,
+   "mortgage_share": NaN,
+   "gift_share": NaN,
+   "offplan_share": NaN,
+   "volume_growth": NaN,
+   "formation": NaN,
+   "yield": NaN,
+   "price_pct": NaN,
+   "momentum": NaN
+  },
+  "2014-17 slide (2014 -> 2017)": {
+   "districts": 24,
+   "renewal_share": 0.099,
+   "person_share": 0.147,
+   "lease_growth": 0.305,
+   "mortgage_share": 0.246,
+   "gift_share": 0.011,
+   "offplan_share": -0.094,
+   "volume_growth": -0.134,
+   "formation": -0.034,
+   "yield": -0.042,
+   "price_pct": -0.517,
+   "momentum": 0.189
+  },
+  "2020 (2019 -> 2020)": {
+   "districts": 30,
+   "renewal_share": -0.143,
+   "person_share": 0.165,
+   "lease_growth": 0.07,
+   "mortgage_share": -0.316,
+   "gift_share": -0.401,
+   "offplan_share": 0.378,
+   "volume_growth": 0.261,
+   "formation": 0.228,
+   "yield": 0.091,
+   "price_pct": 0.105,
+   "momentum": 0.287
+  }
+ }
+}

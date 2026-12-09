@@ -1,0 +1,40 @@
+{
+  "Al Khairan First": {
+    "contracts": 21560,
+    "dates": [
+      "2019-05-15",
+      "2027-07-05"
+    ],
+    "by_gps_level_pct": {
+      "project buildings (Creek Island)": 82.6,
+      "off island": 14.7,
+      "building": 2.6,
+      "none": 0.0
+    }
+  },
+  "Business Bay": {
+    "contracts": 273859,
+    "dates": [
+      "2007-12-30",
+      "2034-04-01"
+    ],
+    "by_gps_level_pct": {
+      "building": 62.9,
+      "none": 33.1,
+      "project buildings (from sales)": 3.6,
+      "project pin only": 0.5
+    }
+  },
+  "bb_unlinked_top_projects": {
+    "": 64423,
+    "CLOVER BAY": 4457,
+    "WINDSOR MANOR": 3225,
+    "EXECUTIVE BAY B": 2008,
+    "XL TOWER": 1583,
+    "51@BUSINESS BAY": 1369,
+    "THE RESIDENCE AT BUSINESS CENTRAL": 1339,
+    "Bayz Tower": 1324,
+    "BUSINESS TOWER": 1240,
+    "THE VOGUE": 1198
+  }
+}

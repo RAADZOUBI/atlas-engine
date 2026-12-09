@@ -1,0 +1,24 @@
+{
+ "predicted_on": "2026-05-20",
+ "checked_on": "2026-11-30",
+ "months": 6,
+ "projects": 773,
+ "rank": 0.162,
+ "top30_vs_area_pts": 0.8,
+ "bottom30_vs_area_pts": -0.2,
+ "timing": {
+  "Buy": {
+   "median_vs_area_pts": 0.8,
+   "projects": 206
+  },
+  "Hold": {
+   "median_vs_area_pts": -0.0,
+   "projects": 321
+  },
+  "Wait": {
+   "median_vs_area_pts": -0.2,
+   "projects": 246
+  }
+ },
+ "note": "interim: the prediction is for 12 months; this is the half-way look, not the test"
+}

@@ -1,0 +1,24 @@
+source,kind,scope,rows,completeness,last_data,age_days,freshness,cleanliness,trust,score,grade,issues
+dubai_part0,DLD transactions,Dubai,1710823.0,0.993,2026-05-18,205.0,0.454,1.0,1.0,0.451,D,1 stray header rows
+dubai_part1,DLD transactions,Dubai,1703148.0,0.987,2026-05-20,203.0,0.458,1.0,1.0,0.452,D,
+dubai_part2,DLD transactions,Dubai,1693539.0,0.982,2026-05-20,203.0,0.458,1.0,1.0,0.449,D,
+dubai_part3,DLD transactions,Dubai,1720356.0,0.997,2026-05-20,203.0,0.458,1.0,1.0,0.456,D,
+may26_bb_akf,DLD transactions,"Al Khairan First, Business Bay",145104.0,0.994,2026-05-20,203.0,0.458,1.0,1.0,0.455,D,"435,221 repeated rows removed"
+jul08_file1of2,DLD transactions,"Al Khairan First, Business Bay",73094.0,0.497,2026-07-07,155.0,0.551,1.0,1.0,0.274,E,partial file: holds only part of its scope
+dec01_dubai,DLD transactions,Dubai,1827117.0,0.999,2026-11-30,9.0,0.966,1.0,1.0,0.965,A,
+"Ejari rent contracts, 8 Dec 2026 export (11 of 11 parts)",Ejari rents,,512965.0,1.0,2026-12-08,1.0,0.998,0.8651,1.0,0.863,B,"22,129 repeated rows removed (one contract, several lines); areas extracted: Business Bay, Al Barsha South Fourth, Al Khairan First"
+dld_projects (6 Jul 2026 export),DLD projects,,3039.0,0.936,2026-07-06,156.0,0.744,1.0,1.0,0.696,C,26 keyed projects missing (registered after the export)
+creek: Active projects.csv,area pack: projects,Creek Island,17.0,1.0,2026-11-23,16.0,0.884,1.0,0.8,0.707,C,single source (continentalclub.ae)
+creek: Inspections.csv,area pack: inspections,Creek Island,101.0,1.0,2026-11-23,16.0,0.884,1.0,0.8,0.707,C,single source (continentalclub.ae)
+creek: Off-plan registrations.csv,area pack: registrations,Creek Island,20642.0,1.0,2026-12-01,8.0,0.94,1.0,0.8,0.752,B,single source (continentalclub.ae)
+bb: Active projects.csv,area pack: projects,Business Bay,50.0,1.0,2026-11-26,13.0,0.905,1.0,0.8,0.724,C,single source (continentalclub.ae)
+bb: Inspections.csv,area pack: inspections,Business Bay,332.0,1.0,2026-11-26,13.0,0.905,1.0,0.8,0.724,C,single source (continentalclub.ae)
+bb: Off-plan registrations.csv,area pack: registrations,Business Bay,46217.0,1.0,2026-12-01,8.0,0.94,1.0,0.8,0.752,B,single source (continentalclub.ae)
+jvc: Active projects.csv,area pack: projects,Jumeirah Village Circle,137.0,1.0,2026-11-30,9.0,0.933,1.0,0.8,0.746,C,single source (continentalclub.ae)
+jvc: Inspections.csv,area pack: inspections,Jumeirah Village Circle,719.0,1.0,2026-11-30,9.0,0.933,1.0,0.8,0.746,C,single source (continentalclub.ae)
+jvc: Off-plan registrations.csv,area pack: registrations,Jumeirah Village Circle,55242.0,1.0,2026-12-01,8.0,0.94,1.0,0.8,0.752,B,single source (continentalclub.ae)
+OSM outlines: Business Bay,outlines,,,,,,,1.0,0.9,0.9,A,OpenStreetMap (ODbL)
+OSM outlines: Creek Island,outlines,,,,,,,1.0,0.9,0.9,A,OpenStreetMap (ODbL)
+registry: bb,keys,Business Bay,4460.0,0.955,,,,1.0,1.0,0.955,A,keys cover 95% of the DLD area's flat sales in the last 12 months; 31 pin keys; 4318 keys with no DLD project (not residential or not linked)
+registry: creek,keys,Al Khairan First,79.0,0.275,,,,1.0,1.0,0.275,E,keys cover 28% of the DLD area's flat sales in the last 12 months (Creek Island is part of Al Khairan First); 0 pin keys; 21 keys with no DLD project (not residential or not linked)
+registry: jvc,keys,Al Barsha South Fourth,247.0,0.819,,,,1.0,1.0,0.819,B,keys cover 82% of the DLD area's flat sales in the last 12 months; 247 pin keys; 0 keys with no DLD project (not residential or not linked)

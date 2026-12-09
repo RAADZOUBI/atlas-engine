@@ -1,0 +1,69 @@
+{
+ "launches": 117,
+ "scored_from_parent": 117,
+ "not_scored": {},
+ "max_conf_inherited": {
+  "market_conf": 16.0,
+  "asset_conf": 36.0,
+  "pulse_conf": 0.0
+ },
+ "parents": {
+  "developer in the area": 56,
+  "area": 50,
+  "developer across Dubai": 11
+ },
+ "price": {
+  "projects_with_10_sales_in_6_months": 112,
+  "median_abs_error_inherited": 0.091,
+  "median_abs_error_naive_area": 0.087,
+  "within_15pct_inherited": 0.75,
+  "within_15pct_naive": 0.67,
+  "by_parent": {
+   "area": {
+    "n": 45,
+    "err": 0.08,
+    "err_naive": 0.086
+   },
+   "developer across Dubai": {
+    "n": 11,
+    "err": 0.125,
+    "err_naive": 0.125
+   },
+   "developer in the area": {
+    "n": 56,
+    "err": 0.106,
+    "err_naive": 0.086
+   }
+  },
+  "rank_corr_price": 0.716,
+  "rank_corr_naive": 0.652
+ },
+ "pulse": {
+  "projects": 0,
+  "rank_corr_inherited_pulse_vs_first_year_absorption": NaN,
+  "by_parent_level": {
+   "area": {},
+   "quarter": {},
+   "pn": {},
+   "launch": {},
+   "basis": {},
+   "notes": {},
+   "inherited_ppsm": {},
+   "asset": {},
+   "pulse": {},
+   "act": {},
+   "market": {},
+   "market_conf": {},
+   "asset_conf": {},
+   "pulse_conf": {},
+   "timing": {},
+   "risk": {},
+   "actual_ppsm_6m": {},
+   "n6": {},
+   "sales_12m": {},
+   "units": {},
+   "naive_area_ppsm": {},
+   "absorb12": {}
+  }
+ }
+}

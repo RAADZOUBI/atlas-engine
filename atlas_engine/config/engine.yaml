@@ -1,0 +1,113 @@
+# Atlas Engine v2 — the one config file. Every weight and threshold the engine uses is here; the code sets none.
+# Values marked "agreed" were decided on 5 Dec 2026. "backtest" = set by a backtest. Others are starting values.
+version: 2.0.0-beta.2
+
+# Scores are stated as of the last complete DLD day. "data" = use data.complete_to; or give a date (YYYY-MM-DD).
+# With "data", freshness is measured from that date, so frozen data does not lose confidence while it stays frozen;
+# every score carries data_as_of so the reader sees how old it is.
+as_of: data
+
+data:
+  complete_to: 2026-11-30          # last complete DLD day: the 1 Dec 2026 Dubai-wide export (data to 20 May until 9 Dec 2026)
+  full_exports:                    # whole-Dubai exports; the newest is the record (an API pull lands here in the same columns)
+    - {name: dec01_dubai, files: data/dec01/tx_dec01_part*.csv.gz, export_date: 2026-12-01, complete_to: 2026-11-30}
+  rent_export: {name: "Ejari rent contracts, 8 Dec 2026 export (11 of 11 parts)", date: 2026-12-08}   # the areas' rent files come from it
+  developers_file: data/dld/developers_2026-12-01.json   # DLD developers list (1 Dec 2026): names, registration and licence dates, shown not scored
+  sales_procedures: [Sell, Sell - Pre registration, Delayed Sell, Sale On Payment Plan]
+  residential_sub_types: [Flat, Hotel Apartment]
+  size_sqm: [15, 2000]
+  min_price_aed: 100000
+  ppsm_aed: [2000, 150000]         # AED per sq m kept for scoring
+  rent_psm_aed: [100, 10000]       # annual rent AED per sq m kept for scoring
+
+composites:
+  market_atlas: {asset: 0.45, pulse: 0.30, alpha: 0.25}    # agreed
+
+asset:
+  weights: {price_level: 0.60, value_growth_3y: 0.40}
+  growth_min_sales: 5              # sales in each 12-month window for a 3-year growth
+
+pulse:
+  weights: {activity: 0.70, price_change: 0.30}            # backtest, 5 Dec 2026
+  window_days: 90
+  activity_pseudo_quarters: 5
+  zones: [[8, On Fire], [6, Hot], [4, Warm], [2, Cold], [0, Dead]]   # lower bounds
+
+gravity:
+  weights: {mass: 0.35, velocity: 0.40, resistance: 0.25}  # agreed
+  min_rent_contracts_renewal: 20
+  min_sales_mortgage: 10
+  min_sales_formation: 10
+  min_sales_resistance: 10
+
+alpha:
+  weights: {gravity_gap: 0.10, fair_value_gap: 0.58, yield_vs_peers: 0.32}   # Gravity 10% until it passes a backtest (cap 30%)
+  min_rent_contracts_yield: 5
+  fair_value_gap_file: out/alpha_fair_value_gap_offplan.csv
+
+timing:
+  # learned (beta): Buy = top 30% Forward Score with a stage path that is not negative; Wait = bottom 30% with a path that
+  # is not positive. Tested on the same 471 Creek/BB/JVC project-dates (2024-05, 2024-11, 2025-05): Buy beat Wait by
+  # 10.3 pts vs area; the rule below by 2.3. The rule stays for projects with no Forward Score, and in legacy mode.
+  mode: learned
+  buy_alpha_min: 6.0
+  buy_pulse_min: 5.0
+  wait_pulse_below: 4.0
+
+forward:                     # Forward Score v2. Changed only by the learning loop's promotions (evidence: health/challenges.json)
+  setup_version: 1           # +1 at every promotion
+  w_model: 0.5               # trained model vs the cheaper-than-its-area rule (z-scores within each date)
+  w_analog: 0.5              # look-alike projects, added at this weight
+  k_analog: 20               # look-alikes per project
+  band_pow: 0.5              # band = scale x (the model's own 20–80 spread) ^ band_pow; scale set so 60% of past outcomes fall inside
+  band_target: 0.60
+  timing: {buy_top: 0.30, wait_bottom: 0.30}   # learned Timing: share of Dubai projects by Forward Score
+  tree: {n_estimators: 300, learning_rate: 0.03, num_leaves: 15, min_child_samples: 120, reg_lambda: 5.0}
+  promote: {recent_years: 3, min_gain: 0.01}   # a challenger must rank 0.01+ better over the last 3 complete years,
+                                               # no worse over all years, and no worse in its weakest year
+
+fair_price:                  # value used = model ^ w_model x ladder ^ (1 - w_model)
+  w_model: 0.7
+  train_from: 2016-01-01
+
+risk:
+  model_file: out/backtest_risk_v11.json   # Risk v1.1: v1 refitted with handover = first ready sale of a unit or villa
+  # construction evidence (inspections) can raise the model's level; not backtested (no history for finished projects)
+  severe_handover_months: 6        # Severe: filed handover passed 6+ months ago ...
+  severe_handover_max_pct: 90      # ... while under 90% built (otherwise High)
+  severe_flat_min_pct: 5           # Severe: no progress for 6 months, once construction has started
+  pace_min_pct: 20                 # High: the last year's pace finishes 12+ months late, judged from 20% built
+
+rating:                            # agreed 5 Dec 2026
+  bands: {AAA: 9.0, AA: 8.0, A: 7.0, BBB: 6.0, BB: 5.0, B: 4.0, C: 0}
+  cap: {High: BBB, Severe: B}      # Risk caps the rating
+  outlook_months: 6
+  outlook_threshold: 0.3           # Market Atlas change over 6 months for Positive / Negative
+  disclaimer: "An Atlas Rating is an opinion built from data, not investment advice."
+
+signals:
+  shrinkage_k: 20                  # records
+
+confidence:
+  low_below: 40
+  pending_below: 20
+  half_life_days: {dld: 180, ejari: 365}
+  source_trust: {dld: 1.0, ejari: 1.0, osm: 0.9, area_pack: 0.8, inferred: 0.6}
+
+# New projects (no flat sales yet) borrow from the nearest parent that has enough sales, at "inferred" trust.
+inherit:
+  order: [developer_in_area, developer_dubai, area]
+  window_days: 365
+  min_sales: 10
+  offplan_only: true               # a new launch is priced from off-plan sales
+  trust: {developer_in_area: 0.6, developer_dubai: 0.5, area: 0.4}   # the area says least about one new project
+  max_conf: 39                     # a new project's scores always show as low confidence until it has its own sales
+  pulse: false                     # replay test, 117 launches 2024–25: a parent's sales pace did not predict a launch's
+                                   # first-year sales (rank correlation -0.02); its price did (error 9%, 75% within 15%)
+
+checks:
+  max_bad_price_share: 0.05        # residential sales outside the price bounds
+  source_min_coverage: 0.90        # a source must hold at least this share of the union rows in its scope
+  month_min_share: 0.30            # a month under 30% of the trailing 12-month median is a gap
+  pack_ratio: [0.80, 1.30]         # DLD off-plan sales vs the area pack's registrations, per quarter
+  jump_points: 1.5                 # a score moving more than this since the last run gets a watch flag

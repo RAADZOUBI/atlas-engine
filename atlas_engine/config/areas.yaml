@@ -1,0 +1,23 @@
+# Areas the engine scores. Each has its DLD area(s), its pack, its rents and how its peers are chosen.
+# peers: keyed = the projects linked to this area's keys; dld_area = every project in the DLD area with flat sales.
+creek:
+  name: Creek Island
+  dld_areas: [Al Khairan First]
+  pack: data/creek
+  rents: [data/rent/rent_dec08_bb_akf.csv.gz]   # Ejari, 8 Dec 2026 export (was the 8 Jul export)
+  peers: keyed
+  out: out/creek/creek-island-scores.csv
+bb:
+  name: Business Bay
+  dld_areas: [Business Bay]
+  pack: data/bb
+  rents: [data/rent/rent_dec08_bb_akf.csv.gz]   # Ejari, 8 Dec 2026 export (was the 8 Jul export)
+  peers: dld_area
+  out: out/bb/business-bay-scores.csv
+jvc:
+  name: Jumeirah Village Circle
+  dld_areas: [Al Barsha South Fourth]
+  pack: data/jvc
+  rents: [data/rent/rent_dec08_jvc.csv.gz]      # Ejari, 8 Dec 2026 export (was the 8 Jul export)
+  peers: dld_area
+  out: out/jvc/jvc-scores.csv

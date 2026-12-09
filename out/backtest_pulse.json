@@ -1,0 +1,127 @@
+{
+ "project_quarters": 4002,
+ "projects": 180,
+ "all": {
+  "pulse": {
+   "quarters": 88,
+   "mean_rank_corr": 0.158,
+   "share_positive": 0.8
+  },
+  "p_act": {
+   "quarters": 88,
+   "mean_rank_corr": 0.337,
+   "share_positive": 0.97
+  },
+  "p_mom": {
+   "quarters": 88,
+   "mean_rank_corr": 0.023,
+   "share_positive": 0.52
+  },
+  "p_rent_mom": {
+   "quarters": 58,
+   "mean_rank_corr": -0.028,
+   "share_positive": 0.41
+  },
+  "p_absorb": {
+   "quarters": 80,
+   "mean_rank_corr": -0.146,
+   "share_positive": 0.28
+  },
+  "pulse_vs_price": {
+   "quarters": 88,
+   "mean_rank_corr": 0.089,
+   "share_positive": 0.73
+  }
+ },
+ "2011\u20132019": {
+  "pulse": {
+   "quarters": 46,
+   "mean_rank_corr": 0.16,
+   "share_positive": 0.8
+  },
+  "p_act": {
+   "quarters": 46,
+   "mean_rank_corr": 0.335,
+   "share_positive": 0.96
+  },
+  "p_mom": {
+   "quarters": 46,
+   "mean_rank_corr": -0.008,
+   "share_positive": 0.46
+  },
+  "p_rent_mom": {
+   "quarters": 27,
+   "mean_rank_corr": -0.024,
+   "share_positive": 0.41
+  },
+  "p_absorb": {
+   "quarters": 38,
+   "mean_rank_corr": -0.124,
+   "share_positive": 0.29
+  },
+  "pulse_vs_price": {
+   "quarters": 46,
+   "mean_rank_corr": 0.072,
+   "share_positive": 0.67
+  }
+ },
+ "2020\u20132025": {
+  "pulse": {
+   "quarters": 42,
+   "mean_rank_corr": 0.156,
+   "share_positive": 0.79
+  },
+  "p_act": {
+   "quarters": 42,
+   "mean_rank_corr": 0.34,
+   "share_positive": 0.98
+  },
+  "p_mom": {
+   "quarters": 42,
+   "mean_rank_corr": 0.057,
+   "share_positive": 0.6
+  },
+  "p_rent_mom": {
+   "quarters": 31,
+   "mean_rank_corr": -0.032,
+   "share_positive": 0.42
+  },
+  "p_absorb": {
+   "quarters": 42,
+   "mean_rank_corr": -0.166,
+   "share_positive": 0.26
+  },
+  "pulse_vs_price": {
+   "quarters": 42,
+   "mean_rank_corr": 0.108,
+   "share_positive": 0.79
+  }
+ },
+ "zones_2020_2025": {
+  "Dead": {
+   "n": 90,
+   "sales_change_pct": -55.0,
+   "price_change_pct": 3.5
+  },
+  "Cold": {
+   "n": 549,
+   "sales_change_pct": -20.0,
+   "price_change_pct": 5.5
+  },
+  "Warm": {
+   "n": 853,
+   "sales_change_pct": -4.5,
+   "price_change_pct": 9.7
+  },
+  "Hot": {
+   "n": 584,
+   "sales_change_pct": 0.0,
+   "price_change_pct": 10.4
+  },
+  "On Fire": {
+   "n": 179,
+   "sales_change_pct": -2.5,
+   "price_change_pct": 7.8
+  }
+ }
+}

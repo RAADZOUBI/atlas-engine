@@ -1,0 +1,111 @@
+{
+ "projects": 328,
+ "by_period": {
+  "fit 2010\u20132016": {
+   "n": 141,
+   "late_rate": 0.482
+  },
+  "test 2017\u20132021": {
+   "n": 187,
+   "late_rate": 0.289
+  }
+ },
+ "auc": {
+  "dev_late_share": {
+   "fit 2010\u20132016": 0.477,
+   "test 2017\u20132021": 0.469
+  },
+  "dev_new": {
+   "fit 2010\u20132016": 0.62,
+   "test 2017\u20132021": 0.557
+  },
+  "absorb": {
+   "fit 2010\u20132016": 0.51,
+   "test 2017\u20132021": 0.608
+  },
+  "pipeline_ratio": {
+   "fit 2010\u20132016": 0.577,
+   "test 2017\u20132021": 0.597
+  },
+  "market_trend": {
+   "fit 2010\u20132016": 0.563,
+   "test 2017\u20132021": 0.595
+  },
+  "combined": {
+   "fit 2010\u20132016": 0.639,
+   "test 2017\u20132021": 0.617
+  }
+ },
+ "weights": {
+  "intercept": -0.1,
+  "dev_new": 0.564,
+  "absorb": 0.078,
+  "pipeline_ratio": 0.105,
+  "market_trend": -0.126
+ },
+ "model": {
+  "features": [
+   "dev_new",
+   "absorb",
+   "pipeline_ratio",
+   "market_trend"
+  ],
+  "median_fill": {
+   "dev_new": 1.0,
+   "absorb": 0.473251,
+   "pipeline_ratio": 1.333333,
+   "market_trend": 0.018285
+  },
+  "mean": {
+   "dev_new": 0.77305,
+   "absorb": 0.476858,
+   "pipeline_ratio": 2.303991,
+   "market_trend": 0.01286
+  },
+  "sd": {
+   "dev_new": 0.420353,
+   "absorb": 0.284014,
+   "pipeline_ratio": 2.920418,
+   "market_trend": 0.077451
+  },
+  "weights": [
+   -0.099645111387077,
+   0.5638815687412883,
+   0.07798284498818846,
+   0.10462793106648452,
+   -0.12551885674112728
+  ],
+  "level_cuts": [
+   0.4859181805609626,
+   0.5341579366330116
+  ]
+ },
+ "late_rate_by_level_test": {
+  "Low": {
+   "size": 107,
+   "mean": 0.234
+  },
+  "Medium": {
+   "size": 12,
+   "mean": 0.417
+  },
+  "High": {
+   "size": 68,
+   "mean": 0.353
+  }
+ },
+ "late_rate_by_level_fit": {
+  "Low": {
+   "size": 36,
+   "mean": 0.194
+  },
+  "Medium": {
+   "size": 35,
+   "mean": 0.6
+  },
+  "High": {
+   "size": 70,
+   "mean": 0.571
+  }
+ }
+}

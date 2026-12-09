@@ -1,0 +1,80 @@
+model_id,dld_area_id,dld_building_no,dld_building_floors,dld_parcel_id,dld_building_match,dld_building_note,dld_sales_building_name,dld_sales_2006_jul2026
+CE-T1,447,1,43,4158707,high,"43 floors in DLD, the taller tower",CREEK EDGE Tower 1,572
+CE-T2,447,2,23,4158707,high,23 floors in DLD,CREEK EDGE Tower 2,282
+CC-T1,447,1,25,4154951,high,only building on the plot,Creek Crescent,363
+AHP-PN,447,,,,,not a separate DLD building,,
+AHP-T1,447,2,70,4158706,high,"north, taller tower = DLD building 2: 70 floors and the larger floor area (137,006 m2). DLD's record for Tower 1 (58 floors, 596 parking, 223 hotel rooms) fits the south tower; CTBUH also lists Tower 2 as the taller",ADDRESS HARBOUR POINT TOWER 2,822
+AHP-T2,447,1,58,4158706,high,"south, shorter tower = DLD building 1: 58 floors, 122,020 m2 and the hotel's 223 rooms",ADDRESS HARBOUR POINT TOWER 1,445
+AHP-PW,447,,,,,not a separate DLD building,,
+CR-POD,447,3,7,4158711,high,"7 floors, offices and shops",Creek Rise Podium,19
+CR-T1,447,1,42,4158711,high,42 floors in DLD,Creek Rise Tower 1,454
+CR-T2,447,2,33,4158711,high,33 floors in DLD,Creek Rise Tower 2,356
+IP1-POD,447,1,13,4154948,medium,part of DLD building 1,,
+IP1-T,447,1,13,4154948,high,DLD registers one building; the model splits it into block and podium,Island Park I,259
+HG-POD,447,3,5,4158716,high,5 floors,Harbour Gate Podium,27
+HG-T1,447,1,41,4158716,high,41 floors in DLD,Harbour Gate Tower 1,423
+HG-T2,447,2,35,4158716,high,35 floors in DLD,Harbour Gate Tower 2,350
+IP2,447,1,13,4154950,high,only building on the plot,Island Park II,340
+TG-POD,447,1,65,4158717,medium,part of DLD building 1,,
+TG-T,447,1,65,4158717,high,"DLD registers one building (65 floors, 15 shops) for tower and podium",The Grand,910
+CH-T1,447,1,43,4158709,high,43 floors in DLD and in the model,CREEK HORIZON TOWER 1,462
+CH-T2,447,2,40,4158709,high,40 floors in DLD and in the model,CREEK HORIZON TOWER 2,394
+CH-POD,447,3,8,4158709,high,"8 floors, shops",CREEK HORIZON PODIUM,24
+DCRN-POD,447,4,4,4158713 / 4158715,high,building numbers are the same on both plots; the North/South plot is not in the data,THE DUBAI CREEK RESIDENCES - NORTH PODIUM,26
+DCRN-T1,447,1,37,4158713 / 4158715,high,building numbers are the same on both plots; the North/South plot is not in the data,THE DUBAI CREEK RESIDENCES - NORTH TOWER 1,275
+DCRN-T2,447,2,31,4158713 / 4158715,high,building numbers are the same on both plots; the North/South plot is not in the data,THE DUBAI CREEK RESIDENCES - NORTH TOWER 2,242
+DCRN-T3,447,3,27,4158713 / 4158715,high,building numbers are the same on both plots; the North/South plot is not in the data,THE DUBAI CREEK RESIDENCES - NORTH TOWER 3,159
+DCRS-POD,447,4,4,4158713 / 4158715,high,building numbers are the same on both plots; the North/South plot is not in the data,THE DUBAI CREEK RESIDENCES - SOUTH PODIUM,22
+DCRS-T1,447,1,37,4158713 / 4158715,high,building numbers are the same on both plots; the North/South plot is not in the data,THE DUBAI CREEK RESIDENCES - SOUTH TOWER 1,265
+DCRS-T2,447,2,31,4158713 / 4158715,high,building numbers are the same on both plots; the North/South plot is not in the data,THE DUBAI CREEK RESIDENCES - SOUTH TOWER 2,215
+DCRS-T3,447,3,27,4158713 / 4158715,high,building numbers are the same on both plots; the North/South plot is not in the data,THE DUBAI CREEK RESIDENCES - SOUTH TOWER 3,157
+VIDA,,,,,,,,
+HV-POD,447,3,8,4158719,high,"8 floors, shops",Harbour Views Podium,45
+HV-T1,447,1,49,4158719,medium,both towers have 49 floors in DLD; number follows the tower name,Harbour Views T1,530
+HV-T2,447,2,49,4158719,medium,both towers have 49 floors in DLD; number follows the tower name,Harbour Views T2,550
+CS18-POD,447,3,3,4158705,high,"3 floors, shops",Creekside 18 Podium,32
+CS18-A,447,1,43,4158705,medium,both towers have 43 floors in DLD; number follows the tower letter,Creekside 18 A,368
+CS18-B,447,2,43,4158705,medium,both towers have 43 floors in DLD; number follows the tower letter,Creekside 18 B,383
+IB17,447,1,46,4158708,high,46 floors in DLD,17 ICON BAY,517
+CG-T1,447,2,30,4159928,medium,"north, shorter tower = DLD building 2: 30 floors (model 30) and the smaller floor area (57,836 m2). DLD's own name for this building is Tower 2, though CTBUH and listings call the north tower Tower 1",Creek Gate Tower 2,335
+CG-T2,447,1,37,4159928,medium,"south, taller tower = DLD building 1: 37 floors (model 36) and the larger floor area (69,571 m2). DLD's own name for this building is Tower 1, though CTBUH and listings call it Tower 2",Creek Gate Tower 1,394
+PRN,447,1,37,4154946,high,only building on the plot,Palace Residences - North,453
+PAL-POD,447,,,,,not matched: see PAL-HOTEL,,
+PAL-HOTEL,447,2,15,4154763,low,DLD building 2 has 15 floors and 4 shops; it may be the hotel block (model: 12 floors) or the podium,,
+PAL-T,447,1,49,4154763,high,DLD registers the twin towers as one building (49 floors),Palace Residences,1025
+CP,447,1,37,4154947,high,only building on the plot,Creek Palace,536
+COVE-B1,447,,,,,"plot 132 has 13 DLD buildings for The Cove and The Cove II; the registry has no names, so numbers are not matched",THE COVE Building 1,196
+COVE-B2,447,,,,,"plot 132 has 13 DLD buildings for The Cove and The Cove II; the registry has no names, so numbers are not matched",THE COVE Building 2,137
+COVE-B3,447,,,,,"plot 132 has 13 DLD buildings for The Cove and The Cove II; the registry has no names, so numbers are not matched",THE COVE Building 3,73
+COVE2-B5,447,,,,,"plot 132 has 13 DLD buildings for The Cove and The Cove II; the registry has no names, so numbers are not matched",The Cove II Building 5,97
+COVE2-B7,447,,,,,"plot 132 has 13 DLD buildings for The Cove and The Cove II; the registry has no names, so numbers are not matched",The Cove II Building 7,103
+COVE2-B8,447,,,,,"plot 132 has 13 DLD buildings for The Cove and The Cove II; the registry has no names, so numbers are not matched",The Cove II Building 8,115
+COVE2-B10,447,,,,,"plot 132 has 13 DLD buildings for The Cove and The Cove II; the registry has no names, so numbers are not matched",The Cove II Building 10,101
+COVE2-B11,447,,,,,"plot 132 has 13 DLD buildings for The Cove and The Cove II; the registry has no names, so numbers are not matched",The Cove II Building 11,104
+CW1-POD,447,,,,,not in the DLD buildings registry yet (under construction),,
+CW1-T,447,,,,,not in the DLD buildings registry yet (under construction),Creek Waters,521
+CW2-POD,447,,,,,not in the DLD buildings registry yet (under construction),,
+CW2-T,447,,,,,not in the DLD buildings registry yet (under construction),Creek Waters 2,527
+COVE2-B4,447,,,,,"plot 132 has 13 DLD buildings for The Cove and The Cove II; the registry has no names, so numbers are not matched",The Cove II Building 4,195
+COVE2-B6,447,,,,,"plot 132 has 13 DLD buildings for The Cove and The Cove II; the registry has no names, so numbers are not matched",The Cove II Building 6,77
+COVE2-B9,447,,,,,"plot 132 has 13 DLD buildings for The Cove and The Cove II; the registry has no names, so numbers are not matched",The Cove II Building 9,180
+SALES,,,,,,,,
+MISC-1,,,,,,,,
+MISC-2,447,2,7,4158708,medium,"7 floors in DLD; the only unnamed building beside the 17 Icon Bay tower, and listings name it The Bay",The Bay,107
+MISC-3,,,,,,,,
+MISC-4,,,,,,,,
+MISC-5,,,,,,,,
+KIOSK-0,,,,,,,,
+KIOSK-1,,,,,,,,
+KIOSK-2,,,,,,,,
+KIOSK-3,,,,,,,,
+KIOSK-4,,,,,,,,
+KIOSK-5,,,,,,,,
+KIOSK-6,,,,,,,,
+KIOSK-7,,,,,,,,
+KIOSK-8,,,,,,,,
+KIOSK-9,,,,,,,,
+KIOSK-10,,,,,,,,
+KIOSK-11,,,,,,,,
+KIOSK-12,,,,,,,,
+KIOSK-13,,,,,,,,

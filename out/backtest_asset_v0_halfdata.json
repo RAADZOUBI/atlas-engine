@@ -1,0 +1,364 @@
+{
+ "rules": {
+  "sales_after_cleaning": 59827,
+  "dropped_as_bad_records": 199
+ },
+ "overall": {
+  "sales": 57772.0,
+  "valued_pct": 98.0,
+  "median_abs_error_pct": 10.5,
+  "within_10pct": 48.4,
+  "within_20pct": 72.3,
+  "median_bias_pct": -0.6
+ },
+ "by_market": {
+  "Al Khairan First (off island)": {
+   "sales": 5164.0,
+   "valued_pct": 99.8,
+   "median_abs_error_pct": 6.5,
+   "within_10pct": 65.8,
+   "within_20pct": 87.5,
+   "median_bias_pct": -2.0
+  },
+  "Business Bay": {
+   "sales": 44815.0,
+   "valued_pct": 98.1,
+   "median_abs_error_pct": 11.7,
+   "within_10pct": 45.1,
+   "within_20pct": 69.0,
+   "median_bias_pct": -0.1
+  },
+  "Creek Island": {
+   "sales": 7793.0,
+   "valued_pct": 95.7,
+   "median_abs_error_pct": 8.5,
+   "within_10pct": 55.8,
+   "within_20pct": 81.7,
+   "median_bias_pct": -2.1
+  }
+ },
+ "by_period": {
+  "2010\u20132019": {
+   "sales": 19056.0,
+   "valued_pct": 95.7,
+   "median_abs_error_pct": 12.2,
+   "within_10pct": 44.4,
+   "within_20pct": 66.9,
+   "median_bias_pct": 0.0
+  },
+  "2020\u2013Jul 2026": {
+   "sales": 38716.0,
+   "valued_pct": 99.1,
+   "median_abs_error_pct": 9.9,
+   "within_10pct": 50.3,
+   "within_20pct": 74.9,
+   "median_bias_pct": -1.0
+  }
+ },
+ "by_reg": {
+  "Existing Properties": {
+   "sales": 24935.0,
+   "valued_pct": 98.3,
+   "median_abs_error_pct": 12.4,
+   "within_10pct": 42.4,
+   "within_20pct": 68.2,
+   "median_bias_pct": 0.0
+  },
+  "Off-Plan Properties": {
+   "sales": 32837.0,
+   "valued_pct": 97.7,
+   "median_abs_error_pct": 9.1,
+   "within_10pct": 53.0,
+   "within_20pct": 75.5,
+   "median_bias_pct": -1.1
+  }
+ },
+ "by_level": {
+  "L1 same building, type, rooms": {
+   "sales": 40276.0,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 9.6,
+   "within_10pct": 51.4,
+   "within_20pct": 74.9,
+   "median_bias_pct": 0.0
+  },
+  "L2 same building, type": {
+   "sales": 3290.0,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 12.3,
+   "within_10pct": 42.6,
+   "within_20pct": 68.4,
+   "median_bias_pct": 0.5
+  },
+  "L3 same project, type, rooms": {
+   "sales": 2017.0,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 8.7,
+   "within_10pct": 55.4,
+   "within_20pct": 81.6,
+   "median_bias_pct": -1.5
+  },
+  "L4 same area, type, rooms, reg": {
+   "sales": 11012.0,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 14.3,
+   "within_10pct": 37.8,
+   "within_20pct": 62.5,
+   "median_bias_pct": -4.7
+  },
+  "no estimate": {
+   "sales": 1177.0,
+   "valued_pct": 0.0,
+   "median_abs_error_pct": NaN,
+   "within_10pct": NaN,
+   "within_20pct": NaN,
+   "median_bias_pct": NaN
+  }
+ },
+ "by_ptype": {
+  "Flat": {
+   "sales": 44294.0,
+   "valued_pct": 98.7,
+   "median_abs_error_pct": 9.7,
+   "within_10pct": 50.9,
+   "within_20pct": 74.8,
+   "median_bias_pct": -0.3
+  },
+  "Gymnasium": {
+   "sales": 2.0,
+   "valued_pct": 0.0,
+   "median_abs_error_pct": NaN,
+   "within_10pct": NaN,
+   "within_20pct": NaN,
+   "median_bias_pct": NaN
+  },
+  "Hotel Apartment": {
+   "sales": 2098.0,
+   "valued_pct": 87.8,
+   "median_abs_error_pct": 10.1,
+   "within_10pct": 49.9,
+   "within_20pct": 75.2,
+   "median_bias_pct": -0.7
+  },
+  "Hotel Rooms": {
+   "sales": 1340.0,
+   "valued_pct": 98.1,
+   "median_abs_error_pct": 15.9,
+   "within_10pct": 35.8,
+   "within_20pct": 61.7,
+   "median_bias_pct": -2.8
+  },
+  "Office": {
+   "sales": 9570.0,
+   "valued_pct": 99.4,
+   "median_abs_error_pct": 14.4,
+   "within_10pct": 38.8,
+   "within_20pct": 62.7,
+   "median_bias_pct": -2.3
+  },
+  "Shop": {
+   "sales": 467.0,
+   "valued_pct": 40.5,
+   "median_abs_error_pct": 26.2,
+   "within_10pct": 19.6,
+   "within_20pct": 39.7,
+   "median_bias_pct": 1.9
+  },
+  "Sized Partition": {
+   "sales": 1.0,
+   "valued_pct": 0.0,
+   "median_abs_error_pct": NaN,
+   "within_10pct": NaN,
+   "within_20pct": NaN,
+   "median_bias_pct": NaN
+  }
+ },
+ "by_market_period": {
+  "Al Khairan First (off island) | 2010\u20132019": {
+   "sales": 327.0,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 7.1,
+   "within_10pct": 59.3,
+   "within_20pct": 83.2,
+   "median_bias_pct": 2.8
+  },
+  "Al Khairan First (off island) | 2020\u2013Jul 2026": {
+   "sales": 4837.0,
+   "valued_pct": 99.8,
+   "median_abs_error_pct": 6.5,
+   "within_10pct": 66.3,
+   "within_20pct": 87.8,
+   "median_bias_pct": -2.3
+  },
+  "Business Bay | 2010\u20132019": {
+   "sales": 16415.0,
+   "valued_pct": 96.7,
+   "median_abs_error_pct": 13.1,
+   "within_10pct": 41.7,
+   "within_20pct": 64.6,
+   "median_bias_pct": 0.2
+  },
+  "Business Bay | 2020\u2013Jul 2026": {
+   "sales": 28400.0,
+   "valued_pct": 99.0,
+   "median_abs_error_pct": 11.0,
+   "within_10pct": 47.0,
+   "within_20pct": 71.4,
+   "median_bias_pct": -0.4
+  },
+  "Creek Island | 2010\u20132019": {
+   "sales": 2314.0,
+   "valued_pct": 87.7,
+   "median_abs_error_pct": 6.2,
+   "within_10pct": 63.1,
+   "within_20pct": 81.9,
+   "median_bias_pct": -1.2
+  },
+  "Creek Island | 2020\u2013Jul 2026": {
+   "sales": 5479.0,
+   "valued_pct": 99.1,
+   "median_abs_error_pct": 9.2,
+   "within_10pct": 53.1,
+   "within_20pct": 81.6,
+   "median_bias_pct": -2.6
+  }
+ },
+ "by_year": {
+  "2010": {
+   "sales": 1146.0,
+   "valued_pct": 97.3,
+   "median_abs_error_pct": 12.6,
+   "within_10pct": 44.1,
+   "within_20pct": 62.7,
+   "median_bias_pct": 2.0
+  },
+  "2011": {
+   "sales": 905.0,
+   "valued_pct": 97.6,
+   "median_abs_error_pct": 16.9,
+   "within_10pct": 34.0,
+   "within_20pct": 57.6,
+   "median_bias_pct": -3.5
+  },
+  "2012": {
+   "sales": 1545.0,
+   "valued_pct": 93.0,
+   "median_abs_error_pct": 14.4,
+   "within_10pct": 40.0,
+   "within_20pct": 59.4,
+   "median_bias_pct": -0.4
+  },
+  "2013": {
+   "sales": 2715.0,
+   "valued_pct": 95.4,
+   "median_abs_error_pct": 17.7,
+   "within_10pct": 33.7,
+   "within_20pct": 54.2,
+   "median_bias_pct": 0.9
+  },
+  "2014": {
+   "sales": 3118.0,
+   "valued_pct": 99.4,
+   "median_abs_error_pct": 12.4,
+   "within_10pct": 42.6,
+   "within_20pct": 69.1,
+   "median_bias_pct": -1.7
+  },
+  "2015": {
+   "sales": 1775.0,
+   "valued_pct": 87.8,
+   "median_abs_error_pct": 12.2,
+   "within_10pct": 43.2,
+   "within_20pct": 69.0,
+   "median_bias_pct": 2.4
+  },
+  "2016": {
+   "sales": 1777.0,
+   "valued_pct": 92.2,
+   "median_abs_error_pct": 11.4,
+   "within_10pct": 46.9,
+   "within_20pct": 70.6,
+   "median_bias_pct": 0.5
+  },
+  "2017": {
+   "sales": 2151.0,
+   "valued_pct": 96.0,
+   "median_abs_error_pct": 8.7,
+   "within_10pct": 52.7,
+   "within_20pct": 73.6,
+   "median_bias_pct": 0.1
+  },
+  "2018": {
+   "sales": 1750.0,
+   "valued_pct": 98.7,
+   "median_abs_error_pct": 9.3,
+   "within_10pct": 51.6,
+   "within_20pct": 70.1,
+   "median_bias_pct": 0.8
+  },
+  "2019": {
+   "sales": 2174.0,
+   "valued_pct": 97.6,
+   "median_abs_error_pct": 9.2,
+   "within_10pct": 52.9,
+   "within_20pct": 76.7,
+   "median_bias_pct": -0.3
+  },
+  "2020": {
+   "sales": 1639.0,
+   "valued_pct": 98.4,
+   "median_abs_error_pct": 12.5,
+   "within_10pct": 42.6,
+   "within_20pct": 65.8,
+   "median_bias_pct": -0.5
+  },
+  "2021": {
+   "sales": 3072.0,
+   "valued_pct": 97.6,
+   "median_abs_error_pct": 12.7,
+   "within_10pct": 41.1,
+   "within_20pct": 65.6,
+   "median_bias_pct": 2.2
+  },
+  "2022": {
+   "sales": 6857.0,
+   "valued_pct": 99.2,
+   "median_abs_error_pct": 8.9,
+   "within_10pct": 53.8,
+   "within_20pct": 79.3,
+   "median_bias_pct": -1.2
+  },
+  "2023": {
+   "sales": 7369.0,
+   "valued_pct": 99.0,
+   "median_abs_error_pct": 12.4,
+   "within_10pct": 42.2,
+   "within_20pct": 68.2,
+   "median_bias_pct": -1.8
+  },
+  "2024": {
+   "sales": 7868.0,
+   "valued_pct": 99.2,
+   "median_abs_error_pct": 9.7,
+   "within_10pct": 51.3,
+   "within_20pct": 75.2,
+   "median_bias_pct": -1.1
+  },
+  "2025": {
+   "sales": 8896.0,
+   "valued_pct": 99.3,
+   "median_abs_error_pct": 8.2,
+   "within_10pct": 57.4,
+   "within_20pct": 80.9,
+   "median_bias_pct": -2.2
+  },
+  "2026": {
+   "sales": 3015.0,
+   "valued_pct": 99.9,
+   "median_abs_error_pct": 9.6,
+   "within_10pct": 51.6,
+   "within_20pct": 77.3,
+   "median_bias_pct": 0.8
+  }
+ }
+}

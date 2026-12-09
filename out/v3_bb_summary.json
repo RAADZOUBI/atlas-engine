@@ -1,0 +1,119 @@
+{
+  "projects_gaining_building_via_plot": 16,
+  "non_cancelled_by_level": {
+    "building": 103,
+    "none": 35,
+    "project pin only": 25
+  },
+  "active_by_level": {
+    "building": 24,
+    "project pin only": 22,
+    "none": 4
+  },
+  "sales_building_pct_rows_value": [
+    73.9,
+    65.8
+  ],
+  "sales_any_gps_pct_rows_value": [
+    92.8,
+    88.1
+  ],
+  "plot_gains": [
+    [
+      1746,
+      "Aykon City 2",
+      "Finished",
+      "P same plot as 1726 (Aykon City)"
+    ],
+    [
+      101,
+      "Boris Becker Business Tower",
+      "Cancelled",
+      "P same plot as 2643 (Trillionaire Residences By Binghatti)"
+    ],
+    [
+      59,
+      "Bristol",
+      "Cancelled",
+      "P same plot as 1483 (The Atria)"
+    ],
+    [
+      590,
+      "Burj Alalam",
+      "Cancelled",
+      "P same plot as 3349 (Binghatti Skyrise)"
+    ],
+    [
+      1264,
+      "Capital Bay B",
+      "Finished",
+      "P same plot as 448 (Capital Bay  A)"
+    ],
+    [
+      123,
+      "Iris  Crystal",
+      "Cancelled",
+      "P same plot as 2448 (Luxury Family Residence Ii)"
+    ],
+    [
+      441,
+      "La Residence 3 At The Lotus",
+      "Cancelled",
+      "P same plot as 443 (Damac Towers By Paramount)"
+    ],
+    [
+      440,
+      "La Residence 4 At The Lotus",
+      "Cancelled",
+      "P same plot as 443 (Damac Towers By Paramount)"
+    ],
+    [
+      1146,
+      "Langham Place Downtown Dubai By Omniyat",
+      "Cancelled",
+      "P same plot as 2885 (Vela Viento By Omniyat)"
+    ],
+    [
+      83,
+      "Matex Tower",
+      "Cancelled",
+      "P same plot as 1891 (Mag 318)"
+    ],
+    [
+      105,
+      "Sami Q Tower",
+      "Cancelled",
+      "P same plot as 1680 (Merano Tower)"
+    ],
+    [
+      157,
+      "Santevill",
+      "Cancelled",
+      "P same plot as 2214 (15 Northside)"
+    ],
+    [
+      483,
+      "Silver Bay",
+      "Cancelled",
+      "P same plot as 1545 (Safeer Tower 2)"
+    ],
+    [
+      604,
+      "Silver Star Tower",
+      "Cancelled",
+      "P same plot as 1750 (Marquise Square Tower)"
+    ],
+    [
+      455,
+      "Sky Scraper",
+      "Cancelled",
+      "P same plot as 3107 (One By Binghatti)"
+    ],
+    [
+      491,
+      "The Forum",
+      "Cancelled",
+      "P same plot as 2302 (Ahad Residences)"
+    ]
+  ]
+}

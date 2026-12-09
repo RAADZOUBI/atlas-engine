@@ -1,0 +1,48 @@
+{
+ "rule": {
+  "groups": {
+   "Buy": {
+    "projects": 68,
+    "median_vs_area_pts": 0.7
+   },
+   "Hold": {
+    "projects": 364,
+    "median_vs_area_pts": 0.0
+   },
+   "Wait": {
+    "projects": 39,
+    "median_vs_area_pts": -1.7
+   }
+  },
+  "buy_minus_wait_pts": 2.3,
+  "by_date": {
+   "2024-05-20": 11.7,
+   "2024-11-20": 3.2,
+   "2025-05-20": 2.7
+  }
+ },
+ "learned": {
+  "groups": {
+   "Buy": {
+    "projects": 136,
+    "median_vs_area_pts": 6.8
+   },
+   "Hold": {
+    "projects": 219,
+    "median_vs_area_pts": -1.3
+   },
+   "Wait": {
+    "projects": 116,
+    "median_vs_area_pts": -3.5
+   }
+  },
+  "buy_minus_wait_pts": 10.3,
+  "by_date": {
+   "2024-05-20": 10.3,
+   "2024-11-20": 14.2,
+   "2025-05-20": 8.4
+  }
+ },
+ "projects": 471,
+ "same_label_pct": 44.6
+}

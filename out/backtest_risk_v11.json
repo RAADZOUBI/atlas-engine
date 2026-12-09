@@ -1,0 +1,111 @@
+{
+ "projects": 328,
+ "by_period": {
+  "fit 2010\u20132016": {
+   "n": 141,
+   "late_rate": 0.525
+  },
+  "test 2017\u20132021": {
+   "n": 187,
+   "late_rate": 0.332
+  }
+ },
+ "auc": {
+  "dev_late_share": {
+   "fit 2010\u20132016": 0.477,
+   "test 2017\u20132021": 0.39
+  },
+  "dev_new": {
+   "fit 2010\u20132016": 0.624,
+   "test 2017\u20132021": 0.486
+  },
+  "absorb": {
+   "fit 2010\u20132016": 0.553,
+   "test 2017\u20132021": 0.655
+  },
+  "pipeline_ratio": {
+   "fit 2010\u20132016": 0.598,
+   "test 2017\u20132021": 0.604
+  },
+  "market_trend": {
+   "fit 2010\u20132016": 0.571,
+   "test 2017\u20132021": 0.59
+  },
+  "combined": {
+   "fit 2010\u20132016": 0.664,
+   "test 2017\u20132021": 0.587
+  }
+ },
+ "weights": {
+  "intercept": 0.086,
+  "dev_new": 0.519,
+  "absorb": -0.048,
+  "pipeline_ratio": 0.24,
+  "market_trend": -0.206
+ },
+ "model": {
+  "features": [
+   "dev_new",
+   "absorb",
+   "pipeline_ratio",
+   "market_trend"
+  ],
+  "median_fill": {
+   "dev_new": 1.0,
+   "absorb": 0.475995,
+   "pipeline_ratio": 1.571429,
+   "market_trend": 0.017444
+  },
+  "mean": {
+   "dev_new": 0.787234,
+   "absorb": 0.479175,
+   "pipeline_ratio": 2.841309,
+   "market_trend": 0.013672
+  },
+  "sd": {
+   "dev_new": 0.410723,
+   "absorb": 0.285462,
+   "pipeline_ratio": 3.219301,
+   "market_trend": 0.077161
+  },
+  "weights": [
+   0.08561746179295633,
+   0.5193075824884057,
+   -0.0478248663061384,
+   0.23975291681571276,
+   -0.20625513990606947
+  ],
+  "level_cuts": [
+   0.49478303750540253,
+   0.5758696454422506
+  ]
+ },
+ "late_rate_by_level_test": {
+  "Low": {
+   "size": 100,
+   "mean": 0.3
+  },
+  "Medium": {
+   "size": 13,
+   "mean": 0.385
+  },
+  "High": {
+   "size": 74,
+   "mean": 0.365
+  }
+ },
+ "late_rate_by_level_fit": {
+  "Low": {
+   "size": 36,
+   "mean": 0.25
+  },
+  "Medium": {
+   "size": 35,
+   "mean": 0.571
+  },
+  "High": {
+   "size": 70,
+   "mean": 0.643
+  }
+ }
+}

@@ -1,0 +1,227 @@
+area,pn,names,n12,n_all,src,match,score,lat,lon,osm_id,key,action
+bb,57,FAIRVIEW | Fair View Residency,12,381,dxb,FAIR VIEW RESIDENCY,100.0,25.1817041,55.27965889999999,,,new pin key
+bb,184,THE SCALA TOWER | Scala Tower,37,464,dxb,SCALA TOWER,100.0,25.1851081,55.28591729999999,,,new pin key
+bb,316,WINDSOR MANOR | Windsor Manor,10,563,dxb,WINDSOR MANOR,100.0,25.1917667,55.2911445,,,new pin key
+bb,418,WATER'S EDGE | Water'S Edge,23,369,dxb,WATER'S EDGE,100.0,25.1878098,55.2839257,,,new pin key
+bb,444,THE VOGUE | The Vogue,24,407,dxb,THE VOGUE,100.0,25.1927942,55.2888388,,,new pin key
+bb,449,THE RESIDENCES AT BUSINESS CENTRAL | The Residence At Business Central,16,582,dxb,THE RESIDENCE AT BUSINESS CENTRAL,100.0,25.1894021,55.2892571,,,new pin key
+bb,503,West Wharf | West Wharef Tower,14,265,dxb,WEST WHAREF TOWER,100.0,25.1809863,55.26502869999999,,,new pin key
+bb,1177,The Opus By Omniyat,27,133,dxb,THE OPUS BY OMNIYAT,100.0,25.1887385,55.2670884,,,new pin key
+bb,1263,Executive Bay-A | Executive Bay B,21,399,dxb,EXECUTIVE BAY B,100.0,25.185947,55.2621663,,,new pin key
+bb,1309,THE STERLING EAST HOUSE | The Sterling East House,24,300,dxb,THE STERLING EAST HOUSE,100.0,25.1887667,55.2820116,,,new pin key
+bb,1546,SAFEER TOWER 1 | Safeer Tower 1,19,270,dxb,SAFEER TOWER 1,100.0,25.1771361,55.2710581,,,new pin key
+bb,1656,AG TOWER | Ag Tower,45,619,dxb,AG TOWER,100.0,25.1801188,55.2691571,,,new pin key
+bb,1685,Volante,1,50,dxb,VOLANTE,100.0,25.1823828,55.2717688,,,new pin key
+bb,1701,WEST BAY TOWER | West Bay Tower,35,158,pack,West Bay Tower,100.0,25.18540764,55.25973892,,,new pin key
+bb,1889,BAYZ TOWER | Bayz Tower,45,644,dxb,Bayz Tower,100.0,25.1808891,55.2796783,,,new pin key
+bb,2052,Dorchester Collection Dubai,4,51,dxb,Dorchester Collection Dubai,100.0,25.1907663,55.2899228,,,new pin key
+bb,2477,Luxury Family Residence III | Luxury Family Residence Iii,3,24,pack,Luxury Family Residence Iii,100.0,25.20737,55.31916,,,new pin key
+bb,2568,Terraces Marasi Drive,20,154,dxb,TERRACES MARASI DRIVE,100.0,25.1848411,55.2849197,,,new pin key
+bb,2579,TIGER SKY TOWER | Tiger Sky Tower,228,307,pack,Tiger Sky Tower,100.0,25.187251,55.292543,,,new pin key
+bb,2602,CANAL HEIGHTS | Canal Heights,51,458,pack,Canal Heights,100.0,25.183627,55.27638,,,new pin key
+bb,2611,THE EDGE | The Edge,119,1244,osm,The Edge,100.0,25.1889601,55.2684998,w1541271831,ATL-B-thrr39t23,link existing OSM building key
+bb,2615,Canal Heights 2,43,493,pack,Canal Heights 2,100.0,25.183727,55.279212,,,new pin key
+bb,2622,WEST FIVE BUSINESSBAY RESIDENCE | West Five Business Bay Residences,18,148,dxb,WEST FIVE BUSINESS BAY RESIDENCES,100.0,25.1815668,55.27151019999999,,,new pin key
+bb,2776,VENTO TOWER | Vento Tower,24,51,pack,Vento Tower,100.0,25.1810663,55.275296,,,new pin key
+bb,2927,Bayz 101 By Danube,70,1215,pack,Bayz 101 By Danube,100.0,25.191834,55.2607651,,,new pin key
+bb,2966,Rove Home Marasi Drive,89,795,pack,Rove Home Marasi Drive,100.0,25.181202,55.275173,,,new pin key
+bb,3125,Bayz 102 By Danube,386,700,pack,Bayz 102 By Danube,100.0,25.18764,55.25994,,,new pin key
+bb,3206,One.B Tower,43,173,pack,One.B Tower,100.0,25.18542862,55.28317642,,,new pin key
+bb,3585,Binghatti Aquarise - TOWER D | Binghatti Aquarise - TOWER A | Binghatti Aquarise - TOWER C | Binghatti Aquarise,1240,1243,pack,Binghatti Aquarise,100.0,25.176489,55.273435,,,new pin key
+bb,3637,Volante 2,27,27,dxb,VOLANTE 2,100.0,25.182718,55.272999,,,new pin key
+bb,4227,Avarra by Palace | Avarra By Palace,150,150,pack,Avarra By Palace,100.0,25.189742,55.261298,,,new pin key
+jvc,142,AUTUMN 1 | AUTUMN 2 | Seasons Community- Autumn,47,1050,,,,,,,,no location found
+jvc,178,The Manhattan | Manhattan,30,798,google,Manhattan By SD,100.0,25.046923697411287,55.207859367014755,,,new pin key
+jvc,189,Fortunato 1 | Fortunato,26,624,google,Fortunato,100.0,25.066520201563144,55.21377310475227,,,new pin key
+jvc,191,SOBHA DAFFODIL | Sobha Daffodil,15,326,google,Sobha Daffodil,100.0,25.047462849519835,55.206892890016306,,,new pin key
+jvc,217,DIAMOND VIEWS 2 | Diamond Views 2,18,415,,,,,,,,no location found
+jvc,218,DIAMOND VIEWS 4 | Diamond Views 4,9,477,google,Diamond Views 4,100.0,25.064158020886442,55.21680470667772,,,new pin key
+jvc,223,DIAMOND VIEWS 1 | Diamond Views 1,21,422,google,Diamond Views 1,100.0,25.05337790577382,55.20281497779169,,,new pin key
+jvc,249,LOLENA | Lolena,7,176,google,Lolena,100.0,25.057617827187663,55.21309196335323,,,new pin key
+jvc,251,SANDOVAL GARDEN APARTMENTS 2 | SANDOVAL GARDEN APARTMENTS 1 | Sandoval Gardens,19,510,google,Sandoval Gardens,100.0,25.050028445815098,55.200247220672566,,,new pin key
+jvc,288,Plaza Residences 2 | Plaza Residences 1 | Plaza Residences,73,1001,,,,,,,,no location found
+jvc,419,TUSCAN RESIDENCES1-FLORENCE 2 | TUSCAN RESIDENCES 1 - FLORENCE 1 | Tuscan Residence 1,13,457,,,,,,,,no location found
+jvc,634,CAPPADOCIA | Cappadocia,6,236,google,Cappadocia,100.0,25.050535041684864,55.21247293305533,,,new pin key
+jvc,635,HANOVER SQUARE | Hanover Square,57,764,google,Hanover Square,100.0,25.068485418665286,55.20440908410439,,,new pin key
+jvc,637,KENSINGTON MANOR | KNIGHTSBRIDGE COURT | Knight Bridge Court & Kensngton Manor,49,672,,,,,,,,no location found
+jvc,647,GARDENIA 1&2 | Gardenia1 & 2,0,84,,,,,,,,no location found
+jvc,699,SPICA | Spica,5,69,,,,,,,,no location found
+jvc,705,NOORA RESIDENCE | Noora Residence 1,9,223,google,Noora Residence 1,100.0,25.059696429705014,55.205221350675515,,,new pin key
+jvc,720,Park Corner,1,75,google,Park Corner,100.0,25.050967410184132,55.20816186633269,,,new pin key
+jvc,723,VILLA PERA | Villa Pera,8,195,,,,,,,,no location found
+jvc,724,VILLA MYRA | Villa Myra,9,173,,,,,,,,no location found
+jvc,726,Casa Grande | Siroya Gardens,10,113,,,,,,,,no location found
+jvc,815,Dana Tower,19,371,google,Dana Tower,100.0,25.055718495500393,55.22027868000279,,,new pin key
+jvc,946,ASTORIA RESIDENCE | Astoria Residnece,10,193,google,Astoria Residnece,100.0,25.06579764568415,55.21135421699816,,,new pin key
+jvc,1067,Uniestate Prime Tower,40,140,google,Uniestate Prime Tower,100.0,25.064957985126064,55.20982874002498,,,new pin key
+jvc,1117,Emirates Gardens1 1 - L2 | Emirates Gardens 1-L1 | Emirates Garden 1 (Lavender - Gardenia - Rose),13,394,google,Emirates Garden 1 (Lavender - Gardenia - Rose),100.0,25.05127990733055,55.21554176815955,,,new pin key
+jvc,1119,Emirates Garden II - Mulberry 2 | Emirates Garden II - Mulberry 1 | Emirates Garden 2 (Maple- Magnola - Mulberry),21,561,,,,,,,,no location found
+jvc,1306,SUMMER 2 | SUMMER 1 | Seasons Community- Summer,46,867,google,Seasons Community- Summer,100.0,25.05915912985661,55.20232039322622,,,new pin key
+jvc,1358,MASAAR RESIDENCES | Masaar Residences,10,190,,,,,,,,no location found
+jvc,1427,DIAMOND VIEWS 3 | Diamond Views 3,21,597,google,Diamond Views 3,100.0,25.062690886364756,55.217700932040806,,,new pin key
+jvc,1433,Emirates Gardens 1 - G1 | Emirates Gardens 1 - G2 | Emirates Garden I - Gardenia,19,679,google,Emirates Garden I - Gardenia,100.0,25.053148596975237,55.21273249079271,,,new pin key
+jvc,1434,Emirates Gardens 1 - R2 | Emirates Gardens 1 - R1 | Emirates Garden I - Rose 1,23,578,,,,,,,,no location found
+jvc,1435,Emirates Garden II - Magnolia 1 | Emirates Garden II - Magnolia 2 | Emirates Garden Ii - Magnolia,26,581,google,Emirates Garden 2 - Magnolia,100.0,25.049744464890942,55.20577825694722,,,new pin key
+jvc,1436,Emirates Garden II - Maple 2 | Emirates Garden II - Maple 1 | Emirates Garden Ii - Maple,22,521,google,Emirates Garden 2 - Maple,100.0,25.04829383549288,55.204736780594146,,,new pin key
+jvc,1437,TUSCAN RESIDENCES1-AREZZO 1 | TUSCAN RESIDENCES1-AREZZO 2 | Tuscan Residences1 - Arezzo,21,568,,,,,,,,no location found
+jvc,1438,TUSCAN RESIDENCES1 -Siena 1 | TUSCAN RESIDENCES1- Siena 2 | Tuscan Residences1 - Siena,11,473,google,Tuscan Residences1 - Siena,100.0,25.062491015658576,55.2085004517724,,,new pin key
+jvc,1474,LE GRAND CHATEAU | Le Grand Chateau,20,447,google,Le Grand Chateau,100.0,25.0651148015226,55.20732272305208,,,new pin key
+jvc,1499,TOWER 108 | Tower 108,56,626,google,Tower 108,100.0,25.05254174715321,55.197009916233206,,,new pin key
+jvc,1501,SHAMAL RESIDENCES 2 | Shamal Residences 2,18,216,,,,,,,,no location found
+jvc,1505,GHALIA | Ghalia,70,1156,google,Ghalia,100.0,25.053038509184805,55.198313949348915,,,new pin key
+jvc,1524,FIVE at Jumeirah Village Circle Dubai | Five At Jumeirah Village Circle Dubai,23,334,google,Five At Jumeirah Village Circle Dubai,100.0,25.053591709114798,55.20742364641701,,,new pin key
+jvc,1528,MONTE CARLO RESIDENCE | Monte Carlo Residences,0,26,,,,,,,,no location found
+jvc,1541,HAMENI TOWER | Hameni,50,851,,,,,,,,no location found
+jvc,1554,Serenity Lakes 5 | SERENITY LAKES 5-OLD,22,184,google,Serenity Lakes 5,100.0,25.061528587611992,55.203175269799466,,,new pin key
+jvc,1571,ACES CHATEAU | Aces Chateau,5,95,google,Aces Chateau,100.0,25.06654247472219,55.211249850046556,,,new pin key
+jvc,1587,REEF RESIDENCE | Reef Residence,30,615,google,Reef Residence,100.0,25.0467790838077,55.21137005414313,,,new pin key
+jvc,1608,AG Residence | Park Villa'S 3,2,16,google,AG Residence,100.0,25.067213518001402,55.21135658294766,,,new pin key
+jvc,1627,PARK SQUARE | Park Square,0,48,,,,,,,,no location found
+jvc,1639,PARK VIEW TOWER | Park View Tower,25,383,google,Park View Tower,100.0,25.054585724524454,55.20341732302944,,,new pin key
+jvc,1649,BOTANICA | Botanica,14,213,,,,,,,,no location found
+jvc,1668,PULSE SMART RESIDENCE | Pulse Smart Residence,9,126,google,Pulse Smart Residence,100.0,25.063223892962107,55.211673844593385,,,new pin key
+jvc,1678,Hyati Residences Apartment Building | Hyati Residence,10,173,google,Hyati Residence,100.0,25.06717047079749,55.21636709559809,,,new pin key
+jvc,1682,CITY APARTMENTS | City Apartments,11,131,,,,,,,,no location found
+jvc,1692,May Residence Tower 2 | May Residence Tower 4 | May Residence Tower 5 | May Residence,48,512,,,,,,,,no location found
+jvc,1713,Belgravia,16,335,,,,,,,,no location found
+jvc,1725,DEZIRE RESIDENCES | Dezire Residences,18,117,google,Dezire Residences,100.0,25.060590544103896,55.216139073196366,,,new pin key
+jvc,1730,ALCOVE | Alcove,14,107,google,Alcove,100.0,25.059908094995,55.21204739748753,,,new pin key
+jvc,1752,CRYSTAL RESIDENCE | Crystal Residence,10,359,google,Crystal Residence,100.0,25.066275569241586,55.21436203892495,,,new pin key
+jvc,1766,LAYA RESIDENCES | Laya Residences,34,276,,,,,,,,no location found
+jvc,1784,Milano Giovanni Boutique Suites,14,214,google,Milano Giovanni Boutique Suites,100.0,25.06077140933917,55.21761754853911,,,new pin key
+jvc,1796,BLOOM HEIGHTS A | BLOOM HEIGHTS B | Bloom Heights,61,1021,google,Bloom Heights,100.0,25.055992300028002,55.203961583086496,,,new pin key
+jvc,1807,Shamal Waves,20,183,google,Shamal Waves,100.0,25.050691802937923,55.19782648406604,,,new pin key
+jvc,1809,La Riviera Apartments | La-Riviera Apartments,13,197,google,La-Riviera Apartment,97.5609756097561,25.061216142180292,55.20199256725051,,,new pin key
+jvc,1820,BELGRAVIA 2 | Belgravia 2,19,352,google,Belgravia 2,100.0,25.050273109210778,55.20515098850618,,,new pin key
+jvc,1843,REGENT COURT | Regent Court,9,81,google,Regent Court,100.0,25.053967309217267,55.2061566181481,,,new pin key
+jvc,1844,ROXANA RESIDENCE - D | ROXANA RESIDENCE - A | ROXANA RESIDENCE - C | Roxana Residence,16,321,google,Roxana Residence,100.0,25.05704264621903,55.21693404512253,,,new pin key
+jvc,1871,EATON PLACE | Eaton Place,15,182,,,,,,,,no location found
+jvc,1881,OXFORD RESIDENCE | Oxford Residence,6,155,google,Oxford Residence,100.0,25.051545143338014,55.211458841779454,,,new pin key
+jvc,1888,BLOOM TOWERS C | BLOOM TOWERS B | BLOOM TOWERS A | Bloom Towers,104,1392,,,,,,,,no location found
+jvc,1919,Joya Verde Residence Dubai | Joya Verde Residences Dubai,8,159,google,Joya Verde Residences Dubai,100.0,25.06665658436142,55.212682023763655,,,new pin key
+jvc,1920,Empire Residence,16,182,google,Empire Residence,100.0,25.06096063971896,55.21641105559885,,,new pin key
+jvc,1922,Belgravia III B | Belgravia III A | Belgravia Iii,27,376,google,Belgravia 3,100.0,25.06025447084294,55.1998809645631,,,new pin key
+jvc,1923,DAR AL JAWHARA | Dar Al Jawhara,3,75,google,Dar Al Jawhara,100.0,25.0488560312438,55.20782302927927,,,new pin key
+jvc,1929,Signature Livings - South | Signature Livings - North | Signature Livings,38,418,google,Signature Livings,100.0,25.065754982397635,55.207250460491586,,,new pin key
+jvc,1954,O2 | O 2,36,487,,,,,,,,no location found
+jvc,1969,The Square,51,512,,,,,,,,no location found
+jvc,1971,Chaimaa Premiere,8,129,google,Chaimaa Premiere,100.0,25.060250176252367,55.201298085695896,,,new pin key
+jvc,1987,Beverly Residence,18,300,google,Beverly Residence,100.0,25.050585269377667,55.21327643789016,,,new pin key
+jvc,1988,PANTHEON ELYSEE | Pantheon Elysee,27,393,google,Pantheon Elysee,100.0,25.051279397695872,55.20747701673879,,,new pin key
+jvc,2011,Belgravia Heights I,5,202,google,Belgravia Heights I,100.0,25.05358705006962,55.21991416646133,,,new pin key
+jvc,2026,PLAZZO HEIGHTS | Plazzo Heights,18,139,google,Plazzo Heights,100.0,25.065910321951403,55.20849166007062,,,new pin key
+jvc,2030,LAYA Mansion | Laya Mansion,30,308,google,Laya Mansion,100.0,25.055992676516926,55.20055689661428,,,new pin key
+jvc,2056,Dune Residency Dubai,0,98,,,,,,,,no location found
+jvc,2058,Living Garden II | Living Garden Ii,9,159,google,Living Garden 2,100.0,25.049123198035655,55.200947044680674,,,new pin key
+jvc,2062,Marwa Heights,24,183,google,Marwa Heights,100.0,25.06111038712795,55.20214309703521,,,new pin key
+jvc,2064,Belgravia Heights II | Belgravia Heights Ii,21,199,google,Belgravia Heights 2,100.0,25.05362412863389,55.21906737571231,,,new pin key
+jvc,2079,REGINA | Regina,23,412,,,,,,,,no location found
+jvc,2080,Oxford Residence 2,13,272,,,,,,,,no location found
+jvc,2100,Belgravia Square B | Belgravia Square A | Belgravia Square,25,373,google,Belgravia Square,100.0,25.048509978962848,55.203676172128816,,,new pin key
+jvc,2108,Hyati Avenue,15,141,,,,,,,,no location found
+jvc,2127,Park Vista,12,98,google,Park Vista,100.0,25.051108233257686,55.20960122565387,,,new pin key
+jvc,2179,ARIA | Aria,12,188,,,,,,,,no location found
+jvc,2183,CHAIMAA AVENUE | Chaimaa Avenue,7,134,google,Chaimaa Avenue,100.0,25.05100617861052,55.213530446313946,,,new pin key
+jvc,2186,Rigel,16,303,,,,,,,,no location found
+jvc,2197,Lucky Residences | Lucky Residence,14,249,google,Lucky Residence,100.0,25.049082197154256,55.20630201192977,,,new pin key
+jvc,2204,OXFORD BOULEVARD | Oxford Boulevard,12,209,google,Oxford Boulevard,100.0,25.059408954599128,55.198973627816954,,,new pin key
+jvc,2206,Nicholas Residence,15,133,google,Nicholas Residence,100.0,25.054666295540812,55.21200803800743,,,new pin key
+jvc,2216,Loci Residences,20,176,,,,,,,,no location found
+jvc,2223,The Haven Residences,8,220,google,The Haven Residences,100.0,25.063820126513317,55.205575590302274,,,new pin key
+jvc,2224,ELYSEE II | Elysee Ii By Pantheon,16,221,,,,,,,,no location found
+jvc,2232,Binghatti Gate,16,223,google,Binghatti Gate,100.0,25.06252151488227,55.19988552567231,,,new pin key
+jvc,2233,Binghatti Mirage,16,243,,,,,,,,no location found
+jvc,2268,LA RIVIERA AZURE | La Riviera Azure,8,117,google,La Riviera Azure,100.0,25.06102724236766,55.20295954265576,,,new pin key
+jvc,2271,Binghatti Gems,9,125,google,Binghatti Gems,100.0,25.05513284797482,55.22134552130496,,,new pin key
+jvc,2275,Chaimaa Avenue 2,7,130,google,Chaimaa Avenue 2,100.0,25.051298940649662,55.212044149773114,,,new pin key
+jvc,2277,Harrington House,11,155,google,Harrington House,100.0,25.0513664989729,55.20068723146896,,,new pin key
+jvc,2298,ELYSEE lll BY PANTHEON | Elysee Iii By Pantheon,36,397,,,,,,,,no location found
+jvc,2301,AVANOS | Avanos,14,158,google,Avanos,100.0,25.067533932117364,55.208231605262284,,,new pin key
+jvc,2304,OAKLEY SQUARE RESIDENCES - TOWER A | OAKLEY SQUARE RESIDENCES - TOWER B | Oakley Square Residences,33,432,,,,,,,,no location found
+jvc,2321,Oxford 212,21,366,google,Oxford 212,100.0,25.067294605285625,55.20714386711714,,,new pin key
+jvc,2326,Binghatti Rose,13,250,google,Binghatti Rose,100.0,25.05815755924965,55.19887885867846,,,new pin key
+jvc,2327,Luma21,17,335,google,Luma21,100.0,25.050303516251994,55.205687566527935,,,new pin key
+jvc,2339,CATCH RESIDENCES BY IGO | Catch Residences By Igo,12,235,,,,,,,,no location found
+jvc,2386,Binghatti Jasmine,10,149,google,Binghatti Jasmine,100.0,25.057186794075264,55.197324565888636,,,new pin key
+jvc,2393,OXFORD TERRACES | Oxford Terraces,12,202,google,Oxford Terraces,100.0,25.062521517620024,55.210061304905544,,,new pin key
+jvc,2415,Binghatti Heights,45,585,google,Binghatti Heights,100.0,25.06386745909841,55.202509304218,,,new pin key
+jvc,2421,Mayas Geneva,13,92,google,Mayas Geneva,100.0,25.053566954588945,55.20555433694846,,,new pin key
+jvc,2433,SAMANA MIAMI | Samana Miami,2,93,google,Samana Miami,100.0,25.046616090151353,55.20437597056548,,,new pin key
+jvc,2438,THE AUTOGRAPH - South Place | THE AUTOGRAPH - North Place | The Autograph,62,410,,,,,,,,no location found
+jvc,2440,AURA by Grovy | Aura By Grovy,17,167,google,Aura By Grovy,100.0,25.050062525085327,55.20587989606114,,,new pin key
+jvc,2441,Binghatti Luna,14,325,,,,,,,,no location found
+jvc,2473,Binghatti Crest,28,289,,,,,,,,no location found
+jvc,2478,Binghatti Corner,74,1077,,,,,,,,no location found
+jvc,2494,Binghatti Nova,22,324,,,,,,,,no location found
+jvc,2515,Elegance by Chaimaa Holding | Elegance By Chaimaa Holding,17,144,google,Elegance By Chaimaa Holding,100.0,25.05498740986061,55.19869414209867,,,new pin key
+jvc,2518,Luma22 - West Tower | Luma22 - East Tower | Luma22,26,490,,,,,,,,no location found
+jvc,2520,Westwood Grande by Imtiaz | Westwood Grande By Imtiaz,16,229,,,,,,,,no location found
+jvc,2535,Binghatti Crescent,24,250,google,Binghatti Crescent,100.0,25.063585227807682,55.21788990518231,,,new pin key
+jvc,2538,HAMILTON HOUSE | Hamilton House,42,177,google,Hamilton House,100.0,25.04601954790901,55.20512423837955,,,new pin key
+jvc,2544,NEVA RESIDENCES | Neva Residences,83,412,google,Neva Residences,100.0,25.068390449222065,55.21473420664024,,,new pin key
+jvc,2558,THE EAST CREST BY METEORA | The East Crest By Meteora,14,141,,,,,,,,no location found
+jvc,2563,Hadley Heights,32,247,,,,,,,,no location found
+jvc,2571,Binghatti Emerald,32,423,google,Binghatti Emerald,100.0,25.060936432529463,55.20086740116461,,,new pin key
+jvc,2575,Stonehenge Residences,39,196,google,Stonehenge Residences,100.0,25.05910188780197,55.20446886529162,,,new pin key
+jvc,2578,The Vybe,39,319,google,The Vybe,100.0,25.06868550430028,55.216385490008356,,,new pin key
+jvc,2600,Oxford Terraces 2,18,162,,,,,,,,no location found
+jvc,2603,CONCEPT 7 RESIDENCES | Concept 7 Residences,27,196,google,Concept 7 Residences,100.0,25.068275937284486,55.2148334795573,,,new pin key
+jvc,2610,Binghatti Onyx,106,674,google,Binghatti Onyx,100.0,25.061554186113018,55.1988110128583,,,new pin key
+jvc,2618,ALEF NOON RESIDENCE | Alef Noon Residence,20,61,google,Alef Noon Residence,100.0,25.06967212891479,55.2093735510004,,,new pin key
+jvc,2635,RA1N Residence | Ra1n Residence,25,156,,,,,,,,no location found
+jvc,2645,WESTWOOD GRANDE II BY IMTIAZ | Westwood Grande Ii By Imtiaz,33,231,,,,,,,,no location found
+jvc,2655,LUCKY ROYALE RESIDENCE | Lucky Royale Residence,19,158,google,Lucky Royale Residence,100.0,25.06003111350194,55.20904717522098,,,new pin key
+jvc,2659,LA RESIDENZA | La Residenza,8,61,google,La Residenza,100.0,25.067902936128057,55.209482842040416,,,new pin key
+jvc,2662,Binghatti Gardenia,59,391,google,Binghatti Gardenia,100.0,25.05866964479227,55.21292151783025,,,new pin key
+jvc,2663,Stonehenge Residences 2,25,174,,,,,,,,no location found
+jvc,2670,Binghatti House,41,335,,,,,,,,no location found
+jvc,2671,Binghatti Venus,22,255,google,Binghatti Venus,100.0,25.04743205023292,55.210619667949715,,,new pin key
+jvc,2672,Binghatti Orchid,70,405,google,Binghatti Orchid,100.0,25.061880817157366,55.20287555063322,,,new pin key
+jvc,2673,Binghatti Amber,111,872,,,,,,,,no location found
+jvc,2676,LUMA PARK VIEWS | Luma Park Views,261,486,google,Luma Park Views,100.0,25.054816334845988,55.20510357287496,,,new pin key
+jvc,2681,The Residence By Prestige One,7,105,google,The Residence By Prestige One,100.0,25.052914289289436,55.21609119506601,,,new pin key
+jvc,2688,Gateway by Premier Choice | Gateway By Premier Choice,48,116,,,,,,,,no location found
+jvc,2708,AB CAVALIER | Ab Cavalier,55,145,google,Ab Cavalier,100.0,25.052946547978458,55.21219466167165,,,new pin key
+jvc,2710,V1TER RESIDENCE | V1ter Residence,54,150,google,V1ter Residence,100.0,25.056897802780956,55.22022214070519,,,new pin key
+jvc,2712,PEARL HOUSE I BY IMTIAZ | Pearl House I By Imtiaz,46,251,,,,,,,,no location found
+jvc,2714,Vita Grande By Meteora,9,113,google,Vita Grande By Meteora,100.0,25.06005590207075,55.2175417161134,,,new pin key
+jvc,2731,Rise Residences,32,206,google,Rise Residences,100.0,25.068835086420208,55.2092802373658,,,new pin key
+jvc,2763,H Three by Aurora | H Three By Aurora,95,177,google,H Three By Aurora,100.0,25.066453398074632,55.216479969354644,,,new pin key
+jvc,2765,Binghatti Tulip,58,355,google,Binghatti Tulip,100.0,25.059698494089968,55.21328620059335,,,new pin key
+jvc,2770,LUXOR TOWER BY IMTIAZ | Luxur Tower By Imtiaz,28,335,google,Luxur Tower By Imtiaz,100.0,25.055225477343313,55.20406401899407,,,new pin key
+jvc,2772,THE HAVEN GARDEN | The Haven Garden,52,210,google,The Haven Garden,100.0,25.057150967484933,55.20638844969385,,,new pin key
+jvc,2773,BEVERLY RESIDENCE 2 | Beverly Residence 2,21,106,,,,,,,,no location found
+jvc,2777,PEAR HOUSE II BY IMTIAZ | Pearl House Ii By Imtiaz,54,281,,,,,,,,no location found
+jvc,2791,LUMINA VISTA RESIDENCES | Lumina Vista Residences,18,75,google,Lumina Vista Residences,100.0,25.053906509811256,55.20467733841103,,,new pin key
+jvc,2794,Manhattan 1 by SD | Manhattan 1 By Sd,7,194,,,,,,,,no location found
+jvc,2798,AVANT GARDE RESIDENCES BY SKYLINE | Avant Garde Residences By Skyline,11,181,google,Avant Garde Residences By Skyline,100.0,25.057235891620024,55.21597929868153,,,new pin key
+jvc,2802,Manhattan 2 by SD | Manhattan 2 By Sd,17,194,,,,,,,,no location found
+jvc,2812,Cubix Residences,11,70,google,Cubix Residences,100.0,25.05744906072218,55.21364362534677,,,new pin key
+jvc,2825,BINGHATTI LAVENDER | Binghatti Lavender,17,208,,,,,,,,no location found
+jvc,2833,Ashton Park | Ashton Park Residences,12,107,google,Ashton Park Residences,100.0,25.052402171891423,55.21902458101265,,,new pin key
+jvc,2862,Binghatti Azure,136,747,,,,,,,,no location found
+jvc,2890,HELVETIA RESIDENCES | Helvetia Residences,153,353,,,,,,,,no location found
+jvc,2902,MAISON ELYSEE II | Maison Elysee Ii,78,253,google,Maison Elysee 2,100.0,25.05091067932644,55.2164895873749,,,new pin key
+jvc,2914,Binghatti Galaxy - 1 | Binghatti Galaxy - 2 | Binghatti Galaxy,26,179,google,Binghatti Galaxy,100.0,25.061102824720777,55.215202742835494,,,new pin key
+jvc,2940,Park Lane by Heilbronn | Park Lane By Heilbronn,7,85,google,Park Lane By Heilbronn,100.0,25.050769757589002,55.20094291331048,,,new pin key
+jvc,2958,Binghatti Phantom,41,388,google,Binghatti Phantom,100.0,25.058970505113738,55.21678519672862,,,new pin key
+jvc,2961,Binghatti Royale,183,385,google,Binghatti Royale,100.0,25.054196492504055,55.20010998927412,,,new pin key
+jvc,3009,Binghatti Phoenix,127,545,google,Binghatti Phoenix,100.0,25.048028627855846,55.20996866242668,,,new pin key
+jvc,3023,Dawn By Binghatti,33,96,google,Dawn By Binghatti,100.0,25.069453551504896,55.21357922928163,,,new pin key
+jvc,3024,Dusk by Binghatti | Dusk By Binghatti,38,119,google,Dusk By Binghatti,100.0,25.070142585384012,55.20736891871261,,,new pin key
+jvc,3036,Waref residences by sido development | Waref Residences By Sido Development,105,105,google,Waref Residences By Sido Development,100.0,25.06721548966517,55.212867376088475,,,new pin key
+jvc,3040,VITALITY RESIDENCE | Vitality Residence,40,170,google,Vitality Residence,100.0,25.061023364758796,55.208669003891096,,,new pin key
+jvc,3057,Skyhills Residences 2 | Skyhills Ii By Hre,362,466,google,Skyhills Residences 2,100.0,25.055428002338456,55.20048392881162,,,new pin key
+jvc,3058,Skyhills Residences 3 - TOWER B | Skyhills Residences 3 Tower A | Skyhills Iii By Hre,297,399,google,Skyhills Residences 3 - Tower B,100.0,25.05365967520474,55.201139376625214,,,new pin key
+jvc,3066,Binghatti Apex,195,471,google,Binghatti Apex,100.0,25.065985444775055,55.20169463776788,,,new pin key
+jvc,3165,Binghatti Aurora,101,309,google,Binghatti Aurora,100.0,25.0564339979025,55.2190215726567,,,new pin key
+jvc,3182,Mass Residence,15,63,,,,,,,,no location found
+jvc,3194,Al Serh Residences 11 By Asak Real Estate Development,43,107,google,Al Serh Residences 11 By Asak Real Estate Development,100.0,25.06880803049731,55.20724220210862,,,new pin key
+jvc,3196,Pearl House III by Imtiaz | Pearl House Iii By Imtiaz,9,174,,,,,,,,no location found
+jvc,3258,Gharbi II Residence | Gharbi Ii Residences,141,222,,,,,,,,no location found
+jvc,3291,PARK LANE 2 BY HEILBRONN | Park Lane 2 By Heilbronn,73,73,google,Park Lane 2,100.0,25.063233617332475,55.2150908597614,,,new pin key
+jvc,3314,Binghatti Grove,195,338,google,Binghatti Grove,100.0,25.05888423559786,55.21874021739061,,,new pin key
+jvc,3338,Olivo Park Residences by Evera | Olivo Park Residences By Evera,62,107,google,Olivo Park Residences By Evera,100.0,25.06768846813778,55.20894949071628,,,new pin key
+jvc,3366,ONE PARK SQUARE BY IMAN | One Park Square By Iman,114,254,google,One Park Square By Iman,100.0,25.060309725207496,55.214897942216595,,,new pin key
+jvc,3624,Rose Gardens 2 | Cavara Circle,22,22,google,Rose Gardens 2,100.0,25.05633449357131,55.22020777367747,,,new pin key
+jvc,3764,IRIDIAN PARK 1 | Lridian Park 1,17,17,google,Iridian Park 1,100.0,25.04959367809011,55.21321065672169,,,new pin key

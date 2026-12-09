@@ -1,0 +1,612 @@
+{
+ "v0": {
+  "all": {
+   "sales": 114589,
+   "valued_pct": 98.8,
+   "median_abs_error_pct": 10.2,
+   "within_10pct": 49.3,
+   "within_20pct": 73.3,
+   "median_bias_pct": -0.8
+  },
+  "Al Khairan First (off island)": {
+   "sales": 10192,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 6.6,
+   "within_10pct": 65.8,
+   "within_20pct": 86.7,
+   "median_bias_pct": -2.0
+  },
+  "Business Bay": {
+   "sales": 88933,
+   "valued_pct": 99.0,
+   "median_abs_error_pct": 11.2,
+   "within_10pct": 46.3,
+   "within_20pct": 70.2,
+   "median_bias_pct": -0.3
+  },
+  "Creek Island": {
+   "sales": 15464,
+   "valued_pct": 96.7,
+   "median_abs_error_pct": 8.7,
+   "within_10pct": 55.9,
+   "within_20pct": 82.3,
+   "median_bias_pct": -2.3
+  },
+  "Existing Properties": {
+   "sales": 49277,
+   "valued_pct": 99.4,
+   "median_abs_error_pct": 12.0,
+   "within_10pct": 43.7,
+   "within_20pct": 69.3,
+   "median_bias_pct": -0.0
+  },
+  "Off-Plan Properties": {
+   "sales": 65312,
+   "valued_pct": 98.4,
+   "median_abs_error_pct": 9.0,
+   "within_10pct": 53.6,
+   "within_20pct": 76.3,
+   "median_bias_pct": -1.3
+  },
+  "Flat": {
+   "sales": 87741,
+   "valued_pct": 99.2,
+   "median_abs_error_pct": 9.4,
+   "within_10pct": 52.1,
+   "within_20pct": 76.0,
+   "median_bias_pct": -0.5
+  },
+  "Office": {
+   "sales": 19093,
+   "valued_pct": 99.6,
+   "median_abs_error_pct": 13.5,
+   "within_10pct": 39.8,
+   "within_20pct": 63.5,
+   "median_bias_pct": -2.3
+  },
+  "new launches (L4 in v0)": {
+   "sales": 19338,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 14.2,
+   "within_10pct": 37.5,
+   "within_20pct": 62.5,
+   "median_bias_pct": -6.1
+  },
+  "size_beta_last_quarter": null
+ },
+ "+size": {
+  "all": {
+   "sales": 114589,
+   "valued_pct": 98.8,
+   "median_abs_error_pct": 10.3,
+   "within_10pct": 49.1,
+   "within_20pct": 73.4,
+   "median_bias_pct": -1.1
+  },
+  "Al Khairan First (off island)": {
+   "sales": 10192,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 6.7,
+   "within_10pct": 65.2,
+   "within_20pct": 86.5,
+   "median_bias_pct": -2.3
+  },
+  "Business Bay": {
+   "sales": 88933,
+   "valued_pct": 99.0,
+   "median_abs_error_pct": 11.1,
+   "within_10pct": 46.5,
+   "within_20pct": 70.5,
+   "median_bias_pct": -0.7
+  },
+  "Creek Island": {
+   "sales": 15464,
+   "valued_pct": 96.7,
+   "median_abs_error_pct": 9.1,
+   "within_10pct": 53.7,
+   "within_20pct": 81.3,
+   "median_bias_pct": -2.5
+  },
+  "Existing Properties": {
+   "sales": 49277,
+   "valued_pct": 99.4,
+   "median_abs_error_pct": 11.9,
+   "within_10pct": 43.9,
+   "within_20pct": 69.5,
+   "median_bias_pct": -0.4
+  },
+  "Off-Plan Properties": {
+   "sales": 65312,
+   "valued_pct": 98.4,
+   "median_abs_error_pct": 9.1,
+   "within_10pct": 53.1,
+   "within_20pct": 76.3,
+   "median_bias_pct": -1.6
+  },
+  "Flat": {
+   "sales": 87741,
+   "valued_pct": 99.2,
+   "median_abs_error_pct": 9.5,
+   "within_10pct": 51.9,
+   "within_20pct": 76.0,
+   "median_bias_pct": -0.9
+  },
+  "Office": {
+   "sales": 19093,
+   "valued_pct": 99.6,
+   "median_abs_error_pct": 13.9,
+   "within_10pct": 39.8,
+   "within_20pct": 63.6,
+   "median_bias_pct": -2.5
+  },
+  "new launches (L4 in v0)": {
+   "sales": 19338,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 14.8,
+   "within_10pct": 35.7,
+   "within_20pct": 62.0,
+   "median_bias_pct": -6.4
+  },
+  "size_beta_last_quarter": null
+ },
+ "+developer": {
+  "all": {
+   "sales": 114589,
+   "valued_pct": 98.8,
+   "median_abs_error_pct": 10.1,
+   "within_10pct": 49.7,
+   "within_20pct": 73.6,
+   "median_bias_pct": -0.7
+  },
+  "Al Khairan First (off island)": {
+   "sales": 10192,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 6.6,
+   "within_10pct": 66.0,
+   "within_20pct": 86.0,
+   "median_bias_pct": -2.0
+  },
+  "Business Bay": {
+   "sales": 88933,
+   "valued_pct": 99.0,
+   "median_abs_error_pct": 11.1,
+   "within_10pct": 46.7,
+   "within_20pct": 70.7,
+   "median_bias_pct": -0.3
+  },
+  "Creek Island": {
+   "sales": 15464,
+   "valued_pct": 96.7,
+   "median_abs_error_pct": 8.5,
+   "within_10pct": 56.6,
+   "within_20pct": 82.7,
+   "median_bias_pct": -2.1
+  },
+  "Existing Properties": {
+   "sales": 49277,
+   "valued_pct": 99.4,
+   "median_abs_error_pct": 12.0,
+   "within_10pct": 43.7,
+   "within_20pct": 69.3,
+   "median_bias_pct": -0.0
+  },
+  "Off-Plan Properties": {
+   "sales": 65312,
+   "valued_pct": 98.4,
+   "median_abs_error_pct": 8.8,
+   "within_10pct": 54.3,
+   "within_20pct": 76.9,
+   "median_bias_pct": -1.2
+  },
+  "Flat": {
+   "sales": 87741,
+   "valued_pct": 99.2,
+   "median_abs_error_pct": 9.2,
+   "within_10pct": 52.7,
+   "within_20pct": 76.5,
+   "median_bias_pct": -0.5
+  },
+  "Office": {
+   "sales": 19093,
+   "valued_pct": 99.6,
+   "median_abs_error_pct": 13.6,
+   "within_10pct": 39.8,
+   "within_20pct": 63.2,
+   "median_bias_pct": -2.4
+  },
+  "new launches (L4 in v0)": {
+   "sales": 19338,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 13.0,
+   "within_10pct": 39.9,
+   "within_20pct": 64.6,
+   "median_bias_pct": -5.2
+  },
+  "size_beta_last_quarter": null
+ },
+ "+office": {
+  "all": {
+   "sales": 114589,
+   "valued_pct": 98.8,
+   "median_abs_error_pct": 10.2,
+   "within_10pct": 49.1,
+   "within_20pct": 73.2,
+   "median_bias_pct": -0.8
+  },
+  "Al Khairan First (off island)": {
+   "sales": 10192,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 6.6,
+   "within_10pct": 65.8,
+   "within_20pct": 86.7,
+   "median_bias_pct": -2.0
+  },
+  "Business Bay": {
+   "sales": 88933,
+   "valued_pct": 99.0,
+   "median_abs_error_pct": 11.3,
+   "within_10pct": 46.1,
+   "within_20pct": 70.1,
+   "median_bias_pct": -0.4
+  },
+  "Creek Island": {
+   "sales": 15464,
+   "valued_pct": 96.7,
+   "median_abs_error_pct": 8.7,
+   "within_10pct": 55.9,
+   "within_20pct": 82.3,
+   "median_bias_pct": -2.3
+  },
+  "Existing Properties": {
+   "sales": 49277,
+   "valued_pct": 99.4,
+   "median_abs_error_pct": 12.0,
+   "within_10pct": 43.4,
+   "within_20pct": 69.2,
+   "median_bias_pct": -0.0
+  },
+  "Off-Plan Properties": {
+   "sales": 65312,
+   "valued_pct": 98.4,
+   "median_abs_error_pct": 9.0,
+   "within_10pct": 53.5,
+   "within_20pct": 76.2,
+   "median_bias_pct": -1.3
+  },
+  "Flat": {
+   "sales": 87741,
+   "valued_pct": 99.2,
+   "median_abs_error_pct": 9.4,
+   "within_10pct": 52.1,
+   "within_20pct": 76.0,
+   "median_bias_pct": -0.5
+  },
+  "Office": {
+   "sales": 19093,
+   "valued_pct": 99.6,
+   "median_abs_error_pct": 13.9,
+   "within_10pct": 38.8,
+   "within_20pct": 62.9,
+   "median_bias_pct": -2.6
+  },
+  "new launches (L4 in v0)": {
+   "sales": 19338,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 14.1,
+   "within_10pct": 37.6,
+   "within_20pct": 62.8,
+   "median_bias_pct": -6.1
+  },
+  "size_beta_last_quarter": null
+ },
+ "+recent": {
+  "all": {
+   "sales": 114589,
+   "valued_pct": 98.8,
+   "median_abs_error_pct": 10.0,
+   "within_10pct": 49.9,
+   "within_20pct": 73.6,
+   "median_bias_pct": -0.8
+  },
+  "Al Khairan First (off island)": {
+   "sales": 10192,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 6.5,
+   "within_10pct": 66.2,
+   "within_20pct": 86.6,
+   "median_bias_pct": -1.9
+  },
+  "Business Bay": {
+   "sales": 88933,
+   "valued_pct": 99.0,
+   "median_abs_error_pct": 11.0,
+   "within_10pct": 46.9,
+   "within_20pct": 70.6,
+   "median_bias_pct": -0.4
+  },
+  "Creek Island": {
+   "sales": 15464,
+   "valued_pct": 96.7,
+   "median_abs_error_pct": 8.6,
+   "within_10pct": 56.4,
+   "within_20pct": 82.0,
+   "median_bias_pct": -2.5
+  },
+  "Existing Properties": {
+   "sales": 49277,
+   "valued_pct": 99.4,
+   "median_abs_error_pct": 11.8,
+   "within_10pct": 44.1,
+   "within_20pct": 69.3,
+   "median_bias_pct": -0.0
+  },
+  "Off-Plan Properties": {
+   "sales": 65312,
+   "valued_pct": 98.4,
+   "median_abs_error_pct": 8.8,
+   "within_10pct": 54.3,
+   "within_20pct": 76.8,
+   "median_bias_pct": -1.3
+  },
+  "Flat": {
+   "sales": 87741,
+   "valued_pct": 99.2,
+   "median_abs_error_pct": 9.2,
+   "within_10pct": 52.9,
+   "within_20pct": 76.3,
+   "median_bias_pct": -0.7
+  },
+  "Office": {
+   "sales": 19093,
+   "valued_pct": 99.6,
+   "median_abs_error_pct": 13.7,
+   "within_10pct": 39.5,
+   "within_20pct": 63.3,
+   "median_bias_pct": -1.9
+  },
+  "new launches (L4 in v0)": {
+   "sales": 19338,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 14.2,
+   "within_10pct": 37.5,
+   "within_20pct": 62.5,
+   "median_bias_pct": -6.1
+  },
+  "size_beta_last_quarter": null
+ },
+ "+reg match": {
+  "all": {
+   "sales": 114589,
+   "valued_pct": 98.8,
+   "median_abs_error_pct": 10.1,
+   "within_10pct": 49.6,
+   "within_20pct": 73.6,
+   "median_bias_pct": -0.8
+  },
+  "Al Khairan First (off island)": {
+   "sales": 10192,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 6.6,
+   "within_10pct": 66.0,
+   "within_20pct": 86.7,
+   "median_bias_pct": -1.9
+  },
+  "Business Bay": {
+   "sales": 88933,
+   "valued_pct": 99.0,
+   "median_abs_error_pct": 11.1,
+   "within_10pct": 46.5,
+   "within_20pct": 70.5,
+   "median_bias_pct": -0.3
+  },
+  "Creek Island": {
+   "sales": 15464,
+   "valued_pct": 96.7,
+   "median_abs_error_pct": 8.6,
+   "within_10pct": 56.3,
+   "within_20pct": 82.5,
+   "median_bias_pct": -2.3
+  },
+  "Existing Properties": {
+   "sales": 49277,
+   "valued_pct": 99.4,
+   "median_abs_error_pct": 11.7,
+   "within_10pct": 44.3,
+   "within_20pct": 70.0,
+   "median_bias_pct": 0.0
+  },
+  "Off-Plan Properties": {
+   "sales": 65312,
+   "valued_pct": 98.4,
+   "median_abs_error_pct": 9.0,
+   "within_10pct": 53.6,
+   "within_20pct": 76.3,
+   "median_bias_pct": -1.3
+  },
+  "Flat": {
+   "sales": 87741,
+   "valued_pct": 99.2,
+   "median_abs_error_pct": 9.3,
+   "within_10pct": 52.4,
+   "within_20pct": 76.1,
+   "median_bias_pct": -0.5
+  },
+  "Office": {
+   "sales": 19093,
+   "valued_pct": 99.6,
+   "median_abs_error_pct": 13.3,
+   "within_10pct": 40.2,
+   "within_20pct": 64.3,
+   "median_bias_pct": -1.9
+  },
+  "new launches (L4 in v0)": {
+   "sales": 19338,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 14.2,
+   "within_10pct": 37.5,
+   "within_20pct": 62.5,
+   "median_bias_pct": -6.1
+  },
+  "size_beta_last_quarter": null
+ },
+ "v1 = dev+recent+reg": {
+  "all": {
+   "sales": 114589,
+   "valued_pct": 98.8,
+   "median_abs_error_pct": 9.9,
+   "within_10pct": 50.3,
+   "within_20pct": 73.9,
+   "median_bias_pct": -0.8
+  },
+  "Al Khairan First (off island)": {
+   "sales": 10192,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 6.5,
+   "within_10pct": 66.5,
+   "within_20pct": 86.0,
+   "median_bias_pct": -1.9
+  },
+  "Business Bay": {
+   "sales": 88933,
+   "valued_pct": 99.0,
+   "median_abs_error_pct": 10.8,
+   "within_10pct": 47.3,
+   "within_20pct": 71.1,
+   "median_bias_pct": -0.4
+  },
+  "Creek Island": {
+   "sales": 15464,
+   "valued_pct": 96.7,
+   "median_abs_error_pct": 8.3,
+   "within_10pct": 57.1,
+   "within_20pct": 82.4,
+   "median_bias_pct": -2.2
+  },
+  "Existing Properties": {
+   "sales": 49277,
+   "valued_pct": 99.4,
+   "median_abs_error_pct": 11.8,
+   "within_10pct": 44.2,
+   "within_20pct": 69.3,
+   "median_bias_pct": -0.0
+  },
+  "Off-Plan Properties": {
+   "sales": 65312,
+   "valued_pct": 98.4,
+   "median_abs_error_pct": 8.6,
+   "within_10pct": 55.0,
+   "within_20pct": 77.4,
+   "median_bias_pct": -1.2
+  },
+  "Flat": {
+   "sales": 87741,
+   "valued_pct": 99.2,
+   "median_abs_error_pct": 9.0,
+   "within_10pct": 53.4,
+   "within_20pct": 76.8,
+   "median_bias_pct": -0.6
+  },
+  "Office": {
+   "sales": 19093,
+   "valued_pct": 99.6,
+   "median_abs_error_pct": 13.8,
+   "within_10pct": 39.5,
+   "within_20pct": 63.0,
+   "median_bias_pct": -2.0
+  },
+  "new launches (L4 in v0)": {
+   "sales": 19338,
+   "valued_pct": 100.0,
+   "median_abs_error_pct": 13.0,
+   "within_10pct": 39.9,
+   "within_20pct": 64.6,
+   "median_bias_pct": -5.2
+  },
+  "size_beta_last_quarter": null,
+  "by_level": {
+   "L0 same building, type, rooms, last 6 months": {
+    "sales": 80431,
+    "valued_pct": 100.0,
+    "median_abs_error_pct": 8.8,
+    "within_10pct": 54.1,
+    "within_20pct": 77.1,
+    "median_bias_pct": -0.2
+   },
+   "L1 same building, type, rooms": {
+    "sales": 871,
+    "valued_pct": 100.0,
+    "median_abs_error_pct": 17.3,
+    "within_10pct": 30.7,
+    "within_20pct": 53.6,
+    "median_bias_pct": 1.9
+   },
+   "L1r same building, type, rooms, registration type": {
+    "sales": 5292,
+    "valued_pct": 100.0,
+    "median_abs_error_pct": 13.1,
+    "within_10pct": 40.9,
+    "within_20pct": 65.7,
+    "median_bias_pct": 0.5
+   },
+   "L2 same building, type": {
+    "sales": 4225,
+    "valued_pct": 100.0,
+    "median_abs_error_pct": 13.0,
+    "within_10pct": 39.8,
+    "within_20pct": 67.5,
+    "median_bias_pct": 0.8
+   },
+   "L3 same project, type, rooms": {
+    "sales": 3063,
+    "valued_pct": 100.0,
+    "median_abs_error_pct": 9.2,
+    "within_10pct": 53.0,
+    "within_20pct": 76.5,
+    "median_bias_pct": -3.3
+   },
+   "L3b same developer, area, type, rooms, off-plan": {
+    "sales": 10048,
+    "valued_pct": 100.0,
+    "median_abs_error_pct": 9.4,
+    "within_10pct": 52.6,
+    "within_20pct": 81.3,
+    "median_bias_pct": -5.4
+   },
+   "L4 same area, type, rooms, reg": {
+    "sales": 9298,
+    "valued_pct": 100.0,
+    "median_abs_error_pct": 21.7,
+    "within_10pct": 26.1,
+    "within_20pct": 46.5,
+    "median_bias_pct": -4.2
+   },
+   "no estimate": {
+    "sales": 1361,
+    "valued_pct": 0.0,
+    "median_abs_error_pct": NaN,
+    "within_10pct": NaN,
+    "within_20pct": NaN,
+    "median_bias_pct": NaN
+   }
+  },
+  "by_year": {
+   "2010": 12.5,
+   "2011": 16.5,
+   "2012": 14.4,
+   "2013": 15.9,
+   "2014": 12.4,
+   "2015": 10.9,
+   "2016": 10.8,
+   "2017": 9.5,
+   "2018": 8.5,
+   "2019": 9.4,
+   "2020": 11.9,
+   "2021": 11.6,
+   "2022": 7.6,
+   "2023": 11.7,
+   "2024": 9.3,
+   "2025": 7.7,
+   "2026": 8.5
+  }
+ }
+}

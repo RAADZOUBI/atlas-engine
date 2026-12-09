@@ -1,0 +1,164 @@
+{
+ "test": {
+  "version": "forward v2 (model + cheaper-than-area rule + look-alikes)",
+  "by_year": [
+   {
+    "year": 2017,
+    "rank_dubai": 0.147,
+    "rank_within_area": 0.203,
+    "band_holds": 0.585,
+    "band_holds_narrow": 0.576,
+    "band_holds_wide": 0.593,
+    "miss_narrow_pts": 3.1,
+    "miss_wide_pts": 5.2,
+    "median_width_pts": 11.0
+   },
+   {
+    "year": 2018,
+    "rank_dubai": 0.087,
+    "rank_within_area": 0.072,
+    "band_holds": 0.537,
+    "band_holds_narrow": 0.529,
+    "band_holds_wide": 0.546,
+    "miss_narrow_pts": 3.8,
+    "miss_wide_pts": 5.7,
+    "median_width_pts": 10.5
+   },
+   {
+    "year": 2019,
+    "rank_dubai": 0.162,
+    "rank_within_area": 0.239,
+    "band_holds": 0.569,
+    "band_holds_narrow": 0.522,
+    "band_holds_wide": 0.616,
+    "miss_narrow_pts": 4.6,
+    "miss_wide_pts": 5.3,
+    "median_width_pts": 12.3
+   },
+   {
+    "year": 2020,
+    "rank_dubai": 0.321,
+    "rank_within_area": 0.351,
+    "band_holds": 0.501,
+    "band_holds_narrow": 0.491,
+    "band_holds_wide": 0.51,
+    "miss_narrow_pts": 5.6,
+    "miss_wide_pts": 8.0,
+    "median_width_pts": 13.2
+   },
+   {
+    "year": 2021,
+    "rank_dubai": 0.29,
+    "rank_within_area": 0.295,
+    "band_holds": 0.54,
+    "band_holds_narrow": 0.508,
+    "band_holds_wide": 0.572,
+    "miss_narrow_pts": 6.1,
+    "miss_wide_pts": 7.7,
+    "median_width_pts": 14.8
+   },
+   {
+    "year": 2022,
+    "rank_dubai": 0.234,
+    "rank_within_area": 0.259,
+    "band_holds": 0.584,
+    "band_holds_narrow": 0.575,
+    "band_holds_wide": 0.594,
+    "miss_narrow_pts": 5.6,
+    "miss_wide_pts": 6.9,
+    "median_width_pts": 16.4
+   },
+   {
+    "year": 2023,
+    "rank_dubai": 0.286,
+    "rank_within_area": 0.3,
+    "band_holds": 0.547,
+    "band_holds_narrow": 0.536,
+    "band_holds_wide": 0.558,
+    "miss_narrow_pts": 5.8,
+    "miss_wide_pts": 6.9,
+    "median_width_pts": 14.6
+   },
+   {
+    "year": 2024,
+    "rank_dubai": 0.362,
+    "rank_within_area": 0.371,
+    "band_holds": 0.621,
+    "band_holds_narrow": 0.612,
+    "band_holds_wide": 0.63,
+    "miss_narrow_pts": 4.8,
+    "miss_wide_pts": 5.9,
+    "median_width_pts": 14.3
+   },
+   {
+    "year": 2025,
+    "rank_dubai": 0.35,
+    "rank_within_area": 0.359,
+    "band_holds": 0.676,
+    "band_holds_narrow": 0.679,
+    "band_holds_wide": 0.673,
+    "miss_narrow_pts": 3.8,
+    "miss_wide_pts": 5.0,
+    "median_width_pts": 13.6
+   }
+  ],
+  "mean_rank_dubai": 0.249,
+  "mean_rank_within_area": 0.272,
+  "years_positive": 9,
+  "years": 9,
+  "band_holds": 0.573,
+  "band_scale": 0.28,
+  "full_history_rank_dubai": 0.253,
+  "top_minus_bottom_tenth_pts": 8.2
+ },
+ "calibration": {
+  "curve": [
+   [
+    0.025,
+    0.075,
+    0.125,
+    0.175,
+    0.225,
+    0.275,
+    0.325,
+    0.375,
+    0.425,
+    0.475,
+    0.525,
+    0.575,
+    0.625,
+    0.675,
+    0.725,
+    0.775,
+    0.825,
+    0.875,
+    0.925,
+    0.975
+   ],
+   [
+    -0.03028880703130185,
+    -0.024607676464519612,
+    -0.02079282367312324,
+    -0.018920585348360497,
+    -0.012913948157365407,
+    -0.007514464988267022,
+    -0.0069724382547968755,
+    -0.006695727527666118,
+    -0.006106955126246261,
+    -0.0019643518540743976,
+    0.0,
+    0.0,
+    0.0012458762417094094,
+    0.007678792158477776,
+    0.007880072209611733,
+    0.0188511886498417,
+    0.023154812148655224,
+    0.027416192381295723,
+    0.03837749146137154,
+    0.05489818492825496
+   ]
+  ],
+  "band_scale": 0.28
+ },
+ "projects": 979
+}

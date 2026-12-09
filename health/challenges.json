@@ -1,0 +1,57 @@
+[
+ {
+  "date": "2026-12-05",
+  "tested": [
+   {
+    "name": "current",
+    "recent": 0.356,
+    "all": 0.256,
+    "worst": 0.081
+   },
+   {
+    "name": "blend weight 0.4",
+    "recent": 0.365,
+    "all": 0.256,
+    "worst": 0.07,
+    "promote": false
+   },
+   {
+    "name": "blend weight 0.6",
+    "recent": 0.342,
+    "all": 0.254,
+    "worst": 0.094,
+    "promote": false
+   },
+   {
+    "name": "look-alike weight 0.3",
+    "recent": 0.364,
+    "all": 0.255,
+    "worst": 0.062,
+    "promote": false
+   },
+   {
+    "name": "look-alike weight 0.7",
+    "recent": 0.348,
+    "all": 0.256,
+    "worst": 0.097,
+    "promote": false
+   },
+   {
+    "name": "look-alikes 30",
+    "recent": 0.354,
+    "all": 0.255,
+    "worst": 0.079,
+    "promote": false,
+    "note": "retested after a fix: the first run had not applied the setting"
+   },
+   {
+    "name": "bigger trees",
+    "recent": 0.363,
+    "all": 0.258,
+    "worst": 0.084,
+    "promote": false
+   }
+  ],
+  "promoted": null
+ }
+]

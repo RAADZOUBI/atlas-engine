@@ -1,0 +1,308 @@
+pn,building_name_en,n,gps_level,method,confidence,outline,outline_name,lat,lon
+19.0,B2B,499,building,building name + near project,0.9,w409868298,B2B Tower,25.191236500000002,55.28534595274837
+20.0,Park Lane,938,building,building name + near project,0.9,w532828992,Park Lane Tower,25.1854715,55.261760068181815
+22.0,Tamani Arts Office,1777,building,building name + near project,0.9,w813143608,Tamani Art Offices Tower,25.1876045,55.280921172794116
+41.0,51 @ Business Bay,319,none,unmatched,0.0,,,,
+44.0,THE METROPOLIS,829,building,project link: A pin inside + name,0.95,w399903744,The Metropolis,25.1850026,55.2767478
+45.0,Citadel Tower,1213,building,building name + near project,0.9,w399875463,The Citadel,25.183717,55.26078395945946
+46.0,BURLINGTON TOWER,1297,building,building name + near project,0.9,w399874968,The Burlington,25.1849445,55.26488863586932
+51.0,Oxford Tower,205,building,building name + near project,0.9,w399898407,Oxford Tower,25.177355,55.273147514331214
+52.0,MAYFAIR  RESIDENCY,542,building,building name + near project,0.9,w532853110,Mayfair Residency,25.181828000000003,55.2772558334142
+53.0,MAYFAIR TOWER,553,building,project link: A0 pin inside unnamed outline,0.75,w1329306859,,25.1817695,55.278008
+56.0,HAMILTON  RESIDENCY,397,building,building name + near project,0.9,w532853103,Hamilton Residency,25.185696,55.28589394706184
+57.0,FAIRVIEW,385,none,unmatched,0.0,,,,
+60.0,CLAYTON RESIDENCY,414,building,building name + near project,0.9,w532853107,Clayton Residency,25.1828565,55.282621823806245
+72.0,CRYSTAL TOWER,159,building,building name + near project,0.9,w1076132537,Capital Golden Tower,25.1780225,55.2738475
+72.0,OQOOD-CRYSTAL TOWER,2,building,project link: C name only,0.7,bb-1076132537,Capital Golden Tower,25.1780225,55.2738475
+84.0,AL MANARA,964,building,building name + near project,0.9,w399875564,المنارة,25.184106,55.25975104636297
+127.0,Iris Bay,424,building,building name + near project,0.9,w532828984,Iris Bay Tower,25.1859145,55.26007284484925
+159.0,The Prime Tower,410,building,building name + near project,0.9,w532833841,Prime Tower,25.188232999999997,55.27167024259259
+161.0,ANANTARA DOWNTOWN - BUSINESS TOWER,268,none,unmatched,0.0,,,,
+184.0,THE SCALA TOWER,464,none,unmatched,0.0,,,,
+192.0,SOBHA SAPPHIRE,283,building,building name + near project,0.9,w1076132540,Sobha Saphire,25.177868500000002,55.27495561365504
+212.0,,2,none,unmatched,0.0,,,,
+219.0,Silver Tower,703,building,building name + near project,0.9,w532828996,Silver Tower,25.184483,55.264457695000004
+220.0,REGAL TOWER,736,building,building name + near project,0.9,w532828986,Regal Tower,25.1868385,55.26088317436975
+266.0,BURJ PACIFIC,273,building,building name + near project,0.9,w1126676548,Burj Pacific,25.189477,55.2826155503212
+274.0,,2,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.1847902,55.2611885
+274.0,CORPORATE BAY,5,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.1847902,55.2611885
+287.0,,1,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.188874,55.270967
+287.0,NIKI LAUDA B,1,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.188874,55.270967
+316.0,WINDSOR MANOR,571,none,unmatched,0.0,,,,
+349.0,ONTARIO TOWER,676,building,building name + near project,0.9,w1526438741,Ontario Tower,25.1859695,55.26199372669085
+414.0,Business Tower,439,none,unmatched,0.0,,,,
+416.0,XL Tower,468,none,unmatched,0.0,,,,
+418.0,WATER'S EDGE,389,none,unmatched,0.0,,,,
+421.0,The Cosmopolitan,983,building,project link: A0 pin inside unnamed outline,0.75,w399903445,,25.1874929,55.2675057
+429.0,Park Central,422,building,building name + near project,0.9,w1529347726,Park Central,25.178988500000003,55.271104663753235
+443.0,DAMAC TOWERS BY PARAMOUNT (A),584,building,project link: A pin inside + name,0.95,w341046659,DAMAC Paramount Hotel & Residence Towers,25.1859378,55.2917168
+443.0,DAMAC TOWERS BY PARAMOUNT (B),581,building,project link: A pin inside + name,0.95,w341046659,DAMAC Paramount Hotel & Residence Towers,25.1859378,55.2917168
+443.0,DAMAC TOWERS BY PARAMOUNT (C),912,building,project link: A pin inside + name,0.95,w341046659,DAMAC Paramount Hotel & Residence Towers,25.1859378,55.2917168
+443.0,DAMAC TOWERS BY PARAMOUNT (D),644,building,project link: A pin inside + name,0.95,w341046659,DAMAC Paramount Hotel & Residence Towers,25.1859378,55.2917168
+443.0,DAMAC TOWERS BY PARAMOUNT (PODIUM),1,building,project link: A pin inside + name,0.95,w341046659,DAMAC Paramount Hotel & Residence Towers,25.1859378,55.2917168
+444.0,THE VOGUE,418,none,unmatched,0.0,,,,
+448.0,Capital Bay A,421,building,"project link: D pin inside, name differs",0.55,w409272972,Breeze,25.1767937,55.271949
+448.0,Capital Bay Podium,13,building,"project link: D pin inside, name differs",0.55,w409272972,Breeze,25.1767937,55.271949
+449.0,THE RESIDENCES AT BUSINESS CENTRAL,613,none,unmatched,0.0,,,,
+457.0,POLARIS,258,building,building name + near project,0.9,w1526438740,Polaris,25.186514000000003,55.262297110309646
+467.0,EMPIRE HEIGHTS A,275,building,building name + near project,0.9,w484397156,Empire Heights,25.1919505,55.284650078313256
+467.0,EMPIRE HEIGHTS B,286,building,building name + near project,0.9,w484397156,Empire Heights,25.1919505,55.284650078313256
+467.0,EMPIRE HEIGHTS PODIUM,78,building,project link: C name only,0.7,w484397156,Empire Heights,25.191984,55.2847453
+480.0,SOBHA IVORY 2,166,building,building name + near project,0.9,w1076132530,Sobha Ivory Tower 2,25.1789245,55.27264458328256
+482.0,ART - 18,1,building,building name only,0.7,w1076132532,Art XVIII,25.178276,55.27206282912029
+485.0,Clover Bay,636,none,unmatched,0.0,,,,
+487.0,Opal Tower,453,building,project link: C name only,0.7,w406445080,Opal Tower,25.1855969,55.2757825
+488.0,COURT,449,building,building name + near project,0.9,w525212029,ذا كورت,25.184692499999997,55.25868450014083
+490.0,THE EXCHANGE TOWER,334,building,building name + near project,0.9,w532828985,Exchange Tower,25.1863955,55.260384673986295
+503.0,West Wharf,273,none,unmatched,0.0,,,,
+516.0,,2,none,unmatched,0.0,,,,
+516.0,U-BORA TOWER 1,428,building,building name only,0.7,w253488759,U-Bora Tower 1,25.180771999999997,55.27117193227365
+516.0,U-BORA TOWER 3,18,none,unmatched,0.0,,,,
+516.0,U-BORA TOWER 4,53,none,unmatched,0.0,,,,
+518.0,Moon Tower,191,building,building name only,0.7,w399899574,Moon Tower,25.184479500000002,55.28507
+523.0,Lake Central,210,building,building name + near project,0.9,w532829009,Lake Central Tower,25.186116,55.27285852837327
+589.0,THE PRISM,779,building,building name + near project,0.9,w532828987,Prism Tower,25.187247499999998,55.261357492596815
+612.0,SOBHA IVORY 1,181,building,building name only,0.7,w1529347732,Sobha Ivory 1 Tower,25.1796625,55.27173053218563
+621.0,THE STERLING WEST HOUSE,259,building,project link: A0 pin inside unnamed outline,0.75,w1126676551,,25.1889284,55.2824334
+630.0,SOL BAY,363,building,building name + near project,0.9,w1076132534,Sol Bay Tower,25.1793345,55.27317642272746
+1071.0,O14 Tower,105,none,unmatched,0.0,,,,
+1173.0,THE PAD,555,building,building name + near project,0.9,w1109717449,The Pad by Omniyat,25.184676500000002,55.28196853338903
+1174.0,THE BINARY BY OMNIYAT,835,building,building name + near project,0.9,w406445073,The Binary Tower by Omniyat,25.187222,55.2668702209998
+1175.0,BAYSWATER BAY BY OMNIYAT,930,building,project link: C name only,0.7,w399875079,Bayswater Tower,25.1840718,55.2642155
+1176.0,ONE BUSINESS BAY BY OMNIYAT,333,building,building name only,0.7,w399867245,One by Omniyat,25.187796,55.26175845298583
+1177.0,The Opus By Omniyat,491,none,unmatched,0.0,,,,
+1178.0,Churchill Tower 1-Commercial,1690,building,building name alias (checked by hand),0.9,w1534763983,Churchill Executive,25.180857,55.26295134469697
+1178.0,Churchill Tower 2-Residential,1525,building,building name alias (checked by hand),0.9,w532853122,Churchill Residency,25.1812555,55.26232112000113
+1263.0,Executive Bay-A,399,none,unmatched,0.0,,,,
+1263.0,Executive Bay-B,244,none,unmatched,0.0,,,,
+1263.0,Executive Bay-P,36,none,unmatched,0.0,,,,
+1264.0,Capital Bay A,10,building,project link: P same plot as 448 (Capital Bay  A),0.45,w409272972,Breeze,25.1767937,55.271949
+1264.0,Capital Bay B,388,building,project link: P same plot as 448 (Capital Bay  A),0.45,w409272972,Breeze,25.1767937,55.271949
+1264.0,Capital Bay Podium,13,building,project link: P same plot as 448 (Capital Bay  A),0.45,w409272972,Breeze,25.1767937,55.271949
+1280.0,Bay Square - 01,176,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1280.0,Bay Square - 02,209,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1280.0,Bay Square - 03,169,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1280.0,Bay Square - 04,66,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1280.0,Bay Square - 06,108,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1280.0,Bay Square - 07,125,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1280.0,Bay Square - 08,237,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1280.0,Bay Square - 09,405,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1280.0,Bay Square - 10,110,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1280.0,Bay Square - 11,146,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1280.0,Bay Square - 12,198,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1280.0,Bay Square - 13,176,building,project link: B pin near + name (complex/phase),0.7,w532829015,Bay Square 3,25.185755,55.2796283
+1308.0,WESTBURRY TOWER 1,433,building,building name only,0.7,w409860281,Westburry Tower 1,25.1862415,55.27506069230769
+1309.0,THE STERLING EAST HOUSE,300,none,unmatched,0.0,,,,
+1345.0,BAYS EDGE,417,building,building name + near project,0.9,w532829006,Bay's Edge Tower,25.187795,55.27000259581368
+1371.0,PRIVE BY DAMAC (A),828,building,project link: A pin inside + name,0.95,w799091692,Damac Maison Prive,25.1843529,55.2755089
+1371.0,PRIVE BY DAMAC (B),801,building,project link: A pin inside + name,0.95,w799091692,Damac Maison Prive,25.1843529,55.2755089
+1371.0,PRIVE BY DAMAC (PODIUM),3,building,project link: A pin inside + name,0.95,w799091692,Damac Maison Prive,25.1843529,55.2755089
+1483.0,ATRIA RA,338,building,project link: B pin near + name (complex/phase),0.7,bb-646828353,The Atria 2,25.179732,55.2638411
+1483.0,ATRIA SA,117,building,project link: B pin near + name (complex/phase),0.7,bb-646828353,The Atria 2,25.179732,55.2638411
+1506.0,,1,building,project link: C name only,0.7,w409272973,Avanti,25.1770517,55.2727685
+1506.0,AVANTI TOWER,223,building,building name + near project,0.9,w409272973,Avanti,25.1770355,55.27279231701807
+1518.0,,1,building,project link: A pin inside + name,0.95,w972241673,Damac Maison Majestine,25.1864815,55.2820284
+1518.0,MAJESTINE,694,building,project link: A pin inside + name,0.95,w972241673,Damac Maison Majestine,25.1864815,55.2820284
+1545.0,SAFEER TOWER 2,247,building,building name + near project,0.9,w409272977,Safeer Tower 2,25.1802105,55.2761503870786
+1546.0,SAFEER TOWER 1,276,none,unmatched,0.0,,,,
+1656.0,,2,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.18739,55.263829
+1656.0,AG TOWER,619,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.18739,55.263829
+1665.0,,1,none,unmatched,0.0,,,,
+1665.0,PARAMOUNT TOWER HOTEL & RESIDENCES,1061,building,building name alias (checked by hand),0.9,w341046659,DAMAC Paramount Hotel & Residence Towers,25.1858935,55.29171692629341
+1670.0,AMNA TOWER,714,building,project link: B pin near + name,0.85,bb-554488167,Hilton Dubai Al Habtoor City,25.1843886,55.2552023
+1670.0,MEERA TOWER,179,building,project link: B pin near + name,0.85,bb-554488167,Hilton Dubai Al Habtoor City,25.1843886,55.2552023
+1670.0,NOURA TOWER,782,building,project link: B pin near + name,0.85,bb-554488167,Hilton Dubai Al Habtoor City,25.1843886,55.2552023
+1680.0,,1,building,project link: A pin inside + name,0.95,w1526166178,Damac Merano Tower,25.1851788,55.2604302
+1680.0,MERANO,822,building,project link: A pin inside + name,0.95,w1526166178,Damac Merano Tower,25.1851788,55.2604302
+1685.0,Volante,50,none,unmatched,0.0,,,,
+1701.0,WEST BAY TOWER,159,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.1854076,55.2597389
+1726.0,AYKON CITY-TOWER B,1478,building,building name + near project,0.9,w457667701,Aykon City,25.1808445,55.25285589805825
+1746.0,AYKON CITY (2) -TOWER C,1427,building,project link: P same plot as 1726 (Aykon City),0.8,w457667701,Aykon City,25.1809303,55.2528161
+1750.0,Marquise Square Tower,636,building,building name + near project,0.9,w892540609,Marquise Square Tower,25.185268999999998,55.276248439149974
+1786.0,,1,building,project link: C name only,0.7,w1328787240,Vera Residences,25.1869993,55.2827147
+1786.0,VERA TOWER,731,building,building name + near project,0.9,w1328787240,Vera Residences,25.187002999999997,55.28271783113069
+1864.0,,1,none,unmatched,0.0,,,,
+1864.0,The One Hotel,504,none,unmatched,0.0,,,,
+1868.0,,1,building,project link: A pin inside + name,0.95,w1075959477,Elite Business Bay Residences,25.1797464,55.2656349
+1868.0,Elite Business Bay Residence,774,building,building name + near project,0.9,w1075959477,Elite Business Bay Residences,25.1797245,55.26562996442236
+1886.0,,1,building,project link: C name only,0.7,w525130249,SLS Dubai Hotel & Residences,25.1844974,55.2923315
+1886.0,SLS DUBAI,1047,building,building name + near project,0.9,w525130249,SLS Dubai Hotel & Residences,25.184591,55.29228653629618
+1889.0,,1,none,unmatched,0.0,,,,
+1889.0,BAYZ TOWER,659,none,unmatched,0.0,,,,
+1891.0,MAG 318,634,building,building name + near project,0.9,w409858343,MAG 318,25.1904075,55.28327617193135
+1909.0,,1,none,unmatched,0.0,,,,
+1909.0,SKY BAY HOTEL,636,none,unmatched,0.0,,,,
+1913.0,,2,building,"project link: D pin inside, name differs",0.55,w1109717451,J ONE,25.1860857,55.2833792
+1913.0,J ONE - 1,318,building,"project link: D pin inside, name differs",0.55,w1109717451,J ONE,25.1860857,55.2833792
+1913.0,J ONE - 2,114,building,"project link: D pin inside, name differs",0.55,w1109717451,J ONE,25.1860857,55.2833792
+2007.0,,1,building,project link: A pin inside + name,0.95,w1526438745,Urban Oasis,25.1844222,55.2592157
+2007.0,URBAN OASIS,699,building,building name + near project,0.9,w1526438745,Urban Oasis,25.184399499999998,55.259200308207376
+2014.0,,1,building,project link: C name only,0.7,w1075959492,Millennium Binghatti Residence,25.1808423,55.2691341
+2014.0,Millennium Binghatti Residences Business Bay,366,building,project link: C name only,0.7,w1075959492,Millennium Binghatti Residence,25.1808423,55.2691341
+2018.0,,2,building,project link: A pin inside + name,0.95,w409858344,Reva Residences,25.1878459,55.2831012
+2018.0,REVA RESIDENCES,960,building,building name + near project,0.9,w409858344,Reva Residences,25.187841,55.28311044475399
+2052.0,Dorchester Collection Dubai,62,none,unmatched,0.0,,,,
+2087.0,DOLPHIN TOWER,328,building,building name + near project,0.9,w532853106,Dolphin Tower,25.183086,55.283063459885305
+2155.0,,1,building,"project link: D pin inside, name differs",0.55,w1329005885,Damac Zada Tower,25.1846286,55.261679
+2155.0,ZADA TOWER,1045,building,"project link: D pin inside, name differs",0.55,w1329005885,Damac Zada Tower,25.1846286,55.261679
+2164.0,,1,building,project link: C name only,0.7,w698953860,UPSIDE Living by SRG,25.1849186,55.2896386
+2164.0,UPSIDE LIVING,553,building,building name + near project,0.9,w698953860,UPSIDE Living by SRG,25.184921,55.289650296449246
+2200.0,AYKON CITY 3 - TOWER A,505,building,project link: B pin near + name (complex/phase),0.7,w457667701,Aykon City,25.1809303,55.2528161
+2200.0,AYKON CITY 3 - TOWER D,850,building,project link: B pin near + name (complex/phase),0.7,w457667701,Aykon City,25.1809303,55.2528161
+2208.0,NOBLES,590,building,building name + near project,0.9,w1115973490,Nobles Tower,25.1846235,55.29032964338235
+2214.0,15 Northside - Tower 1,469,building,project link: A pin inside + name,0.95,w399900595,15 Northside,25.186546,55.2863651
+2214.0,15 Northside - Tower 2,186,building,project link: A pin inside + name,0.95,w399900595,15 Northside,25.186546,55.2863651
+2270.0,,1,building,project link: A pin inside + name,0.95,w1115973491,Regalia By Deyaar,25.1848622,55.2928296
+2270.0,Regalia,1325,building,building name + near project,0.9,w1115973491,Regalia By Deyaar,25.1846615,55.29283212833333
+2284.0,Peninsula One,944,building,project link: A pin inside + name,0.95,w1145554034,Peninsula One,25.1846905,55.2662845
+2302.0,,1,building,project link: A0 pin inside unnamed outline,0.75,w1528428010,,25.1866554,55.2661496
+2302.0,Ahad Residences,514,building,project link: A0 pin inside unnamed outline,0.75,w1528428010,,25.1866554,55.2661496
+2318.0,Peninsula Two,755,building,building name + near project,0.9,w1478520269,Two,25.1856645,55.266478078125
+2344.0,,1,building,project link: B pin near + name,0.85,w1494150400,Five,25.1836071,55.2664172
+2344.0,Peninsula Five - 1,46,building,project link: B pin near + name,0.85,w1494150400,Five,25.1836071,55.2664172
+2344.0,Peninsula Five - 2,52,building,project link: B pin near + name,0.85,w1494150400,Five,25.1836071,55.2664172
+2344.0,Peninsula Five - 3,528,building,project link: B pin near + name,0.85,w1494150400,Five,25.1836071,55.2664172
+2366.0,,2,building,project link: A pin inside + name,0.95,w1109717448,Binghatti Canal,25.1861014,55.2861479
+2366.0,Binghatti Canal,435,building,building name + near project,0.9,w1109717448,Binghatti Canal,25.186109000000002,55.28615599357617
+2372.0,Peninsula Three,1212,building,building name + near project,0.9,w1494150406,Three,25.185347,55.2688574673913
+2402.0,,2,building,project link: B pin near + name,0.85,w1494150419,Paragon,25.1802616,55.2742448
+2402.0,The Paragon by IGO,445,building,building name + near project,0.9,w1494150419,Paragon,25.180238000000003,55.27426720591581
+2436.0,Jumeirah Living Business Bay,88,building,building name + near project,0.9,w1527622188,Jumeirah Living Business Bay,25.183093,55.26512731766849
+2448.0,,1,building,"project link: D pin inside, name differs",0.55,w1075959498,Mama Shelter,25.1800845,55.2719425
+2448.0,Luxury Family Residence II,229,building,"project link: D pin inside, name differs",0.55,w1075959498,Mama Shelter,25.1800845,55.2719425
+2460.0,,1,building,project link: A pin inside + name,0.95,w1526417641,Chic Tower,25.1835145,55.2613945
+2460.0,CHIC TOWER,534,building,building name + near project,0.9,w1526417641,Chic Tower,25.183505,55.26138861195247
+2461.0,Peninsula Four,1333,building,project link: B pin near + name,0.85,w1494150398,Four,25.1845214,55.2680629
+2477.0,,1,none,unmatched,0.0,,,,
+2477.0,Luxury Family Residence III,24,none,unmatched,0.0,,,,
+2480.0,,1,building,project link: B pin near + name,0.85,w1494150427,Burj Binghatti Jacob & Co Residences,25.1868378,55.2930061
+2480.0,Burj Binghatti Jacob & Co. Residences,215,building,building name + near project,0.9,w1494150427,Burj Binghatti Jacob & Co Residences,25.18686,55.29301396241858
+2547.0,,1,building,project link: B pin near + name,0.85,w1528707146,Bugatti Residences,25.1876945,55.2654022
+2547.0,Bugatti Residences by Binghatti,94,building,building name + near project,0.9,w1528707146,Bugatti Residences,25.187768,55.26540380769231
+2568.0,,1,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.1822302,55.2770799
+2568.0,Terraces Marasi Drive,155,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.1822302,55.2770799
+2579.0,,2,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.187251,55.292543
+2579.0,TIGER SKY TOWER,307,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.187251,55.292543
+2602.0,,1,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.183627,55.27638
+2602.0,CANAL HEIGHTS,458,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.183627,55.27638
+2611.0,THE EDGE,1244,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.18739,55.263829
+2615.0,,1,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.183727,55.279212
+2615.0,Canal Heights 2,493,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.183727,55.279212
+2616.0,,1,building,project link: A pin inside + name,0.95,w1527242510,DG1 Living,25.181194,55.2638913
+2616.0,DG1 Living,225,building,building name + near project,0.9,w1527242510,DG1 Living,25.181206,55.26389343256021
+2621.0,,4,building,project link: A pin inside + name,0.95,w1529316673,Eywa,25.1830925,55.2732264
+2621.0,Eywa,15,building,project link: A pin inside + name,0.95,w1529316673,Eywa,25.1830925,55.2732264
+2622.0,,2,none,unmatched,0.0,,,,
+2622.0,WEST FIVE BUSINESSBAY RESIDENCE,148,none,unmatched,0.0,,,,
+2625.0,,1,building,project link: B pin near + name,0.85,w1528974543,Canal Crown,25.181965,55.2802391
+2625.0,Canal Crown 1,341,building,project link: B pin near + name,0.85,w1528974543,Canal Crown,25.181965,55.2802391
+2626.0,,1,building,project link: A pin inside + name (complex/phase),0.7999999999999999,w1528974543,Canal Crown,25.181965,55.2802391
+2626.0,Canal Crown 2,347,building,project link: A pin inside + name (complex/phase),0.7999999999999999,w1528974543,Canal Crown,25.181965,55.2802391
+2643.0,,1,building,project link: A pin inside + name,0.95,w1124400925,Trillionaire Residences,25.184002,55.2806161
+2643.0,Trillionaire Residences by Binghatti,411,building,building name + near project,0.9,w1124400925,Trillionaire Residences,25.18402,55.28061696760817
+2653.0,,1,building,project link: C name only,0.7,w1529316709,Vela,25.1899924,55.2890819
+2653.0,Vela By Omniyat,26,building,building name + near project,0.9,w1529316709,Vela,25.1900655,55.28897073646881
+2654.0,,1,building,project link: C name only,0.7,w1527435328,Royal Regency,25.1791035,55.276367
+2654.0,ROYAL REGENCY,166,building,building name + near project,0.9,w1527435328,Royal Regency,25.1791035,55.276367
+2656.0,Al Habtoor Tower,1272,building,building name + near project,0.9,w1496576973,Al Habtoor Tower,25.182171,55.25315635126162
+2727.0,,1,building,project link: A pin inside + name,0.95,w1535497431,VYB,25.1776725,55.2735269
+2727.0,VYB,199,building,building name + near project,0.9,w1535497431,VYB,25.177717,55.273529545197746
+2776.0,,2,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.1810663,55.275296
+2776.0,VENTO TOWER,51,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.1810663,55.275296
+2792.0,,1,building,project link: A pin inside + name,0.95,w1527435328,Royal Regency,25.1791035,55.276367
+2792.0,ROYAL REGENCY SUITES - 1,69,building,building name + near project,0.9,w1527435327,Royal Regency Suites Business Bay,25.1787995,55.276673453791474
+2792.0,ROYAL REGENCY SUITES - 2,46,building,building name + near project,0.9,w1527435327,Royal Regency Suites Business Bay,25.1787995,55.276673453791474
+2815.0,,2,building,project link: A pin inside + name,0.95,w1529540614,The Quayside,25.1808811,55.2654432
+2815.0,The Quayside,116,building,building name + near project,0.9,w1529540614,The Quayside,25.180858,55.26544252744592
+2832.0,,2,building,project link: B pin near + name,0.85,w1533758095,The Crestmark,25.1870148,55.2838755
+2832.0,The Crestmark,188,building,building name + near project,0.9,w1533758095,The Crestmark,25.1870145,55.28387542269271
+2876.0,,1,building,project link: A pin inside + name,0.95,w1540030616,Regent Residences Dubai Sankari Place,25.1874054,55.2866422
+2876.0,Regent Residences Dubai Sankari Place - West Tower,1,building,project link: A pin inside + name,0.95,w1540030616,Regent Residences Dubai Sankari Place,25.1874054,55.2866422
+2885.0,,1,building,project link: A pin inside + name,0.95,w1530057091,Vela Viento,25.1906051,55.2900558
+2885.0,Vela Viento by Omniyat,32,building,building name + near project,0.9,w1530057091,Vela Viento,25.190542999999998,55.2901159902746
+2927.0,,4,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.191834,55.2607651
+2927.0,Bayz 101 By Danube,1215,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.191834,55.2607651
+2929.0,,1,building,project link: B pin near + name,0.85,w1527242507,One River Point,25.1817336,55.2611456
+2929.0,One River Point,261,building,building name + near project,0.9,w1527242507,One River Point,25.181704500000002,55.26121406625086
+2966.0,,1,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.181202,55.275173
+2966.0,Rove Home Marasi Drive,795,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.181202,55.275173
+3030.0,,1,building,project link: A pin inside + name,0.95,w1534273213,Century Tower,25.1853273,55.2931225
+3030.0,CENTURY,213,building,building name + near project,0.9,w1534273213,Century Tower,25.185212,55.29313629140127
+3041.0,Urban Life,93,building,building name + near project,0.9,w1530057093,Urban Life,25.177563,55.271456621895744
+3052.0,,3,building,project link: A pin inside + name,0.95,w1529316689,Onda,25.1785888,55.2740816
+3052.0,ONDA BY KASCO,292,building,building name + near project,0.9,w1529316689,Onda,25.1785865,55.274084187499994
+3107.0,,2,building,project link: A pin inside + name,0.95,w1527304287,One by Binghatti,25.1836687,55.2637316
+3107.0,One by Binghatti,590,building,building name + near project,0.9,w1527304287,One by Binghatti,25.183746,55.2636886725718
+3125.0,,3,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.18764,55.25994
+3125.0,Bayz 102 By Danube,700,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.18764,55.25994
+3206.0,One.B Tower,173,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.1854286,55.2831764
+3220.0,,3,none,unmatched,0.0,,,,
+3220.0,ENARA by OMNIYAT,33,none,unmatched,0.0,,,,
+3349.0,,1,building,project link: A pin inside + name,0.95,w1527435331,Skyrise,25.1818437,55.273202
+3349.0,Binghatti Skyrise - Podium,31,building,project link: A pin inside + name,0.95,w1527435331,Skyrise,25.1818437,55.273202
+3349.0,Binghatti Skyrise - TOWER A,1003,building,building name + near project,0.9,w1527435331,Skyrise,25.1818615,55.27321296089596
+3349.0,Binghatti Skyrise - TOWER B,1076,building,building name + near project,0.9,w1527435331,Skyrise,25.1818615,55.27321296089596
+3349.0,Binghatti Skyrise - TOWER C,1174,building,building name + near project,0.9,w1527435331,Skyrise,25.1818615,55.27321296089596
+3392.0,,2,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.191434,55.284023
+3467.0,,1,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.191305,55.267863
+3467.0,Elire,3,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.191305,55.267863
+3504.0,,3,building,project link: A pin inside + name,0.95,w1529316685,Skyhall,25.1809608,55.2761604
+3504.0,Binghatti Skyhall,653,building,project link: A pin inside + name,0.95,w1529316685,Skyhall,25.1809608,55.2761604
+3585.0,,2,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.176489,55.273435
+3585.0,Binghatti Aquarise - TOWER A,317,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.176489,55.273435
+3585.0,Binghatti Aquarise - TOWER B,296,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.176489,55.273435
+3585.0,Binghatti Aquarise - TOWER C,305,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.176489,55.273435
+3585.0,Binghatti Aquarise - TOWER D,319,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.176489,55.273435
+3585.0,Binghatti Aquarise - TOWER E,23,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.176489,55.273435
+3637.0,Volante 2,27,none,unmatched,0.0,,,,
+3659.0,,2,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.179534,55.266883
+3659.0,burj capital,131,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.179534,55.266883
+3758.0,,1,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.190686,55.260683
+3758.0,Lumena by Omniyat,77,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.190686,55.260683
+3777.0,,1,building,project link: C name only,0.7,w1527545125,W Downtown The Residences,25.1888394,55.2803292
+3777.0,DOWNTOWN RESIDENCES,375,building,building name + near project,0.9,w1527545125,W Downtown The Residences,25.188836000000002,55.280329013845346
+4090.0,,1,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.189598,55.259669
+4090.0,Lumena Alta by Omniyat,92,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.189598,55.259669
+4137.0,,1,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.187413,55.257404
+4137.0,Sobha SkyParks,83,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.187413,55.257404
+4143.0,HQ by ROVE,274,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.191384,55.291595
+4227.0,,1,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.189742,55.261298
+4227.0,Avarra by Palace,150,project pin only,"project link: E pin, no outline within 25 m",0.45,,,25.189742,55.261298
+,,75,none,unmatched,0.0,,,,
+,ASPECT TOWER,389,building,building name only,0.7,w532848582,Aspect Tower,25.192176000000003,55.26644142110912
+,Canal Bay,121,building,building name only,0.7,w1329310591,Canal Bay,25.181879000000002,55.276767500000005
+,EAST HEIGHTS 1,319,none,unmatched,0.0,,,,
+,EAST HEIGHTS 2,328,none,unmatched,0.0,,,,
+,EAST HEIGHTS 3,243,none,unmatched,0.0,,,,
+,EAST HEIGHTS 4,961,none,unmatched,0.0,,,,
+,FALCON TOWER,196,building,building name only,0.7,w532853132,Falcon Tower,25.193510500000002,55.26324454119329
+,GROSVENOR BUSINESS BAY TOWER,31,none,unmatched,0.0,,,,
+,INTERNATIONAL BUSINESS TOWER,229,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 1,14,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 10,4,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 11,8,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 12,8,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 13,14,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 14,7,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 15,27,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 16,6,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 2,22,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 3,27,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 4,18,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 5,22,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 6,3,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 7,3,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 8,2,none,unmatched,0.0,,,,
+,PLAZA BOUTIQUE - 9,2,none,unmatched,0.0,,,,
+,Residence 22,62,none,unmatched,0.0,,,,
+,Residence-110,124,none,unmatched,0.0,,,,
+,THE BAY,384,none,unmatched,0.0,,,,
+,VISION TOWER - 1,158,none,unmatched,0.0,,,,
+,Vezul Residence,184,none,unmatched,0.0,,,,
+,WEST HEIGHTS 1,766,none,unmatched,0.0,,,,
+,WEST HEIGHTS 2,424,none,unmatched,0.0,,,,
+,WEST HEIGHTS 3,535,none,unmatched,0.0,,,,
+,WEST HEIGHTS 4,615,none,unmatched,0.0,,,,
+,WEST HEIGHTS 5,472,none,unmatched,0.0,,,,
+,WEST HEIGHTS 6,285,none,unmatched,0.0,,,,
+,Waves tower,197,building,building name only,0.7,w532853105,Waves Tower by KASCO,25.183522,55.28402195422535
