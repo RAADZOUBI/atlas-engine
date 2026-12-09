@@ -113,6 +113,8 @@ def score(B, area_id, legacy=False, as_of=None, publish=True, run_date=None, ver
         os.makedirs(os.path.dirname(f"{B}/{A['out']}"), exist_ok=True)
         o.to_csv(f"{B}/{A['out']}", index=False)
         open(lf, "w").write(stamp)
+        if not legacy:
+            rating.save_bands(B, area_id, out, R["as_of"])
         health.score_inputs(B, area_id, out, R["proj"], cfg)
     if record:
         health.record_run(B, area_id, stamp, out, summ, res, flags, prev_run, cfg)

@@ -83,6 +83,7 @@ rating:                            # agreed 5 Dec 2026
   cap: {High: BBB, Severe: B}      # Risk caps the rating
   outlook_months: 6
   outlook_threshold: 0.3           # Market Atlas change over 6 months for Positive / Negative
+  hold_margin: 0.3                 # a rating keeps its last published band until the score clears the edge by this (9 Dec 2026)
   disclaimer: "An Atlas Rating is an opinion built from data, not investment advice."
 
 signals:

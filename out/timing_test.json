@@ -2,47 +2,47 @@
  "rule": {
   "groups": {
    "Buy": {
-    "projects": 68,
-    "median_vs_area_pts": 0.7
+    "projects": 63,
+    "median_vs_area_pts": 0.9
    },
    "Hold": {
-    "projects": 364,
-    "median_vs_area_pts": 0.0
+    "projects": 370,
+    "median_vs_area_pts": -0.1
    },
    "Wait": {
-    "projects": 39,
+    "projects": 40,
     "median_vs_area_pts": -1.7
    }
   },
-  "buy_minus_wait_pts": 2.3,
+  "buy_minus_wait_pts": 2.7,
   "by_date": {
    "2024-05-20": 11.7,
-   "2024-11-20": 3.2,
+   "2024-11-20": 3.3,
    "2025-05-20": 2.7
   }
  },
  "learned": {
   "groups": {
    "Buy": {
-    "projects": 136,
+    "projects": 135,
     "median_vs_area_pts": 6.8
    },
    "Hold": {
-    "projects": 219,
-    "median_vs_area_pts": -1.3
+    "projects": 223,
+    "median_vs_area_pts": -1.4
    },
    "Wait": {
-    "projects": 116,
-    "median_vs_area_pts": -3.5
+    "projects": 115,
+    "median_vs_area_pts": -3.3
    }
   },
-  "buy_minus_wait_pts": 10.3,
+  "buy_minus_wait_pts": 10.1,
   "by_date": {
-   "2024-05-20": 10.3,
-   "2024-11-20": 14.2,
-   "2025-05-20": 8.4
+   "2024-05-20": 9.8,
+   "2024-11-20": 12.7,
+   "2025-05-20": 8.8
   }
  },
- "projects": 471,
- "same_label_pct": 44.6
+ "projects": 473,
+ "same_label_pct": 46.7
 }

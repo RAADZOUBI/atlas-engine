@@ -36,9 +36,9 @@ DLD corrections between snapshots: 617 transactions (the newest snapshot's value
 
 | Area | Run | Keys | Scored | Market Atlas shown | New projects | Timing | Failed | Warnings | Published |
 |---|---|---|---|---|---|---|---|---|---|
-| Business Bay | 20261209-101647 | 4460 | 107 | 106 | 1 | {"": 4353, "Hold": 47, "Wait": 44, "Buy": 15, "pending": 1} |  | A2 months | True |
-| Creek Island | 20261209-101640 | 79 | 58 | 58 | 0 | {"Hold": 34, "": 21, "Wait": 18, "Buy": 6} |  |  | True |
-| Jumeirah Village Circle | 20261209-101655 | 247 | 243 | 238 | 5 | {"Hold": 139, "Wait": 83, "Buy": 16, "pending": 5, "": 4} |  |  | True |
+| Business Bay | 20261209-225925 | 4460 | 107 | 106 | 1 | {"": 4353, "Hold": 47, "Wait": 44, "Buy": 15, "pending": 1} |  | A2 months | True |
+| Creek Island | 20261209-225913 | 79 | 58 | 58 | 0 | {"Hold": 34, "": 21, "Wait": 18, "Buy": 6} |  |  | True |
+| Jumeirah Village Circle | 20261209-225938 | 247 | 243 | 238 | 5 | {"Hold": 139, "Wait": 83, "Buy": 16, "pending": 5, "": 4} |  |  | True |
 
 ## Accuracy
 

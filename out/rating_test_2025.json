@@ -7,71 +7,71 @@
    "mean": 0.067
   },
   "A": {
-   "size": 9.0,
-   "median": 0.056,
-   "mean": 0.057
+   "size": 10.0,
+   "median": 0.049,
+   "mean": 0.027
   },
   "BBB": {
-   "size": 32.0,
-   "median": 0.007,
-   "mean": 0.046
+   "size": 29.0,
+   "median": 0.019,
+   "mean": 0.054
   },
   "BB": {
-   "size": 34.0,
-   "median": 0.061,
-   "mean": 0.048
+   "size": 37.0,
+   "median": 0.044,
+   "mean": 0.044
   },
   "B": {
-   "size": 43.0,
+   "size": 41.0,
    "median": 0.006,
-   "mean": 0.059
+   "mean": 0.061
   },
   "C": {
-   "size": 38.0,
-   "median": 0.076,
-   "mean": 0.101
+   "size": 39.0,
+   "median": 0.081,
+   "mean": 0.1
   }
  },
  "grouped": {
   "A and above": {
-   "size": 14,
-   "median": 0.049,
-   "mean": 0.06
+   "size": 15,
+   "median": 0.043,
+   "mean": 0.04
   },
   "BBB-BB": {
    "size": 66,
-   "median": 0.028,
-   "mean": 0.047
+   "median": 0.027,
+   "mean": 0.049
   },
   "B": {
-   "size": 43,
+   "size": 41,
    "median": 0.006,
-   "mean": 0.059
+   "mean": 0.061
   },
   "C": {
-   "size": 38,
-   "median": 0.076,
-   "mean": 0.101
+   "size": 39,
+   "median": 0.081,
+   "mean": 0.1
   }
  },
- "rank_corr_market_atlas_vs_change": -0.148,
+ "rank_corr_market_atlas_vs_change": -0.155,
  "by_area_rank_corr": {
-  "bb": 0.003,
-  "creek": -0.055,
-  "jvc": -0.293
+  "bb": -0.025,
+  "creek": -0.031,
+  "jvc": -0.278
  },
  "outlook": {
   "Negative": {
-   "size": 67,
-   "median": 0.035
+   "size": 66,
+   "median": 0.034
   },
   "Positive": {
    "size": 55,
    "median": 0.043
   },
   "Stable": {
-   "size": 21,
-   "median": 0.039
+   "size": 22,
+   "median": 0.041
   },
   "new": {
    "size": 18,

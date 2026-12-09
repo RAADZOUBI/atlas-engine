@@ -1,59 +1,59 @@
 {
  "2024-05-20": {
-  "projects": 146,
-  "market_atlas": -0.086,
-  "asset": -0.282,
-  "pulse": 0.093,
-  "alpha": 0.351,
+  "projects": 147,
+  "market_atlas": -0.111,
+  "asset": -0.281,
+  "pulse": 0.095,
+  "alpha": 0.299,
   "gravity": 0.236,
-  "price_level": -0.415,
+  "price_level": -0.409,
   "by_area": {
    "bb": {
     "n": 64,
-    "market": -0.186,
-    "asset": -0.372,
+    "market": -0.192,
+    "asset": -0.368,
     "pulse": 0.093
    },
    "creek": {
     "n": 19,
-    "market": 0.128,
-    "asset": -0.278,
-    "pulse": 0.547
+    "market": 0.127,
+    "asset": -0.256,
+    "pulse": 0.517
    },
    "jvc": {
-    "n": 63,
-    "market": -0.122,
-    "asset": -0.345,
-    "pulse": 0.018
+    "n": 64,
+    "market": -0.177,
+    "asset": -0.347,
+    "pulse": 0.029
    }
   }
  },
  "2025-05-20": {
   "projects": 161,
-  "market_atlas": -0.148,
-  "asset": -0.181,
-  "pulse": -0.022,
-  "alpha": 0.041,
-  "gravity": -0.035,
-  "price_level": -0.102,
+  "market_atlas": -0.155,
+  "asset": -0.177,
+  "pulse": -0.023,
+  "alpha": 0.021,
+  "gravity": -0.036,
+  "price_level": -0.1,
   "by_area": {
    "bb": {
     "n": 67,
-    "market": 0.003,
-    "asset": -0.063,
-    "pulse": 0.035
+    "market": -0.025,
+    "asset": -0.064,
+    "pulse": 0.032
    },
    "creek": {
     "n": 21,
-    "market": -0.055,
-    "asset": -0.267,
+    "market": -0.031,
+    "asset": -0.256,
     "pulse": 0.159
    },
    "jvc": {
     "n": 73,
-    "market": -0.293,
-    "asset": -0.279,
-    "pulse": -0.144
+    "market": -0.278,
+    "asset": -0.272,
+    "pulse": -0.137
    }
   }
  }

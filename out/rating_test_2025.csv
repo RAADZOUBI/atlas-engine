@@ -2,9 +2,9 @@ area,pn,name,market_atlas,market_atlas_conf_pct,rating,outlook,risk,change_12m
 creek,2083,Creek Edge Tower 1,5.6,56,BB,Negative,Low,-0.049190137576681
 creek,2188,Creek Crescent,4.5,46,B,Positive,Low,0.1291014948859166
 creek,1870,Address Harbour Point - north low-rise,5.4,75,BB,Negative,Low,0.06393091730201328
-creek,1850,Creek Rise podium,3.6,71,C,Negative,Low,-0.004525923595158465
+creek,1850,Creek Rise podium,3.7,71,C,Negative,Low,-0.004525923595158465
 creek,1895,Island Park I,4.2,45,B,new,Low,0.17433839085220537
-creek,1818,Harbour Gate podium,3.9,47,C,Negative,Low,0.03266906311223061
+creek,1818,Harbour Gate podium,3.8,47,C,Negative,Low,0.03266906311223061
 creek,1896,Island Park II,3.0,46,C,Negative,Low,0.125469145369977
 creek,1983,The Grand podium,6.3,68,BBB,Positive,Low,0.018970872156467866
 creek,1772,Creek Horizon Tower 1,3.8,63,C,Stable,Low,0.04789729652410246
@@ -13,10 +13,10 @@ creek,1710,Harbour Views podium,3.5,49,C,Negative,Low,0.0979395577491824
 creek,1663,Creekside 18 podium,3.8,49,C,Negative,Low,0.06000000000000005
 creek,1921,17 Icon Bay,2.8,61,C,Negative,Low,-0.03245399074769062
 creek,1813,Creek Gate Tower 1,5.4,60,BB,Stable,Low,0.027652970327451953
-creek,2562,Palace Residences North,4.6,45,B,Stable,Low,0.27726356712436173
+creek,2562,Palace Residences North,4.9,45,B,Stable,Low,0.27726356712436173
 creek,2128,Palace complex podium,5.6,73,BB,Negative,Low,0.0833461780475937
 creek,2191,Creek Palace,8.2,67,AA,Positive,Low,0.10224351596445502
-creek,1826,The Cove Building 1,4.6,53,B,Positive,Low,0.031817412458141625
+creek,1826,The Cove Building 1,4.5,53,B,Positive,Low,0.031817412458141625
 creek,2450,The Cove II Building 5,7.6,36,A,Positive,Low,0.0672765711569907
 creek,2614,Creek Waters podium,6.9,42,BBB,Positive,Low,0.08867965273728529
 creek,2634,Creek Waters 2 podium and B-block,6.8,40,BBB,Positive,Low,-0.016347605714223556
@@ -24,31 +24,31 @@ bb,1483,The Atria 2,3.8,63,C,Positive,Low,-0.028604730482797214
 bb,448,Breeze,4.2,63,B,Positive,Low,0.18718876005103624
 bb,1868,Elite Business Bay Residences,2.7,61,C,Negative,Low,-0.05974366359447003
 bb,630,Sol Bay Tower,1.5,56,C,Negative,Low,0.2603047045035993
-bb,2402,Paragon,4.6,45,B,Positive,Low,0.1338944351372613
-bb,3052,Onda,6.1,64,BBB,new,Medium,-0.2294271809095757
+bb,2402,Paragon,4.5,45,B,Positive,Low,0.1338944351372613
+bb,3052,Onda,7.1,64,A,new,Medium,-0.23039790858726328
 bb,429,Park Central,2.7,48,C,Negative,Low,0.07092501361513759
-bb,3041,Urban Life,4.9,44,B,new,High,-0.010123335359064178
-bb,2727,VYB,5.4,47,BB,Positive,Low,0.0011130680860600428
-bb,2654,Royal Regency,5.3,50,BB,Positive,Low,0.17261411022713924
+bb,3041,Urban Life,5.2,44,BB,new,High,-0.010123335359064178
+bb,2727,VYB,5.5,47,BB,Positive,Low,0.0011130680860600428
+bb,2654,Royal Regency,5.3,50,BB,Positive,Low,0.17362859320289004
 bb,1726,Aykon City,3.4,73,C,Negative,Low,0.01302532468077966
 bb,1670,Hilton Dubai Al Habtoor City,3.7,75,C,Stable,Low,0.04331974801029115
-bb,2656,Al Habtoor Tower,5.8,71,BB,Positive,Low,0.10391941649712932
+bb,2656,Al Habtoor Tower,5.8,71,BB,Stable,Low,0.10391941649712932
 bb,1178,Churchill Residency,3.1,64,C,Negative,Low,0.13469184357747288
 bb,2155,Damac Zada Tower,6.3,71,BBB,Positive,Low,0.057961283480771675
 bb,1680,Damac Merano Tower,2.8,70,C,Negative,Low,-0.02578142824549412
-bb,2460,Chic Tower,7.5,51,B,Positive,Severe,-0.15922116360743144
+bb,2460,Chic Tower,7.4,51,B,Positive,Severe,-0.1702948145012101
 bb,349,Ontario Tower,4.1,50,B,Negative,Low,0.15896310080186637
 bb,2007,Urban Oasis,4.6,73,B,Negative,Low,-0.017545399115838745
-bb,2929,One River Point,7.1,65,BBB,Positive,High,-0.017402448225589007
-bb,3107,One by Binghatti,4.7,70,B,Negative,High,0.46701496759306127
-bb,2547,Bugatti Residences,7.7,57,B,Positive,Severe,0.7707197320214931
-bb,516,U-Bora Tower 1,4.4,61,B,Negative,Low,0.038804769410866635
+bb,2929,One River Point,6.8,65,BBB,Positive,High,-0.018107743216933092
+bb,3107,One by Binghatti,4.5,70,B,Negative,High,0.46678594989550004
+bb,2547,Bugatti Residences,7.8,57,B,Positive,Severe,0.7810662852537709
+bb,516,U-Bora Tower 1,4.4,61,B,Stable,Low,0.038804769410866635
 bb,421,,4.3,66,B,Negative,Low,-0.013809619627570546
 bb,1371,Damac Maison Prive,4.4,76,B,Negative,Low,0.02649027754646971
-bb,2284,Peninsula One,7.6,69,A,Positive,Low,0.05598355422272361
+bb,2284,Peninsula One,7.5,69,A,Positive,Low,0.05598355422272361
 bb,2318,Two,7.5,66,A,Positive,Low,0.018007450898400723
-bb,2461,Four,6.0,51,BBB,Negative,Low,0.04504498501178178
-bb,2344,Five,5.2,73,BB,Negative,Low,0.08207581163955546
+bb,2461,Four,5.9,51,BB,Negative,Low,0.04504498501178178
+bb,2344,Five,5.1,73,BB,Negative,Low,0.08207581163955546
 bb,2372,Three,7.5,52,A,Positive,Low,0.021553123920380335
 bb,3349,Skyrise,7.6,59,BBB,new,High,0.3069548015913688
 bb,2302,,4.2,67,B,Stable,Low,-0.06919902598385563
@@ -58,11 +58,11 @@ bb,1280,Bay Square 3,3.9,56,C,Positive,Low,0.12954266434292872
 bb,52,Mayfair Residency,5.7,54,BB,Positive,Low,-0.09139566871497296
 bb,1750,Marquise Square Tower,4.0,67,B,Negative,Low,-0.027994568142023057
 bb,1518,Damac Maison Majestine,2.8,64,C,Negative,Low,-0.0302116669562551
-bb,1173,The Pad by Omniyat,5.0,68,BB,Negative,Low,0.04690728084398876
+bb,1173,The Pad by Omniyat,5.0,68,BB,Negative,Low,0.04354101949079259
 bb,2643,Trillionaire Residences,5.7,52,BB,Positive,Low,0.02870072513324673
 bb,621,,3.1,53,C,Negative,Low,0.030678475018407037
 bb,1786,Vera Residences,4.2,66,B,Stable,Low,-0.018313998467947346
-bb,2832,The Crestmark,4.9,62,B,Negative,Low,-0.02047479447707401
+bb,2832,The Crestmark,5.2,50,BB,Negative,Low,-0.02047479447707401
 bb,443,DAMAC Paramount Hotel & Residence Towers,2.4,78,C,Negative,Low,-0.07194428743587833
 bb,2214,15 Northside,6.1,68,BBB,Positive,Low,0.025458897051705787
 bb,1886,SLS Dubai Hotel & Residences,3.3,69,C,Stable,Low,0.1560768483294741
@@ -70,8 +70,8 @@ bb,56,Hamilton Residency,2.5,47,C,Negative,Low,0.13643818847498257
 bb,2164,UPSIDE Living by SRG,7.0,60,A,Positive,Low,0.042601636576161894
 bb,2366,Binghatti Canal,4.6,62,B,Positive,Low,-0.023423471199756407
 bb,2208,Nobles Tower,4.0,78,B,Positive,Low,0.0997544119325593
-bb,2270,Regalia By Deyaar,4.1,68,B,Positive,Low,0.059100985703191444
-bb,2480,Burj Binghatti Jacob & Co Residences,3.8,53,C,Stable,High,0.5514873689070641
+bb,2270,Regalia By Deyaar,4.2,68,B,Positive,Low,0.059100985703191444
+bb,2480,Burj Binghatti Jacob & Co Residences,3.8,52,C,Stable,High,0.5514873689070641
 bb,1891,MAG 318,5.8,61,BB,Positive,Low,0.025918857458633315
 bb,184,THE SCALA TOWER,5.1,65,BB,Positive,Low,0.10241446516399111
 bb,444,THE VOGUE,4.9,56,B,Negative,Low,-0.09174391327810982
@@ -80,46 +80,46 @@ bb,1656,AG TOWER,4.1,65,B,Positive,Low,-0.0436008266246074
 bb,1701,WEST BAY TOWER,5.5,52,BB,Positive,High,0.31957012033087584
 bb,1889,BAYZ TOWER,5.0,66,BB,Stable,Low,0.08609499741542703
 bb,2568,Terraces Marasi Drive,4.3,47,B,Positive,Low,0.06569729581542427
-bb,2579,TIGER SKY TOWER,5.5,61,BB,Negative,Low,-0.12469272797010111
-bb,2602,CANAL HEIGHTS,6.3,47,BBB,Negative,High,-0.004840094855406596
-bb,2615,Canal Heights 2,5.6,61,BB,Negative,High,0.01998872398354723
+bb,2579,TIGER SKY TOWER,6.1,61,BBB,Negative,Low,-0.13062688549377421
+bb,2602,CANAL HEIGHTS,6.3,47,BBB,Negative,High,-0.011796080967200417
+bb,2615,Canal Heights 2,5.3,61,BB,Negative,High,0.018300500779152795
 bb,2927,Bayz 101 By Danube,5.8,58,BB,Stable,Low,0.01803417579277622
 bb,2966,Rove Home Marasi Drive,6.8,72,BBB,Negative,Medium,0.11562501913514578
-bb,3125,Bayz 102 By Danube,8.3,70,AA,new,Low,-0.022094310594048983
+bb,3125,Bayz 102 By Danube,8.0,70,AA,new,Low,-0.022094310594048983
 bb,3206,One.B Tower,6.0,52,BBB,Negative,Medium,0.15047106431845503
 jvc,2837,10 Oxford By Iman,6.1,57,BBB,Negative,Low,0.0713910812176819
-jvc,2907,1wood Residence,4.4,63,B,Stable,Medium,-0.014882508447038312
+jvc,2907,1wood Residence,4.3,63,B,Stable,Medium,-0.014882508447038312
 jvc,2968,99 Park Place,3.9,59,C,Negative,High,0.16569047075733323
 jvc,3289,Allura Residences By Citi Developers,8.1,54,AA,new,Medium,-0.01778459404684629
-jvc,2864,Aveline Residences By Citi Developers,3.9,66,C,Negative,High,-0.0016518361727355657
-jvc,3113,Blossom 76 By Tranquil,6.1,41,BBB,new,High,0.020879384863377037
-jvc,2998,Casa Vista Residence By Golden Woods,7.2,52,A,Positive,Medium,0.042635959803125845
-jvc,2843,Cello Residences,5.0,68,BB,Stable,Medium,0.07038053989922854
-jvc,2881,Electra,6.0,66,BBB,Negative,Medium,-0.02419915604006717
-jvc,2693,Elitz 2 By Danube,7.3,46,A,Positive,Low,0.09149074032330273
-jvc,2722,Elitz 3 By Danube,6.0,57,BBB,Positive,Low,-0.02292449628746107
-jvc,2533,Elitz By Danube,5.6,56,BB,Negative,High,-0.0030861194964409977
-jvc,3232,Greygate Residences By Ade,5.7,50,BB,new,Medium,0.11859617942774325
-jvc,3135,Havelock Heights,5.8,61,BB,new,High,0.06015610067256971
+jvc,2864,Aveline Residences By Citi Developers,4.8,53,B,Negative,High,-0.0016518361727355657
+jvc,3113,Blossom 76 By Tranquil,6.4,41,BBB,new,High,0.020879384863377037
+jvc,2998,Casa Vista Residence By Golden Woods,7.3,52,A,Positive,Medium,0.042635959803125845
+jvc,2843,Cello Residences,4.0,55,B,Stable,Medium,0.07038053989922854
+jvc,2881,Electra,5.5,66,BB,Negative,Medium,-0.02419915604006717
+jvc,2693,Elitz 2 By Danube,7.3,45,A,Positive,Low,0.09149074032330273
+jvc,2722,Elitz 3 By Danube,6.4,57,BBB,Positive,Low,-0.02292449628746107
+jvc,2533,Elitz By Danube,5.5,55,BB,Negative,High,-0.0031695721077654726
+jvc,3232,Greygate Residences By Ade,5.8,50,BB,new,Medium,0.11859617942774325
+jvc,3135,Havelock Heights,5.7,61,BB,new,High,0.06015610067256971
 jvc,3210,Legado By Prescott,8.6,56,BBB,Positive,High,0.111921555796332
 jvc,2412,Maimoon Gardens,7.7,64,B,Positive,Severe,-0.029386670638924084
-jvc,2905,Maison Elysee I,6.1,68,BBB,Negative,High,-0.027226928549895058
+jvc,2905,Maison Elysee I,6.0,68,BBB,Negative,High,-0.027226928549895058
 jvc,3281,Maison Elysee Iii By Pantheon,8.7,56,AA,new,Low,0.00196835808551854
-jvc,3096,Mak I'Sola Bella,7.5,63,BBB,new,High,0.20979813167202854
-jvc,2435,North Forty Three Serviced Residences,3.0,48,C,Negative,High,0.3349566149758225
-jvc,3179,One Sky Park By Iman,6.7,71,BBB,new,High,0.028633717770676803
-jvc,2977,Ozone 1 Residence,3.6,66,C,Negative,Medium,-0.02242859293449939
-jvc,3065,Palatium Residences,5.6,45,B,Negative,Severe,-0.057477625729608794
+jvc,3096,Mak I'Sola Bella,7.7,63,BBB,new,High,0.20979813167202854
+jvc,2435,North Forty Three Serviced Residences,3.3,48,C,Negative,High,0.253407320840511
+jvc,3179,One Sky Park By Iman,6.6,71,BBB,new,High,0.028633717770676803
+jvc,2977,Ozone 1 Residence,2.9,66,C,Negative,Medium,-0.02242859293449939
+jvc,3065,Palatium Residences,5.7,56,B,Negative,Severe,-0.057477625729608794
 jvc,3290,Q Gardens Aliya,3.6,49,C,new,Severe,0.14235641985360403
-jvc,2392,Q Gardens Lofts,3.0,52,C,Stable,High,0.1203179793455218
-jvc,2677,Q Gardens Lofts 2,4.0,55,B,Negative,Low,0.03511957462751436
-jvc,3078,Sereno Residences,4.6,48,B,Negative,High,0.09275448315207546
-jvc,2665,Sky Suites By Peace Homes,7.4,58,B,Positive,Severe,-0.03707043847542113
-jvc,2919,Squarex Residence,6.8,58,BBB,Negative,Medium,-0.07219510946167074
-jvc,3048,The Fifth Tower,3.0,69,C,Negative,High,0.08090789863718362
-jvc,2629,The Orchard Place,6.3,63,BBB,Stable,High,-0.019845297325051803
-jvc,3090,Vue By Crystal Bay,6.6,61,BBB,Negative,High,-0.02021355971077332
-jvc,178,The Manhattan,4.1,63,B,Stable,Low,0.0056121121866865575
+jvc,2392,Q Gardens Lofts,3.4,52,C,Negative,High,0.1203179793455218
+jvc,2677,Q Gardens Lofts 2,3.8,55,C,Negative,Low,0.03511957462751436
+jvc,3078,Sereno Residences,3.8,41,C,Negative,High,0.09275448315207546
+jvc,2665,Sky Suites By Peace Homes,6.9,56,B,Positive,Severe,-0.03707043847542113
+jvc,2919,Squarex Residence,6.7,58,BBB,Negative,Medium,-0.07219510946167074
+jvc,3048,The Fifth Tower,3.8,56,C,Negative,High,0.08090789863718362
+jvc,2629,The Orchard Place,5.7,63,BB,Positive,High,-0.019845297325051803
+jvc,3090,Vue By Crystal Bay,6.3,61,BBB,Negative,High,-0.02021355971077332
+jvc,178,The Manhattan,4.2,63,B,Stable,Low,0.0056121121866865575
 jvc,189,Fortunato 1,5.1,63,BB,Negative,Low,0.061801377144873104
 jvc,635,HANOVER SQUARE,4.9,70,B,Negative,Low,-0.028532984664129124
 jvc,1306,SUMMER 2,5.8,65,BB,Positive,Low,0.0899734873396909
@@ -132,7 +132,7 @@ jvc,1807,Shamal Waves,5.4,40,BB,Positive,Low,-0.10466573176950533
 jvc,1820,BELGRAVIA 2,4.5,56,B,Positive,Low,-0.017049040990165687
 jvc,1922,Belgravia III B,3.9,61,C,Negative,Low,0.020481875656776394
 jvc,1929,Signature Livings - South,5.8,57,BB,Positive,Low,-0.02374111914157706
-jvc,1988,PANTHEON ELYSEE,3.8,64,C,Stable,Low,0.18290264576034354
+jvc,1988,PANTHEON ELYSEE,3.7,64,C,Stable,Low,0.18290264576034354
 jvc,2030,LAYA Mansion,4.6,60,B,Positive,Low,0.07779389164340866
 jvc,2321,Oxford 212,6.0,63,BBB,Stable,Low,-0.013205693870119828
 jvc,2415,Binghatti Heights,4.3,54,B,Positive,Low,-0.01348047636953531
@@ -143,20 +143,20 @@ jvc,2578,The Vybe,5.7,44,BB,Positive,Low,0.12503303435871604
 jvc,2610,Binghatti Onyx,6.2,57,BBB,Positive,Low,-0.05223742608507642
 jvc,2662,Binghatti Gardenia,6.0,48,BBB,Positive,Low,0.15716254114811523
 jvc,2672,Binghatti Orchid,4.3,60,B,Positive,Low,0.23971517344640736
-jvc,2676,LUMA PARK VIEWS,7.5,53,A,Negative,Low,0.10083792018080184
+jvc,2676,LUMA PARK VIEWS,7.6,53,A,Stable,Low,0.0938736215079512
 jvc,2708,AB CAVALIER,1.0,50,C,Negative,Medium,0.32388574941561044
 jvc,2710,V1TER RESIDENCE,6.3,46,BBB,Positive,Medium,-0.035346078098618894
 jvc,2763,H Three by Aurora,3.5,50,C,Stable,Low,0.039054379402520656
 jvc,2765,Binghatti Tulip,5.5,46,BB,Stable,Low,0.14162798772928964
-jvc,2770,LUXOR TOWER BY IMTIAZ,5.8,59,BB,Stable,Low,-0.008142323027504283
+jvc,2770,LUXOR TOWER BY IMTIAZ,5.9,59,BB,Stable,Low,-0.008142323027504283
 jvc,2772,THE HAVEN GARDEN,5.3,38,BB,Positive,Low,-0.10390837220285454
-jvc,2902,MAISON ELYSEE II,6.7,67,BBB,Negative,Low,-0.07470078780422029
+jvc,2902,MAISON ELYSEE II,6.7,67,BBB,Negative,Low,-0.07834691202326538
 jvc,2958,Binghatti Phantom,5.8,54,BB,Negative,Low,0.11637243819935406
 jvc,2961,Binghatti Royale,6.0,55,BBB,Negative,Low,0.621494782718939
-jvc,3009,Binghatti Phoenix,3.1,55,C,Negative,Low,0.17381788624412953
-jvc,3057,Skyhills Residences 2,7.7,63,BBB,new,High,-0.031675590603415626
-jvc,3058,Skyhills Residences 3 - TOWER B,7.3,63,BBB,new,High,-0.09490293854393195
+jvc,3009,Binghatti Phoenix,3.1,55,C,Negative,Low,0.1769964850370338
+jvc,3057,Skyhills Residences 2,7.8,63,BBB,new,High,-0.031675590603415626
+jvc,3058,Skyhills Residences 3 - TOWER B,7.4,63,BBB,new,High,-0.09490293854393195
 jvc,3066,Binghatti Apex,2.5,56,C,Negative,Low,0.4091186791865582
-jvc,3165,Binghatti Aurora,6.1,55,BBB,new,Low,0.20646243359233174
-jvc,3314,Binghatti Grove,8.3,53,AA,new,Low,0.27032145229678783
+jvc,3165,Binghatti Aurora,6.0,55,BBB,new,Low,0.20950498831285835
+jvc,3314,Binghatti Grove,8.3,53,AA,new,Low,0.27031925127199385
 jvc,3338,Olivo Park Residences by Evera,5.3,45,BB,new,Medium,-0.033492491032748206
