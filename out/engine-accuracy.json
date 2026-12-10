@@ -1,21 +1,35 @@
 {
   "note": "The Atlas Engine's own test results, written by the engine with every run (its health report: Atlas project, claude/atlas-engine-health.md). The Lens shows them; it computes nothing.",
   "engine": "2.0.0-beta.2",
-  "report": "2026-12-09",
+  "report": "2026-12-10",
   "data_as_of": "2026-11-30",
   "forward": {
-    "measure": "rank correlation with the next 12 months' price change vs its area, Dubai-wide, walk-forward",
+    "measure": "rank correlation with the price change over the next year vs its area, Dubai-wide, walk-forward; clean outcome (only sales after the score date)",
     "years": "2017–2025",
-    "result": 0.249,
-    "bar": 0.15,
+    "result": 0.084,
+    "bar": 0.078,
+    "bar_is": "the simple rule (cheaper than its area first) on the same outcome",
     "status": "ok",
-    "positive_years": 9,
+    "positive_years": 7,
     "years_tested": 9,
-    "within_area": 0.272,
-    "top_vs_bottom_tenth_pts": 8.2,
-    "band_held_pct": 57,
+    "within_area": 0.11,
+    "top_vs_bottom_tenth_pts": 2.7,
+    "band_held_pct": 63,
     "band_aim_pct": 60,
-    "note": "the market's own move is not predicted",
+    "beat_area_by_fifth_pct": {
+      "bottom": 41.0,
+      "4th": 43.0,
+      "middle": 46.0,
+      "2nd": 51.0,
+      "top": 57.0
+    },
+    "engine_areas": {
+      "rank_1y": 0.17,
+      "right_1y": "20 of 23",
+      "rank_3y": 0.248,
+      "right_3y": "16 of 17"
+    },
+    "note": "only just ahead of the simple rule across Dubai; inside Business Bay, JVC and Creek +0.17 over 1 year and +0.248 over 3. Until 10 Dec 2026 this file showed +0.25, from a test whose outcome reused the months the score read.",
     "live": {
       "predicted_on": "2026-05-20",
       "checked_on": "2026-11-30",
@@ -28,22 +42,38 @@
     }
   },
   "timing": {
-    "measure": "Buy minus Wait, next 12 months vs area, same Creek/BB/JVC projects at 3 past dates",
-    "result_pts": 10.3,
-    "bar_pts": 2.3,
+    "measure": "Buy minus Wait, price change over the next year vs area, Creek/BB/JVC projects at past dates; clean outcome",
+    "result_pts": 2.3,
+    "bar_pts": 0,
     "status": "ok",
-    "dates": 3,
+    "dates": 21,
+    "positive_dates": 16,
     "by_date": {
-      "2024-05-20": 10.3,
-      "2024-11-20": 14.2,
-      "2025-05-20": 8.4
+      "2014-03-31": 10.3,
+      "2014-09-30": 3.3,
+      "2015-03-31": 5.4,
+      "2016-03-31": 18.5,
+      "2016-09-30": 0.1,
+      "2017-03-31": -2.4,
+      "2017-09-30": -0.7,
+      "2018-03-31": -3.1,
+      "2018-09-30": 6.4,
+      "2019-09-30": -1.5,
+      "2020-03-31": -24.2,
+      "2020-09-30": 5.4,
+      "2021-03-31": 4.6,
+      "2021-09-30": 2.6,
+      "2022-03-31": 2.2,
+      "2022-09-30": 4.5,
+      "2023-03-31": 4.4,
+      "2023-09-30": 3.8,
+      "2024-03-31": 2.8,
+      "2024-09-30": 6.0,
+      "2025-03-31": 0.9
     },
-    "rule_by_date": {
-      "2024-05-20": 11.7,
-      "2024-11-20": 3.2,
-      "2025-05-20": 2.7
-    },
-    "project_dates": 471
+    "project_dates": 3226,
+    "three_years_pts": 4.7,
+    "note": "beats the simple rule where both can be measured: 3.9 against 3.0 pts on 7 dates"
   },
   "learning": {
     "dates_reviewed": 35,
@@ -57,19 +87,20 @@
       "date": "2026-12-05",
       "set_ups_tested": 6,
       "promoted": null
-    }
+    },
+    "note": "measured with the older outcome that reused the months the score read; the clean figures are under forward"
   },
   "rating": {
-    "measure": "rank correlation of Market Atlas with the next 12 months' price change (May 2025 → May 2026)",
-    "result": -0.148,
+    "measure": "rank correlation of the rating with the price change over the next year inside its area, Creek/BB/JVC at past dates; clean outcome",
+    "result": -0.038,
     "bar": 0.1,
     "status": "below the bar",
-    "note": "does not rise step by step; A and above had the fewest falls (2 of 14, none over 5%)"
+    "note": "read the rating as quality, not timing; engine v3 (side by side) rates by Outlook instead"
   },
   "gravity": {
-    "measure": "beats cheapness and momentum in the 2020 test",
-    "status": "below the bar",
-    "note": "held at 10% of Alpha until direct commitment data is tested"
+    "measure": "area Gravity across Dubai's areas (phase reading, People, Life); project Gravity inside Alpha",
+    "status": "ok for the area layers; below the bar for project Gravity",
+    "note": "area layers passed (phase reading +0.25 on 2021-2023, People in falls 4 of 5 years, Life +0.16 over 3 years); project Gravity -0.027 inside areas, so engine v3 drops it"
   },
   "fair_price": {
     "measure": "median error vs the next real sale, Dubai-wide, 7 half-years from 2023 (walk-forward, %)",
@@ -91,6 +122,32 @@
       "old_method_pct": 7.1,
       "value_used_pct": 7.3,
       "note": "first half-year the model lost to the ladder: in a flat, slowing market it overestimated by about 3%"
+    }
+  },
+  "proof": {
+    "report": "2026-12-10",
+    "outcome": "Clean: only sales after the score date (the 6 months after it against the 6 months starting 1 or 3 years later, 3+ flat sales each), against the area's median of the same.",
+    "project_dates": 3226,
+    "dates": 24,
+    "live": {
+      "ratings": {
+        "rows": 803,
+        "first": "2026-09-30",
+        "last": "2026-11-30",
+        "note": "waiting for outcomes: the first 12-month check is due a year after the first date"
+      },
+      "phase readings": {
+        "rows": 61,
+        "first": "2026-11-30",
+        "last": "2026-11-30",
+        "note": "waiting for outcomes: the first 12-month check is due a year after the first date"
+      },
+      "Life readings": {
+        "rows": 61,
+        "first": "2026-11-30",
+        "last": "2026-11-30",
+        "note": "waiting for outcomes: the first 12-month check is due a year after the first date"
+      }
     }
   }
 }

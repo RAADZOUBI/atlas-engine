@@ -5,6 +5,7 @@
   python3 -m atlas_engine add-project AREA --pn N [--lat .. --lon .. --name ..]
   python3 -m atlas_engine add-area-pins AREA          key every pinned project in the area's pack
   python3 -m atlas_engine score AREA [--legacy] [--as-of YYYY-MM-DD] [--no-publish]
+  python3 -m atlas_engine proof                       every score re-tested on the clean outcome -> out/proof.json, engine-accuracy.json
   python3 -m atlas_engine v3                          engine v3 side by side (Outlook, odds, rating v3, area layer) -> out/v3/
   python3 -m atlas_engine life                        Life Gravity for every area and engine building -> out/engine-life.json
   python3 -m atlas_engine phase                       Dubai market phase and each area's phase reading -> out/engine-phase.json
@@ -167,6 +168,7 @@ def main(argv=None):
     sp.add_parser("learn")
     sp.add_parser("life")
     sp.add_parser("v3")
+    sp.add_parser("proof")
     sp.add_parser("phase")
     sp.add_parser("today")
     a = sp.add_parser("publish"); a.add_argument("--to", help="the app repo (default: publish.to in engine.yaml)")
@@ -218,6 +220,17 @@ def main(argv=None):
         print("promoted:", d["promoted"] or "none (the current set-up stays)")
     elif x.cmd == "map":
         print(mapfile.build(B, x.area, areas))
+    elif x.cmd == "proof":
+        from . import proof
+        d = proof.run(B, cfg, areas)
+        f = d["forward_dubai"]
+        print(f"Forward, Dubai-wide, clean: {f['rank_dubai']} ({f['positive_years']} of {f['years_tested']} years); rule {f['rule_rank_dubai']}; "
+              f"inside areas {f['within_area']}; range held {f['band_held_pct']}%")
+        for k, v in d["project_scores"].items():
+            if v.get("mean") is not None:
+                print(f"  {k:20s} {v['mean']:+} ({v.get('right', '-')} of {v['dates']})")
+        health.accuracy_json(B, cfg, areas, pd.Timestamp.now())
+        print("engine-accuracy.json written from the proof step")
     elif x.cmd == "v3":
         from . import v3
         d = v3.build(B, cfg, areas)

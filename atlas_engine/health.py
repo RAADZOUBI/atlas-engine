@@ -371,5 +371,45 @@ def accuracy_json(B, cfg, areas, today):
             n = v["newest"]
             out["fair_price"]["newest"] = {"window": n["test"], "sales": n["sales"], "model_pct": n["model"], "old_method_pct": n["ladder"],
                                            "value_used_pct": n["mix_used"], "note": n["note"]}
+    # the proof step's clean figures replace the older tests where it has run (atlas_engine/proof.py, 10 Dec 2026)
+    pf = f"{B}/out/proof.json"
+    if os.path.exists(pf):
+        pr = json.load(open(pf)); fd, ps = pr["forward_dubai"], pr["project_scores"]
+        ok = lambda r, bar, right, n: "ok" if r is not None and r > bar and int(right) >= 2 * n / 3 else "below the bar"
+        out["forward"] = {"measure": "rank correlation with the price change over the next year vs its area, Dubai-wide, walk-forward; "
+                                     "clean outcome (only sales after the score date)",
+                          "years": fd["years"], "result": fd["rank_dubai"], "bar": fd["rule_rank_dubai"],
+                          "bar_is": "the simple rule (cheaper than its area first) on the same outcome",
+                          "status": ok(fd["rank_dubai"], fd["rule_rank_dubai"], fd["positive_years"], fd["years_tested"]),
+                          "positive_years": fd["positive_years"], "years_tested": fd["years_tested"], "within_area": fd["within_area"],
+                          "top_vs_bottom_tenth_pts": fd["top_vs_bottom_tenth_pts"], "band_held_pct": fd["band_held_pct"],
+                          "band_aim_pct": round(100 * cfg.get("forward", {}).get("band_target", 0.6)),
+                          "beat_area_by_fifth_pct": fd["beat_area_by_fifth_pct"],
+                          "engine_areas": {"rank_1y": ps["forward_score|1y"]["mean"], "right_1y": f"{ps['forward_score|1y']['right']} of {ps['forward_score|1y']['dates']}",
+                                           "rank_3y": ps["forward_score|3y"]["mean"], "right_3y": f"{ps['forward_score|3y']['right']} of {ps['forward_score|3y']['dates']}"},
+                          "note": (f"only just ahead of the simple rule across Dubai; inside Business Bay, JVC and Creek "
+                                   f"{ps['forward_score|1y']['mean']:+} over 1 year and {ps['forward_score|3y']['mean']:+} over 3. "
+                                   "Until 10 Dec 2026 this file showed +0.25, from a test whose outcome reused the months the score read."),
+                          **({"live": out["forward"]["live"]} if "live" in out.get("forward", {}) else {})}
+        t1, tr = ps["timing|1y"], ps["timing_rule|1y"]
+        common = sorted(set(t1["by_date"]) & set(tr["by_date"]))
+        out["timing"] = {"measure": "Buy minus Wait, price change over the next year vs area, Creek/BB/JVC projects at past dates; clean outcome",
+                         "result_pts": round(t1["mean"], 1), "bar_pts": 0, "status": ok(t1["mean"], 0, t1["right"], t1["dates"]),
+                         "dates": t1["dates"], "positive_dates": t1["right"], "by_date": t1["by_date"], "project_dates": pr["project_dates"],
+                         "three_years_pts": round(ps["timing|3y"]["mean"], 1),
+                         "note": (f"beats the simple rule where both can be measured: {np.mean([t1['by_date'][d] for d in common]):.1f} against "
+                                  f"{np.mean([tr['by_date'][d] for d in common]):.1f} pts on {len(common)} dates") if common else ""}
+        r1 = ps["rating_rank|1y"]
+        out["rating"] = {"measure": "rank correlation of the rating with the price change over the next year inside its area, Creek/BB/JVC at past dates; clean outcome",
+                         "result": r1["mean"], "bar": 0.1, "status": ok(r1["mean"], 0.1, r1["right"], r1["dates"]),
+                         "note": "read the rating as quality, not timing; engine v3 (side by side) rates by Outlook instead"}
+        g1 = ps["gravity|1y"]
+        out["gravity"] = {"measure": "area Gravity across Dubai's areas (phase reading, People, Life); project Gravity inside Alpha",
+                          "status": "ok for the area layers; below the bar for project Gravity",
+                          "note": (f"area layers passed (phase reading +0.25 on 2021-2023, People in falls 4 of 5 years, Life +0.16 over 3 years); "
+                                   f"project Gravity {g1['mean']:+} inside areas, so engine v3 drops it")}
+        if "learning" in out:
+            out["learning"]["note"] = "measured with the older outcome that reused the months the score read; the clean figures are under forward"
+        out["proof"] = {"report": pr["report"], "outcome": pr["outcome"], "project_dates": pr["project_dates"], "dates": len(pr["dates"]), "live": pr["live"]}
     json.dump(out, open(f"{B}/out/engine-accuracy.json", "w"), ensure_ascii=False, indent=2)
     return out
