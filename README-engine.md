@@ -40,6 +40,7 @@ Each run writes runs/<area>/<stamp>/ (scores.csv, project_signals.csv, checks.js
   pushed to that branch's `main` go live. `publish` checks every file (same engine version, same data date, not empty)
   and copies nothing if one fails. The app reads dates and versions from `engine-manifest.json`.
 - Order for new data: build-store -> forward -> score/success/map per area -> health -> today -> publish -> commit and push both repos.
+- `today` also runs Atlas Outlook side by side (v3: the 5-sale Forward, v3 tables, engine-outlook.json) while `v3:` is in engine.yaml.
 - `proof` (10 Dec 2026) scores the three areas at each new March/September date once (data/cache/proof), re-runs the Forward walk-forward on the clean outcome, and writes engine-accuracy.json from it. Run it after `forward`, before `publish`.
 - `life` (10 Dec 2026) reads OpenStreetMap extracts in data/osm (tools/osm/README.md); `phase` adds each area's Life.
 - `today` also runs `phase` (10 Dec 2026): the Dubai phase rule and the frozen phase reading, recorded in registry/phase_readings.csv.

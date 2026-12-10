@@ -153,3 +153,82 @@ def dubai_outlook(B, cfg):
     os.makedirs(f"{B}/out/v3", exist_ok=True)
     out.to_csv(f"{B}/out/v3/outlook-dubai.csv", index=False)
     return out
+
+
+def forward_min5(B, cfg, force=False):
+    """the Forward Score read from projects with 5+ flat sales in 6 months (coverage test, 10 Dec 2026); rebuilt when the
+    data date changes. Today's live Forward stays at 10+ until the switch."""
+    from . import forward
+    from .run import FORWARD_COLS
+    end = pd.Timestamp(cfg["data"]["complete_to"])
+    out = f"{B}/out/v3/forward_scores_min5.csv"
+    stamp = f"{B}/data/cache/forward_panel_min5.{end.date()}.parquet"
+    if os.path.exists(out) and os.path.exists(stamp) and not force:
+        return pd.read_csv(out)
+    forward.configure(B)
+    old, forward.MIN_N6 = forward.MIN_N6, int(cfg.get("v3", {}).get("forward_min_sales_6m", 5))
+    try:
+        P, _ = forward.panel(B, cfg)
+    finally:
+        forward.MIN_N6 = old
+    P.to_parquet(stamp, index=False)
+    names = forward.project_names(B)
+    now, _, _ = forward.score_now_v2(P, end, names, B=B)
+    now["name"] = now.pn.map(names)
+    os.makedirs(f"{B}/out/v3", exist_ok=True)
+    now[["pn", "name", "area_l", "n6"] + [c for c in FORWARD_COLS if c in now]].to_csv(out, index=False)
+    return now
+
+
+def outlook_doc(B, cfg, areas, top=60):
+    """Atlas Outlook for the app (side by side with today's scores, decided 10 Dec 2026): each engine building's Outlook,
+    odds and rating next to today's, and the Dubai list; written to out/engine-outlook.json"""
+    cal = json.load(open(f"{B}/registry/outlook_calibration.json"))
+    D = pd.read_csv(f"{B}/out/v3/outlook-dubai.csv")
+    nm = lambda x: None if pd.isna(x) else x
+    def rows(df, cols):
+        return [{c: nm(v) for c, v in zip(cols, r)} for r in df[cols].itertuples(index=False)]
+    dcols = ["pn", "name", "area_l", "outlook_dubai", "odds_beat_dubai_1y_pct", "odds_beat_dubai_3y_pct", "area_score", "reading",
+             "people", "life", "forward_score", "timing_learned"]
+    D = D[[c for c in dcols if c in D.columns]]
+    lead, lag = D.dropna(subset=["outlook_dubai"]).head(top), D.dropna(subset=["outlook_dubai"]).sort_values("outlook_dubai").head(top)
+    bcols = ["engine_building_key", "name", "dld_project_no", "outlook", "outlook_source", "n6", "odds_beat_area_1y_pct", "odds_beat_area_3y_pct",
+             "outlook_dubai", "odds_beat_dubai_3y_pct", "rating_v3", "rating_v3_uncapped", "rating", "timing_v3", "timing_v3_basis", "risk", "quality", "liquidity",
+             "value_signal", "value_signal_source", "life_in_area", "life_why"]
+    A = []
+    for aid, a in areas.items():
+        f = f"{B}/out/v3/{aid}-v3.csv"
+        if not os.path.exists(f):
+            continue
+        V = pd.read_csv(f, dtype={"dld_project_no": str})
+        T = pd.read_csv(f"{B}/{a['out']}", usecols=lambda c: c in ("engine_building_key", "timing"))
+        V = V.merge(T.rename(columns={"timing": "timing_today"}), on="engine_building_key", how="left")
+        V["quality"], V["liquidity"] = V.quality.round(1), V.liquidity.round(1)
+        first = V.iloc[0] if len(V) else {}
+        A.append(dict(id=aid, name=a["name"], dld_area=a["dld_areas"][0],
+                      area_layer={k: nm(first.get(k)) for k in ("area_phase", "area_reading_now", "area_reading_if_turns", "area_people",
+                                                                  "area_life", "area_arrivals", "area_supply_pct", "area_units_due_5y", "area_life_why")},
+                      buildings=rows(V, [c for c in bcols + ["timing_today"] if c in V.columns]),
+                      counts=dict(buildings=int(len(V)), with_outlook=int(V.outlook.notna().sum()),
+                                  rating_differs=int(((V.rating_v3.fillna("") != V.rating.fillna("")) & V.rating_v3.notna()).sum()))))
+    doc = dict(engine=str(cfg["version"]), edition="Atlas Outlook, side by side", data_as_of=str(cfg["data"]["complete_to"]),
+               name="Atlas Outlook",
+               decided="Raed, 10 Dec 2026: name Atlas Outlook; the rating means expected to beat its area; old and new side by side for "
+                       "a month, then switch (ratings restart that day); the fair-value gap is shown and recorded, with no weight for 12 months.",
+               what=("Atlas Outlook ranks each project 0-100. Inside an area: its Forward Score rank. Across Dubai: half its area's score "
+                     "(phase reading, People, Life) and half its rank inside the area. The odds are how often projects in the same fifth "
+                     "beat their area (or Dubai) in the clean back-test."),
+               tested=dict(inside_area=dict(rank_1y=0.17, rank_3y=0.25, note="Business Bay, JVC and Creek, 24 dates 2014-2025, clean outcome"),
+                           dubai=dict(rank_1y=cal["dubai"]["rank_1y"], right_1y=cal["dubai"]["right_1y"], rank_3y=cal["dubai"]["rank_3y"],
+                                      right_3y=cal["dubai"]["right_3y"], forward_alone_1y=cal["dubai"]["forward_alone_1y"],
+                                      forward_alone_3y=cal["dubai"]["forward_alone_3y"])),
+               odds=dict(inside_area_1y=cal["bands"]["1c"], inside_area_3y=cal["bands"]["3c"], thin_1y=cal["bands_5_9_sales"]["1c"],
+                         dubai_1y=cal["dubai"]["1c"], dubai_3y=cal["dubai"]["3c"]),
+               rating_bands="AAA top 5% of Outlook in its area, AA next 10%, A next 15%, BBB next 20%, BB next 20%, B next 15%, C bottom 15%; Risk caps the band",
+               dubai=dict(projects=int(D.outlook_dubai.notna().sum()), leaders=rows(lead, list(D.columns)), laggards=rows(lag, list(D.columns))),
+               areas=A,
+               notes=["Pending: buildings with fewer than 5 flat sales in 6 months have no Outlook yet; a value signal is shown instead.",
+                      "Projects with 5-9 sales carry their own, weaker odds.",
+                      "The 3-year view is the stronger one."])
+    json.dump(doc, open(f"{B}/out/engine-outlook.json", "w"), ensure_ascii=False, default=str, separators=(",", ":"))
+    return doc

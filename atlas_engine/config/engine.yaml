@@ -130,6 +130,10 @@ life:                               # Life Gravity (atlas_engine/life.py), teste
   tested: "Across 53 areas, 2018-2023 starts: Life against the next 3 years' price change, beyond price level and momentum, +0.16, right 5 of 6 years (falling years +0.45 before that adjustment, 3 of 3). Arrivals against the next year's price change in rising years +0.22, 5 of 5. Inside an area: no edge."
   study: studies/life_proof_2026-12-10.py
 
+v3:                                 # Atlas Outlook side by side (atlas_engine/v3.py), decided by Raed 10 Dec 2026
+  forward_min_sales_6m: 5          # Forward read from projects with 5+ flat sales in 6 months (coverage test 10 Dec 2026)
+  side_by_side_from: 2026-12-10    # one month side by side, then the switch; ratings restart on the switch date
+
 publish:                           # `python3 -m atlas_engine publish`: the files the app (Lens, Desk, 3D map) reads
   to: ../atlas-lens                # the app repo, cloned next to this one
   dir: data/engine                 # the app loads these from GitHub main, so they go live once pushed to main
@@ -139,4 +143,5 @@ publish:                           # `python3 -m atlas_engine publish`: the file
     jvc-map.geojson: out/jvc/jvc-map.geojson
     forward-scores-dubai.csv: out/forward_scores.csv
     engine-accuracy.json: out/engine-accuracy.json
-    engine-today.json: out/engine-today.json        # the Desk's Yesterday / Today / Tomorrow (`today` command)
+    engine-today.json: out/engine-today.json
+    engine-outlook.json: out/engine-outlook.json        # the Desk's Yesterday / Today / Tomorrow (`today` command)

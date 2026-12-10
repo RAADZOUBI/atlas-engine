@@ -233,7 +233,9 @@ def main(argv=None):
         print("engine-accuracy.json written from the proof step")
     elif x.cmd == "v3":
         from . import v3
+        v3.forward_min5(B, cfg)
         d = v3.build(B, cfg, areas)
+        v3.outlook_doc(B, cfg, areas)
         for a in d["areas"]:
             print(f"{a['area']}: {a['with_outlook']} of {a['buildings']} with Outlook (the rest pending); "
                   f"rating v3 {a['rating_v3']}; {a['rating_differs_from_today']} differ from today")

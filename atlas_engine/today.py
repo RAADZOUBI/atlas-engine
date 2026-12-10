@@ -223,5 +223,13 @@ def build(B, cfg, areas, today_date=None):
         from . import phase
         p = phase.build(B, cfg)
         doc["phase"] = {k: v for k, v in p.items() if k not in ("engine", "data_as_of")}
-    json.dump(doc, open(f"{B}/out/engine-today.json", "w"), indent=1, ensure_ascii=False, default=str)
+    if cfg.get("v3"):                         # Atlas Outlook, side by side with today's scores (decided 10 Dec 2026)
+        from . import v3
+        v3.forward_min5(B, cfg)
+        v3.build(B, cfg, areas)
+        o = v3.outlook_doc(B, cfg, areas)
+        doc["outlook"] = {k: v for k, v in o.items() if k not in ("engine", "data_as_of")}
+        for a in doc["outlook"]["areas"]:          # the Desk shows each building's Life rank; its line stays in engine-outlook.json
+            a["buildings"] = [{k: v for k, v in b.items() if k != "life_why"} for b in a["buildings"]]
+    json.dump(doc, open(f"{B}/out/engine-today.json", "w"), ensure_ascii=False, default=str, separators=(",", ":"))
     return doc
