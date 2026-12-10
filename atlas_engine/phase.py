@@ -115,6 +115,10 @@ def build(B, cfg, write=True):
     cur["holding_rank"] = (lay["holding"] * 100).round()
     cur["yield_rank"] = (rk("yield") * 100).round()
     cur = cur.sort_values("reading_now", ascending=False)
+    SA = supply_ahead(B, end)
+    cur["supply_pct"] = SA.supply_pct.reindex(cur.index)
+    cur["units_due_5y"] = SA.due_5y.reindex(cur.index)
+    cur["supply_rank"] = (cur.supply_pct.rank(pct=True) * 100).round()
     lf = {}
     if os.path.exists(f"{B}/out/engine-life.json"):          # Life Gravity per area (atlas_engine/life.py)
         lf = {r["area"]: r for r in json.load(open(f"{B}/out/engine-life.json"))["areas"]}
@@ -126,6 +130,8 @@ def build(B, cfg, write=True):
         L = lf.get(names.get(a, a), {})
         if L.get("life") is not None and L["life"] >= 67:
             labels.append("high_life")
+        if pd.notna(v.supply_rank) and v.supply_rank >= 67:
+            labels.append("heavy_supply_ahead")
         if v.yield_rank >= 67:
             labels.append("led_last_rise" if up else "fell_most_in_last_fall")
             if up:
@@ -135,7 +141,9 @@ def build(B, cfg, write=True):
                          rent_aed_sqm=_r(v.rent_ppsm, 0), yield_pct=_r(100 * v["yield"], 2) if pd.notna(v["yield"]) else None,
                          reading_now=_r(v.reading_now, 0), reading_if_turns=_r(v.reading_if_turns, 0),
                          people=_r(v.people, 0), holding=_r(v.holding_rank, 0), yield_rank=_r(v.yield_rank, 0),
-                         life=L.get("life"), arrivals=L.get("arrivals"), life_why=L.get("why"), labels=labels))
+                         life=L.get("life"), arrivals=L.get("arrivals"), life_why=L.get("why"),
+                         supply_pct=_r(v.supply_pct, 0), units_due_5y=None if pd.isna(v.units_due_5y) else int(v.units_due_5y),
+                         supply_rank=_r(v.supply_rank, 0), labels=labels))
     hist = [dict(year=int(i), phase=v.phase, price_change_pct=_r(100 * (np.exp(v.dP) - 1)), sales_change_pct=_r(100 * (np.exp(v.dV) - 1)),
                  offplan_share_pct=_r(100 * v.offplan, 0), to_date=str(end.date()) if i == y else None) for i, v in ph.iterrows()]
     H3 = pd.read_parquet(f"{B}/data/store/tx.parquet", columns=["grp", "date", "ptype", "usage"])
@@ -165,7 +173,11 @@ def build(B, cfg, write=True):
         life=("Life: what a resident can reach from home (shops, cafes, chain brands, parks, beach, metro, destinations, schools "
               "and clinics), ranked among these areas, 0-100. Arrivals: new places and chains against two years earlier. "
               "From OpenStreetMap; see engine-life.json."),
-        labels={"high_life": "Life in the top third: such areas held value best in the 2018-2020 falls (3 of 3 years)",
+        supply=("Supply ahead: homes due within 5 years against homes already finished, from the DLD project register, "
+                "weighted by how soon (years 1-2 in full, 3-4 at half, year 5 at a quarter). A warning, not part of the "
+                "reading: it cannot be back-tested fairly, because the register keeps only projects that went ahead."),
+        labels={"heavy_supply_ahead": "Supply ahead in the top third of these areas: more homes coming against homes built",
+                "high_life": "Life in the top third: such areas held value best in the 2018-2020 falls (3 of 3 years)",
                 "held_up_in_last_fall": "People in the top third: such areas lost least in the 2015-2020 fall (4 of 5 years)",
                 "led_last_rise": "Yield in the top third: such areas led the 2021-2023 rise",
                 "fell_most_in_last_fall": "Yield in the top third: such areas fell most in the 2015-2020 fall (0 of 5 years held)"},
@@ -189,9 +201,30 @@ def record(B, doc):
     f = f"{B}/registry/phase_readings.csv"
     new = pd.DataFrame([dict(as_of=doc["data_as_of"], phase=doc["now"]["phase"], area=a["area"], reading_now=a["reading_now"],
                              reading_if_turns=a["reading_if_turns"], people=a["people"], holding=a["holding"], yield_rank=a["yield_rank"],
-                             life=a.get("life"), arrivals=a.get("arrivals"),
+                             life=a.get("life"), arrivals=a.get("arrivals"), supply_pct=a.get("supply_pct"),
                              price_aed_sqm=a["price_aed_sqm"], momentum_pct=a["momentum_pct"]) for a in doc["areas"]])
     if os.path.exists(f):
         old = pd.read_csv(f)
         new = pd.concat([old[old.as_of != doc["data_as_of"]], new], ignore_index=True)
     new.to_csv(f, index=False)
+
+def supply_ahead(B, end, weights=((2, 1.0), (4, 0.5), (5, 0.25))):
+    """Homes due within 5 years per DLD area from the project register, weighted by how soon (years 1-2 in full, 3-4
+    at half, year 5 at a quarter; overdue projects count as year 1; no due date as year 3), against homes finished."""
+    p = pd.read_csv(f"{B}/data/dld/projects.csv", dtype=str, low_memory=False)
+    p["units"] = pd.to_numeric(p.no_of_units, errors="coerce")
+    p = p[p.units > 0].copy()
+    p["area"] = p.area_name_en.str.strip().str.lower()
+    st = p.project_status.str.upper().fillna("")
+    due = pd.to_datetime(p.project_end_date.where(p.project_end_date.notna(), p.completion_date), errors="coerce")
+    done = st.isin(["FINISHED", "COMPLETED"])
+    fin = done & (due.isna() | (due <= end)) | (done & due.notna())
+    yrs = ((due - end).dt.days / 365.25).where(due.notna(), 2.5).clip(lower=0.5)
+    w = np.select([yrs <= a for a, _ in weights], [b for _, b in weights], 0.0)
+    w = np.where(st == "FRIEZED", 0.25 * w, w)
+    p["due_w"] = np.where(~done, p.units * w, 0.0)
+    p["due_5y"] = np.where(~done & (yrs <= 5), p.units, 0.0)
+    p["finished"] = np.where(done, p.units, 0.0)
+    g = p.groupby("area")[["due_w", "due_5y", "finished"]].sum()
+    g["supply_pct"] = (100 * g.due_w / g.finished).where(g.finished >= 200)
+    return g

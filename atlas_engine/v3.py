@@ -87,7 +87,8 @@ def build(B, cfg, areas, write=True):
         T["area"], T["area_phase"] = dld, ph.get("now", {}).get("phase", "")
         for c, v in (("area_reading_now", P_.get("reading_now")), ("area_reading_if_turns", P_.get("reading_if_turns")),
                      ("area_people", P_.get("people")), ("area_life", L_.get("life")), ("area_arrivals", L_.get("arrivals")),
-                     ("area_labels", ",".join(P_.get("labels", []))), ("area_life_why", L_.get("why"))):
+                     ("area_labels", ",".join(P_.get("labels", []))), ("area_life_why", L_.get("why")),
+                     ("area_supply_pct", P_.get("supply_pct")), ("area_units_due_5y", P_.get("units_due_5y"))):
             T[c] = v
         if len(LB):
             T["life_in_area"] = T.engine_building_key.map(LB.life_in_area)
@@ -97,7 +98,7 @@ def build(B, cfg, areas, write=True):
                 "odds_beat_area_1y_pct", "odds_beat_area_3y_pct", "outlook_dubai", "odds_beat_dubai_1y_pct", "odds_beat_dubai_3y_pct", "forward_vs_area_pct", "value_signal", "value_signal_source", "rating_v3", "rating_v3_uncapped", "rating",
                 "timing_v3", "timing_v3_basis", "risk", "quality", "liquidity", "pulse_zone", "value_yield", "life_in_area", "life_why",
                 "area_phase", "area_reading_now", "area_reading_if_turns", "area_people", "area_life", "area_arrivals", "area_labels",
-                "area_life_why", "market_atlas", "data_as_of", "engine_version"]
+                "area_life_why", "area_supply_pct", "area_units_due_5y", "market_atlas", "data_as_of", "engine_version"]
         cols.insert(cols.index("outlook_fifth"), "n6")
         V = T[[c for c in cols if c in T.columns]].sort_values("outlook", ascending=False)
         if write:
@@ -110,7 +111,8 @@ def build(B, cfg, areas, write=True):
                             rating_differs_from_today=int(moved.sum()),
                             area_layer=dict(phase=ph.get("now", {}).get("phase"), reading_now=P_.get("reading_now"),
                                             reading_if_turns=P_.get("reading_if_turns"), people=P_.get("people"),
-                                            life=L_.get("life"), arrivals=L_.get("arrivals"), why=L_.get("why"))))
+                                            life=L_.get("life"), arrivals=L_.get("arrivals"), why=L_.get("why"),
+                                            supply_pct=P_.get("supply_pct"), units_due_5y=P_.get("units_due_5y"))))
     doc = dict(engine=str(cfg["version"]) + "+v3-shadow", data_as_of=str(cfg["data"]["complete_to"]),
                note="Engine v3 side by side: nothing here replaces today's scores until Raed decides (spec: Atlas Engine v3, score structure).",
                dubai_outlook=dict(projects=int(len(D)), tested=cal.get("dubai", {}), file="out/v3/outlook-dubai.csv",

@@ -70,3 +70,13 @@ Each run writes runs/<area>/<stamp>/ (scores.csv, project_signals.csv, checks.js
   Forward file); out/engine-accuracy.json written by every published run and by the Health report, in the Lens's shape.
 - Developer details (shown, not scored): developer_name, developer_registered, developer_licence_expiry from the 1 Dec 2026 DLD
   developers list (engine.yaml data.developers_file).
+
+
+## Known data quirks (checked 10 Dec 2026)
+
+- Sales store: 5,760 sales dated before 2000 (old DLD registrations, one with a Hijri-era year). No score reads before 2006.
+- Project rents: 2,224 leases start after the data date (registered ahead, to 2034). Scoring reads only leases started by the
+  scoring date (engine.py).
+- Area rent table (data/dubai/rent_area_year.csv): a few rows with years outside 2010-2026 (up to 2204); every reader
+  keeps 2008-2026 only. It mixes offices and warehouses with homes: yields outside 2-12% are left out (phase.py). A
+  homes-only Ejari export will replace it.

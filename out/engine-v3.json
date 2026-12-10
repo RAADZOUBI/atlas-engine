@@ -306,7 +306,9 @@
     "people": 7.0,
     "life": 56,
     "arrivals": 100,
-    "why": "7 shops, cafes and services within a 10-minute walk · 3 chain brands within 1.5 km · metro or tram 1.0 km · beach 2.4 km · 2 schools and clinics within 2 km"
+    "why": "7 shops, cafes and services within a 10-minute walk · 3 chain brands within 1.5 km · metro or tram 1.0 km · beach 2.4 km · 2 schools and clinics within 2 km",
+    "supply_pct": 46.0,
+    "units_due_5y": 7375
    }
   },
   {
@@ -340,7 +342,9 @@
     "people": 33.0,
     "life": 85,
     "arrivals": 59,
-    "why": "37 shops, cafes and services within a 10-minute walk · 37 chain brands within 1.5 km · metro or tram 1.0 km · 14 schools and clinics within 2 km"
+    "why": "37 shops, cafes and services within a 10-minute walk · 37 chain brands within 1.5 km · metro or tram 1.0 km · 14 schools and clinics within 2 km",
+    "supply_pct": 56.0,
+    "units_due_5y": 25361
    }
   },
   {
@@ -374,7 +378,9 @@
     "people": 17.0,
     "life": 57,
     "arrivals": 77,
-    "why": "19 shops, cafes and services within a 10-minute walk · 7 chain brands within 1.5 km · no metro or tram within 3 km · 8 schools and clinics within 2 km"
+    "why": "19 shops, cafes and services within a 10-minute walk · 7 chain brands within 1.5 km · no metro or tram within 3 km · 8 schools and clinics within 2 km",
+    "supply_pct": 101.0,
+    "units_due_5y": 37229
    }
   }
  ]
