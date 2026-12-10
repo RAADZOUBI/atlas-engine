@@ -235,8 +235,9 @@ def build(B, cfg, areas, today_date=None):
             for a in doc["phase"]["areas"]:
                 v = sc.get(str(a["area"]).lower())
                 a["area_score"] = None if v is None or pd.isna(v) else float(v)
-        from . import graph
+        from . import graph, why
         graph.build(B, cfg, areas)
+        why.build(B, cfg, areas)              # "why this score": each score's parts (out/engine-why.json)
         for a in doc["outlook"]["areas"]:          # the Desk shows each building's Life rank; its line stays in engine-outlook.json
             a["buildings"] = [{k: v for k, v in b.items() if k != "life_why"} for b in a["buildings"]]
     json.dump(doc, open(f"{B}/out/engine-today.json", "w"), ensure_ascii=False, default=str, separators=(",", ":"))

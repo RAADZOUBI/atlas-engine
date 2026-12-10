@@ -143,6 +143,7 @@ publish:                           # `python3 -m atlas_engine publish`: the file
     jvc-map.geojson: out/jvc/jvc-map.geojson
     forward-scores-dubai.csv: out/forward_scores.csv
     engine-accuracy.json: out/engine-accuracy.json
-    engine-today.json: out/engine-today.json
+    engine-today.json: out/engine-today.json        # the Desk's Yesterday / Today / Tomorrow (`today` command)
     engine-outlook.json: out/engine-outlook.json
-    engine-graph.json: out/engine-graph.json        # the Desk's Yesterday / Today / Tomorrow (`today` command)
+    engine-graph.json: out/engine-graph.json
+    engine-why.json: out/engine-why.json            # the Desk's Engine tab: why this score (`why`, run by `today`)

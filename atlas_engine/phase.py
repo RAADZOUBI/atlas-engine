@@ -113,6 +113,9 @@ def build(B, cfg, write=True):
     lay = {"holding": rk("holding"), "occupancy": rk("occupancy"), "renewals": rk("renewal_share")}
     cur["people"] = (pd.concat(lay, axis=1).mean(axis=1, skipna=True).rank(pct=True) * 100).round()
     cur["holding_rank"] = (lay["holding"] * 100).round()
+    # the parts, kept for "why this score": the two ranks the reading is read from, and the other two People ranks
+    cur["price_rank"], cur["momentum_rank"], cur["momentum_read"] = 100 * PR, 100 * MO, cur.momentum.notna()
+    cur["occupancy_rank"], cur["renewals_rank"] = 100 * lay["occupancy"], 100 * lay["renewals"]
     cur["yield_rank"] = (rk("yield") * 100).round()
     cur = cur.sort_values("reading_now", ascending=False)
     SA = supply_ahead(B, end)
@@ -143,7 +146,9 @@ def build(B, cfg, write=True):
                          people=_r(v.people, 0), holding=_r(v.holding_rank, 0), yield_rank=_r(v.yield_rank, 0),
                          life=L.get("life"), arrivals=L.get("arrivals"), life_why=L.get("why"),
                          supply_pct=_r(v.supply_pct, 0), units_due_5y=None if pd.isna(v.units_due_5y) else int(v.units_due_5y),
-                         supply_rank=_r(v.supply_rank, 0), labels=labels))
+                         supply_rank=_r(v.supply_rank, 0), labels=labels,
+                         parts=dict(price_rank=_r(v.price_rank, 2), momentum_rank=_r(v.momentum_rank, 2), momentum_read=bool(v.momentum_read),
+                                    occupancy_rank=_r(v.occupancy_rank, 0), renewals_rank=_r(v.renewals_rank, 0))))
     hist = [dict(year=int(i), phase=v.phase, price_change_pct=_r(100 * (np.exp(v.dP) - 1)), sales_change_pct=_r(100 * (np.exp(v.dV) - 1)),
                  offplan_share_pct=_r(100 * v.offplan, 0), to_date=str(end.date()) if i == y else None) for i, v in ph.iterrows()]
     H3 = pd.read_parquet(f"{B}/data/store/tx.parquet", columns=["grp", "date", "ptype", "usage"])

@@ -143,12 +143,15 @@ def dubai_outlook(B, cfg):
     comb = comb.where(F.area_score.notna(), F.forward_score.rank(pct=True))
     F["outlook_dubai"] = (100 * comb.rank(pct=True)).round()
     F["outlook_dubai_basis"] = np.where(F.area_score.notna(), "area and project", "project only (area not read)")
+    F["r_reading"], F["r_people"], F["r_life"] = r("reading"), r("people"), r("life")      # parts, kept for "why this score"
+    F["area_part"], F["project_part"], F["combined"] = 0.5 * F.area_score.rank(pct=True), 0.5 * F.fwd_in_area, comb
     fifth = F.outlook_dubai.map(lambda x: _band(x, FIFTHS) if pd.notna(x) else "")
     F["odds_beat_dubai_1y_pct"] = fifth.map(lambda b: cal["1c"].get(b, {}).get("beat_dubai_pct"))
     F["odds_beat_dubai_3y_pct"] = fifth.map(lambda b: cal["3c"].get(b, {}).get("beat_dubai_pct"))
     F["area_score"] = (100 * F.area_score).round()
     cols = ["pn", "name", "area_l", "outlook_dubai", "outlook_dubai_basis", "odds_beat_dubai_1y_pct", "odds_beat_dubai_3y_pct",
-            "area_score", "reading", "people", "life", "forward_score", "forward_vs_area_pct", "timing_learned"]
+            "area_score", "reading", "people", "life", "forward_score", "forward_vs_area_pct", "timing_learned",
+            "r_reading", "r_people", "r_life", "fwd_in_area", "area_part", "project_part", "combined"]
     out = F[[c for c in cols if c in F.columns]].sort_values("outlook_dubai", ascending=False)
     os.makedirs(f"{B}/out/v3", exist_ok=True)
     out.to_csv(f"{B}/out/v3/outlook-dubai.csv", index=False)
@@ -163,7 +166,8 @@ def forward_min5(B, cfg, force=False):
     end = pd.Timestamp(cfg["data"]["complete_to"])
     out = f"{B}/out/v3/forward_scores_min5.csv"
     stamp = f"{B}/data/cache/forward_panel_min5.{end.date()}.parquet"
-    if os.path.exists(out) and os.path.exists(stamp) and not force:
+    parts = f"{B}/out/v3/forward_parts_min5.csv"
+    if os.path.exists(out) and os.path.exists(stamp) and os.path.exists(parts) and not force:
         return pd.read_csv(out)
     forward.configure(B)
     old, forward.MIN_N6 = forward.MIN_N6, int(cfg.get("v3", {}).get("forward_min_sales_6m", 5))
@@ -177,6 +181,10 @@ def forward_min5(B, cfg, force=False):
     now["name"] = now.pn.map(names)
     os.makedirs(f"{B}/out/v3", exist_ok=True)
     now[["pn", "name", "area_l", "n6"] + [c for c in FORWARD_COLS if c in now]].to_csv(out, index=False)
+    pc = ["pn", "name", "area_l", "n6", "pred", "rel_area", "an_median", "an_n", "an_beat", "an_list", "b", "s", "s_pct", "forward_score",
+          "part_model", "part_cheap", "part_centre", "part_lookalike", "c_bias", "path_stage", "price_pos", "path_next", "timing_learned"]
+    pc += forward.FEATURES + [f"c_{f}" for f in forward.FEATURES]
+    now[[c for c in pc if c in now]].to_csv(parts, index=False)          # for "why this score" (atlas_engine/why.py)
     return now
 
 

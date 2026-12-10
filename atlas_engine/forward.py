@@ -232,7 +232,11 @@ def predict_now(P, at):
     X = now[FEATURES]
     now["pred"], now["lo"], now["hi"] = M["mid"].predict(X), M["lo"].predict(X), M["hi"].predict(X)
     now["lo"], now["hi"] = np.minimum(now.lo, now.pred), np.maximum(now.hi, now.pred)
-    contrib = M["mid"].predict(X, pred_contrib=True)[:, :-1]
+    full = M["mid"].predict(X, pred_contrib=True)
+    contrib = full[:, :-1]
+    for i, f in enumerate(FEATURES):          # each input's own push on the model's figure (kept for "why this score")
+        now[f"c_{f}"] = contrib[:, i]
+    now["c_bias"] = full[:, -1]
     reasons = []
     for row in contrib:
         top = np.argsort(-np.abs(row))[:3]
@@ -400,6 +404,13 @@ def score_now_v2(P, at, names=None, B="."):
     now = now.join(analogs(pool, now, names=names))
     now["s"] = score_v2(now); now["s_pct"] = now.s.rank(pct=True)
     now["forward_score"] = (10 * (now.s_pct - 0.5 / len(now))).round(1)
+    # the score's parts, which add up to s exactly (one date): the model, the cheaper-than-its-area rule, the look-alikes,
+    # and the small centring of the blend; in standard deviations across Dubai's projects
+    sb, mb = now.b.std() + 1e-9, now.b.mean()
+    now["part_model"] = W_MODEL * _z(now.pred) / sb
+    now["part_cheap"] = (1 - W_MODEL) * _z(-np.log(now.rel_area)) / sb
+    now["part_centre"] = -mb / sb
+    now["part_lookalike"] = W_ANALOG * _z(now.an_median)
     ctr = np.interp(now.s_pct, *cur)
     down = (now.pred - np.minimum(now.lo, now.pred)).clip(lower=0.005); up = (np.maximum(now.hi, now.pred) - now.pred).clip(lower=0.005)
     now["forward_vs_area_pct"] = (100 * ctr).round(1)

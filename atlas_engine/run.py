@@ -5,6 +5,7 @@
   python3 -m atlas_engine add-project AREA --pn N [--lat .. --lon .. --name ..]
   python3 -m atlas_engine add-area-pins AREA          key every pinned project in the area's pack
   python3 -m atlas_engine score AREA [--legacy] [--as-of YYYY-MM-DD] [--no-publish]
+  python3 -m atlas_engine why                         each published score broken into its parts -> out/engine-why.json
   python3 -m atlas_engine graph                       the engine as boxes and arrows for the Desk's Engine tab -> out/engine-graph.json
   python3 -m atlas_engine proof                       every score re-tested on the clean outcome -> out/proof.json, engine-accuracy.json
   python3 -m atlas_engine v3                          engine v3 side by side (Outlook, odds, rating v3, area layer) -> out/v3/
@@ -171,6 +172,7 @@ def main(argv=None):
     sp.add_parser("v3")
     sp.add_parser("proof")
     sp.add_parser("graph")
+    sp.add_parser("why")
     sp.add_parser("phase")
     sp.add_parser("today")
     a = sp.add_parser("publish"); a.add_argument("--to", help="the app repo (default: publish.to in engine.yaml)")
@@ -222,6 +224,10 @@ def main(argv=None):
         print("promoted:", d["promoted"] or "none (the current set-up stays)")
     elif x.cmd == "map":
         print(mapfile.build(B, x.area, areas))
+    elif x.cmd == "why":
+        from . import why
+        d = why.build(B, cfg, areas)
+        print(f"engine-why.json: {len(d['areas'])} areas, {len(d['buildings'])} buildings, {len(d['projects'])} projects")
     elif x.cmd == "graph":
         from . import graph
         d = graph.build(B, cfg, areas)

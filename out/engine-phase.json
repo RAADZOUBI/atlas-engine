@@ -219,7 +219,14 @@
    "supply_rank": 2.0,
    "labels": [
     "held_up_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 1.64,
+    "momentum_rank": 100.0,
+    "momentum_read": true,
+    "occupancy_rank": 77.0,
+    "renewals_rank": 80.0
+   }
   },
   {
    "area": "Dubai Investment Park First",
@@ -242,7 +249,14 @@
    "labels": [
     "held_up_in_last_fall",
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 3.28,
+    "momentum_rank": 98.15,
+    "momentum_read": true,
+    "occupancy_rank": 92.0,
+    "renewals_rank": 82.0
+   }
   },
   {
    "area": "Al Warsan First",
@@ -266,7 +280,14 @@
     "held_up_in_last_fall",
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 9.84,
+    "momentum_rank": 94.44,
+    "momentum_read": true,
+    "occupancy_rank": 92.0,
+    "renewals_rank": 68.0
+   }
   },
   {
    "area": "Wadi Al Safa 2",
@@ -289,7 +310,14 @@
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 16.39,
+    "momentum_rank": 87.04,
+    "momentum_read": true,
+    "occupancy_rank": 58.0,
+    "renewals_rank": 52.0
+   }
   },
   {
    "area": "Nadd Hessa",
@@ -314,7 +342,14 @@
     "high_life",
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 6.56,
+    "momentum_rank": 79.63,
+    "momentum_read": true,
+    "occupancy_rank": 67.0,
+    "renewals_rank": 77.0
+   }
   },
   {
    "area": "Wadi Al Safa 7",
@@ -337,7 +372,14 @@
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 8.2,
+    "momentum_rank": 77.78,
+    "momentum_read": true,
+    "occupancy_rank": 92.0,
+    "renewals_rank": 58.0
+   }
   },
   {
    "area": "Madinat Hind 4",
@@ -360,7 +402,14 @@
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 11.48,
+    "momentum_rank": 75.93,
+    "momentum_read": true,
+    "occupancy_rank": 81.0,
+    "renewals_rank": 27.0
+   }
   },
   {
    "area": "Warsan Fourth",
@@ -385,7 +434,14 @@
     "heavy_supply_ahead",
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 13.11,
+    "momentum_rank": 74.07,
+    "momentum_read": true,
+    "occupancy_rank": 92.0,
+    "renewals_rank": 57.0
+   }
   },
   {
    "area": "Al Yelayiss 2",
@@ -405,7 +461,14 @@
    "supply_pct": 69.0,
    "units_due_5y": 5004,
    "supply_rank": 44.0,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 31.15,
+    "momentum_rank": 81.48,
+    "momentum_read": true,
+    "occupancy_rank": 52.0,
+    "renewals_rank": 55.0
+   }
   },
   {
    "area": "Al Thanyah First",
@@ -430,7 +493,14 @@
     "high_life",
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 4.92,
+    "momentum_rank": 66.67,
+    "momentum_read": true,
+    "occupancy_rank": 73.0,
+    "renewals_rank": 72.0
+   }
   },
   {
    "area": "Jabal Ali Industrial Second",
@@ -452,7 +522,14 @@
    "supply_rank": 73.0,
    "labels": [
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 42.62,
+    "momentum_rank": 85.19,
+    "momentum_read": true,
+    "occupancy_rank": 46.0,
+    "renewals_rank": 12.0
+   }
   },
   {
    "area": "Al Barshaa South Second",
@@ -474,7 +551,14 @@
    "supply_rank": 94.0,
    "labels": [
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 45.9,
+    "momentum_rank": 83.33,
+    "momentum_read": true,
+    "occupancy_rank": 10.0,
+    "renewals_rank": 13.0
+   }
   },
   {
    "area": "Ras Al Khor Industrial First",
@@ -496,7 +580,14 @@
    "supply_rank": null,
    "labels": [
     "held_up_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 67.21,
+    "momentum_rank": 92.59,
+    "momentum_read": true,
+    "occupancy_rank": null,
+    "renewals_rank": 83.0
+   }
   },
   {
    "area": "Al Thanyah Third",
@@ -519,7 +610,14 @@
    "labels": [
     "held_up_in_last_fall",
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 63.93,
+    "momentum_rank": 88.89,
+    "momentum_read": true,
+    "occupancy_rank": 79.0,
+    "renewals_rank": 62.0
+   }
   },
   {
    "area": "Al Hebiah Fourth",
@@ -542,7 +640,14 @@
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 18.03,
+    "momentum_rank": 64.81,
+    "momentum_read": true,
+    "occupancy_rank": 33.0,
+    "renewals_rank": 50.0
+   }
   },
   {
    "area": "Al Barshaa South Third",
@@ -565,7 +670,14 @@
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 34.43,
+    "momentum_rank": 68.52,
+    "momentum_read": true,
+    "occupancy_rank": 56.0,
+    "renewals_rank": 53.0
+   }
   },
   {
    "area": "Al Hebiah Fifth",
@@ -585,7 +697,14 @@
    "supply_pct": 26.0,
    "units_due_5y": 3481,
    "supply_rank": 17.0,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 49.18,
+    "momentum_rank": 72.22,
+    "momentum_read": true,
+    "occupancy_rank": 6.0,
+    "renewals_rank": 37.0
+   }
   },
   {
    "area": "Al Hebiah First",
@@ -607,7 +726,14 @@
    "supply_rank": 96.0,
    "labels": [
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 47.54,
+    "momentum_rank": 70.37,
+    "momentum_read": true,
+    "occupancy_rank": 71.0,
+    "renewals_rank": 42.0
+   }
   },
   {
    "area": "Al Safouh Second",
@@ -629,7 +755,14 @@
    "supply_rank": null,
    "labels": [
     "held_up_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 88.52,
+    "momentum_rank": 90.74,
+    "momentum_read": true,
+    "occupancy_rank": 62.0,
+    "renewals_rank": 90.0
+   }
   },
   {
    "area": "Jumeirah Second",
@@ -652,7 +785,14 @@
    "labels": [
     "held_up_in_last_fall",
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 100.0,
+    "momentum_rank": 96.3,
+    "momentum_read": true,
+    "occupancy_rank": null,
+    "renewals_rank": 88.0
+   }
   },
   {
    "area": "Me'Aisem First",
@@ -672,7 +812,14 @@
    "supply_pct": 71.0,
    "units_due_5y": 6789,
    "supply_rank": 46.0,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 21.31,
+    "momentum_rank": 55.56,
+    "momentum_read": true,
+    "occupancy_rank": 44.0,
+    "renewals_rank": 43.0
+   }
   },
   {
    "area": "Nad Al Hamar",
@@ -694,7 +841,14 @@
    "supply_rank": null,
    "labels": [
     "held_up_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 14.75,
+    "momentum_rank": 50.0,
+    "momentum_read": false,
+    "occupancy_rank": null,
+    "renewals_rank": 95.0
+   }
   },
   {
    "area": "Madinat Al Mataar",
@@ -718,7 +872,14 @@
     "heavy_supply_ahead",
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 40.98,
+    "momentum_rank": 61.11,
+    "momentum_read": true,
+    "occupancy_rank": 35.0,
+    "renewals_rank": 48.0
+   }
   },
   {
    "area": "Al Hebiah Second",
@@ -742,7 +903,14 @@
     "heavy_supply_ahead",
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 32.79,
+    "momentum_rank": 51.85,
+    "momentum_read": true,
+    "occupancy_rank": 42.0,
+    "renewals_rank": 10.0
+   }
   },
   {
    "area": "Jabal Ali First",
@@ -766,7 +934,14 @@
     "held_up_in_last_fall",
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 36.07,
+    "momentum_rank": 50.0,
+    "momentum_read": true,
+    "occupancy_rank": 83.0,
+    "renewals_rank": 73.0
+   }
   },
   {
    "area": "Wadi Al Safa 4",
@@ -788,7 +963,14 @@
    "supply_rank": 100.0,
    "labels": [
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 44.26,
+    "momentum_rank": 53.7,
+    "momentum_read": true,
+    "occupancy_rank": 4.0,
+    "renewals_rank": 5.0
+   }
   },
   {
    "area": "Al Barsha South Fifth",
@@ -810,7 +992,14 @@
    "supply_rank": 81.0,
    "labels": [
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 37.7,
+    "momentum_rank": 48.15,
+    "momentum_read": true,
+    "occupancy_rank": 17.0,
+    "renewals_rank": 20.0
+   }
   },
   {
    "area": "Al Barsha First",
@@ -832,7 +1021,14 @@
    "supply_rank": null,
    "labels": [
     "held_up_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 50.82,
+    "momentum_rank": 50.0,
+    "momentum_read": false,
+    "occupancy_rank": 92.0,
+    "renewals_rank": 75.0
+   }
   },
   {
    "area": "Al Yufrah 1",
@@ -852,7 +1048,14 @@
    "supply_pct": null,
    "units_due_5y": null,
    "supply_rank": null,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 52.46,
+    "momentum_rank": 50.0,
+    "momentum_read": false,
+    "occupancy_rank": null,
+    "renewals_rank": 3.0
+   }
   },
   {
    "area": "Bukadra",
@@ -874,7 +1077,14 @@
    "supply_rank": null,
    "labels": [
     "held_up_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 72.13,
+    "momentum_rank": 59.26,
+    "momentum_read": true,
+    "occupancy_rank": null,
+    "renewals_rank": 100.0
+   }
   },
   {
    "area": "Saih Shuaib 1",
@@ -894,7 +1104,14 @@
    "supply_pct": null,
    "units_due_5y": null,
    "supply_rank": null,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 54.1,
+    "momentum_rank": 50.0,
+    "momentum_read": false,
+    "occupancy_rank": null,
+    "renewals_rank": 47.0
+   }
   },
   {
    "area": "Um Suqaim Third",
@@ -917,7 +1134,14 @@
    "labels": [
     "high_life",
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 75.41,
+    "momentum_rank": 57.41,
+    "momentum_read": true,
+    "occupancy_rank": 27.0,
+    "renewals_rank": 33.0
+   }
   },
   {
    "area": "Saih Shuaib 2",
@@ -939,7 +1163,14 @@
    "supply_rank": null,
    "labels": [
     "held_up_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 24.59,
+    "momentum_rank": 31.48,
+    "momentum_read": true,
+    "occupancy_rank": null,
+    "renewals_rank": 97.0
+   }
   },
   {
    "area": "Dubai Investment Park Second",
@@ -961,7 +1192,14 @@
    "supply_rank": 83.0,
    "labels": [
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 22.95,
+    "momentum_rank": 27.78,
+    "momentum_read": true,
+    "occupancy_rank": 92.0,
+    "renewals_rank": 63.0
+   }
   },
   {
    "area": "Al Safouh First",
@@ -984,7 +1222,14 @@
    "labels": [
     "held_up_in_last_fall",
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 70.49,
+    "momentum_rank": 50.0,
+    "momentum_read": false,
+    "occupancy_rank": 50.0,
+    "renewals_rank": 85.0
+   }
   },
   {
    "area": "Palm Jumeirah",
@@ -1006,7 +1251,14 @@
    "supply_rank": 19.0,
    "labels": [
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 96.72,
+    "momentum_rank": 62.96,
+    "momentum_read": true,
+    "occupancy_rank": 25.0,
+    "renewals_rank": 25.0
+   }
   },
   {
    "area": "Al Satwa",
@@ -1029,7 +1281,14 @@
    "labels": [
     "held_up_in_last_fall",
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 60.66,
+    "momentum_rank": 44.44,
+    "momentum_read": true,
+    "occupancy_rank": 92.0,
+    "renewals_rank": 70.0
+   }
   },
   {
    "area": "Hadaeq Sheikh Mohammed Bin Rashid",
@@ -1049,7 +1308,14 @@
    "supply_pct": 126.0,
    "units_due_5y": 12302,
    "supply_rank": 65.0,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 65.57,
+    "momentum_rank": 46.3,
+    "momentum_read": true,
+    "occupancy_rank": 48.0,
+    "renewals_rank": 15.0
+   }
   },
   {
    "area": "Al Kifaf",
@@ -1069,7 +1335,14 @@
    "supply_pct": 74.0,
    "units_due_5y": 1762,
    "supply_rank": 50.0,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 59.02,
+    "momentum_rank": 37.04,
+    "momentum_read": true,
+    "occupancy_rank": 15.0,
+    "renewals_rank": 18.0
+   }
   },
   {
    "area": "Wadi Al Safa 3",
@@ -1091,7 +1364,14 @@
    "supply_rank": 90.0,
    "labels": [
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 27.87,
+    "momentum_rank": 20.37,
+    "momentum_read": true,
+    "occupancy_rank": 63.0,
+    "renewals_rank": 28.0
+   }
   },
   {
    "area": "Wadi Al Safa 5",
@@ -1113,7 +1393,14 @@
    "supply_rank": 85.0,
    "labels": [
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 26.23,
+    "momentum_rank": 18.52,
+    "momentum_read": true,
+    "occupancy_rank": 69.0,
+    "renewals_rank": 60.0
+   }
   },
   {
    "area": "Trade Center First",
@@ -1139,7 +1426,14 @@
     "heavy_supply_ahead",
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 90.16,
+    "momentum_rank": 50.0,
+    "momentum_read": false,
+    "occupancy_rank": 92.0,
+    "renewals_rank": 92.0
+   }
   },
   {
    "area": "Al Hebiah Third",
@@ -1159,7 +1453,14 @@
    "supply_pct": 25.0,
    "units_due_5y": 2557,
    "supply_rank": 12.0,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 39.34,
+    "momentum_rank": 24.07,
+    "momentum_read": true,
+    "occupancy_rank": 40.0,
+    "renewals_rank": 22.0
+   }
   },
   {
    "area": "Al Thanyah Fifth",
@@ -1181,7 +1482,14 @@
    "supply_rank": 40.0,
    "labels": [
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 62.3,
+    "momentum_rank": 33.33,
+    "momentum_read": true,
+    "occupancy_rank": 13.0,
+    "renewals_rank": 45.0
+   }
   },
   {
    "area": "Madinat Dubai Almelaheyah",
@@ -1204,7 +1512,14 @@
    "labels": [
     "held_up_in_last_fall",
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 83.61,
+    "momentum_rank": 42.59,
+    "momentum_read": true,
+    "occupancy_rank": 65.0,
+    "renewals_rank": 87.0
+   }
   },
   {
    "area": "Trade Center Second",
@@ -1227,7 +1542,14 @@
    "labels": [
     "held_up_in_last_fall",
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 98.36,
+    "momentum_rank": 50.0,
+    "momentum_read": false,
+    "occupancy_rank": null,
+    "renewals_rank": 98.0
+   }
   },
   {
    "area": "Palm Deira",
@@ -1247,7 +1569,14 @@
    "supply_pct": null,
    "units_due_5y": 9198,
    "supply_rank": null,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 77.05,
+    "momentum_rank": 38.89,
+    "momentum_read": true,
+    "occupancy_rank": 2.0,
+    "renewals_rank": 2.0
+   }
   },
   {
    "area": "Al Wasl",
@@ -1269,7 +1598,14 @@
    "supply_rank": 58.0,
    "labels": [
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 86.89,
+    "momentum_rank": 40.74,
+    "momentum_read": true,
+    "occupancy_rank": 31.0,
+    "renewals_rank": 67.0
+   }
   },
   {
    "area": "Al Barsha South Fourth",
@@ -1292,7 +1628,14 @@
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 29.51,
+    "momentum_rank": 11.11,
+    "momentum_read": true,
+    "occupancy_rank": 37.0,
+    "renewals_rank": 17.0
+   }
   },
   {
    "area": "Mirdif",
@@ -1314,7 +1657,14 @@
    "supply_rank": 6.0,
    "labels": [
     "held_up_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 19.67,
+    "momentum_rank": 5.56,
+    "momentum_read": true,
+    "occupancy_rank": 92.0,
+    "renewals_rank": 93.0
+   }
   },
   {
    "area": "Nad Al Shiba First",
@@ -1334,7 +1684,14 @@
    "supply_pct": 82.0,
    "units_due_5y": 1297,
    "supply_rank": 54.0,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 91.8,
+    "momentum_rank": 35.19,
+    "momentum_read": true,
+    "occupancy_rank": 54.0,
+    "renewals_rank": 30.0
+   }
   },
   {
    "area": "Al Khairan First",
@@ -1354,7 +1711,14 @@
    "supply_pct": 46.0,
    "units_due_5y": 7375,
    "supply_rank": 27.0,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 73.77,
+    "momentum_rank": 25.93,
+    "momentum_read": true,
+    "occupancy_rank": 21.0,
+    "renewals_rank": 23.0
+   }
   },
   {
    "area": "Business Bay",
@@ -1378,7 +1742,14 @@
     "high_life",
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 68.85,
+    "momentum_rank": 22.22,
+    "momentum_read": true,
+    "occupancy_rank": 12.0,
+    "renewals_rank": 35.0
+   }
   },
   {
    "area": "Al Merkadh",
@@ -1401,7 +1772,14 @@
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
-   ]
+   ],
+   "parts": {
+    "price_rank": 57.38,
+    "momentum_rank": 12.96,
+    "momentum_read": true,
+    "occupancy_rank": 19.0,
+    "renewals_rank": 8.0
+   }
   },
   {
    "area": "Palm Jabal Ali",
@@ -1421,7 +1799,14 @@
    "supply_pct": null,
    "units_due_5y": null,
    "supply_rank": null,
-   "labels": []
+   "labels": [],
+   "parts": {
+    "price_rank": 93.44,
+    "momentum_rank": 29.63,
+    "momentum_read": true,
+    "occupancy_rank": null,
+    "renewals_rank": null
+   }
   },
   {
    "area": "Al Jadaf",
@@ -1443,7 +1828,14 @@
    "supply_rank": 52.0,
    "labels": [
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 55.74,
+    "momentum_rank": 3.7,
+    "momentum_read": true,
+    "occupancy_rank": 60.0,
+    "renewals_rank": 65.0
+   }
   },
   {
    "area": "Marsa Dubai",
@@ -1465,7 +1857,14 @@
    "supply_rank": 31.0,
    "labels": [
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 78.69,
+    "momentum_rank": 14.81,
+    "momentum_read": true,
+    "occupancy_rank": 38.0,
+    "renewals_rank": 38.0
+   }
   },
   {
    "area": "Burj Khalifa",
@@ -1487,7 +1886,14 @@
    "supply_rank": 21.0,
    "labels": [
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 80.33,
+    "momentum_rank": 9.26,
+    "momentum_read": true,
+    "occupancy_rank": 23.0,
+    "renewals_rank": 32.0
+   }
   },
   {
    "area": "Jumeirah First",
@@ -1509,7 +1915,14 @@
    "supply_rank": 10.0,
    "labels": [
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 95.08,
+    "momentum_rank": 16.67,
+    "momentum_read": true,
+    "occupancy_rank": 75.0,
+    "renewals_rank": 78.0
+   }
   },
   {
    "area": "Zaabeel First",
@@ -1532,7 +1945,14 @@
    "labels": [
     "high_life",
     "heavy_supply_ahead"
-   ]
+   ],
+   "parts": {
+    "price_rank": 81.97,
+    "momentum_rank": 7.41,
+    "momentum_read": true,
+    "occupancy_rank": 8.0,
+    "renewals_rank": 7.0
+   }
   },
   {
    "area": "Zaabeel Second",
@@ -1554,7 +1974,14 @@
    "supply_rank": 29.0,
    "labels": [
     "high_life"
-   ]
+   ],
+   "parts": {
+    "price_rank": 85.25,
+    "momentum_rank": 1.85,
+    "momentum_read": true,
+    "occupancy_rank": 29.0,
+    "renewals_rank": 40.0
+   }
   }
  ],
  "notes": [
