@@ -25,6 +25,7 @@ areas are in `atlas_engine/config/areas.yaml`. Python 3.10+, pandas, numpy, pyar
     python3 -m atlas_engine learn                           # learning loop: test alternative set-ups; a proven winner is written into engine.yaml `forward:`
     python3 -m atlas_engine proof                           # every score re-tested on the clean outcome -> out/proof.json, engine-accuracy.json
     python3 -m atlas_engine v3                              # engine v3 side by side: Outlook, odds, rating v3, area layer -> out/v3/
+    python3 -m atlas_engine graph                           # the engine as boxes and arrows, with proofs -> out/engine-graph.json (the Desk's Engine tab)
     python3 -m atlas_engine life                            # Life Gravity per area and engine building -> out/engine-life.json
     python3 -m atlas_engine phase                           # Dubai market phase and each area's phase reading -> out/engine-phase.json
     python3 -m atlas_engine today                           # the Desk's Yesterday / Today / Tomorrow, with the phase -> out/engine-today.json

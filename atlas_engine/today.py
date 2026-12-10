@@ -229,6 +229,14 @@ def build(B, cfg, areas, today_date=None):
         v3.build(B, cfg, areas)
         o = v3.outlook_doc(B, cfg, areas)
         doc["outlook"] = {k: v for k, v in o.items() if k not in ("engine", "data_as_of")}
+        od = f"{B}/out/v3/outlook-dubai.csv"
+        if doc.get("phase") and os.path.exists(od):   # each area's Area score (phase reading, People, Life), for the Engine tab
+            sc = pd.read_csv(od).dropna(subset=["area_score"]).groupby("area_l")["area_score"].first()
+            for a in doc["phase"]["areas"]:
+                v = sc.get(str(a["area"]).lower())
+                a["area_score"] = None if v is None or pd.isna(v) else float(v)
+        from . import graph
+        graph.build(B, cfg, areas)
         for a in doc["outlook"]["areas"]:          # the Desk shows each building's Life rank; its line stays in engine-outlook.json
             a["buildings"] = [{k: v for k, v in b.items() if k != "life_why"} for b in a["buildings"]]
     json.dump(doc, open(f"{B}/out/engine-today.json", "w"), ensure_ascii=False, default=str, separators=(",", ":"))
