@@ -44,6 +44,7 @@ def build(B, cfg, areas, write=True):
     LB = pd.read_csv(f"{B}/out/life_buildings.csv", dtype={"dld_project_no": str}).set_index("engine_building_key") \
         if os.path.exists(f"{B}/out/life_buildings.csv") else pd.DataFrame()
     caps = cfg["rating"]["cap"]
+    D = dubai_outlook(B, cfg).set_index("pn")
     summary = []
     os.makedirs(f"{B}/out/v3", exist_ok=True)
     for aid, A in areas.items():
@@ -68,6 +69,9 @@ def build(B, cfg, areas, write=True):
         T["value_signal"] = (100 * np.where(T.alpha.notna(), v_a, v_q)).round()
         T["value_signal_source"] = np.where(T.alpha.notna(), "alpha", np.where(T.asset.notna(), "cheap_vs_area", ""))
         T["outlook_fifth"] = T.outlook.map(lambda x: _band(x, FIFTHS) if pd.notna(x) else "")
+        pn_ = pd.to_numeric(T.dld_project_no, errors="coerce")
+        T["outlook_dubai"] = pn_.map(D.outlook_dubai)
+        T["odds_beat_dubai_1y_pct"], T["odds_beat_dubai_3y_pct"] = pn_.map(D.odds_beat_dubai_1y_pct), pn_.map(D.odds_beat_dubai_3y_pct)
         thin = T.outlook_source == "forward (5-9 sales)"
         T["odds_beat_area_1y_pct"] = [cal["bands_5_9_sales"]["1c"].get(b, {}).get("beat_area_pct") if t else cal["bands"]["1c"].get(b, {}).get("beat_area_pct")
                                       for b, t in zip(T.outlook_fifth, thin)]
@@ -90,7 +94,7 @@ def build(B, cfg, areas, write=True):
             T["life_why"] = T.engine_building_key.map(LB.why)
         T["data_as_of"], T["engine_version"] = str(cfg["data"]["complete_to"]), str(cfg["version"]) + "+v3-shadow"
         cols = ["engine_building_key", "name", "dld_project_no", "area", "outlook", "outlook_source", "outlook_fifth",
-                "odds_beat_area_1y_pct", "odds_beat_area_3y_pct", "forward_vs_area_pct", "value_signal", "value_signal_source", "rating_v3", "rating_v3_uncapped", "rating",
+                "odds_beat_area_1y_pct", "odds_beat_area_3y_pct", "outlook_dubai", "odds_beat_dubai_1y_pct", "odds_beat_dubai_3y_pct", "forward_vs_area_pct", "value_signal", "value_signal_source", "rating_v3", "rating_v3_uncapped", "rating",
                 "timing_v3", "timing_v3_basis", "risk", "quality", "liquidity", "pulse_zone", "value_yield", "life_in_area", "life_why",
                 "area_phase", "area_reading_now", "area_reading_if_turns", "area_people", "area_life", "area_arrivals", "area_labels",
                 "area_life_why", "market_atlas", "data_as_of", "engine_version"]
@@ -109,7 +113,41 @@ def build(B, cfg, areas, write=True):
                                             life=L_.get("life"), arrivals=L_.get("arrivals"), why=L_.get("why"))))
     doc = dict(engine=str(cfg["version"]) + "+v3-shadow", data_as_of=str(cfg["data"]["complete_to"]),
                note="Engine v3 side by side: nothing here replaces today's scores until Raed decides (spec: Atlas Engine v3, score structure).",
+               dubai_outlook=dict(projects=int(len(D)), tested=cal.get("dubai", {}), file="out/v3/outlook-dubai.csv",
+                                  top=D.head(10)[["name", "area_l", "outlook_dubai", "odds_beat_dubai_3y_pct"]].reset_index().to_dict("records")),
                odds=cal, rating_bands={n: f"Outlook rank {lo}+" for lo, n in BANDS}, rating_cap=caps, areas=summary)
     if write:
         json.dump(doc, open(f"{B}/out/engine-v3.json", "w"), indent=1, ensure_ascii=False, default=str)
     return doc
+
+def dubai_outlook(B, cfg):
+    """Dubai-wide Outlook for every project with a Forward Score: half its area's score (phase reading, People and Life
+    ranks) and half its Forward rank inside its area, ranked across Dubai. Tested 10 Dec 2026 (studies/outlook_dubai):
+    +0.13 over 1 year (7 of 8 years) and +0.26 over 3 (6 of 6), against +0.08 and +0.15 for Forward alone."""
+    cal = json.load(open(f"{B}/registry/outlook_calibration.json"))["dubai"]
+    f5 = f"{B}/out/v3/forward_scores_min5.csv"
+    F = pd.read_csv(f5 if os.path.exists(f5) else f"{B}/out/forward_scores.csv")
+    ph = json.load(open(f"{B}/out/engine-phase.json")) if os.path.exists(f"{B}/out/engine-phase.json") else {"areas": []}
+    lf = json.load(open(f"{B}/out/engine-life.json")) if os.path.exists(f"{B}/out/engine-life.json") else {"areas": []}
+    PA = {a["area"].strip().lower(): a for a in ph["areas"]}
+    LA = {a["area"].strip().lower(): a for a in lf["areas"]}
+    F["reading"] = F.area_l.map(lambda a: PA.get(a, {}).get("reading_now"))
+    F["people"] = F.area_l.map(lambda a: PA.get(a, {}).get("people"))
+    F["life"] = F.area_l.map(lambda a: LA.get(a, {}).get("life"))
+    r = lambda c: pd.to_numeric(F[c], errors="coerce").rank(pct=True)
+    F["area_score"] = pd.concat([r("reading"), r("people"), r("life")], axis=1).mean(axis=1, skipna=True)
+    F["fwd_in_area"] = F.groupby("area_l").forward_score.rank(pct=True)
+    comb = 0.5 * F.area_score.rank(pct=True) + 0.5 * F.fwd_in_area
+    comb = comb.where(F.area_score.notna(), F.forward_score.rank(pct=True))
+    F["outlook_dubai"] = (100 * comb.rank(pct=True)).round()
+    F["outlook_dubai_basis"] = np.where(F.area_score.notna(), "area and project", "project only (area not read)")
+    fifth = F.outlook_dubai.map(lambda x: _band(x, FIFTHS) if pd.notna(x) else "")
+    F["odds_beat_dubai_1y_pct"] = fifth.map(lambda b: cal["1c"].get(b, {}).get("beat_dubai_pct"))
+    F["odds_beat_dubai_3y_pct"] = fifth.map(lambda b: cal["3c"].get(b, {}).get("beat_dubai_pct"))
+    F["area_score"] = (100 * F.area_score).round()
+    cols = ["pn", "name", "area_l", "outlook_dubai", "outlook_dubai_basis", "odds_beat_dubai_1y_pct", "odds_beat_dubai_3y_pct",
+            "area_score", "reading", "people", "life", "forward_score", "forward_vs_area_pct", "timing_learned"]
+    out = F[[c for c in cols if c in F.columns]].sort_values("outlook_dubai", ascending=False)
+    os.makedirs(f"{B}/out/v3", exist_ok=True)
+    out.to_csv(f"{B}/out/v3/outlook-dubai.csv", index=False)
+    return out

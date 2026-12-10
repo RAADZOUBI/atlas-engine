@@ -2,6 +2,126 @@
  "engine": "2.0.0-beta.2+v3-shadow",
  "data_as_of": "2026-11-30",
  "note": "Engine v3 side by side: nothing here replaces today's scores until Raed decides (spec: Atlas Engine v3, score structure).",
+ "dubai_outlook": {
+  "projects": 1512,
+  "tested": {
+   "basis": "Dubai-wide: every project with a Forward Score, quarterly 2018-2025 (1 year) and 2018-2023 (3 years). Outlook = half the area's score (phase reading, People, Life ranks) and half the project's Forward rank inside its area. Outcome: the project's clean price change, beating the Dubai median of all projects that date.",
+   "rank_1y": 0.131,
+   "right_1y": "7/8",
+   "rank_3y": 0.26,
+   "right_3y": "6/6",
+   "forward_alone_1y": 0.079,
+   "forward_alone_3y": 0.147,
+   "1c": {
+    "bottom fifth": {
+     "beat_dubai_pct": 40
+    },
+    "4th fifth": {
+     "beat_dubai_pct": 49
+    },
+    "middle fifth": {
+     "beat_dubai_pct": 51
+    },
+    "2nd fifth": {
+     "beat_dubai_pct": 53
+    },
+    "top fifth": {
+     "beat_dubai_pct": 56
+    }
+   },
+   "3c": {
+    "bottom fifth": {
+     "beat_dubai_pct": 36
+    },
+    "4th fifth": {
+     "beat_dubai_pct": 43
+    },
+    "middle fifth": {
+     "beat_dubai_pct": 50
+    },
+    "2nd fifth": {
+     "beat_dubai_pct": 56
+    },
+    "top fifth": {
+     "beat_dubai_pct": 64
+    }
+   },
+   "study": "studies/outlook_dubai_2026-12-10.py"
+  },
+  "file": "out/v3/outlook-dubai.csv",
+  "top": [
+   {
+    "pn": 54.0,
+    "name": "Madison Residency",
+    "area_l": "al thanyah first",
+    "outlook_dubai": 100.0,
+    "odds_beat_dubai_3y_pct": 64
+   },
+   {
+    "pn": 3521.0,
+    "name": "West 5 Residences",
+    "area_l": "al satwa",
+    "outlook_dubai": 100.0,
+    "odds_beat_dubai_3y_pct": 64
+   },
+   {
+    "pn": 1459.0,
+    "name": "Tnaro",
+    "area_l": "al thanyah third",
+    "outlook_dubai": 100.0,
+    "odds_beat_dubai_3y_pct": 64
+   },
+   {
+    "pn": 2948.0,
+    "name": "Sobha One - B",
+    "area_l": "ras al khor industrial first",
+    "outlook_dubai": 100.0,
+    "odds_beat_dubai_3y_pct": 64
+   },
+   {
+    "pn": 3788.0,
+    "name": "Aura Prestige",
+    "area_l": "nadd hessa",
+    "outlook_dubai": 100.0,
+    "odds_beat_dubai_3y_pct": 64
+   },
+   {
+    "pn": 1527.0,
+    "name": "Al Khail Heights 9A-9B",
+    "area_l": "al goze fourth",
+    "outlook_dubai": 100.0,
+    "odds_beat_dubai_3y_pct": 64
+   },
+   {
+    "pn": 2836.0,
+    "name": "Eden House The Canal",
+    "area_l": "jumeirah second",
+    "outlook_dubai": 100.0,
+    "odds_beat_dubai_3y_pct": 64
+   },
+   {
+    "pn": 2801.0,
+    "name": "Damac Casa",
+    "area_l": "al safouh second",
+    "outlook_dubai": 100.0,
+    "odds_beat_dubai_3y_pct": 64
+   },
+   {
+    "pn": 137.0,
+    "name": "Hilliana Tower",
+    "area_l": "al safouh first",
+    "outlook_dubai": 99.0,
+    "odds_beat_dubai_3y_pct": 64
+   },
+   {
+    "pn": 767.0,
+    "name": "Classic Apartment",
+    "area_l": "al warsan first",
+    "outlook_dubai": 99.0,
+    "odds_beat_dubai_3y_pct": 64
+   }
+  ]
+ },
  "odds": {
   "made": "2026-12-10",
   "study": "studies/outlook_test_2026-12-10.py",
@@ -95,6 +215,50 @@
    },
    "rank": 0.084,
    "right": "7/9"
+  },
+  "dubai": {
+   "basis": "Dubai-wide: every project with a Forward Score, quarterly 2018-2025 (1 year) and 2018-2023 (3 years). Outlook = half the area's score (phase reading, People, Life ranks) and half the project's Forward rank inside its area. Outcome: the project's clean price change, beating the Dubai median of all projects that date.",
+   "rank_1y": 0.131,
+   "right_1y": "7/8",
+   "rank_3y": 0.26,
+   "right_3y": "6/6",
+   "forward_alone_1y": 0.079,
+   "forward_alone_3y": 0.147,
+   "1c": {
+    "bottom fifth": {
+     "beat_dubai_pct": 40
+    },
+    "4th fifth": {
+     "beat_dubai_pct": 49
+    },
+    "middle fifth": {
+     "beat_dubai_pct": 51
+    },
+    "2nd fifth": {
+     "beat_dubai_pct": 53
+    },
+    "top fifth": {
+     "beat_dubai_pct": 56
+    }
+   },
+   "3c": {
+    "bottom fifth": {
+     "beat_dubai_pct": 36
+    },
+    "4th fifth": {
+     "beat_dubai_pct": 43
+    },
+    "middle fifth": {
+     "beat_dubai_pct": 50
+    },
+    "2nd fifth": {
+     "beat_dubai_pct": 56
+    },
+    "top fifth": {
+     "beat_dubai_pct": 64
+    }
+   },
+   "study": "studies/outlook_dubai_2026-12-10.py"
   }
  },
  "rating_bands": {

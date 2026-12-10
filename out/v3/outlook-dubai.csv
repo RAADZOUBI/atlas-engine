@@ -1,0 +1,1513 @@
+pn,name,area_l,outlook_dubai,outlook_dubai_basis,odds_beat_dubai_1y_pct,odds_beat_dubai_3y_pct,area_score,reading,people,life,forward_score,forward_vs_area_pct,timing_learned
+54.0,Madison Residency,al thanyah first,100.0,area and project,56,64,96.0,85.0,80.0,98.0,6.7,0.3,Hold
+3521.0,West 5 Residences,al satwa,100.0,area and project,56,64,85.0,41.0,83.0,100.0,6.9,0.5,Hold
+1459.0,Tnaro,al thanyah third,100.0,area and project,56,64,86.0,79.0,70.0,84.0,8.7,3.0,Hold
+2948.0,Sobha One - B,ras al khor industrial first,100.0,area and project,56,64,94.0,80.0,87.0,,5.0,-0.1,Hold
+3788.0,Aura Prestige,nadd hessa,100.0,area and project,56,64,87.0,93.0,67.0,72.0,8.1,2.5,Buy
+1527.0,Al Khail Heights 9A-9B,al goze fourth,100.0,area and project,56,64,86.0,100.0,73.0,61.0,2.1,-1.9,Wait
+2836.0,Eden House The Canal,jumeirah second,100.0,area and project,56,64,86.0,69.0,88.0,81.0,9.0,3.9,Buy
+2801.0,Damac Casa,al safouh second,100.0,area and project,56,64,89.0,70.0,82.0,,8.6,2.9,Buy
+137.0,Hilliana Tower,al safouh first,99.0,area and project,56,64,77.0,44.0,75.0,,9.3,4.7,Buy
+767.0,Classic Apartment,al warsan first,99.0,area and project,56,64,80.0,97.0,78.0,51.0,9.9,7.0,Buy
+3399.0,Mas Barsha Residency,al barsha first,99.0,area and project,56,64,82.0,56.0,90.0,,3.8,-0.4,Hold
+3655.0,Waha Living By Al Yakka,al satwa,99.0,area and project,56,64,85.0,41.0,83.0,100.0,6.2,0.2,Hold
+1288.0,Emr-06,al warsan first,99.0,area and project,56,64,80.0,97.0,78.0,51.0,9.9,7.0,Buy
+4327.0,Binghatti Skyterraces,al hebiah first,99.0,area and project,56,64,69.0,72.0,43.0,59.0,7.6,1.8,Buy
+3448.0,Vistara House,jabal ali first,99.0,area and project,56,64,76.0,61.0,72.0,62.0,9.1,4.2,Buy
+872.0,Selicon Star 2,nadd hessa,99.0,area and project,56,64,87.0,93.0,67.0,72.0,7.9,2.2,Buy
+1789.0,Azizi Plaza,jabal ali first,99.0,area and project,56,64,76.0,61.0,72.0,62.0,9.4,5.5,Buy
+1917.0,Azizi Pearl,jabal ali first,99.0,area and project,56,64,76.0,61.0,72.0,62.0,9.1,4.0,Buy
+3277.0,Hz Residences 5,warsan fourth,99.0,area and project,56,64,71.0,89.0,68.0,34.0,9.9,7.0,Buy
+3820.0,Jumeirah Residences Emirates Tower A,trade center second,99.0,area and project,56,64,76.0,26.0,98.0,90.0,1.5,-2.3,Hold
+3141.0,South Garden C,jabal ali first,99.0,area and project,56,64,76.0,61.0,72.0,62.0,9.5,5.8,Buy
+4016.0,Sol Luxe,trade center first,99.0,area and project,56,64,77.0,33.0,93.0,90.0,6.8,0.5,Hold
+2740.0,Serene Gardens By Prescott,jabal ali first,99.0,area and project,56,64,76.0,61.0,72.0,62.0,9.4,5.4,Buy
+4308.0,Myra Onyx,nad al hamar,99.0,area and project,56,64,72.0,66.0,95.0,47.0,4.8,-0.1,Hold
+1334.0,Fahad 2,al thanyah first,98.0,area and project,56,64,96.0,85.0,80.0,98.0,6.5,0.3,Hold
+1702.0,Modelux Tower 1,warsan fourth,98.0,area and project,56,64,71.0,89.0,68.0,34.0,9.0,3.9,Buy
+3826.0,Kingdom Gate,jabal ali first,98.0,area and project,56,64,76.0,61.0,72.0,62.0,9.0,3.9,Buy
+2532.0,The Community Motor City,al hebiah first,98.0,area and project,56,64,69.0,72.0,43.0,59.0,7.2,1.2,Buy
+4057.0,Helvetia Verde,bukadra,98.0,area and project,56,64,64.0,52.0,100.0,33.0,8.8,3.1,Buy
+3780.0,Mbl Signature,al thanyah fifth,98.0,area and project,56,64,68.0,30.0,53.0,93.0,10.0,7.0,Buy
+2514.0,Rukan Residences,wadi al safa 7,98.0,area and project,56,64,65.0,92.0,58.0,25.0,4.6,-0.1,Hold
+3138.0,South Garden A,jabal ali first,98.0,area and project,56,64,76.0,61.0,72.0,62.0,9.0,4.0,Buy
+3623.0,Olivia Gardens Residence,al satwa,98.0,area and project,56,64,85.0,41.0,83.0,100.0,6.1,0.2,Hold
+398.0,Wind One,al thanyah fifth,98.0,area and project,56,64,68.0,30.0,53.0,93.0,9.8,7.0,Buy
+399.0,The Wind Tower Ii,al thanyah fifth,98.0,area and project,56,64,68.0,30.0,53.0,93.0,9.9,7.0,Buy
+2721.0,Azizi Central,jabal ali first,98.0,area and project,56,64,76.0,61.0,72.0,62.0,9.0,3.8,Buy
+2808.0,Hillside Residences 1 - D,jabal ali first,98.0,area and project,56,64,76.0,61.0,72.0,62.0,9.0,3.9,Buy
+2513.0,Seascape - Building 1,madinat dubai almelaheyah,98.0,area and project,56,64,68.0,28.0,77.0,,9.6,6.4,Buy
+1644.0,Oceana Hotel And Apartments,palm jumeirah,97.0,area and project,56,64,64.0,43.0,37.0,74.0,9.4,5.4,Buy
+2451.0,Laurel,al wasl,97.0,area and project,56,64,63.0,23.0,48.0,90.0,8.7,3.1,Buy
+2743.0,Clearpoint Building -3,madinat dubai almelaheyah,97.0,area and project,56,64,68.0,28.0,77.0,,9.4,5.4,Buy
+2809.0,Hillside Residences 2 - F,jabal ali first,97.0,area and project,56,64,76.0,61.0,72.0,62.0,8.8,3.1,Buy
+4112.0,Nest,warsan fourth,97.0,area and project,56,64,71.0,89.0,68.0,34.0,8.5,2.9,Buy
+390.0,The Residences North,palm jumeirah,97.0,area and project,56,64,64.0,43.0,37.0,74.0,9.4,5.2,Buy
+463.0,Saba 2,al thanyah fifth,97.0,area and project,56,64,68.0,30.0,53.0,93.0,9.7,6.7,Buy
+2995.0,Damac Hills (2)-Elo,madinat hind 4,97.0,area and project,56,64,63.0,90.0,65.0,5.0,6.3,0.2,Hold
+1810.0,Azizi Farishta,jabal ali first,97.0,area and project,56,64,76.0,61.0,72.0,62.0,8.9,3.5,Buy
+3098.0,Claydon House By Ellington,bukadra,97.0,area and project,56,64,64.0,52.0,100.0,33.0,8.3,2.8,Buy
+2410.0,Mbl Royal,al thanyah fifth,97.0,area and project,56,64,68.0,30.0,53.0,93.0,9.7,6.9,Buy
+2403.0,Tria By Deyaar,nadd hessa,97.0,area and project,56,64,87.0,93.0,67.0,72.0,7.6,1.8,Buy
+2589.0,Mar Casa,madinat dubai almelaheyah,97.0,area and project,56,64,68.0,28.0,77.0,,9.4,5.3,Buy
+278.0,Rufi Gardens,al warsan first,97.0,area and project,56,64,80.0,97.0,78.0,51.0,9.8,7.0,Buy
+3004.0,Amaal 8,ras al khor industrial first,97.0,area and project,56,64,94.0,80.0,87.0,,3.5,-0.7,Hold
+2325.0,Celadon 3,al wasl,96.0,area and project,56,64,63.0,23.0,48.0,90.0,8.4,2.8,Buy
+2374.0,Damac City Tower B,al wasl,96.0,area and project,56,64,63.0,23.0,48.0,90.0,8.4,2.8,Buy
+883.0,Concorde Tower 1,al thanyah fifth,96.0,area and project,56,64,68.0,30.0,53.0,93.0,9.6,6.5,Buy
+464.0,Saba 3,al thanyah fifth,96.0,area and project,56,64,68.0,30.0,53.0,93.0,9.6,6.3,Buy
+2280.0,Samana Park Views,al barshaa south third,96.0,area and project,56,64,62.0,75.0,42.0,49.0,9.0,3.8,Buy
+1779.0,Oia Residence,al hebiah first,96.0,area and project,56,64,69.0,72.0,43.0,59.0,7.1,0.9,Buy
+2416.0,Prime Gardens,al barshaa south third,96.0,area and project,56,64,62.0,75.0,42.0,49.0,9.0,3.7,Buy
+1814.0,Azizi Samia,jabal ali first,96.0,area and project,56,64,76.0,61.0,72.0,62.0,8.7,3.0,Buy
+4030.0,Future Residence,bukadra,96.0,area and project,56,64,64.0,52.0,100.0,33.0,7.3,1.3,Buy
+3486.0,27 East End Garden Residences By Mirha Homes Real Estate Development,warsan fourth,96.0,area and project,56,64,71.0,89.0,68.0,34.0,6.9,0.6,Hold
+1560.0,Oasis Tower 2,al hebiah fourth,96.0,area and project,56,64,61.0,77.0,45.0,36.0,9.9,7.0,Buy
+1510.0,Azizi Yasamine,jabal ali first,96.0,area and project,56,64,76.0,61.0,72.0,62.0,8.7,3.0,Buy
+3596.0,Stamn Yuni,al satwa,96.0,area and project,56,64,85.0,41.0,83.0,100.0,5.2,-0.0,Hold
+4314.0,Rabdan Gardens,al satwa,96.0,area and project,56,64,85.0,41.0,83.0,100.0,5.2,-0.0,Hold
+2989.0,Gharbi I Residences,al barshaa south third,96.0,area and project,56,64,62.0,75.0,42.0,49.0,8.9,3.5,Buy
+92.0,Granduer Residences-Maurya,palm jumeirah,96.0,area and project,56,64,64.0,43.0,37.0,74.0,9.3,5.1,Buy
+2146.0,Asayel 3,um suqaim third,95.0,area and project,56,64,57.0,49.0,20.0,75.0,9.5,5.7,Buy
+2872.0,Serene Gardens 2 By Prescott,jabal ali first,95.0,area and project,56,64,76.0,61.0,72.0,62.0,8.6,3.0,Buy
+704.0,Staduim Point,al hebiah fourth,95.0,area and project,56,64,61.0,77.0,45.0,36.0,9.8,7.0,Buy
+975.0,Al Ramth 59,al hebiah fifth,95.0,area and project,56,64,60.0,74.0,47.0,38.0,9.6,6.4,Buy
+1189.0,Mazaya 4,wadi al safa 2,95.0,area and project,56,64,60.0,95.0,32.0,43.0,9.9,7.0,Buy
+407.0,Dubai Gate One,al thanyah fifth,95.0,area and project,56,64,68.0,30.0,53.0,93.0,9.3,5.1,Buy
+816.0,Lake City Tower,al thanyah fifth,95.0,area and project,56,64,68.0,30.0,53.0,93.0,9.5,6.0,Buy
+2813.0,Bayline,madinat dubai almelaheyah,95.0,area and project,56,64,68.0,28.0,77.0,,9.3,4.8,Buy
+388.0,Golden Mile 6,palm jumeirah,95.0,area and project,56,64,64.0,43.0,37.0,74.0,9.2,4.6,Buy
+1457.0,Mosela,al thanyah third,95.0,area and project,56,64,86.0,79.0,70.0,84.0,7.7,1.9,Buy
+4021.0,Ryze By Aum,al warsan first,95.0,area and project,56,64,80.0,97.0,78.0,51.0,9.5,5.8,Buy
+3335.0,Azizi Zain,jabal ali first,95.0,area and project,56,64,76.0,61.0,72.0,62.0,8.6,3.0,Buy
+1141.0,Olympic Park 4,al hebiah fourth,95.0,area and project,56,64,61.0,77.0,45.0,36.0,9.8,7.0,Buy
+1442.0,Lincoln Park-North Side,al barshaa south third,95.0,area and project,56,64,62.0,75.0,42.0,49.0,8.8,3.2,Buy
+412.0,Lincoln Park -West Side,al barshaa south third,95.0,area and project,56,64,62.0,75.0,42.0,49.0,8.8,3.2,Buy
+3272.0,Parkway By Prestige One,bukadra,94.0,area and project,56,64,64.0,52.0,100.0,33.0,7.2,1.2,Buy
+1509.0,Azizi Feirouz,jabal ali first,94.0,area and project,56,64,76.0,61.0,72.0,62.0,8.0,2.4,Buy
+4063.0,Stellar Axis By Ajmal Estate Developers,warsan fourth,94.0,area and project,56,64,71.0,89.0,68.0,34.0,6.3,0.2,Hold
+328.0,Elite Residence 1,al hebiah fourth,94.0,area and project,56,64,61.0,77.0,45.0,36.0,9.7,7.0,Buy
+1892.0,Green Diamond 1 A,al barshaa south third,94.0,area and project,56,64,62.0,75.0,42.0,49.0,8.3,2.7,Buy
+1853.0,Eden Apartments,al hebiah first,94.0,area and project,56,64,69.0,72.0,43.0,59.0,5.4,-0.0,Hold
+1147.0,Two Towers B,al thanyah first,94.0,area and project,56,64,96.0,85.0,80.0,98.0,3.9,-0.4,Hold
+1700.0,Orion Building,al barshaa south third,94.0,area and project,56,64,62.0,75.0,42.0,49.0,8.7,3.0,Buy
+2570.0,Talia Residences,jabal ali first,94.0,area and project,56,64,76.0,61.0,72.0,62.0,8.0,2.4,Buy
+2163.0,Seagate Building 1,madinat dubai almelaheyah,94.0,area and project,56,64,68.0,28.0,77.0,,8.5,2.9,Buy
+817.0,Marina Pinnacle,marsa dubai,94.0,area and project,56,64,56.0,8.0,50.0,97.0,9.8,7.0,Buy
+40.0,Sulafa Tower,marsa dubai,94.0,area and project,56,64,56.0,8.0,50.0,97.0,9.5,6.0,Buy
+3553.0,Chelsea Gardens,al satwa,94.0,area and project,56,64,85.0,41.0,83.0,100.0,4.8,-0.1,Hold
+2381.0,Myrtle,al wasl,94.0,area and project,56,64,63.0,23.0,48.0,90.0,7.6,1.8,Buy
+774.0,Silicon Gates 1,nadd hessa,94.0,area and project,56,64,87.0,93.0,67.0,72.0,6.7,0.3,Hold
+2831.0,48 Parkside,al barshaa south third,93.0,area and project,56,64,62.0,75.0,42.0,49.0,8.1,2.5,Buy
+2685.0,Uh East By Ellington,al thanyah fifth,93.0,area and project,56,64,68.0,30.0,53.0,93.0,9.2,4.5,Buy
+232.0,Prime Residence 2,al warsan first,93.0,area and project,56,64,80.0,97.0,78.0,51.0,9.2,4.4,Buy
+1711.0,Murano Residence 1,jabal ali first,93.0,area and project,56,64,76.0,61.0,72.0,62.0,7.8,2.1,Buy
+1822.0,Azizi Star,jabal ali first,93.0,area and project,56,64,76.0,61.0,72.0,62.0,7.8,2.1,Buy
+1799.0,Azizi Aliyah Residences,al jadaf,93.0,area and project,56,64,56.0,10.0,62.0,67.0,10.0,7.0,Buy
+2065.0,Seven City Jlt,al thanyah fifth,93.0,area and project,56,64,68.0,30.0,53.0,93.0,9.2,4.4,Buy
+332.0,Elite Residences 4,al hebiah fourth,93.0,area and project,56,64,61.0,77.0,45.0,36.0,9.6,6.3,Buy
+1834.0,Nasayem Avenue 3,mirdif,93.0,area and project,56,64,55.0,20.0,85.0,53.0,7.5,1.6,Hold
+1185.0,Mazaya 1,wadi al safa 2,93.0,area and project,56,64,60.0,95.0,32.0,43.0,8.5,2.9,Buy
+541.0,Sky View Tower,marsa dubai,93.0,area and project,56,64,56.0,8.0,50.0,97.0,9.4,5.3,Buy
+3548.0,Peninsula Dubai Residences - Tower 2,jumeirah second,93.0,area and project,56,64,86.0,69.0,88.0,81.0,4.9,-0.1,Hold
+2093.0,La Cote ? Building 2,jumeirah first,93.0,area and project,56,64,55.0,5.0,63.0,81.0,4.8,-0.1,Hold
+2283.0,Cavalli Casa Tower,al safouh second,93.0,area and project,56,64,89.0,70.0,82.0,,8.0,2.3,Buy
+1771.0,Azizi Mina,palm jumeirah,93.0,area and project,56,64,64.0,43.0,37.0,74.0,9.1,4.3,Buy
+596.0,Global Lake View,al thanyah fifth,92.0,area and project,56,64,68.0,30.0,53.0,93.0,8.9,3.5,Buy
+3513.0,Sola Residences,jabal ali first,92.0,area and project,56,64,76.0,61.0,72.0,62.0,7.5,1.6,Buy
+221.0,Princess Tower,marsa dubai,92.0,area and project,56,64,56.0,8.0,50.0,97.0,9.3,5.1,Buy
+214.0,Al Jawzaa- A,warsan fourth,92.0,area and project,56,64,71.0,89.0,68.0,34.0,6.0,0.1,Hold
+2726.0,Aria By Beyond,madinat dubai almelaheyah,92.0,area and project,56,64,68.0,28.0,77.0,,7.9,2.2,Buy
+2984.0,Avelon Boulevard,al barshaa south third,92.0,area and project,56,64,62.0,75.0,42.0,49.0,7.6,1.8,Buy
+3691.0,Trump Tower,trade center first,92.0,area and project,56,64,77.0,33.0,93.0,90.0,2.4,-1.5,Wait
+948.0,Marina Arcade,marsa dubai,92.0,area and project,56,64,56.0,8.0,50.0,97.0,9.3,4.9,Buy
+4215.0,The Caden By Prescott,bukadra,92.0,area and project,56,64,64.0,52.0,100.0,33.0,6.2,0.2,Hold
+1719.0,Citywalk Residential Building 2B,al wasl,92.0,area and project,56,64,63.0,23.0,48.0,90.0,6.2,0.2,Hold
+3053.0,Binghatti Hills - 2,al barshaa south second,92.0,area and project,56,64,55.0,82.0,25.0,44.0,9.8,7.0,Buy
+3192.0,Binghatti Ghost,al jadaf,92.0,area and project,56,64,56.0,10.0,62.0,67.0,9.8,7.0,Buy
+4509.0,Siana,saih shuaib 2,92.0,area and project,56,64,54.0,48.0,97.0,2.0,8.2,2.6,Buy
+1699.0,Starz Tower 1,jabal ali first,92.0,area and project,56,64,76.0,61.0,72.0,62.0,7.5,1.5,Buy
+315.0,Frankfurt Sports Tower,al hebiah fourth,92.0,area and project,56,64,61.0,77.0,45.0,36.0,9.2,4.6,Buy
+3061.0,Jardin Astral,al satwa,91.0,area and project,56,64,85.0,41.0,83.0,100.0,4.1,-0.2,Hold
+593.0,Global Golf Residence 2,al hebiah fourth,91.0,area and project,56,64,61.0,77.0,45.0,36.0,9.0,3.9,Buy
+1450.0,Oceanic,marsa dubai,91.0,area and project,56,64,56.0,8.0,50.0,97.0,9.2,4.6,Buy
+408.0,Dubai Gate 2,al thanyah fifth,91.0,area and project,56,64,68.0,30.0,53.0,93.0,8.6,3.0,Buy
+1762.0,Roy Mediterranean,jabal ali first,91.0,area and project,56,64,76.0,61.0,72.0,62.0,7.4,1.4,Buy
+3195.0,Binghatti Starlight,al jadaf,91.0,area and project,56,64,56.0,10.0,62.0,67.0,9.7,6.9,Buy
+2619.0,Biltmore Sufouh,al safouh first,91.0,area and project,56,64,77.0,44.0,75.0,,4.9,-0.1,Hold
+3541.0,Bhuvi Residence,madinat al mataar,91.0,area and project,56,64,52.0,64.0,57.0,3.0,10.0,7.0,Buy
+1302.0,Hub Canal 2,al hebiah fourth,91.0,area and project,56,64,61.0,77.0,45.0,36.0,8.9,3.4,Buy
+2360.0,Welcome Residency,al barshaa south third,91.0,area and project,56,64,62.0,75.0,42.0,49.0,7.4,1.4,Buy
+297.0,Botanica Tower-1,marsa dubai,91.0,area and project,56,64,56.0,8.0,50.0,97.0,9.2,4.6,Buy
+1145.0,Mag218,marsa dubai,91.0,area and project,56,64,56.0,8.0,50.0,97.0,9.2,4.6,Buy
+474.0,Aryene Greens,al barshaa south third,91.0,area and project,56,64,62.0,75.0,42.0,49.0,7.4,1.5,Buy
+4332.0,Sanctuary By Prestige One,ras al khor industrial first,91.0,area and project,56,64,94.0,80.0,87.0,,3.3,-0.8,Hold
+547.0,Dubai Arch Tower,al thanyah fifth,91.0,area and project,56,64,68.0,30.0,53.0,93.0,8.6,2.9,Buy
+2853.0,Aura Elegance,nadd hessa,90.0,area and project,56,64,87.0,93.0,67.0,72.0,6.0,0.1,Hold
+2499.0,Vincitore Volare,al barshaa south third,90.0,area and project,56,64,62.0,75.0,42.0,49.0,7.1,0.9,Buy
+3836.0,Sports View Residence 2 By Al Helal Al Zahaby,warsan fourth,90.0,area and project,56,64,71.0,89.0,68.0,34.0,5.9,0.1,Hold
+2613.0,Divine Living,al barshaa south third,90.0,area and project,56,64,62.0,75.0,42.0,49.0,6.9,0.6,Hold
+2073.0,Lawnz Block 2,al warsan first,90.0,area and project,56,64,80.0,97.0,78.0,51.0,6.0,0.1,Hold
+3115.0,Saria By Beyond,madinat dubai almelaheyah,90.0,area and project,56,64,68.0,28.0,77.0,,7.2,1.2,Buy
+2432.0,Castleton,al wasl,90.0,area and project,56,64,63.0,23.0,48.0,90.0,6.1,0.2,Hold
+4133.0,Wynwood Horizon By Imtiaz,bukadra,90.0,area and project,56,64,64.0,52.0,100.0,33.0,5.5,-0.0,Hold
+4228.0,Miorah By Zoya,madinat al mataar,90.0,area and project,56,64,52.0,64.0,57.0,3.0,9.9,7.0,Buy
+97.0,Kempinski Residences,palm jumeirah,90.0,area and project,56,64,64.0,43.0,37.0,74.0,8.7,3.0,Buy
+848.0,Red Residence,al hebiah fourth,90.0,area and project,56,64,61.0,77.0,45.0,36.0,8.8,3.3,Buy
+2863.0,Equiti Home-B,jabal ali first,90.0,area and project,56,64,76.0,61.0,72.0,62.0,7.3,1.3,Buy
+3441.0,One By Preston,madinat al mataar,90.0,area and project,56,64,52.0,64.0,57.0,3.0,9.9,7.0,Buy
+1297.0,Marina Apartments 4,palm jumeirah,90.0,area and project,56,64,64.0,43.0,37.0,74.0,8.7,3.0,Buy
+1204.0,Mazaya 31,wadi al safa 2,90.0,area and project,56,64,60.0,95.0,32.0,43.0,8.0,2.4,Buy
+3264.0,Binghatti Ivory,al jadaf,89.0,area and project,56,64,56.0,10.0,62.0,67.0,9.6,6.2,Buy
+2371.0,Boutique Xii,al jadaf,89.0,area and project,56,64,56.0,10.0,62.0,67.0,9.6,6.4,Hold
+3003.0,Ora,al yelayiss 2,89.0,area and project,56,64,52.0,87.0,35.0,10.0,8.0,2.3,Buy
+1675.0,Viridis D,madinat hind 4,89.0,area and project,56,64,63.0,90.0,65.0,5.0,4.9,-0.1,Hold
+4465.0,Coventry Centro,saih shuaib 2,89.0,area and project,56,64,54.0,48.0,97.0,2.0,7.9,2.3,Buy
+2465.0,Opalz By Danube - Tower 2,al barshaa south second,89.0,area and project,56,64,55.0,82.0,25.0,44.0,8.3,2.7,Buy
+257.0,Torch Tower,marsa dubai,89.0,area and project,56,64,56.0,8.0,50.0,97.0,9.1,4.2,Buy
+622.0,Hamza Tower,al hebiah fourth,89.0,area and project,56,64,61.0,77.0,45.0,36.0,8.7,3.0,Buy
+845.0,Escan Marina Tower,marsa dubai,89.0,area and project,56,64,56.0,8.0,50.0,97.0,9.1,4.2,Buy
+4353.0,Stories By Mirfa,madinat al mataar,89.0,area and project,56,64,52.0,64.0,57.0,3.0,9.8,7.0,Buy
+1924.0,Al Ramth 5,al hebiah fifth,89.0,area and project,56,64,60.0,74.0,47.0,38.0,8.3,2.8,Buy
+3140.0,South Garden B,jabal ali first,89.0,area and project,56,64,76.0,61.0,72.0,62.0,7.1,0.9,Buy
+299.0,Tenora,madinat al mataar,89.0,area and project,56,64,52.0,64.0,57.0,3.0,9.8,7.0,Buy
+3844.0,Azizi Ameer,jabal ali first,89.0,area and project,56,64,76.0,61.0,72.0,62.0,7.1,0.9,Buy
+3059.0,Alba Tower,al satwa,89.0,area and project,56,64,85.0,41.0,83.0,100.0,3.9,-0.4,Hold
+2938.0,Gardens 2,al barshaa south third,88.0,area and project,56,64,62.0,75.0,42.0,49.0,6.7,0.3,Hold
+1179.0,V3 Tower,al thanyah fifth,88.0,area and project,56,64,68.0,30.0,53.0,93.0,8.5,2.9,Buy
+16.0,Lakeside,al thanyah fifth,88.0,area and project,56,64,68.0,30.0,53.0,93.0,8.5,2.9,Buy
+1183.0,Mazaya 10 - B,wadi al safa 2,88.0,area and project,56,64,60.0,95.0,32.0,43.0,7.7,2.0,Buy
+4050.0,Kanyon By Beyond,madinat dubai almelaheyah,88.0,area and project,56,64,68.0,28.0,77.0,,5.9,0.1,Hold
+3326.0,Parkside Boulevard,al barshaa south third,88.0,area and project,56,64,62.0,75.0,42.0,49.0,6.5,0.3,Hold
+3816.0,Velos Residence,al hebiah first,88.0,area and project,56,64,69.0,72.0,43.0,59.0,4.7,-0.1,Hold
+2526.0,Holland Gardens,al yelayiss 2,88.0,area and project,56,64,52.0,87.0,35.0,10.0,7.8,2.2,Hold
+2333.0,Cf 3,al wasl,88.0,area and project,56,64,63.0,23.0,48.0,90.0,4.7,-0.1,Hold
+2407.0,Al Jazi 2,um suqaim third,88.0,area and project,56,64,57.0,49.0,20.0,75.0,6.9,0.6,Hold
+2395.0,Gemz By Danube,jabal ali first,88.0,area and project,56,64,76.0,61.0,72.0,62.0,7.0,0.7,Hold
+3093.0,Cresswell Residences,madinat al mataar,88.0,area and project,56,64,52.0,64.0,57.0,3.0,9.7,6.8,Buy
+1852.0,Resortz Residence Block 1,al barshaa south third,88.0,area and project,56,64,62.0,75.0,42.0,49.0,6.5,0.3,Hold
+3767.0,Beverly Grande,al hebiah first,88.0,area and project,56,64,69.0,72.0,43.0,59.0,4.7,-0.1,Hold
+4033.0,Belmore Residences,bukadra,88.0,area and project,56,64,64.0,52.0,100.0,33.0,5.2,-0.0,Hold
+2909.0,Samana Ivy Gardens 2,wadi al safa 5,87.0,area and project,56,64,52.0,34.0,60.0,30.0,9.9,7.0,Buy
+4163.0,Waada - Altura 1,madinat al mataar,87.0,area and project,56,64,52.0,64.0,57.0,3.0,9.5,6.0,Buy
+4100.0,Wadi Hills,wadi al safa 5,87.0,area and project,56,64,52.0,34.0,60.0,30.0,9.9,7.0,Buy
+431.0,Ocean Heights,marsa dubai,87.0,area and project,56,64,56.0,8.0,50.0,97.0,9.0,3.7,Buy
+333.0,Elite Residences 2,al hebiah fourth,87.0,area and project,56,64,61.0,77.0,45.0,36.0,8.5,2.9,Buy
+3020.0,Azizi Jewel,jabal ali first,87.0,area and project,56,64,76.0,61.0,72.0,62.0,6.9,0.6,Hold
+3760.0,South Garden D,jabal ali first,87.0,area and project,56,64,76.0,61.0,72.0,62.0,6.9,0.5,Hold
+2541.0,Time 2,wadi al safa 5,87.0,area and project,56,64,52.0,34.0,60.0,30.0,9.9,7.0,Buy
+3595.0,Amazonia,al jadaf,87.0,area and project,56,64,56.0,10.0,62.0,67.0,8.7,3.0,Buy
+2376.0,Pearlz By Danube,jabal ali first,87.0,area and project,56,64,76.0,61.0,72.0,62.0,6.9,0.6,Hold
+1570.0,Rukan - Building B,wadi al safa 7,87.0,area and project,56,64,65.0,92.0,58.0,25.0,3.7,-0.6,Hold
+3591.0,Golden Woods Albab Views,madinat al mataar,87.0,area and project,56,64,52.0,64.0,57.0,3.0,9.5,5.7,Buy
+3708.0,Zenith Residences,warsan fourth,87.0,area and project,56,64,71.0,89.0,68.0,34.0,5.7,-0.0,Hold
+1542.0,Elite 9 Sports Residence,al hebiah fourth,87.0,area and project,56,64,61.0,77.0,45.0,36.0,8.5,2.9,Buy
+1344.0,Five At Palm Jumeirah Dubai,palm jumeirah,87.0,area and project,56,64,64.0,43.0,37.0,74.0,8.6,2.9,Buy
+1401.0,Elite 8 Sports Residence,al hebiah fourth,87.0,area and project,56,64,61.0,77.0,45.0,36.0,8.5,2.9,Buy
+151.0,23 Marina,marsa dubai,87.0,area and project,56,64,56.0,8.0,50.0,97.0,9.0,3.8,Buy
+2657.0,Thyme,al wasl,86.0,area and project,56,64,63.0,23.0,48.0,90.0,4.6,-0.1,Hold
+603.0,Bonnington,al thanyah fifth,86.0,area and project,56,64,68.0,30.0,53.0,93.0,8.4,2.8,Buy
+794.0,Skycourts Tower F,wadi al safa 5,86.0,area and project,56,64,52.0,34.0,60.0,30.0,9.8,7.0,Buy
+3373.0,Damac Riverside Views - Marine 2 -B,dubai investment park second,86.0,area and project,56,64,52.0,46.0,55.0,23.0,6.1,0.2,Hold
+2850.0,Ayala On The Park,al yelayiss 2,86.0,area and project,56,64,52.0,87.0,35.0,10.0,7.6,1.8,Buy
+2962.0,Kaya,al yelayiss 2,86.0,area and project,56,64,52.0,87.0,35.0,10.0,7.6,1.9,Buy
+2215.0,Olivz Residence Block 2,al warsan first,86.0,area and project,56,64,80.0,97.0,78.0,51.0,5.7,-0.0,Hold
+3324.0,11 Hills Park,al barshaa south second,86.0,area and project,56,64,55.0,82.0,25.0,44.0,8.0,2.4,Buy
+4456.0,Cove,saih shuaib 1,86.0,area and project,56,64,51.0,51.0,52.0,26.0,4.4,-0.1,Hold
+2756.0,Oceanz 2 By Danube,madinat dubai almelaheyah,86.0,area and project,56,64,68.0,28.0,77.0,,5.5,-0.0,Hold
+3798.0,Jad 288 - Block B,al satwa,86.0,area and project,56,64,85.0,41.0,83.0,100.0,3.7,-0.5,Hold
+1260.0,Armada  3,al thanyah fifth,86.0,area and project,56,64,68.0,30.0,53.0,93.0,8.4,2.8,Buy
+1691.0,Burj View Residence,al barshaa south third,86.0,area and project,56,64,62.0,75.0,42.0,49.0,6.0,0.1,Hold
+356.0,Royal Amwaj Residences North,palm jumeirah,85.0,area and project,56,64,64.0,43.0,37.0,74.0,8.2,2.6,Buy
+3755.0,Symbolic Zen Residences,jabal ali first,85.0,area and project,56,64,76.0,61.0,72.0,62.0,6.8,0.5,Hold
+256.0,Royal Oceanic-1,marsa dubai,85.0,area and project,56,64,56.0,8.0,50.0,97.0,8.5,2.9,Buy
+2424.0,Ag Square,wadi al safa 5,85.0,area and project,56,64,52.0,34.0,60.0,30.0,9.7,6.8,Buy
+2137.0,Majestique Residence 1,madinat al mataar,85.0,area and project,56,64,52.0,64.0,57.0,3.0,9.1,4.2,Buy
+1805.0,The Pulse Residence (B2),madinat al mataar,85.0,area and project,56,64,52.0,64.0,57.0,3.0,9.1,4.1,Buy
+1946.0,South Living,madinat al mataar,85.0,area and project,56,64,52.0,64.0,57.0,3.0,9.1,4.0,Buy
+323.0,Venetian,al hebiah fourth,85.0,area and project,56,64,61.0,77.0,45.0,36.0,8.4,2.8,Buy
+3594.0,The Hillgate - Tower B,nadd hessa,85.0,area and project,56,64,87.0,93.0,67.0,72.0,2.9,-1.0,Wait
+1346.0,Vida Residences 3 & 4 - The Hills,al thanyah third,85.0,area and project,56,64,86.0,79.0,70.0,84.0,6.4,0.3,Hold
+227.0,Elite Residence,marsa dubai,85.0,area and project,56,64,56.0,8.0,50.0,97.0,8.5,2.9,Buy
+2361.0,Binghatti Creek,al jadaf,85.0,area and project,56,64,56.0,10.0,62.0,67.0,8.4,2.8,Buy
+880.0,Durar 1A,wadi al safa 5,85.0,area and project,56,64,52.0,34.0,60.0,30.0,9.7,6.6,Buy
+3562.0,Al Haseen Residence 4,saih shuaib 2,85.0,area and project,56,64,54.0,48.0,97.0,2.0,7.0,0.8,Buy
+1883.0,The Pulse Residence Plaza B8,madinat al mataar,85.0,area and project,56,64,52.0,64.0,57.0,3.0,9.1,4.3,Buy
+2154.0,Samana Hills,al barshaa south third,84.0,area and project,56,64,62.0,75.0,42.0,49.0,5.8,0.0,Hold
+2192.0,Gardenia Livings,al barshaa south third,84.0,area and project,56,64,62.0,75.0,42.0,49.0,5.8,0.0,Hold
+3727.0,Forest City Tower 2,wadi al safa 5,84.0,area and project,56,64,52.0,34.0,60.0,30.0,9.6,6.5,Buy
+1202.0,Garden Living,wadi al safa 2,84.0,area and project,56,64,60.0,95.0,32.0,43.0,6.4,0.3,Hold
+3451.0,Ellison,al yelayiss 2,84.0,area and project,56,64,52.0,87.0,35.0,10.0,7.1,1.0,Buy
+3472.0,Bellagio By Sunrise - Building 1,jabal ali first,84.0,area and project,56,64,76.0,61.0,72.0,62.0,6.7,0.3,Hold
+172.0,Indigo Tower,al thanyah fifth,84.0,area and project,56,64,68.0,30.0,53.0,93.0,8.3,2.7,Buy
+2727.0,VYB,business bay,84.0,area and project,56,64,49.0,15.0,33.0,85.0,9.7,6.7,Buy
+52.0,Mayfair Residency,business bay,84.0,area and project,56,64,49.0,15.0,33.0,85.0,9.8,7.0,Buy
+3787.0,Chapter 01 By Newbury Developments,warsan fourth,84.0,area and project,56,64,71.0,89.0,68.0,34.0,3.7,-0.6,Hold
+3215.0,Golf Point Tower 1,madinat al mataar,84.0,area and project,56,64,52.0,64.0,57.0,3.0,9.0,3.7,Buy
+349.0,Ontario Tower,business bay,84.0,area and project,56,64,49.0,15.0,33.0,85.0,9.7,7.0,Buy
+259.0,Bay Central 1,marsa dubai,84.0,area and project,56,64,56.0,8.0,50.0,97.0,8.2,2.6,Buy
+75.0,Madina Tower,al thanyah fifth,84.0,area and project,56,64,68.0,30.0,53.0,93.0,8.3,2.7,Buy
+99.0,The Matrix,al hebiah fourth,84.0,area and project,56,64,61.0,77.0,45.0,36.0,8.2,2.7,Buy
+130.0,Cayan Tower,marsa dubai,84.0,area and project,56,64,56.0,8.0,50.0,97.0,8.0,2.3,Buy
+1706.0,Al Manara Tower,al barsha south fifth,83.0,area and project,56,64,48.0,57.0,27.0,47.0,9.7,7.0,Buy
+4181.0,Holm One,al satwa,83.0,area and project,56,64,85.0,41.0,83.0,100.0,3.4,-0.7,Hold
+3079.0,360 Riverside Crescent,bukadra,83.0,area and project,56,64,64.0,52.0,100.0,33.0,5.1,-0.0,Hold
+3083.0,350 Riverside Crescent,bukadra,83.0,area and project,56,64,64.0,52.0,100.0,33.0,5.1,-0.0,Hold
+3256.0,Binghatti Pinnacle,al jadaf,83.0,area and project,56,64,56.0,10.0,62.0,67.0,8.2,2.6,Buy
+4001.0,Veona By Gutti,wadi al safa 5,83.0,area and project,56,64,52.0,34.0,60.0,30.0,9.1,4.1,Buy
+1458.0,Park Island Bonaire,marsa dubai,83.0,area and project,56,64,56.0,8.0,50.0,97.0,7.9,2.2,Buy
+2406.0,Palm Beach Towers -1,palm jumeirah,83.0,area and project,56,64,64.0,43.0,37.0,74.0,8.1,2.5,Buy
+57.0,FAIRVIEW,business bay,83.0,area and project,56,64,49.0,15.0,33.0,85.0,9.6,6.1,Buy
+3657.0,Altair 52,madinat al mataar,83.0,area and project,56,64,52.0,64.0,57.0,3.0,8.9,3.6,Buy
+2642.0,Samana Ivy Gardens,wadi al safa 5,83.0,area and project,56,64,52.0,34.0,60.0,30.0,9.2,4.5,Buy
+2936.0,Avenue Residence 6,jabal ali first,83.0,area and project,56,64,76.0,61.0,72.0,62.0,6.5,0.3,Hold
+4287.0,Fior 1,madinat dubai almelaheyah,83.0,area and project,56,64,68.0,28.0,77.0,,5.2,-0.0,Hold
+3723.0,Ashley Hills,al barshaa south third,83.0,area and project,56,64,62.0,75.0,42.0,49.0,5.7,-0.0,Hold
+3835.0,Sierra By Iman,al hebiah first,83.0,area and project,56,64,69.0,72.0,43.0,59.0,4.2,-0.1,Hold
+4201.0,Vista Ridge Tower 1,madinat al mataar,82.0,area and project,56,64,52.0,64.0,57.0,3.0,8.8,3.2,Buy
+2760.0,Nas3,al barshaa south third,82.0,area and project,56,64,62.0,75.0,42.0,49.0,5.6,-0.0,Hold
+3768.0,Aurelia Residence,al hebiah fourth,82.0,area and project,56,64,61.0,77.0,45.0,36.0,8.1,2.6,Buy
+3001.0,Damac City 2,al wasl,82.0,area and project,56,64,63.0,23.0,48.0,90.0,4.5,-0.1,Hold
+2654.0,Royal Regency,business bay,82.0,area and project,56,64,49.0,15.0,33.0,85.0,9.5,5.7,Buy
+2027.0,Jewelz Residence,al barshaa south third,82.0,area and project,56,64,62.0,75.0,42.0,49.0,5.6,-0.0,Hold
+1272.0,Metro Central,al thanyah first,82.0,area and project,56,64,96.0,85.0,80.0,98.0,0.3,-4.1,Wait
+1280.0,Bay Square 3,business bay,82.0,area and project,56,64,49.0,15.0,33.0,85.0,9.5,5.9,Buy
+1300.0,Ice Hockey Tower,al hebiah fourth,82.0,area and project,56,64,61.0,77.0,45.0,36.0,8.1,2.5,Buy
+2495.0,Petalz By Danube - 1,al warsan first,82.0,area and project,56,64,80.0,97.0,78.0,51.0,5.4,-0.0,Hold
+3029.0,Beverly Gardens By Aa And Hmb Real Estate Development,jabal ali first,82.0,area and project,56,64,76.0,61.0,72.0,62.0,6.4,0.3,Hold
+3152.0,Verve City Walk Tower B,al wasl,82.0,area and project,56,64,63.0,23.0,48.0,90.0,4.5,-0.1,Hold
+2896.0,Samana Park Meadows,wadi al safa 5,82.0,area and project,56,64,52.0,34.0,60.0,30.0,9.0,3.8,Buy
+1591.0,The First Central,al thanyah first,82.0,area and project,56,64,96.0,85.0,80.0,98.0,0.3,-4.1,Wait
+3379.0,Beachfront Gates 2,madinat al mataar,82.0,area and project,56,64,52.0,64.0,57.0,3.0,8.8,3.3,Buy
+260.0,The Point Tower,marsa dubai,82.0,area and project,56,64,56.0,8.0,50.0,97.0,7.8,2.1,Buy
+2723.0,The Mayfair,al yelayiss 2,81.0,area and project,56,64,52.0,87.0,35.0,10.0,6.8,0.4,Hold
+47.0,Oakwood Residency,me'aisem first,81.0,area and project,56,64,46.0,67.0,30.0,16.0,9.7,6.9,Buy
+1537.0,Montrose Residence A,al barshaa south second,81.0,area and project,56,64,55.0,82.0,25.0,44.0,7.7,2.0,Buy
+871.0,Edmonton Elm,al barsha south fifth,81.0,area and project,56,64,48.0,57.0,27.0,47.0,9.6,6.5,Buy
+2786.0,Symphony On The Park,al yelayiss 2,81.0,area and project,56,64,52.0,87.0,35.0,10.0,6.8,0.4,Hold
+2684.0,Uh West By Ellington,al thanyah fifth,81.0,area and project,56,64,68.0,30.0,53.0,93.0,8.1,2.5,Buy
+1835.0,Multaqa Avenue 3,mirdif,81.0,area and project,56,64,55.0,20.0,85.0,53.0,4.7,-0.1,Hold
+3665.0,Damac Riverside Views - Indigo 1 -A,dubai investment park second,81.0,area and project,56,64,52.0,46.0,55.0,23.0,5.0,-0.1,Hold
+2973.0,Cove Living Residence By Imtiaz,wadi al safa 5,81.0,area and project,56,64,52.0,34.0,60.0,30.0,8.8,3.3,Buy
+2531.0,Amalia Residences,jabal ali first,81.0,area and project,56,64,76.0,61.0,72.0,62.0,6.2,0.2,Hold
+559.0,Lakeshore Tower 1,al thanyah fifth,81.0,area and project,56,64,68.0,30.0,53.0,93.0,8.1,2.5,Buy
+1806.0,The Pulse Boulevard Apartments (C2),madinat al mataar,81.0,area and project,56,64,52.0,64.0,57.0,3.0,8.7,3.1,Buy
+4074.0,Samana Hills South 3,saih shuaib 2,81.0,area and project,56,64,54.0,48.0,97.0,2.0,6.3,0.2,Hold
+3236.0,Silver Park Residency,warsan fourth,81.0,area and project,56,64,71.0,89.0,68.0,34.0,2.6,-1.3,Hold
+2566.0,Elevate By Prescott,al barshaa south third,80.0,area and project,56,64,62.0,75.0,42.0,49.0,5.5,-0.0,Hold
+2502.0,Liv Lux,marsa dubai,80.0,area and project,56,64,56.0,8.0,50.0,97.0,7.6,1.8,Hold
+3226.0,Damac Lagoons - Valencia Tower B,al hebiah fifth,80.0,area and project,56,64,60.0,74.0,47.0,38.0,6.7,0.3,Hold
+3720.0,Villea West,al satwa,80.0,area and project,56,64,85.0,41.0,83.0,100.0,2.7,-1.0,Wait
+2369.0,Jadeel 3,um suqaim third,80.0,area and project,56,64,57.0,49.0,20.0,75.0,5.2,-0.0,Hold
+2131.0,La Rive - Building 2,jumeirah first,80.0,area and project,56,64,55.0,5.0,63.0,81.0,3.5,-0.7,Hold
+3761.0,South Garden E,jabal ali first,80.0,area and project,56,64,76.0,61.0,72.0,62.0,6.0,0.1,Hold
+3559.0,Timez By Danube,nadd hessa,80.0,area and project,56,64,87.0,93.0,67.0,72.0,1.1,-2.5,Wait
+3611.0,Sparklz By Danube - Tower A,jabal ali first,80.0,area and project,56,64,76.0,61.0,72.0,62.0,6.0,0.1,Hold
+3442.0,Binghatti Haven,al hebiah fourth,80.0,area and project,56,64,61.0,77.0,45.0,36.0,8.0,2.4,Hold
+2199.0,The V Tower,wadi al safa 5,80.0,area and project,56,64,52.0,34.0,60.0,30.0,8.6,2.9,Buy
+611.0,Balqis Residence 2,palm jumeirah,80.0,area and project,56,64,64.0,43.0,37.0,74.0,7.9,2.2,Buy
+208.0,Trident Grand Residence,marsa dubai,80.0,area and project,56,64,56.0,8.0,50.0,97.0,7.5,1.6,Buy
+2175.0,Wavez Residence,wadi al safa 2,80.0,area and project,56,64,60.0,95.0,32.0,43.0,4.3,-0.1,Hold
+4565.0,Sawa Residences,ras al khor industrial first,80.0,area and project,56,64,94.0,80.0,87.0,,2.8,-1.0,Wait
+4213.0,Portside Square - Tower 2,madinat dubai almelaheyah,79.0,area and project,53,56,68.0,28.0,77.0,,4.7,-0.1,Hold
+1913.0,J ONE,business bay,79.0,area and project,53,56,49.0,15.0,33.0,85.0,9.4,5.6,Buy
+3107.0,One by Binghatti,business bay,79.0,area and project,53,56,49.0,15.0,33.0,85.0,9.4,5.2,Buy
+413.0,The Signature,burj khalifa,79.0,area and project,53,56,45.0,7.0,28.0,95.0,9.8,7.0,Buy
+421.0,,business bay,79.0,area and project,53,56,49.0,15.0,33.0,85.0,9.4,5.6,Buy
+2755.0,Oceanz 1 By Danube,madinat dubai almelaheyah,79.0,area and project,53,56,68.0,28.0,77.0,,4.7,-0.1,Hold
+329.0,Elite Residences 7,al hebiah fourth,79.0,area and project,53,56,61.0,77.0,45.0,36.0,7.4,1.5,Buy
+2059.0,Kappa Acca 3,madinat al mataar,79.0,area and project,53,56,52.0,64.0,57.0,3.0,8.6,3.0,Buy
+2014.0,Millennium Binghatti Residence,business bay,79.0,area and project,53,56,49.0,15.0,33.0,85.0,9.4,5.3,Buy
+1123.0,Green Park,al barsha south fifth,79.0,area and project,53,56,48.0,57.0,27.0,47.0,9.0,3.8,Buy
+2185.0,Binghatti Avenue,al jadaf,79.0,area and project,53,56,56.0,10.0,62.0,67.0,7.8,2.1,Buy
+3731.0,Waada - Cascada 1,madinat al mataar,79.0,area and project,53,56,52.0,64.0,57.0,3.0,8.6,3.0,Buy
+3397.0,Binghatti Twilight,al jadaf,79.0,area and project,53,56,56.0,10.0,62.0,67.0,7.8,2.1,Buy
+4145.0,J188,al jadaf,79.0,area and project,53,56,56.0,10.0,62.0,67.0,7.8,2.1,Buy
+4142.0,Divine Elements,madinat al mataar,79.0,area and project,53,56,52.0,64.0,57.0,3.0,8.6,3.0,Buy
+439.0,Lago Vista-B,me'aisem first,78.0,area and project,53,56,46.0,67.0,30.0,16.0,9.6,6.2,Buy
+3485.0,Sunbliss Residences By Purvanchal Real Estate Developers,jabal ali first,78.0,area and project,53,56,76.0,61.0,72.0,62.0,5.9,0.1,Hold
+3627.0,Hills View At Wasl Gate,jabal ali first,78.0,area and project,53,56,76.0,61.0,72.0,62.0,5.9,0.1,Hold
+1380.0,Continental Tower,marsa dubai,78.0,area and project,53,56,56.0,8.0,50.0,97.0,7.4,1.5,Buy
+1393.0,Qasr Sabah I,me'aisem first,78.0,area and project,53,56,46.0,67.0,30.0,16.0,9.6,6.4,Buy
+2385.0,The Ivy,al barsha south fifth,78.0,area and project,53,56,48.0,57.0,27.0,47.0,8.9,3.5,Buy
+2788.0,330 Riverside Crescent,bukadra,78.0,area and project,53,56,64.0,52.0,100.0,33.0,5.0,-0.1,Hold
+150.0,Goldcrest Views 2,al thanyah fifth,78.0,area and project,53,56,68.0,30.0,53.0,93.0,8.0,2.4,Buy
+687.0,Al Shera,al thanyah fifth,78.0,area and project,53,56,68.0,30.0,53.0,93.0,8.0,2.3,Buy
+2861.0,The Central Downtown-A,al barshaa south third,78.0,area and project,53,56,62.0,75.0,42.0,49.0,5.4,-0.0,Hold
+2527.0,Exquisite Living Residences,burj khalifa,78.0,area and project,53,56,45.0,7.0,28.0,95.0,9.5,5.9,Buy
+3049.0,Lana On The Park,al yelayiss 2,78.0,area and project,53,56,52.0,87.0,35.0,10.0,6.6,0.3,Hold
+1963.0,K1,wadi al safa 5,78.0,area and project,53,56,52.0,34.0,60.0,30.0,8.4,2.8,Buy
+2607.0,Design Quarter - Tower B,zaabeel second,78.0,area and project,53,56,44.0,2.0,40.0,70.0,8.5,2.9,Buy
+3528.0,15 Cascade,al hebiah first,78.0,area and project,53,56,69.0,72.0,43.0,59.0,3.9,-0.4,Hold
+3776.0,Solanki One,wadi al safa 5,78.0,area and project,53,56,52.0,34.0,60.0,30.0,8.4,2.8,Buy
+1456.0,Marina Quay West,marsa dubai,77.0,area and project,53,56,56.0,8.0,50.0,97.0,7.1,0.9,Buy
+2429.0,Palm Beach Towers-2,palm jumeirah,77.0,area and project,53,56,64.0,43.0,37.0,74.0,5.5,-0.0,Hold
+2378.0,Unieestate Supreme Residence,al barshaa south third,77.0,area and project,53,56,62.0,75.0,42.0,49.0,5.3,-0.0,Hold
+813.0,Desert Sun Tower,wadi al safa 5,77.0,area and project,53,56,52.0,34.0,60.0,30.0,8.2,2.7,Buy
+3599.0,Vedaire Residences,nad al shiba first,77.0,area and project,53,56,38.0,18.0,38.0,39.0,9.5,6.1,Buy
+3732.0,Waada - Cascada 2,madinat al mataar,77.0,area and project,53,56,52.0,64.0,57.0,3.0,8.5,2.9,Buy
+429.0,Park Central,business bay,77.0,area and project,53,56,49.0,15.0,33.0,85.0,9.3,5.0,Buy
+4178.0,Coventry 2,warsan fourth,77.0,area and project,53,56,71.0,89.0,68.0,34.0,2.5,-1.3,Hold
+1886.0,SLS Dubai Hotel & Residences,business bay,77.0,area and project,53,56,49.0,15.0,33.0,85.0,8.9,3.6,Buy
+4217.0,Yigo26,al warsan first,77.0,area and project,53,56,80.0,97.0,78.0,51.0,4.7,-0.1,Hold
+1614.0,Glitz Residence 1,al hebiah second,77.0,area and project,53,56,43.0,62.0,10.0,53.0,9.3,4.9,Buy
+1819.0,Miraclz Tower,al barshaa south third,77.0,area and project,53,56,62.0,75.0,42.0,49.0,5.3,-0.0,Hold
+98.0,The Bridge,al hebiah fourth,77.0,area and project,53,56,61.0,77.0,45.0,36.0,6.7,0.3,Hold
+3870.0,Nova Tower,al barshaa south second,77.0,area and project,53,56,55.0,82.0,25.0,44.0,6.9,0.6,Hold
+300.0,Upper Crest,burj khalifa,76.0,area and project,53,56,45.0,7.0,28.0,95.0,9.2,4.5,Buy
+4095.0,Purvanchal Triana Residences,al satwa,76.0,area and project,53,56,85.0,41.0,83.0,100.0,2.5,-1.4,Hold
+2746.0,Golf Vista Heights,al hebiah fourth,76.0,area and project,53,56,61.0,77.0,45.0,36.0,6.6,0.3,Hold
+4371.0,Coventry Curve,saih shuaib 2,76.0,area and project,53,56,54.0,48.0,97.0,2.0,5.6,-0.0,Hold
+2481.0,Fern,al wasl,76.0,area and project,53,56,63.0,23.0,48.0,90.0,4.4,-0.1,Hold
+4126.0,Symbolic Altus,wadi al safa 2,76.0,area and project,53,56,60.0,95.0,32.0,43.0,3.9,-0.4,Hold
+437.0,Lake View,al thanyah fifth,76.0,area and project,53,56,68.0,30.0,53.0,93.0,7.8,2.1,Buy
+4106.0,Celesto Tower,wadi al safa 5,76.0,area and project,53,56,52.0,34.0,60.0,30.0,8.1,2.5,Buy
+210.0,Imperial Residence 1,al barsha south fifth,76.0,area and project,53,56,48.0,57.0,27.0,47.0,8.6,3.0,Buy
+1329.0,The Distinction,burj khalifa,76.0,area and project,53,56,45.0,7.0,28.0,95.0,9.2,4.3,Buy
+2904.0,The Corner,wadi al safa 5,76.0,area and project,53,56,52.0,34.0,60.0,30.0,8.1,2.5,Buy
+2865.0,Iconic,al safouh second,76.0,area and project,53,56,89.0,70.0,82.0,,2.5,-1.3,Wait
+3653.0,Avion Residence,madinat al mataar,76.0,area and project,53,56,52.0,64.0,57.0,3.0,8.4,2.8,Buy
+3726.0,Oasis Residences,madinat al mataar,76.0,area and project,53,56,52.0,64.0,57.0,3.0,8.4,2.8,Buy
+2556.0,Erin,al wasl,76.0,area and project,53,56,63.0,23.0,48.0,90.0,4.4,-0.1,Hold
+447.0,The Crescent A,me'aisem first,75.0,area and project,53,56,46.0,67.0,30.0,16.0,9.3,4.7,Buy
+2219.0,Joya Blanca Residences,al barshaa south third,75.0,area and project,53,56,62.0,75.0,42.0,49.0,5.1,-0.0,Hold
+443.0,DAMAC Paramount Hotel & Residence Towers,business bay,75.0,area and project,53,56,49.0,15.0,33.0,85.0,8.3,2.7,Buy
+2214.0,15 Northside,business bay,75.0,area and project,53,56,49.0,15.0,33.0,85.0,8.3,2.7,Hold
+2939.0,Aba Lux Living,marsa dubai,75.0,area and project,53,56,56.0,8.0,50.0,97.0,6.2,0.2,Hold
+2986.0,Elaya,al yelayiss 2,75.0,area and project,53,56,52.0,87.0,35.0,10.0,6.2,0.2,Hold
+3000.0,Fia,al yelayiss 2,75.0,area and project,53,56,52.0,87.0,35.0,10.0,6.2,0.2,Hold
+3517.0,Rosewood Residences,jumeirah second,75.0,area and project,53,56,86.0,69.0,88.0,81.0,2.6,-1.3,Wait
+430.0,Damac Heights,marsa dubai,75.0,area and project,53,56,56.0,8.0,50.0,97.0,6.2,0.2,Hold
+2787.0,Weybridge Gardens,wadi al safa 5,75.0,area and project,53,56,52.0,34.0,60.0,30.0,7.7,1.9,Buy
+1737.0,Candace Acacia Hotel Apartments,jabal ali first,75.0,area and project,53,56,76.0,61.0,72.0,62.0,5.8,0.0,Hold
+2818.0,Pg One At Al Furjan,jabal ali first,75.0,area and project,53,56,76.0,61.0,72.0,62.0,5.8,0.0,Hold
+3142.0,Val By Kasco,al jadaf,75.0,area and project,53,56,56.0,10.0,62.0,67.0,7.5,1.5,Buy
+3276.0,Bonds Avenue Residences,palm deira,75.0,area and project,53,56,37.0,25.0,23.0,,9.7,6.7,Buy
+1776.0,Studio One,marsa dubai,75.0,area and project,53,56,56.0,8.0,50.0,97.0,6.2,0.2,Hold
+3122.0,Damac Hills (2) - Elo 2,madinat hind 4,75.0,area and project,53,56,63.0,90.0,65.0,5.0,1.8,-2.3,Wait
+4276.0,Liora,palm deira,74.0,area and project,53,56,37.0,25.0,23.0,,9.5,5.6,Buy
+4359.0,Cresswell Plaza,madinat al mataar,74.0,area and project,53,56,52.0,64.0,57.0,3.0,8.3,2.7,Buy
+1518.0,Damac Maison Majestine,business bay,74.0,area and project,53,56,49.0,15.0,33.0,85.0,8.1,2.6,Buy
+2637.0,Elbrus Tower,al barsha south fifth,74.0,area and project,53,56,48.0,57.0,27.0,47.0,8.4,2.8,Buy
+2897.0,Samana Ibiza,wadi al safa 5,74.0,area and project,53,56,52.0,34.0,60.0,30.0,7.6,1.9,Buy
+477.0,Royale Residence 1,al hebiah fourth,74.0,area and project,53,56,61.0,77.0,45.0,36.0,6.2,0.2,Hold
+1103.0,Jhcwa,al thanyah fifth,74.0,area and project,53,56,68.0,30.0,53.0,93.0,7.0,0.8,Buy
+2612.0,Mangrove Residences 1,madinat al mataar,74.0,area and project,53,56,52.0,64.0,57.0,3.0,8.3,2.7,Buy
+3661.0,Damac Riverside Views - Azure 2 -A,dubai investment park second,74.0,area and project,53,56,52.0,46.0,55.0,23.0,4.9,-0.1,Hold
+3082.0,340 Riverside Crescent,bukadra,74.0,area and project,53,56,64.0,52.0,100.0,33.0,4.3,-0.1,Hold
+4165.0,Timber Terrace,madinat al mataar,74.0,area and project,53,56,52.0,64.0,57.0,3.0,8.3,2.7,Buy
+1783.0,Azizi Shaista Residence,jabal ali first,74.0,area and project,53,56,76.0,61.0,72.0,62.0,5.4,-0.0,Hold
+3778.0,California Residences,wadi al safa 4,74.0,area and project,53,56,36.0,59.0,13.0,31.0,9.1,4.2,Buy
+3743.0,Chelsea Residences 2 By Damac Tower-C,madinat dubai almelaheyah,74.0,area and project,53,56,68.0,28.0,77.0,,4.2,-0.1,Hold
+2449.0,Palm Beach Towers- 3,palm jumeirah,74.0,area and project,53,56,64.0,43.0,37.0,74.0,3.3,-0.8,Hold
+2208.0,Nobles Tower,business bay,73.0,area and project,53,56,49.0,15.0,33.0,85.0,8.0,2.3,Buy
+2991.0,Winner Tower,al barsha south fifth,73.0,area and project,53,56,48.0,57.0,27.0,47.0,8.3,2.8,Buy
+4503.0,113 Residences,al safouh first,73.0,area and project,53,56,77.0,44.0,75.0,,3.0,-1.0,Wait
+3257.0,Burj Azizi,trade center first,73.0,area and project,53,56,77.0,33.0,93.0,90.0,0.0,-4.3,Wait
+3260.0,Oasiz 2 By Danube,nadd hessa,73.0,area and project,53,56,87.0,93.0,67.0,72.0,0.9,-2.8,Wait
+2702.0,Kyoto By Oro24,al barshaa south third,73.0,area and project,53,56,62.0,75.0,42.0,49.0,5.0,-0.1,Hold
+422.0,Suburbia B,jabal ali industrial second,73.0,area and project,53,56,36.0,84.0,8.0,8.0,9.8,7.0,Buy
+3119.0,Seaside By Prestige One,palm deira,73.0,area and project,53,56,37.0,25.0,23.0,,9.3,4.8,Buy
+3861.0,Ventana Residences,warsan fourth,73.0,area and project,53,56,71.0,89.0,68.0,34.0,1.9,-2.1,Hold
+1960.0,Spanish,al hebiah fourth,73.0,area and project,53,56,61.0,77.0,45.0,36.0,6.1,0.2,Hold
+3070.0,Sobha Orbis Tower E,al hebiah first,73.0,area and project,53,56,69.0,72.0,43.0,59.0,3.5,-0.7,Hold
+2173.0,Sunrise Legend,al barshaa south third,73.0,area and project,53,56,62.0,75.0,42.0,49.0,5.0,-0.1,Hold
+3400.0,999 Residences By Reef Luxury Development - 1,jabal ali first,73.0,area and project,53,56,76.0,61.0,72.0,62.0,5.3,-0.0,Hold
+2323.0,O10,al jadaf,73.0,area and project,53,56,56.0,10.0,62.0,67.0,7.0,0.8,Buy
+1580.0,Bellevue Towers-1,burj khalifa,73.0,area and project,53,56,45.0,7.0,28.0,95.0,8.9,3.6,Buy
+2094.0,Marina Vista Tower 2,marsa dubai,72.0,area and project,53,56,56.0,8.0,50.0,97.0,6.0,0.1,Hold
+85.0,Centrium Tower 1,me'aisem first,72.0,area and project,53,56,46.0,67.0,30.0,16.0,9.2,4.4,Buy
+1538.0,The Polo Residence - A3,nad al shiba first,72.0,area and project,53,56,38.0,18.0,38.0,39.0,9.3,4.8,Buy
+4512.0,Calisi,madinat al mataar,72.0,area and project,53,56,52.0,64.0,57.0,3.0,8.2,2.6,Buy
+2540.0,Marina Living,marsa dubai,72.0,area and project,53,56,56.0,8.0,50.0,97.0,6.0,0.1,Hold
+2165.0,Blue Wave,wadi al safa 5,72.0,area and project,53,56,52.0,34.0,60.0,30.0,7.4,1.4,Buy
+2650.0,Azizi Vista,al hebiah second,72.0,area and project,53,56,43.0,62.0,10.0,53.0,7.8,2.1,Hold
+1637.0,Town Square Zahra Breeze 3B,al yelayiss 2,72.0,area and project,53,56,52.0,87.0,35.0,10.0,5.6,-0.0,Hold
+4153.0,Khk 31,wadi al safa 5,72.0,area and project,53,56,52.0,34.0,60.0,30.0,7.4,1.4,Buy
+2583.0,Verde By Sobha,al thanyah fifth,72.0,area and project,53,56,68.0,30.0,53.0,93.0,6.9,0.5,Hold
+1451.0,Burj Views Podium,burj khalifa,72.0,area and project,53,56,45.0,7.0,28.0,95.0,8.6,2.9,Buy
+2895.0,Samana Resorts - Tower A,me'aisem first,72.0,area and project,53,56,46.0,67.0,30.0,16.0,9.2,4.5,Buy
+3629.0,Roof Comfort A,wadi al safa 5,72.0,area and project,53,56,52.0,34.0,60.0,30.0,7.4,1.4,Buy
+438.0,Lake Terrace,al thanyah fifth,72.0,area and project,53,56,68.0,30.0,53.0,93.0,6.9,0.7,Hold
+3688.0,Longford Residences By Devan Real Estate Development A,al warsan first,72.0,area and project,53,56,80.0,97.0,78.0,51.0,3.3,-0.8,Hold
+4114.0,Evergrin House 2,al satwa,71.0,area and project,53,56,85.0,41.0,83.0,100.0,2.1,-1.9,Wait
+1879.0,Vincitore Boulevard 5,al barshaa south third,71.0,area and project,53,56,62.0,75.0,42.0,49.0,4.9,-0.1,Hold
+418.0,WATER'S EDGE,business bay,71.0,area and project,53,56,49.0,15.0,33.0,85.0,7.9,2.2,Buy
+4370.0,Binghatti Spectre-A,al jadaf,71.0,area and project,53,56,56.0,10.0,62.0,67.0,6.9,0.7,Hold
+1178.0,Churchill Executive,business bay,71.0,area and project,53,56,49.0,15.0,33.0,85.0,7.9,2.2,Buy
+556.0,Rufi Twin Tower A,al hebiah fourth,71.0,area and project,53,56,61.0,77.0,45.0,36.0,5.6,-0.0,Hold
+2086.0,The Nook 2-1,jabal ali first,71.0,area and project,53,56,76.0,61.0,72.0,62.0,4.4,-0.1,Hold
+2363.0,Cf9 - A,al wasl,71.0,area and project,53,56,63.0,23.0,48.0,90.0,4.3,-0.1,Hold
+3824.0,Gate Royale Residences,jabal ali first,71.0,area and project,53,56,76.0,61.0,72.0,62.0,4.8,-0.1,Hold
+4003.0,Il Vento,madinat dubai almelaheyah,71.0,area and project,53,56,68.0,28.0,77.0,,3.7,-0.5,Hold
+3756.0,Agua Residences By Citi Developers - Tower 2,palm deira,71.0,area and project,53,56,37.0,25.0,23.0,,9.1,4.1,Buy
+4216.0,Silviana Park Living,al barsha south fifth,71.0,area and project,53,56,48.0,57.0,27.0,47.0,8.2,2.7,Buy
+4085.0,Wadaa - Altura 2,madinat al mataar,71.0,area and project,53,56,52.0,64.0,57.0,3.0,8.1,2.6,Buy
+3088.0,320 Riverside Crescent,bukadra,71.0,area and project,53,56,64.0,52.0,100.0,33.0,4.2,-0.2,Hold
+4197.0,Parkgreen Residences By Alishaan,wadi al safa 2,71.0,area and project,53,56,60.0,95.0,32.0,43.0,3.5,-0.7,Hold
+2855.0,Vincitore Aqua Dimore,al barshaa south second,71.0,area and project,53,56,55.0,82.0,25.0,44.0,6.4,0.3,Hold
+1680.0,Damac Merano Tower,business bay,70.0,area and project,53,56,49.0,15.0,33.0,85.0,7.8,2.2,Buy
+129.0,Silverene Towers B,marsa dubai,70.0,area and project,53,56,56.0,8.0,50.0,97.0,5.7,-0.0,Hold
+1755.0,Hayat Boulevard-1B,al yelayiss 2,70.0,area and project,53,56,52.0,87.0,35.0,10.0,4.7,-0.1,Hold
+1962.0,Seven Hotel & Apartments The Palm - A,palm jumeirah,70.0,area and project,53,56,64.0,43.0,37.0,74.0,2.3,-1.6,Wait
+4222.0,Cybele By Wadan,wadi al safa 5,70.0,area and project,53,56,52.0,34.0,60.0,30.0,7.3,1.2,Buy
+1494.0,Blvd Crescent Tower 1,burj khalifa,70.0,area and project,53,56,45.0,7.0,28.0,95.0,8.3,2.8,Buy
+2270.0,Regalia By Deyaar,business bay,70.0,area and project,53,56,49.0,15.0,33.0,85.0,7.8,2.1,Buy
+4200.0,Grove Ridge Tower 2,madinat al mataar,70.0,area and project,53,56,52.0,64.0,57.0,3.0,7.9,2.3,Buy
+1854.0,Mag 330,wadi al safa 4,70.0,area and project,53,56,36.0,59.0,13.0,31.0,8.7,3.0,Buy
+2139.0,Q Gardens Boutique Residences - Block B,al barshaa south third,70.0,area and project,53,56,62.0,75.0,42.0,49.0,4.7,-0.1,Hold
+2420.0,Serenia Living - Tower 1,palm jumeirah,70.0,area and project,53,56,64.0,43.0,37.0,74.0,2.3,-1.7,Wait
+2554.0,Viewz 1 By Danube,al thanyah fifth,70.0,area and project,53,56,68.0,30.0,53.0,93.0,5.7,-0.0,Hold
+3564.0,Kensington Gardens,wadi al safa 5,70.0,area and project,53,56,52.0,34.0,60.0,30.0,7.2,1.2,Buy
+4284.0,Tivanno Residence,palm deira,70.0,area and project,53,56,37.0,25.0,23.0,,9.0,4.0,Buy
+1607.0,Elite 10 Sports Residence - 2,al hebiah fourth,70.0,area and project,53,56,61.0,77.0,45.0,36.0,5.5,-0.0,Hold
+4372.0,Marquis Horizon,madinat al mataar,69.0,area and project,53,56,52.0,64.0,57.0,3.0,7.8,2.1,Buy
+4146.0,Peace Avenue By Peace Homes,jabal ali industrial second,69.0,area and project,53,56,36.0,84.0,8.0,8.0,9.1,4.3,Buy
+436.0,Lakeside B,me'aisem first,69.0,area and project,53,56,46.0,67.0,30.0,16.0,7.3,1.3,Buy
+1460.0,Dubai Marina Mall Hotel,marsa dubai,69.0,area and project,53,56,56.0,8.0,50.0,97.0,4.7,-0.1,Hold
+3828.0,Avenew888 - Modo,madinat al mataar,69.0,area and project,53,56,52.0,64.0,57.0,3.0,7.7,2.0,Buy
+2313.0,Skyz By Danube,al barshaa south third,69.0,area and project,53,56,62.0,75.0,42.0,49.0,4.6,-0.1,Hold
+2739.0,Marquis Elegance,al barshaa south third,69.0,area and project,53,56,62.0,75.0,42.0,49.0,4.6,-0.1,Hold
+2088.0,Fawad Azizi Residence,al jadaf,69.0,area and project,53,56,56.0,10.0,62.0,67.0,6.8,0.4,Hold
+4109.0,Seraph By Wadan,wadi al safa 5,69.0,area and project,53,56,52.0,34.0,60.0,30.0,7.1,1.0,Buy
+3109.0,Zazen Ivy,jabal ali first,69.0,area and project,53,56,76.0,61.0,72.0,62.0,4.2,-0.2,Hold
+2469.0,Golf Heights,al thanyah third,69.0,area and project,53,56,86.0,79.0,70.0,84.0,3.3,-0.8,Hold
+3110.0,The Pier,madinat dubai almelaheyah,69.0,area and project,53,56,68.0,28.0,77.0,,3.5,-0.7,Hold
+3214.0,Damac Lagoons - Lagoon Views 12 C,al hebiah fifth,69.0,area and project,53,56,60.0,74.0,47.0,38.0,4.3,-0.1,Hold
+3639.0,Essenlife Residence,al barsha south fifth,69.0,area and project,53,56,48.0,57.0,27.0,47.0,7.9,2.2,Buy
+2207.0,Beach Isle Tower 1,marsa dubai,69.0,area and project,53,56,56.0,8.0,50.0,97.0,5.5,-0.0,Hold
+3223.0,Natuzzi Harmony Residences By Peace Homes,palm deira,68.0,area and project,53,56,37.0,25.0,23.0,,8.7,3.0,Buy
+2476.0,Mr.C Residences Downtown,al wasl,68.0,area and project,53,56,63.0,23.0,48.0,90.0,3.6,-0.6,Hold
+2471.0,Lamaa 2,um suqaim third,68.0,area and project,53,56,57.0,49.0,20.0,75.0,4.1,-0.3,Hold
+3872.0,Agua Residences By Citi Developers - Tower 1,palm deira,68.0,area and project,53,56,37.0,25.0,23.0,,8.7,3.0,Buy
+330.0,Elite Residences 6,al hebiah fourth,68.0,area and project,53,56,61.0,77.0,45.0,36.0,5.3,-0.0,Hold
+1836.0,Town Square - Rawda Apartments 1,al yelayiss 2,68.0,area and project,53,56,52.0,87.0,35.0,10.0,4.4,-0.1,Hold
+3132.0,Milos By Karma,wadi al safa 5,68.0,area and project,53,56,52.0,34.0,60.0,30.0,6.9,0.6,Hold
+331.0,Elite Residences 3,al hebiah fourth,68.0,area and project,53,56,61.0,77.0,45.0,36.0,5.3,-0.0,Hold
+316.0,WINDSOR MANOR,business bay,68.0,area and project,53,56,49.0,15.0,33.0,85.0,7.7,1.9,Buy
+1642.0,Downtown Views,zaabeel second,68.0,area and project,53,56,44.0,2.0,40.0,70.0,7.0,0.7,Hold
+1934.0,Mbl Residence,al thanyah fifth,68.0,area and project,53,56,68.0,30.0,53.0,93.0,4.8,-0.1,Hold
+2359.0,City Center Residences,burj khalifa,68.0,area and project,53,56,45.0,7.0,28.0,95.0,8.2,2.7,Buy
+2402.0,Paragon,business bay,68.0,area and project,53,56,49.0,15.0,33.0,85.0,7.7,2.0,Buy
+2201.0,Burj Crown,burj khalifa,68.0,area and project,53,56,45.0,7.0,28.0,95.0,8.2,2.7,Buy
+4462.0,Greenfield 2 By Samana Developers,warsan fourth,67.0,area and project,53,56,71.0,89.0,68.0,34.0,1.4,-2.3,Wait
+4196.0,Sunvale,jabal ali first,67.0,area and project,53,56,76.0,61.0,72.0,62.0,4.0,-0.3,Hold
+3210.0,Legado By Prescott,al barsha south fourth,67.0,area and project,53,56,36.0,21.0,17.0,57.0,10.0,7.0,Buy
+3764.0,IRIDIAN PARK 1,al barsha south fourth,67.0,area and project,53,56,36.0,21.0,17.0,57.0,10.0,7.0,Buy
+3363.0,Emerge Residences By Elysian,nad al shiba first,67.0,area and project,53,56,38.0,18.0,38.0,39.0,9.2,4.4,Buy
+3663.0,Damac Riverside Views - Capri 1 -A,dubai investment park second,67.0,area and project,53,56,52.0,46.0,55.0,23.0,4.5,-0.1,Hold
+3635.0,Elevia Residences,warsan fourth,67.0,area and project,53,56,71.0,89.0,68.0,34.0,1.4,-2.3,Wait
+4350.0,South Lofts By Premier Choice,saih shuaib 2,67.0,area and project,53,56,54.0,48.0,97.0,2.0,5.5,-0.0,Hold
+913.0,West Avenue,marsa dubai,67.0,area and project,53,56,56.0,8.0,50.0,97.0,4.6,-0.1,Hold
+4070.0,Coventry Residence 3,saih shuaib 2,67.0,area and project,53,56,54.0,48.0,97.0,2.0,5.5,-0.0,Hold
+4083.0,Vibe B,al satwa,67.0,area and project,53,56,85.0,41.0,83.0,100.0,1.9,-2.2,Wait
+1808.0,Urbana Stacked House Block-03,madinat al mataar,67.0,area and project,53,56,52.0,64.0,57.0,3.0,7.6,1.8,Buy
+1843.0,REGENT COURT,al barsha south fourth,67.0,area and project,53,56,36.0,21.0,17.0,57.0,10.0,7.0,Buy
+3112.0,Takaya - Tower C,al hebiah first,67.0,area and project,53,56,69.0,72.0,43.0,59.0,2.8,-1.0,Wait
+4184.0,Boulevard Park 1-A2,jabal ali first,67.0,area and project,53,56,76.0,61.0,72.0,62.0,4.0,-0.3,Hold
+3403.0,Interstellar Tower,al barsha south fifth,67.0,area and project,53,56,48.0,57.0,27.0,47.0,7.7,1.9,Buy
+2961.0,Binghatti Royale,al barsha south fourth,66.0,area and project,53,56,36.0,21.0,17.0,57.0,9.9,7.0,Hold
+3540.0,The Element At Sobha One,ras al khor industrial first,66.0,area and project,53,56,94.0,80.0,87.0,,2.2,-1.9,Wait
+4157.0,Helvetia Marine,palm deira,66.0,area and project,53,56,37.0,25.0,23.0,,8.6,2.9,Buy
+1070.0,Phoenix Tower,wadi al safa 5,66.0,area and project,53,56,52.0,34.0,60.0,30.0,6.8,0.3,Hold
+2753.0,Alba,wadi al safa 2,66.0,area and project,53,56,60.0,95.0,32.0,43.0,2.7,-1.2,Hold
+4118.0,Crystal Tower,al warsan first,66.0,area and project,53,56,80.0,97.0,78.0,51.0,2.5,-1.5,Hold
+3496.0,Neem At Park Five,me'aisem first,66.0,area and project,53,56,46.0,67.0,30.0,16.0,7.2,1.1,Buy
+3344.0,Ember At Park Five,me'aisem first,66.0,area and project,53,56,46.0,67.0,30.0,16.0,7.2,1.1,Buy
+2608.0,Samana Skyros,al barshaa south third,66.0,area and project,53,56,62.0,75.0,42.0,49.0,4.5,-0.1,Hold
+3188.0,Building 2 - Sage,wadi al safa 5,66.0,area and project,53,56,52.0,34.0,60.0,30.0,6.8,0.4,Hold
+3206.0,One.B Tower,business bay,66.0,area and project,53,56,49.0,15.0,33.0,85.0,7.5,1.7,Hold
+3765.0,Iridian Park 2,al barsha south fourth,66.0,area and project,53,56,36.0,21.0,17.0,57.0,9.9,7.0,Buy
+2996.0,Art Bay West,al jadaf,66.0,area and project,53,56,56.0,10.0,62.0,67.0,6.7,0.3,Hold
+2056.0,Dune Residency Dubai,al barsha south fourth,66.0,area and project,53,56,36.0,21.0,17.0,57.0,9.9,7.0,Buy
+1435.0,Emirates Garden II - Magnolia 1,al barsha south fourth,66.0,area and project,53,56,36.0,21.0,17.0,57.0,9.9,7.0,Buy
+389.0,Laguna Tower,al thanyah fifth,65.0,area and project,53,56,68.0,30.0,53.0,93.0,4.4,-0.1,Hold
+4116.0,Eltiera Views - Tower 3,al thanyah fifth,65.0,area and project,53,56,68.0,30.0,53.0,93.0,4.4,-0.1,Hold
+2839.0,Equiti Gates,jabal ali industrial second,65.0,area and project,53,56,36.0,84.0,8.0,8.0,8.5,2.9,Buy
+4293.0,Avenew888-Loom B,madinat al mataar,65.0,area and project,53,56,52.0,64.0,57.0,3.0,7.3,1.4,Buy
+3358.0,Laguna Residence - A,wadi al safa 4,65.0,area and project,53,56,36.0,59.0,13.0,31.0,6.8,0.4,Hold
+3203.0,Azizi Neila,jabal ali first,65.0,area and project,53,56,76.0,61.0,72.0,62.0,3.9,-0.4,Hold
+3160.0,Skyscape Altius,bukadra,65.0,area and project,53,56,64.0,52.0,100.0,33.0,4.0,-0.3,Hold
+1687.0,Mada Residences Tower,burj khalifa,65.0,area and project,53,56,45.0,7.0,28.0,95.0,8.1,2.5,Buy
+3225.0,Saas Hills,al barshaa south second,65.0,area and project,53,56,55.0,82.0,25.0,44.0,4.8,-0.1,Hold
+4037.0,The Highgrove,bukadra,65.0,area and project,53,56,64.0,52.0,100.0,33.0,4.0,-0.3,Hold
+3420.0,Meridian,wadi al safa 7,65.0,area and project,53,56,65.0,92.0,58.0,25.0,0.9,-2.8,Wait
+719.0,Golf View Residence,al hebiah fourth,65.0,area and project,53,56,61.0,77.0,45.0,36.0,5.1,-0.0,Hold
+1646.0,Town Square Safi 1B,al yelayiss 2,65.0,area and project,53,56,52.0,87.0,35.0,10.0,4.3,-0.1,Hold
+1747.0,52|42 Tower 1,marsa dubai,65.0,area and project,53,56,56.0,8.0,50.0,97.0,4.3,-0.1,Hold
+1880.0,Urbana Iii Stacked House Block-09,madinat al mataar,65.0,area and project,53,56,52.0,64.0,57.0,3.0,7.3,1.2,Buy
+4418.0,Kaia Building A,palm deira,64.0,area and project,53,56,37.0,25.0,23.0,,8.2,2.6,Buy
+1483.0,The Atria 2,business bay,64.0,area and project,53,56,49.0,15.0,33.0,85.0,7.3,1.3,Buy
+3060.0,Butterfly-A,al barshaa south third,64.0,area and project,53,56,62.0,75.0,42.0,49.0,4.2,-0.2,Hold
+1766.0,Laya Residences,al barsha south fourth,64.0,area and project,53,56,36.0,21.0,17.0,57.0,9.8,7.0,Buy
+2537.0,The Portman,al barsha south fourth,64.0,area and project,53,56,36.0,21.0,17.0,57.0,9.8,7.0,Buy
+1701.0,WEST BAY TOWER,business bay,64.0,area and project,53,56,49.0,15.0,33.0,85.0,7.3,1.3,Buy
+1040.0,Ruby,palm jumeirah,64.0,area and project,53,56,64.0,43.0,37.0,74.0,1.9,-2.1,Wait
+2312.0,Taraf 2 Residence,al barsha south fifth,64.0,area and project,53,56,48.0,57.0,27.0,47.0,7.6,1.8,Buy
+2923.0,Sonate Residences,al barsha south fifth,64.0,area and project,53,56,48.0,57.0,27.0,47.0,7.6,1.7,Buy
+1831.0,Vida Residences Dubai Marina,marsa dubai,64.0,area and project,53,56,56.0,8.0,50.0,97.0,3.9,-0.4,Hold
+3687.0,Livia Residence,madinat al mataar,64.0,area and project,53,56,52.0,64.0,57.0,3.0,7.2,1.1,Buy
+1264.0,Capital Bay B,business bay,64.0,area and project,53,56,49.0,15.0,33.0,85.0,7.3,1.3,Buy
+3382.0,Eden House - The Park A,al wasl,64.0,area and project,53,56,63.0,23.0,48.0,90.0,3.5,-0.7,Hold
+3791.0,Samana Parkville,wadi al safa 5,64.0,area and project,53,56,52.0,34.0,60.0,30.0,6.7,0.3,Hold
+1434.0,Emirates Gardens 1 - R2,al barsha south fourth,64.0,area and project,53,56,36.0,21.0,17.0,57.0,9.7,6.6,Buy
+4190.0,Prestige One Residences,madinat dubai almelaheyah,64.0,area and project,53,56,68.0,28.0,77.0,,3.0,-1.0,Wait
+3556.0,Trussardi Residences 2 - Tower A,jabal ali first,63.0,area and project,53,56,76.0,61.0,72.0,62.0,3.6,-0.6,Hold
+623.0,D1,al jadaf,63.0,area and project,53,56,56.0,10.0,62.0,67.0,6.2,0.2,Hold
+2700.0,The Hamilton,al yelayiss 2,63.0,area and project,53,56,52.0,87.0,35.0,10.0,4.2,-0.1,Hold
+815.0,Dana Tower,al barsha south fourth,63.0,area and project,53,56,36.0,21.0,17.0,57.0,9.6,6.1,Buy
+4211.0,Boulevard Park 2-D1,jabal ali first,63.0,area and project,53,56,76.0,61.0,72.0,62.0,3.6,-0.6,Hold
+2620.0,Elano By Oro24,al barshaa south third,63.0,area and project,53,56,62.0,75.0,42.0,49.0,4.1,-0.2,Hold
+2036.0,Azizi Grand,al hebiah fourth,63.0,area and project,53,56,61.0,77.0,45.0,36.0,5.0,-0.1,Hold
+3833.0,The Borough,al barsha south fourth,63.0,area and project,53,56,36.0,21.0,17.0,57.0,9.6,6.2,Buy
+1305.0,Grand Central,al thanyah first,63.0,area and project,53,56,96.0,85.0,80.0,98.0,0.2,-4.3,Wait
+4336.0,Enre Residence By Imtiaz,madinat al mataar,63.0,area and project,53,56,52.0,64.0,57.0,3.0,7.1,0.9,Buy
+189.0,Fortunato 1,al barsha south fourth,63.0,area and project,53,56,36.0,21.0,17.0,57.0,9.6,6.3,Buy
+2276.0,Prime Residency 3,jabal ali first,63.0,area and project,53,56,76.0,61.0,72.0,62.0,3.6,-0.6,Hold
+1276.0,29 Blvd T1,burj khalifa,63.0,area and project,53,56,45.0,7.0,28.0,95.0,8.0,2.4,Buy
+4078.0,Azra Residence,wadi al safa 5,63.0,area and project,53,56,52.0,34.0,60.0,30.0,6.6,0.3,Hold
+4331.0,Linea By Holm,al satwa,62.0,area and project,53,56,85.0,41.0,83.0,100.0,1.4,-2.3,Wait
+2368.0,1 Residences - 1,al kifaf,62.0,area and project,53,56,35.0,38.0,15.0,,7.1,1.0,Hold
+2672.0,Binghatti Orchid,al barsha south fourth,62.0,area and project,53,56,36.0,21.0,17.0,57.0,9.5,5.8,Buy
+223.0,DIAMOND VIEWS 1,al barsha south fourth,62.0,area and project,53,56,36.0,21.0,17.0,57.0,9.5,5.7,Buy
+2560.0,Viewz 2 By Danube,al thanyah fifth,62.0,area and project,53,56,68.0,30.0,53.0,93.0,4.3,-0.1,Hold
+2643.0,Trillionaire Residences,business bay,62.0,area and project,53,56,49.0,15.0,33.0,85.0,7.2,1.1,Hold
+3421.0,Bond Enclave,al barshaa south third,62.0,area and project,53,56,62.0,75.0,42.0,49.0,3.8,-0.5,Hold
+4485.0,The Woods Retreat,al yufrah 1,62.0,area and project,53,56,33.0,54.0,2.0,,4.5,-0.1,Hold
+1277.0,Bd Standpoint A,burj khalifa,62.0,area and project,53,56,45.0,7.0,28.0,95.0,7.7,2.0,Buy
+2811.0,Beach Residences Dubai Islands - B3,palm deira,62.0,area and project,53,56,37.0,25.0,23.0,,8.1,2.4,Buy
+616.0,Bermuda Views,al hebiah fourth,62.0,area and project,53,56,61.0,77.0,45.0,36.0,4.9,-0.1,Hold
+3389.0,Mirdif Hills - Asayel Avenue,mirdif,62.0,area and project,53,56,55.0,20.0,85.0,53.0,2.8,-1.0,Wait
+3680.0,Soul By Vision,me'aisem first,62.0,area and project,53,56,46.0,67.0,30.0,16.0,7.0,0.7,Hold
+2332.0,Le Ciel ? Building 1,jumeirah first,62.0,area and project,53,56,55.0,5.0,63.0,81.0,2.9,-1.0,Wait
+2352.0,Liv Marina,marsa dubai,62.0,area and project,53,56,56.0,8.0,50.0,97.0,3.4,-0.8,Hold
+4004.0,Rivo,wadi al safa 5,61.0,area and project,53,56,52.0,34.0,60.0,30.0,6.5,0.3,Hold
+1914.0,Farhad Azizi Residence,al jadaf,61.0,area and project,53,56,56.0,10.0,62.0,67.0,5.6,-0.0,Hold
+3299.0,Cresswell Homes,madinat al mataar,61.0,area and project,53,56,52.0,64.0,57.0,3.0,7.0,0.8,Buy
+3007.0,Weybridge Gardens 2,wadi al safa 5,61.0,area and project,53,56,52.0,34.0,60.0,30.0,6.5,0.3,Hold
+1433.0,Emirates Gardens 1 - G1,al barsha south fourth,61.0,area and project,53,56,36.0,21.0,17.0,57.0,9.4,5.1,Buy
+3821.0,Greenfield Living,madinat al mataar,61.0,area and project,53,56,52.0,64.0,57.0,3.0,7.0,0.7,Hold
+3432.0,Celia Gardens,nad al shiba first,61.0,area and project,53,56,38.0,18.0,38.0,39.0,8.9,3.6,Buy
+3443.0,Luminar Tower 3,al barsha south fifth,61.0,area and project,53,56,48.0,57.0,27.0,47.0,7.5,1.7,Buy
+1692.0,May Residence Tower 2,al barsha south fourth,61.0,area and project,53,56,36.0,21.0,17.0,57.0,9.4,5.2,Buy
+3039.0,Altia One,nadd hessa,61.0,area and project,53,56,87.0,93.0,67.0,72.0,0.6,-3.3,Wait
+3259.0,Oasiz 1 By Danube,nadd hessa,61.0,area and project,53,56,87.0,93.0,67.0,72.0,0.6,-3.3,Wait
+2965.0,Eleve By Deyaar,jabal ali industrial second,61.0,area and project,53,56,36.0,84.0,8.0,8.0,7.7,1.9,Buy
+2397.0,Address The Bay,marsa dubai,61.0,area and project,53,56,56.0,8.0,50.0,97.0,3.3,-0.8,Hold
+618.0,Golden Homes,al barsha south fourth,61.0,area and project,53,56,36.0,21.0,17.0,57.0,9.4,5.5,Buy
+1656.0,AG TOWER,business bay,61.0,area and project,53,56,49.0,15.0,33.0,85.0,7.0,0.8,Buy
+4170.0,Celia Homes,wadi al safa 5,61.0,area and project,53,56,52.0,34.0,60.0,30.0,6.5,0.3,Hold
+4453.0,Soma Residences,palm deira,60.0,area and project,53,56,37.0,25.0,23.0,,8.0,2.4,Buy
+531.0,Giovanni Boutique Suites,al hebiah fourth,60.0,area and project,53,56,61.0,77.0,45.0,36.0,4.6,-0.1,Hold
+4159.0,Greenfield By Samana Developers,warsan fourth,60.0,area and project,53,56,71.0,89.0,68.0,34.0,0.8,-2.9,Wait
+3459.0,Rome 3 By Sd - B,wadi al safa 3,60.0,area and project,53,56,32.0,36.0,22.0,13.0,10.0,7.0,Buy
+1749.0,Glamz Residence Tower 2,jabal ali first,60.0,area and project,53,56,76.0,61.0,72.0,62.0,3.4,-0.8,Hold
+2349.0,Laya Heights,al hebiah second,60.0,area and project,53,56,43.0,62.0,10.0,53.0,7.7,1.9,Hold
+3016.0,Cilia Tower 1,wadi al safa 4,60.0,area and project,53,56,36.0,59.0,13.0,31.0,5.4,-0.0,Hold
+4158.0,Mirdad 1,al hebiah first,60.0,area and project,53,56,69.0,72.0,43.0,59.0,2.6,-1.3,Wait
+2849.0,Divine Residencia,al hebiah second,60.0,area and project,53,56,43.0,62.0,10.0,53.0,7.7,2.0,Buy
+4061.0,Floarea Breeze,palm deira,60.0,area and project,53,56,37.0,25.0,23.0,,8.0,2.4,Buy
+4111.0,Skyhills Gardens - D,wadi al safa 2,60.0,area and project,53,56,60.0,95.0,32.0,43.0,1.6,-2.3,Wait
+3144.0,Savannah,al yelayiss 2,60.0,area and project,53,56,52.0,87.0,35.0,10.0,4.0,-0.3,Hold
+1781.0,Citywalk Residential Building 19,al wasl,60.0,area and project,53,56,63.0,23.0,48.0,90.0,2.8,-1.0,Wait
+4082.0,Ryah Living By Alyakka,al hebiah second,60.0,area and project,53,56,43.0,62.0,10.0,53.0,7.7,1.9,Buy
+4084.0,Soulever By Beyond Tower-2,madinat dubai almelaheyah,60.0,area and project,53,56,68.0,28.0,77.0,,2.8,-1.0,Wait
+360.0,Orra The Embankment - Tower 1,al thanyah fifth,59.0,area and project,51,50,68.0,30.0,53.0,93.0,4.1,-0.2,Hold
+2425.0,Marina Shores,marsa dubai,59.0,area and project,51,50,56.0,8.0,50.0,97.0,3.1,-0.9,Hold
+4304.0,Golf Terrace Residences By Asak,me'aisem first,59.0,area and project,51,50,46.0,67.0,30.0,16.0,6.8,0.5,Hold
+1436.0,Emirates Garden II - Maple 2,al barsha south fourth,59.0,area and project,51,50,36.0,21.0,17.0,57.0,9.3,4.7,Buy
+2611.0,The Edge,business bay,59.0,area and project,51,50,49.0,15.0,33.0,85.0,6.3,0.2,Hold
+1561.0,Blvd Heights T1,burj khalifa,59.0,area and project,51,50,45.0,7.0,28.0,95.0,7.6,1.7,Buy
+3165.0,Binghatti Aurora,al barsha south fourth,59.0,area and project,51,50,36.0,21.0,17.0,57.0,9.3,5.0,Hold
+1920.0,Empire Residence,al barsha south fourth,59.0,area and project,51,50,36.0,21.0,17.0,57.0,9.3,5.0,Buy
+1725.0,DEZIRE RESIDENCES,al barsha south fourth,59.0,area and project,51,50,36.0,21.0,17.0,57.0,9.3,4.9,Buy
+1726.0,Aykon City,business bay,59.0,area and project,51,50,49.0,15.0,33.0,85.0,6.3,0.3,Hold
+2898.0,Samana Avenue,wadi al safa 5,59.0,area and project,51,50,52.0,34.0,60.0,30.0,6.3,0.2,Hold
+567.0,Al Noujoum Tower,burj khalifa,59.0,area and project,51,50,45.0,7.0,28.0,95.0,7.6,1.7,Buy
+2814.0,Arbor View,al barshaa south third,59.0,area and project,51,50,62.0,75.0,42.0,49.0,3.5,-0.7,Hold
+149.0,Goldcrest Executive,al thanyah fifth,59.0,area and project,51,50,68.0,30.0,53.0,93.0,4.1,-0.2,Hold
+336.0,Hera Tower,al hebiah fourth,58.0,area and project,51,50,61.0,77.0,45.0,36.0,3.8,-0.5,Hold
+2528.0,Seslia Tower,al barsha south fifth,58.0,area and project,51,50,48.0,57.0,27.0,47.0,7.2,1.1,Buy
+4193.0,Imtiaz Symphony Tower,bukadra,58.0,area and project,51,50,64.0,52.0,100.0,33.0,3.6,-0.6,Hold
+1738.0,Candace Aster Hotel Apartments,jabal ali first,58.0,area and project,51,50,76.0,61.0,72.0,62.0,3.2,-0.9,Hold
+1715.0,Vincitore Palacio,al barshaa south third,58.0,area and project,51,50,62.0,75.0,42.0,49.0,3.0,-0.9,Hold
+3130.0,The Harmony - 1,madinat al mataar,58.0,area and project,51,50,52.0,64.0,57.0,3.0,6.8,0.4,Hold
+3857.0,Courtyard One,madinat al mataar,58.0,area and project,51,50,52.0,64.0,57.0,3.0,6.8,0.4,Hold
+2691.0,Ocean House,palm jumeirah,58.0,area and project,51,50,64.0,43.0,37.0,74.0,0.8,-2.8,Wait
+3886.0,Passo By Beyond - Tower A,palm jumeirah,58.0,area and project,51,50,64.0,43.0,37.0,74.0,0.8,-2.8,Wait
+3888.0,The Collective,madinat al mataar,58.0,area and project,51,50,52.0,64.0,57.0,3.0,6.8,0.3,Hold
+2624.0,Azizi Amber,jabal ali first,58.0,area and project,51,50,76.0,61.0,72.0,62.0,3.2,-0.9,Hold
+3321.0,Binghatti Hillviews,al barshaa south second,58.0,area and project,51,50,55.0,82.0,25.0,44.0,4.5,-0.1,Hold
+2585.0,Al Waleed Garden 2,al jadaf,58.0,area and project,51,50,56.0,10.0,62.0,67.0,3.9,-0.4,Hold
+1501.0,Shamal Residences 2,al barsha south fourth,58.0,area and project,51,50,36.0,21.0,17.0,57.0,9.2,4.3,Buy
+1363.0,Damac Hills - Golf Horizon - Tower A,al hebiah third,58.0,area and project,51,50,32.0,31.0,18.0,28.0,9.5,5.9,Buy
+1495.0,The Residences At Marina Gate 1,marsa dubai,58.0,area and project,51,50,56.0,8.0,50.0,97.0,2.3,-1.7,Wait
+3052.0,Onda,business bay,57.0,area and project,51,50,49.0,15.0,33.0,85.0,6.2,0.2,Hold
+2439.0,Ellington House,hadaeq sheikh mohammed bin rashid,57.0,area and project,51,50,29.0,39.0,12.0,20.0,10.0,7.0,Buy
+3205.0,Samana Boulevard Heights,wadi al safa 5,57.0,area and project,51,50,52.0,34.0,60.0,30.0,6.1,0.2,Hold
+3030.0,Century Tower,business bay,57.0,area and project,51,50,49.0,15.0,33.0,85.0,6.0,0.1,Hold
+3484.0,Al Haseen Residence 3,saih shuaib 2,57.0,area and project,51,50,54.0,48.0,97.0,2.0,3.7,-0.5,Hold
+2757.0,Sapphire 32 By Dar Alkarama,al barsha south fourth,57.0,area and project,51,50,36.0,21.0,17.0,57.0,9.1,4.1,Buy
+2523.0,Ascot Residences,al yelayiss 2,57.0,area and project,51,50,52.0,87.0,35.0,10.0,3.5,-0.7,Hold
+3887.0,Firoza,palm deira,57.0,area and project,51,50,37.0,25.0,23.0,,7.9,2.3,Buy
+3374.0,Damac Riverside Views - Marine 3,dubai investment park second,57.0,area and project,51,50,52.0,46.0,55.0,23.0,4.0,-0.3,Hold
+1326.0,Hercules Tower,wadi al safa 3,57.0,area and project,51,50,32.0,36.0,22.0,13.0,9.7,6.8,Buy
+4440.0,Celesto Tower 2,wadi al safa 5,57.0,area and project,51,50,52.0,34.0,60.0,30.0,6.2,0.2,Hold
+4175.0,Vista By Vision,me'aisem first,57.0,area and project,51,50,46.0,67.0,30.0,16.0,6.7,0.3,Hold
+2652.0,Aras Heights,wadi al safa 3,57.0,area and project,51,50,32.0,36.0,22.0,13.0,9.7,6.6,Buy
+1358.0,Masaar Residences,al barsha south fourth,57.0,area and project,51,50,36.0,21.0,17.0,57.0,9.1,4.1,Buy
+2379.0,Torino By Oro24 - 3,al barshaa south third,56.0,area and project,51,50,62.0,75.0,42.0,49.0,2.8,-1.0,Wait
+3719.0,Chelsea Residences By Damac Tower-B,madinat dubai almelaheyah,56.0,area and project,51,50,68.0,28.0,77.0,,2.7,-1.1,Wait
+1474.0,LE GRAND CHATEAU,al barsha south fourth,56.0,area and project,51,50,36.0,21.0,17.0,57.0,8.9,3.5,Buy
+2025.0,Sunrise Bay Tower 1,marsa dubai,56.0,area and project,51,50,56.0,8.0,50.0,97.0,2.2,-1.8,Wait
+1547.0,The Residence At Marina Gate 2,marsa dubai,56.0,area and project,51,50,56.0,8.0,50.0,97.0,2.2,-1.8,Wait
+3509.0,Almaara Residences,jabal ali first,56.0,area and project,51,50,76.0,61.0,72.0,62.0,2.6,-1.3,Hold
+2364.0,Cf 6,al wasl,56.0,area and project,51,50,63.0,23.0,48.0,90.0,2.1,-1.9,Wait
+4273.0,"Ayami Residence, By Ayat Development",al warsan first,56.0,area and project,51,50,80.0,97.0,78.0,51.0,0.4,-4.0,Wait
+4281.0,East Residence 3,al thanyah fifth,56.0,area and project,51,50,68.0,30.0,53.0,93.0,3.0,-0.9,Hold
+3163.0,One Beverly,al barshaa south third,56.0,area and project,51,50,62.0,75.0,42.0,49.0,2.8,-1.0,Wait
+3281.0,Maison Elysee Iii By Pantheon,al barsha south fourth,56.0,area and project,51,50,36.0,21.0,17.0,57.0,8.9,3.6,Buy
+3858.0,Vestoria Bay,palm deira,56.0,area and project,51,50,37.0,25.0,23.0,,7.8,2.0,Buy
+1306.0,SUMMER 2,al barsha south fourth,56.0,area and project,51,50,36.0,21.0,17.0,57.0,8.9,3.4,Buy
+2661.0,Vista By Prestige One,al hebiah fourth,56.0,area and project,51,50,61.0,77.0,45.0,36.0,3.3,-0.8,Hold
+2774.0,Santorini Residences By Loutraki,al barsha south fifth,56.0,area and project,51,50,48.0,57.0,27.0,47.0,6.8,0.5,Hold
+4365.0,Listone Residence,al warsan first,56.0,area and project,51,50,80.0,97.0,78.0,51.0,0.4,-3.8,Wait
+3864.0,Gfs Conventry Gardens Ii,wadi al safa 5,55.0,area and project,51,50,52.0,34.0,60.0,30.0,5.9,0.1,Hold
+2184.0,Navitas Tower A,madinat hind 4,55.0,area and project,51,50,63.0,90.0,65.0,5.0,0.7,-3.1,Wait
+178.0,The Manhattan,al barsha south fourth,55.0,area and project,51,50,36.0,21.0,17.0,57.0,8.8,3.2,Buy
+4482.0,Binghatti Wraith,al jadaf,55.0,area and project,51,50,56.0,10.0,62.0,67.0,3.6,-0.6,Hold
+2187.0,Alexis Tower,jabal ali industrial second,55.0,area and project,51,50,36.0,84.0,8.0,8.0,6.3,0.3,Hold
+1119.0,Emirates Garden Ii - Mulberry 2,al barsha south fourth,55.0,area and project,51,50,36.0,21.0,17.0,57.0,8.8,3.3,Buy
+1340.0,Burj Vista Tower 1,burj khalifa,55.0,area and project,51,50,45.0,7.0,28.0,95.0,7.3,1.3,Hold
+3747.0,Arlington Park By Majid,wadi al safa 5,55.0,area and project,51,50,52.0,34.0,60.0,30.0,5.9,0.1,Hold
+4322.0,Park Residency,warsan fourth,55.0,area and project,51,50,71.0,89.0,68.0,34.0,0.5,-3.7,Wait
+1487.0,Celestia A,madinat al mataar,55.0,area and project,51,50,52.0,64.0,57.0,3.0,6.7,0.3,Hold
+1524.0,FIVE at Jumeirah Village Circle Dubai,al barsha south fourth,55.0,area and project,51,50,36.0,21.0,17.0,57.0,8.8,3.2,Buy
+2782.0,Volta Tower,burj khalifa,55.0,area and project,51,50,45.0,7.0,28.0,95.0,7.3,1.3,Buy
+4300.0,Windsor House Ii - Tower A,madinat al mataar,55.0,area and project,51,50,52.0,64.0,57.0,3.0,6.7,0.3,Hold
+4259.0,Artistry One Residences,zaabeel second,55.0,area and project,51,50,44.0,2.0,40.0,70.0,6.4,0.3,Hold
+2578.0,The Vybe,al barsha south fourth,55.0,area and project,51,50,36.0,21.0,17.0,57.0,8.8,3.1,Buy
+1427.0,DIAMOND VIEWS 3,al barsha south fourth,55.0,area and project,51,50,36.0,21.0,17.0,57.0,8.8,3.1,Buy
+2525.0,The Regent,al yelayiss 2,55.0,area and project,51,50,52.0,87.0,35.0,10.0,3.4,-0.8,Hold
+4398.0,Prestige Gardens By Prestige One,al satwa,54.0,area and project,51,50,85.0,41.0,83.0,100.0,0.6,-3.2,Wait
+621.0,,business bay,54.0,area and project,51,50,49.0,15.0,33.0,85.0,5.9,0.0,Hold
+2769.0,Club Drive-Tower B,hadaeq sheikh mohammed bin rashid,54.0,area and project,51,50,29.0,39.0,12.0,20.0,8.4,2.9,Buy
+3492.0,Ethan,nad al shiba first,54.0,area and project,51,50,38.0,18.0,38.0,39.0,8.8,3.3,Buy
+3204.0,Damac Lagoons - Lagoon Views 13 A,al hebiah fifth,54.0,area and project,51,50,60.0,74.0,47.0,38.0,3.1,-0.9,Hold
+3071.0,Samana Lake Views,me'aisem first,54.0,area and project,51,50,46.0,67.0,30.0,16.0,6.6,0.3,Hold
+3390.0,Celine By Vision,wadi al safa 2,54.0,area and project,51,50,60.0,95.0,32.0,43.0,1.5,-2.3,Wait
+4248.0,Omya Residences,jabal ali first,54.0,area and project,51,50,76.0,61.0,72.0,62.0,2.2,-1.8,Wait
+1323.0,Al Ghurair Residence 1,wadi al safa 3,54.0,area and project,51,50,32.0,36.0,22.0,13.0,9.4,5.5,Buy
+3037.0,Coral By Vision,al satwa,54.0,area and project,51,50,85.0,41.0,83.0,100.0,0.6,-3.2,Wait
+444.0,THE VOGUE,business bay,54.0,area and project,51,50,49.0,15.0,33.0,85.0,5.9,0.1,Hold
+3408.0,Serenia District - West,al thanyah fifth,54.0,area and project,51,50,68.0,30.0,53.0,93.0,2.9,-1.0,Wait
+2366.0,Binghatti Canal,business bay,54.0,area and project,51,50,49.0,15.0,33.0,85.0,5.9,0.1,Hold
+3662.0,Azizi Milan 20,wadi al safa 4,54.0,area and project,51,50,36.0,59.0,13.0,31.0,4.9,-0.1,Hold
+637.0,Kensington Manor,al barsha south fourth,53.0,area and project,51,50,36.0,21.0,17.0,57.0,8.7,3.0,Buy
+712.0,Eagle Heights,al hebiah fourth,53.0,area and project,51,50,61.0,77.0,45.0,36.0,3.2,-0.9,Hold
+1988.0,PANTHEON ELYSEE,al barsha south fourth,53.0,area and project,51,50,36.0,21.0,17.0,57.0,8.5,2.9,Buy
+3334.0,Sobha Solis Tower A,al hebiah first,53.0,area and project,51,50,69.0,72.0,43.0,59.0,2.0,-2.0,Wait
+2799.0,Azizi Venice 3 -A,madinat al mataar,53.0,area and project,51,50,52.0,64.0,57.0,3.0,6.6,0.3,Hold
+2797.0,Aeternitas Tower,marsa dubai,53.0,area and project,51,50,56.0,8.0,50.0,97.0,2.0,-2.1,Hold
+3603.0,Floarea Oasis,wadi al safa 5,53.0,area and project,51,50,52.0,34.0,60.0,30.0,5.8,0.0,Hold
+2045.0,V2,al hebiah fourth,53.0,area and project,51,50,61.0,77.0,45.0,36.0,3.2,-0.9,Hold
+3011.0,Edgewater Residences 2,palm deira,53.0,area and project,51,50,37.0,25.0,23.0,,7.5,1.7,Buy
+2591.0,Marquis Galleria,al barshaa south third,53.0,area and project,51,50,62.0,75.0,42.0,49.0,2.7,-1.1,Hold
+3094.0,The Vyne Residences,al barsha south fifth,53.0,area and project,51,50,48.0,57.0,27.0,47.0,6.7,0.3,Hold
+3067.0,310 Riverside Crescent,bukadra,53.0,area and project,51,50,64.0,52.0,100.0,33.0,2.8,-1.0,Hold
+2124.0,Azizi Riviera 39,al merkadh,53.0,area and project,51,50,29.0,13.0,5.0,66.0,8.6,3.0,Hold
+2116.0,Madinat Jumeirah Living Rahaal 2,um suqaim third,53.0,area and project,51,50,57.0,49.0,20.0,75.0,4.0,-0.3,Hold
+3881.0,Ocean Bay By Sd - A,palm deira,53.0,area and project,51,50,37.0,25.0,23.0,,7.5,1.6,Buy
+3508.0,Raffi By Azizi,jabal ali first,52.0,area and project,51,50,76.0,61.0,72.0,62.0,2.1,-1.9,Wait
+2324.0,Viridian,al wasl,52.0,area and project,51,50,63.0,23.0,48.0,90.0,2.0,-2.0,Wait
+4447.0,Nanma Lotus,madinat al mataar,52.0,area and project,51,50,52.0,64.0,57.0,3.0,6.5,0.3,Hold
+2286.0,Beach Mansion - Tower 1,marsa dubai,52.0,area and project,51,50,56.0,8.0,50.0,97.0,1.9,-2.1,Wait
+3852.0,Eltiera Heights,al thanyah fifth,52.0,area and project,51,50,68.0,30.0,53.0,93.0,2.5,-1.4,Wait
+2674.0,Naya 3,al merkadh,52.0,area and project,51,50,29.0,13.0,5.0,66.0,8.4,2.8,Buy
+2741.0,Parkside Hills,hadaeq sheikh mohammed bin rashid,52.0,area and project,51,50,29.0,39.0,12.0,20.0,7.5,1.7,Buy
+4017.0,Franck Muller Yachting,madinat dubai almelaheyah,52.0,area and project,51,50,68.0,28.0,77.0,,2.0,-2.0,Hold
+1413.0,Damac Hills - Orchid B,al hebiah third,52.0,area and project,51,50,32.0,31.0,18.0,28.0,8.8,3.4,Buy
+1603.0,The Palm Tower,palm jumeirah,52.0,area and project,51,50,64.0,43.0,37.0,74.0,0.7,-3.1,Wait
+1912.0,Paradise View 1,wadi al safa 3,52.0,area and project,51,50,32.0,36.0,22.0,13.0,9.2,4.4,Buy
+3009.0,Binghatti Phoenix,al barsha south fourth,52.0,area and project,51,50,36.0,21.0,17.0,57.0,8.3,2.8,Hold
+1670.0,Hilton Dubai Al Habtoor City,business bay,52.0,area and project,51,50,49.0,15.0,33.0,85.0,5.8,0.0,Hold
+3722.0,Binghatti Moonlight,al jadaf,52.0,area and project,51,50,56.0,10.0,62.0,67.0,3.1,-0.9,Hold
+1677.0,Town Square Jenna 2,al yelayiss 2,52.0,area and project,51,50,52.0,87.0,35.0,10.0,2.9,-1.0,Wait
+3402.0,Almaan 101,al barsha south fourth,51.0,area and project,51,50,36.0,21.0,17.0,57.0,8.2,2.6,Buy
+4058.0,Saray Prime Residence,wadi al safa 5,51.0,area and project,51,50,52.0,34.0,60.0,30.0,5.7,-0.0,Hold
+1897.0,Azizi Aura Residences,jabal ali industrial second,51.0,area and project,51,50,36.0,84.0,8.0,8.0,5.4,-0.0,Hold
+1274.0,Blvd Central 2,burj khalifa,51.0,area and project,51,50,45.0,7.0,28.0,95.0,7.2,1.1,Buy
+1673.0,Mag 565,madinat al mataar,51.0,area and project,51,50,52.0,64.0,57.0,3.0,6.3,0.2,Hold
+2957.0,Address Residences Zabeel Tower 3,zaabeel first,51.0,area and project,51,50,26.0,3.0,3.0,70.0,7.6,1.8,Buy
+3343.0,Elm At Park Five - A,me'aisem first,51.0,area and project,51,50,46.0,67.0,30.0,16.0,6.3,0.3,Hold
+1403.0,Elite Downtown Residence,burj khalifa,51.0,area and project,51,50,45.0,7.0,28.0,95.0,7.2,1.1,Buy
+635.0,HANOVER SQUARE,al barsha south fourth,51.0,area and project,51,50,36.0,21.0,17.0,57.0,8.1,2.5,Buy
+4086.0,Lateral One,wadi al safa 5,51.0,area and project,51,50,52.0,34.0,60.0,30.0,5.7,-0.0,Hold
+3154.0,Vincitore Aqua Flora,al barshaa south second,51.0,area and project,51,50,55.0,82.0,25.0,44.0,4.3,-0.1,Hold
+4018.0,Elaris Rise,al barsha south fifth,51.0,area and project,51,50,48.0,57.0,27.0,47.0,6.1,0.1,Hold
+1746.0,Aykon City (2) -Tower C,business bay,51.0,area and project,51,50,49.0,15.0,33.0,85.0,5.7,-0.0,Hold
+2080.0,Oxford Residence 2,al barsha south fourth,51.0,area and project,51,50,36.0,21.0,17.0,57.0,8.2,2.6,Buy
+3757.0,Taiyo Residences,jabal ali first,51.0,area and project,51,50,76.0,61.0,72.0,62.0,1.2,-2.4,Wait
+2302.0,,business bay,50.0,area and project,51,50,49.0,15.0,33.0,85.0,5.6,-0.0,Hold
+1857.0,Urbana Ii Stacked House Block-24,madinat al mataar,50.0,area and project,51,50,52.0,64.0,57.0,3.0,6.1,0.2,Hold
+3167.0,Ocean Pearl By Sd - 1,palm deira,50.0,area and project,51,50,37.0,25.0,23.0,,7.2,1.0,Buy
+3847.0,Berkeley Square By Prestige One,al barsha south fourth,50.0,area and project,51,50,36.0,21.0,17.0,57.0,7.9,2.2,Hold
+3845.0,Azizi Sakandar,jabal ali first,50.0,area and project,51,50,76.0,61.0,72.0,62.0,1.0,-2.6,Wait
+1752.0,CRYSTAL RESIDENCE,al barsha south fourth,50.0,area and project,51,50,36.0,21.0,17.0,57.0,7.9,2.3,Buy
+3066.0,Binghatti Apex,al barsha south fourth,50.0,area and project,51,50,36.0,21.0,17.0,57.0,7.9,2.3,Buy
+2833.0,Ashton Park,al barsha south fourth,50.0,area and project,51,50,36.0,21.0,17.0,57.0,7.9,2.3,Hold
+4022.0,Coventry Residence,saih shuaib 2,50.0,area and project,51,50,54.0,48.0,97.0,2.0,3.2,-0.9,Hold
+2703.0,Oxford Gardens,al barshaa south third,50.0,area and project,51,50,62.0,75.0,42.0,49.0,2.6,-1.2,Wait
+2041.0,Azizi Riviera 35,al merkadh,50.0,area and project,51,50,29.0,13.0,5.0,66.0,8.2,2.7,Buy
+2990.0,Mercer House - North Tower,al thanyah fifth,50.0,area and project,51,50,68.0,30.0,53.0,93.0,2.4,-1.6,Wait
+1499.0,TOWER 108,al barsha south fourth,50.0,area and project,51,50,36.0,21.0,17.0,57.0,7.9,2.2,Buy
+2150.0,Summer At Creek Beach Building 1,al khairan first,50.0,area and project,51,50,25.0,16.0,7.0,56.0,8.9,3.7,Buy
+2669.0,Vincitore Dolcevita Residence,al barshaa south third,50.0,area and project,51,50,62.0,75.0,42.0,49.0,2.6,-1.2,Wait
+2775.0,Park Lane ? Building 1A,hadaeq sheikh mohammed bin rashid,50.0,area and project,51,50,29.0,39.0,12.0,20.0,7.3,1.2,Buy
+140.0,The Spirit,al hebiah fourth,50.0,area and project,51,50,61.0,77.0,45.0,36.0,3.1,-0.9,Hold
+3543.0,Verdana 1,wadi al safa 5,49.0,area and project,51,50,52.0,34.0,60.0,30.0,5.5,-0.0,Hold
+2893.0,Forum Heights,al barsha south fifth,49.0,area and project,51,50,48.0,57.0,27.0,47.0,5.9,0.1,Hold
+3656.0,Azizi Milan 30,wadi al safa 4,49.0,area and project,51,50,36.0,59.0,13.0,31.0,4.2,-0.1,Hold
+3587.0,Rabdan Gates,wadi al safa 3,49.0,area and project,51,50,32.0,36.0,22.0,13.0,8.9,3.4,Buy
+2119.0,Azizi Riviera 26,al merkadh,49.0,area and project,51,50,29.0,13.0,5.0,66.0,8.1,2.5,Hold
+3244.0,Amethyst By Siroya,wadi al safa 3,49.0,area and project,51,50,32.0,36.0,22.0,13.0,8.9,3.7,Buy
+4483.0,Binghatti Starfall,al jadaf,49.0,area and project,51,50,56.0,10.0,62.0,67.0,2.8,-1.0,Hold
+1874.0,Mudon Views 4,al hebiah sixth,49.0,area and project,51,50,16.0,,,18.0,3.0,-0.9,Hold
+3073.0,Azizi Venice 14-Building A,madinat al mataar,49.0,area and project,51,50,52.0,64.0,57.0,3.0,5.9,0.1,Hold
+3365.0,The Baltimore,al yelayiss 2,49.0,area and project,51,50,52.0,87.0,35.0,10.0,2.5,-1.4,Wait
+4005.0,Weybridge Gardens 5,wadi al safa 5,49.0,area and project,51,50,52.0,34.0,60.0,30.0,5.5,-0.0,Hold
+4072.0,House Of Well,palm deira,49.0,area and project,51,50,37.0,25.0,23.0,,7.1,1.0,Buy
+4052.0,Alder At Park Five,me'aisem first,49.0,area and project,51,50,46.0,67.0,30.0,16.0,5.9,0.1,Hold
+1551.0,Sparkle Tower 1,marsa dubai,48.0,area and project,51,50,56.0,8.0,50.0,97.0,1.7,-2.3,Wait
+3666.0,Damac Riverside Views - Indigo 2 -A,dubai investment park second,48.0,area and project,51,50,52.0,46.0,55.0,23.0,3.7,-0.5,Hold
+2565.0,Como Residences,palm jumeirah,48.0,area and project,51,50,64.0,43.0,37.0,74.0,0.4,-3.8,Wait
+2810.0,Hillside Residences 3 - E,jabal ali first,48.0,area and project,51,50,76.0,61.0,72.0,62.0,0.6,-3.3,Wait
+2015.0,Beach Vista Tower 1,marsa dubai,48.0,area and project,51,50,56.0,8.0,50.0,97.0,1.7,-2.3,Wait
+2677.0,Q Gardens Lofts 2,al barsha south fourth,48.0,area and project,51,50,36.0,21.0,17.0,57.0,7.8,2.0,Buy
+4426.0,Building A,palm jabal ali,48.0,area and project,51,50,10.0,11.0,,,4.1,-0.2,Hold
+3349.0,Skyrise,business bay,48.0,area and project,51,50,49.0,15.0,33.0,85.0,5.3,-0.0,Hold
+4036.0,Riverton House,bukadra,48.0,area and project,51,50,64.0,52.0,100.0,33.0,2.3,-1.8,Wait
+2559.0,Damac Bay - Tower A,marsa dubai,48.0,area and project,51,50,56.0,8.0,50.0,97.0,1.7,-2.3,Wait
+4124.0,Verde By Vision,al hebiah fourth,48.0,area and project,51,50,61.0,77.0,45.0,36.0,2.7,-1.0,Wait
+1605.0,Rp Heights,burj khalifa,48.0,area and project,51,50,45.0,7.0,28.0,95.0,7.1,0.9,Buy
+2504.0,Beverly Boulevard,al barshaa south third,48.0,area and project,51,50,62.0,75.0,42.0,49.0,2.4,-1.6,Wait
+1735.0,Manara 3,hessyan first,48.0,area and project,51,50,14.0,,,15.0,4.1,-0.2,Hold
+3585.0,Binghatti Aquarise - TOWER D,business bay,48.0,area and project,51,50,49.0,15.0,33.0,85.0,5.3,-0.0,Hold
+1271.0,Zumurud,marsa dubai,48.0,area and project,51,50,56.0,8.0,50.0,97.0,1.7,-2.3,Hold
+3715.0,La Vue Parc,nad al shiba first,47.0,area and project,51,50,38.0,18.0,38.0,39.0,8.7,3.0,Buy
+3575.0,Kyomi Residence,warsan fourth,47.0,area and project,51,50,71.0,89.0,68.0,34.0,0.4,-3.8,Wait
+2581.0,Ellington House Iii,hadaeq sheikh mohammed bin rashid,47.0,area and project,51,50,29.0,39.0,12.0,20.0,6.5,0.3,Hold
+3401.0,Capital Horizon Terraces,palm deira,47.0,area and project,51,50,37.0,25.0,23.0,,6.9,0.6,Hold
+2505.0,Me Do Re,al thanyah fifth,47.0,area and project,51,50,68.0,30.0,53.0,93.0,2.2,-1.8,Wait
+4236.0,Zyra Hills,warsan fourth,47.0,area and project,51,50,71.0,89.0,68.0,34.0,0.4,-3.8,Wait
+2673.0,Binghatti Amber,al barsha south fourth,47.0,area and project,51,50,36.0,21.0,17.0,57.0,7.7,2.0,Hold
+3290.0,Q Gardens Aliya,al barsha south fourth,47.0,area and project,51,50,36.0,21.0,17.0,57.0,7.7,2.0,Buy
+4286.0,City Walk Crestlane 4 Building A,al wasl,47.0,area and project,51,50,63.0,23.0,48.0,90.0,1.7,-2.3,Wait
+4415.0,Golf Fields,madinat al mataar,47.0,area and project,51,50,52.0,64.0,57.0,3.0,5.8,0.0,Hold
+4081.0,Breez By Danube,madinat dubai almelaheyah,47.0,area and project,51,50,68.0,28.0,77.0,,1.1,-2.6,Wait
+2634.0,Creek Waters 2 Tower,al khairan first,47.0,area and project,51,50,25.0,16.0,7.0,56.0,7.4,1.5,Buy
+2342.0,Azizi Riviera 43,al merkadh,47.0,area and project,51,50,29.0,13.0,5.0,66.0,7.8,2.1,Hold
+2668.0,Symbolic Alpha,wadi al safa 2,47.0,area and project,51,50,60.0,95.0,32.0,43.0,1.0,-2.6,Wait
+3330.0,Forest City Tower,wadi al safa 3,46.0,area and project,51,50,32.0,36.0,22.0,13.0,8.6,3.0,Buy
+1979.0,Una Apartments B,al yelayiss 2,46.0,area and project,51,50,52.0,87.0,35.0,10.0,2.4,-1.6,Wait
+3041.0,Urban Life,business bay,46.0,area and project,51,50,49.0,15.0,33.0,85.0,4.9,-0.1,Hold
+3131.0,The Place By Prestige One,al hebiah fourth,46.0,area and project,51,50,61.0,77.0,45.0,36.0,2.3,-1.7,Wait
+3341.0,Binghatti Elite,me'aisem first,46.0,area and project,51,50,46.0,67.0,30.0,16.0,5.7,-0.0,Hold
+2805.0,Emerald Vision Tower,al barsha south fifth,46.0,area and project,51,50,48.0,57.0,27.0,47.0,5.7,-0.0,Hold
+4247.0,Binghatti Cullinan,al jadaf,46.0,area and project,51,50,56.0,10.0,62.0,67.0,2.7,-1.2,Wait
+3702.0,Marquis One,al barshaa south third,46.0,area and project,51,50,62.0,75.0,42.0,49.0,2.2,-1.8,Wait
+2576.0,Park Views Residences B,al kifaf,46.0,area and project,51,50,35.0,38.0,15.0,,6.0,0.1,Hold
+3713.0,The Horizon At Sobha Central,jabal ali first,46.0,area and project,51,50,76.0,61.0,72.0,62.0,0.2,-4.3,Wait
+3164.0,Weybridge Gardens 3,wadi al safa 5,46.0,area and project,51,50,52.0,34.0,60.0,30.0,5.4,-0.0,Hold
+2779.0,Damac Hills - Golf Greens 1 -Tower A,al hebiah third,46.0,area and project,51,50,32.0,31.0,18.0,28.0,8.5,2.9,Buy
+142.0,Autumn 1,al barsha south fourth,46.0,area and project,51,50,36.0,21.0,17.0,57.0,7.6,1.7,Buy
+3146.0,Peace Lagoons By Peace Homes,wadi al safa 5,46.0,area and project,51,50,52.0,34.0,60.0,30.0,5.4,-0.0,Hold
+1811.0,Imperial Avenue,burj khalifa,46.0,area and project,51,50,45.0,7.0,28.0,95.0,6.6,0.3,Hold
+4035.0,Windsor House - Tower B,madinat al mataar,46.0,area and project,51,50,52.0,64.0,57.0,3.0,5.3,-0.0,Hold
+3647.0,Mi Casa By London Gate Real Estate Development,al barsha south fourth,45.0,area and project,51,50,36.0,21.0,17.0,57.0,7.5,1.6,Buy
+2098.0,Golf Suites,hadaeq sheikh mohammed bin rashid,45.0,area and project,51,50,29.0,39.0,12.0,20.0,6.4,0.3,Hold
+2118.0,Azizi Riviera 28,al merkadh,45.0,area and project,51,50,29.0,13.0,5.0,66.0,7.4,1.5,Buy
+1990.0,Banyan Tree Residences Hillside Dubai,al thanyah fifth,45.0,area and project,51,50,68.0,30.0,53.0,93.0,1.8,-2.2,Wait
+1954.0,O2,al barsha south fourth,45.0,area and project,51,50,36.0,21.0,17.0,57.0,7.5,1.7,Buy
+3535.0,Ananda Residences-B,al hebiah first,45.0,area and project,51,50,69.0,72.0,43.0,59.0,0.1,-4.3,Wait
+2068.0,Azizi Riviera 9,al merkadh,45.0,area and project,51,50,29.0,13.0,5.0,66.0,7.4,1.5,Hold
+3797.0,Samana Imperial Garden,al barshaa south third,45.0,area and project,51,50,62.0,75.0,42.0,49.0,1.9,-2.1,Wait
+4403.0,Azizi Rose,jabal ali industrial second,45.0,area and project,51,50,36.0,84.0,8.0,8.0,4.2,-0.1,Hold
+4290.0,Nuve By Zoya,wadi al safa 5,45.0,area and project,51,50,52.0,34.0,60.0,30.0,5.1,-0.0,Hold
+4306.0,Seacliff By Imtiaz,palm deira,45.0,area and project,51,50,37.0,25.0,23.0,,6.7,0.3,Hold
+2614.0,Creek Waters Tower,al khairan first,45.0,area and project,51,50,25.0,16.0,7.0,56.0,7.3,1.2,Buy
+2544.0,NEVA RESIDENCES,al barsha south fourth,45.0,area and project,51,50,36.0,21.0,17.0,57.0,7.5,1.6,Buy
+1655.0,Glitz Residence 3 -Tower 1,al hebiah second,45.0,area and project,51,50,43.0,62.0,10.0,53.0,7.1,1.0,Buy
+3318.0,Azizi Venice 12 - Building A,madinat al mataar,45.0,area and project,51,50,52.0,64.0,57.0,3.0,5.2,-0.0,Hold
+2155.0,Damac Zada Tower,business bay,44.0,area and project,51,50,49.0,15.0,33.0,85.0,4.8,-0.1,Hold
+3072.0,Livel Residenza,al barsha south fourth,44.0,area and project,51,50,36.0,21.0,17.0,57.0,7.4,1.4,Buy
+2350.0,Six Senses Residences The Palm,palm jumeirah,44.0,area and project,51,50,64.0,43.0,37.0,74.0,0.3,-4.2,Wait
+2715.0,Volga Tower,al barsha south fifth,44.0,area and project,51,50,48.0,57.0,27.0,47.0,5.4,-0.0,Hold
+2430.0,Beachgate By Address,marsa dubai,44.0,area and project,51,50,56.0,8.0,50.0,97.0,1.4,-2.3,Wait
+1868.0,Elite Business Bay Residences,business bay,44.0,area and project,51,50,49.0,15.0,33.0,85.0,4.8,-0.1,Hold
+591.0,Amal Tower,al hebiah fourth,44.0,area and project,51,50,61.0,77.0,45.0,36.0,2.2,-1.8,Hold
+4328.0,The Pinnacle At Sobha Central,jabal ali first,44.0,area and project,51,50,76.0,61.0,72.0,62.0,0.1,-4.3,Wait
+2708.0,AB CAVALIER,al barsha south fourth,44.0,area and project,51,50,36.0,21.0,17.0,57.0,7.4,1.5,Buy
+4042.0,The Tranquil At Sobha Central,jabal ali first,44.0,area and project,51,50,76.0,61.0,72.0,62.0,0.1,-4.3,Wait
+2647.0,Society House,burj khalifa,44.0,area and project,51,50,45.0,7.0,28.0,95.0,6.4,0.3,Hold
+1643.0,Skyhills Residences - 1,al barshaa south second,44.0,area and project,51,50,55.0,82.0,25.0,44.0,4.1,-0.2,Hold
+1652.0,Al Andalus Building B,me'aisem first,44.0,area and project,51,50,46.0,67.0,30.0,16.0,5.2,-0.0,Hold
+3074.0,Jade Tower,wadi al safa 3,44.0,area and project,51,50,32.0,36.0,22.0,13.0,8.4,2.8,Buy
+3314.0,Binghatti Grove,al barsha south fourth,44.0,area and project,51,50,36.0,21.0,17.0,57.0,7.3,1.2,Hold
+2530.0,Bluewaters Bay - Building 1,marsa dubai,43.0,area and project,51,50,56.0,8.0,50.0,97.0,1.1,-2.6,Wait
+3239.0,Azizi Venice 11,madinat al mataar,43.0,area and project,51,50,52.0,64.0,57.0,3.0,5.1,-0.0,Hold
+1703.0,"Mohammed Bin Rashid Al Maktoum City, District One Phase Iii, Residences 4",al merkadh,43.0,area and project,51,50,29.0,13.0,5.0,66.0,6.9,0.6,Hold
+4548.0,Shahrukhz Residences By Danube,madinat dubai almelaheyah,43.0,area and project,51,50,68.0,28.0,77.0,,0.1,-4.3,Wait
+4472.0,Samana South Haven,saih shuaib 2,43.0,area and project,51,50,54.0,48.0,97.0,2.0,2.5,-1.4,Wait
+4136.0,Greencrest Tower,hadaeq sheikh mohammed bin rashid,43.0,area and project,51,50,29.0,39.0,12.0,20.0,6.3,0.2,Hold
+2186.0,Rigel,al barsha south fourth,43.0,area and project,51,50,36.0,21.0,17.0,57.0,7.2,1.1,Buy
+4009.0,Beverly Park,wadi al safa 5,43.0,area and project,51,50,52.0,34.0,60.0,30.0,5.0,-0.1,Hold
+3017.0,Diamondz By Danube,al thanyah fifth,43.0,area and project,51,50,68.0,30.0,53.0,93.0,1.5,-2.3,Wait
+3494.0,Floarea Grande,al barshaa south third,43.0,area and project,51,50,62.0,75.0,42.0,49.0,1.7,-2.3,Wait
+2868.0,Boutique 23,al jadaf,43.0,area and project,51,50,56.0,10.0,62.0,67.0,2.6,-1.2,Hold
+4119.0,Golf Hills 2,madinat al mataar,43.0,area and project,51,50,52.0,64.0,57.0,3.0,5.1,-0.0,Hold
+2189.0,Grove At Creek Beach Building 3,al khairan first,43.0,area and project,51,50,25.0,16.0,7.0,56.0,7.0,0.7,Hold
+4214.0,R Home Mh,bukadra,43.0,area and project,51,50,64.0,52.0,100.0,33.0,1.6,-2.3,Wait
+3685.0,Alton,al yelayiss 2,42.0,area and project,51,50,52.0,87.0,35.0,10.0,2.3,-1.7,Wait
+2835.0,Samana Barari Views,wadi al safa 3,42.0,area and project,51,50,32.0,36.0,22.0,13.0,8.3,2.8,Buy
+218.0,DIAMOND VIEWS 4,al barsha south fourth,42.0,area and project,51,50,36.0,21.0,17.0,57.0,7.0,0.8,Buy
+288.0,Plaza Residences 2,al barsha south fourth,42.0,area and project,51,50,36.0,21.0,17.0,57.0,7.1,1.0,Buy
+2441.0,Binghatti Luna,al barsha south fourth,42.0,area and project,51,50,36.0,21.0,17.0,57.0,7.0,0.8,Buy
+1849.0,Downtown Views Ii T1,zaabeel second,42.0,area and project,51,50,44.0,2.0,40.0,70.0,6.2,0.2,Hold
+4542.0,Oceara Parkview Residences,palm deira,42.0,area and project,51,50,37.0,25.0,23.0,,6.5,0.3,Hold
+4028.0,Fiori,al yelayiss 2,42.0,area and project,51,50,52.0,87.0,35.0,10.0,2.3,-1.7,Wait
+3440.0,Flora Isle - Rt1,palm deira,42.0,area and project,51,50,37.0,25.0,23.0,,6.5,0.3,Hold
+1782.0,Al Jawhara Tower,al barsha south fifth,42.0,area and project,51,50,48.0,57.0,27.0,47.0,5.2,-0.0,Hold
+3362.0,The Community-Sports Arena,al hebiah fourth,42.0,area and project,51,50,61.0,77.0,45.0,36.0,2.0,-2.0,Wait
+1462.0,Burj Khalifa,burj khalifa,42.0,area and project,51,50,45.0,7.0,28.0,95.0,5.5,-0.0,Hold
+2605.0,Ag 7Even,wadi al safa 5,42.0,area and project,51,50,52.0,34.0,60.0,30.0,4.6,-0.1,Hold
+2958.0,Binghatti Phantom,al barsha south fourth,42.0,area and project,51,50,36.0,21.0,17.0,57.0,7.1,0.9,Hold
+2717.0,Sobha Creek Vista Heights - Tower B,al merkadh,42.0,area and project,51,50,29.0,13.0,5.0,66.0,6.7,0.3,Hold
+2731.0,Rise Residences,al barsha south fourth,42.0,area and project,51,50,36.0,21.0,17.0,57.0,7.0,0.8,Buy
+503.0,West Wharf,business bay,41.0,area and project,51,50,49.0,15.0,33.0,85.0,4.4,-0.1,Hold
+1889.0,BAYZ TOWER,business bay,41.0,area and project,51,50,49.0,15.0,33.0,85.0,4.4,-0.1,Hold
+3512.0,Belgravia Gardens - Tower C,wadi al safa 2,41.0,area and project,51,50,60.0,95.0,32.0,43.0,0.7,-3.0,Wait
+3428.0,The Boulevard By Prestige One,wadi al safa 5,41.0,area and project,51,50,52.0,34.0,60.0,30.0,4.5,-0.1,Hold
+2018.0,Reva Residences,business bay,41.0,area and project,51,50,49.0,15.0,33.0,85.0,4.4,-0.1,Hold
+4274.0,City Walk Crestlane 5 Building A,al wasl,41.0,area and project,51,50,63.0,23.0,48.0,90.0,1.2,-2.4,Wait
+4235.0,Art House Hills By Adaan And Tuscany,al barshaa south third,41.0,area and project,51,50,62.0,75.0,42.0,49.0,1.6,-2.3,Wait
+2144.0,Golfville Block A,hadaeq sheikh mohammed bin rashid,41.0,area and project,51,50,29.0,39.0,12.0,20.0,6.0,0.1,Hold
+2152.0,Grand Bleu Tower Interiors By Elie Saab Tower 1,marsa dubai,41.0,area and project,51,50,56.0,8.0,50.0,97.0,1.0,-2.6,Wait
+2822.0,Azizi Venice 5 -A,madinat al mataar,41.0,area and project,51,50,52.0,64.0,57.0,3.0,4.9,-0.1,Hold
+2851.0,Saba 4,al thanyah fifth,41.0,area and project,51,50,68.0,30.0,53.0,93.0,1.1,-2.5,Wait
+2147.0,Central Park - Building 1,al wasl,41.0,area and project,51,50,63.0,23.0,48.0,90.0,1.2,-2.4,Wait
+1731.0,Dania 2,me'aisem first,41.0,area and project,51,50,46.0,67.0,30.0,16.0,4.5,-0.1,Hold
+2517.0,Levanto By Oro24,al barsha south fourth,41.0,area and project,51,50,36.0,21.0,17.0,57.0,6.9,0.5,Hold
+3510.0,Azizi Arian,jabal ali industrial second,41.0,area and project,51,50,36.0,84.0,8.0,8.0,3.6,-0.6,Hold
+2563.0,Hadley Heights,al barsha south fourth,40.0,area and project,51,50,36.0,21.0,17.0,57.0,6.8,0.4,Hold
+1628.0,Sherena Residence,wadi al safa 3,40.0,area and project,51,50,32.0,36.0,22.0,13.0,8.0,2.4,Buy
+2475.0,Elegance Tower,burj khalifa,40.0,area and project,51,50,45.0,7.0,28.0,95.0,5.1,-0.0,Hold
+3297.0,Azizi Venice 13 ? Building B,madinat al mataar,40.0,area and project,51,50,52.0,64.0,57.0,3.0,4.7,-0.1,Hold
+4079.0,Azizi Milan Heights - Tower G,wadi al safa 4,40.0,area and project,51,50,36.0,59.0,13.0,31.0,3.2,-0.9,Hold
+1860.0,Kempinski Residences The Creek - Tower 2,al jadaf,40.0,area and project,51,50,56.0,10.0,62.0,67.0,2.4,-1.5,Wait
+4034.0,Hadley Heights 2,al hebiah fourth,40.0,area and project,51,50,61.0,77.0,45.0,36.0,1.8,-2.2,Wait
+2455.0,Orla By Omniyat,palm jumeirah,40.0,area and project,51,50,64.0,43.0,37.0,74.0,0.2,-4.3,Wait
+2450.0,The Cove II Building 10,al khairan first,40.0,area and project,51,50,25.0,16.0,7.0,56.0,6.6,0.3,Hold
+3064.0,The Roof Residence,nad al shiba first,40.0,area and project,51,50,38.0,18.0,38.0,39.0,8.4,2.8,Buy
+2377.0,Lotus At Creek Beach Building 2,al khairan first,40.0,area and project,51,50,25.0,16.0,7.0,56.0,6.6,0.3,Hold
+2635.0,Ra1N Residence,al barsha south fourth,40.0,area and project,51,50,36.0,21.0,17.0,57.0,6.8,0.4,Hold
+4047.0,Foundry,wadi al safa 5,40.0,area and project,51,50,52.0,34.0,60.0,30.0,4.3,-0.1,Hold
+3817.0,Azizi Milan 28,wadi al safa 4,40.0,area and project,51,50,36.0,59.0,13.0,31.0,3.2,-0.9,Hold
+1504.0,Golf Promenade 2 - B,al hebiah third,40.0,area and project,51,50,32.0,31.0,18.0,28.0,8.3,2.8,Buy
+3668.0,Damac Riverside Views - Royal 2 -A,dubai investment park second,39.0,area and project,49,43,52.0,46.0,55.0,23.0,3.1,-0.9,Hold
+2632.0,Legacy By Sunrise,al barshaa south third,39.0,area and project,49,43,62.0,75.0,42.0,49.0,1.4,-2.3,Wait
+2046.0,Azizi Riviera 17,al merkadh,39.0,area and project,49,43,29.0,13.0,5.0,66.0,6.6,0.3,Hold
+1713.0,Belgravia,al barsha south fourth,39.0,area and project,49,43,36.0,21.0,17.0,57.0,6.7,0.3,Hold
+4123.0,Solaya 5,jumeirah first,39.0,area and project,49,43,55.0,5.0,63.0,81.0,0.0,-4.3,Wait
+2494.0,Binghatti Nova,al barsha south fourth,39.0,area and project,49,43,36.0,21.0,17.0,57.0,6.7,0.3,Hold
+4195.0,Lia,palm deira,39.0,area and project,49,43,37.0,25.0,23.0,,6.4,0.3,Hold
+2294.0,Azizi Riviera 46,al merkadh,39.0,area and project,49,43,29.0,13.0,5.0,66.0,6.6,0.3,Hold
+3391.0,Liv Maritime,madinat dubai almelaheyah,39.0,area and project,49,43,68.0,28.0,77.0,,0.0,-4.3,Wait
+2240.0,Palace Beach Residence Tower 2,marsa dubai,39.0,area and project,49,43,56.0,8.0,50.0,97.0,0.9,-2.7,Wait
+1073.0,Janayen Avenue,mirdif,39.0,area and project,49,43,55.0,20.0,85.0,53.0,1.5,-2.3,Wait
+2806.0,Hilton Residences Dubai Jumeirah Lakes Towers,al thanyah fifth,39.0,area and project,49,43,68.0,30.0,53.0,93.0,0.3,-4.3,Wait
+2126.0,Azizi Riviera 48,al merkadh,39.0,area and project,49,43,29.0,13.0,5.0,66.0,6.6,0.3,Hold
+2800.0,Azizi Venice 4-A,madinat al mataar,39.0,area and project,49,43,52.0,64.0,57.0,3.0,4.6,-0.1,Hold
+4019.0,Elaris Sky,al barsha south fifth,39.0,area and project,49,43,48.0,57.0,27.0,47.0,4.8,-0.1,Hold
+1371.0,Damac Maison Prive,business bay,38.0,area and project,49,43,49.0,15.0,33.0,85.0,4.3,-0.1,Hold
+3219.0,Reef 1000,wadi al safa 5,38.0,area and project,49,43,52.0,34.0,60.0,30.0,4.2,-0.1,Hold
+4152.0,Hermina By Casagrand Gallantee Real Estate,palm deira,38.0,area and project,49,43,37.0,25.0,23.0,,6.3,0.2,Hold
+3312.0,Berkshire Park,al yelayiss 2,38.0,area and project,49,43,52.0,87.0,35.0,10.0,2.1,-2.0,Wait
+1743.0,Jumeirah Living Marina Gate,marsa dubai,38.0,area and project,49,43,56.0,8.0,50.0,97.0,0.8,-2.9,Wait
+2460.0,Chic Tower,business bay,38.0,area and project,49,43,49.0,15.0,33.0,85.0,4.3,-0.1,Hold
+3193.0,Mag 777,al hebiah fourth,38.0,area and project,49,43,61.0,77.0,45.0,36.0,1.6,-2.3,Wait
+4381.0,Sorrento - B,al hebiah fifth,38.0,area and project,49,43,60.0,74.0,47.0,38.0,1.2,-2.5,Wait
+2533.0,Elitz By Danube,al barsha south fourth,38.0,area and project,49,43,36.0,21.0,17.0,57.0,6.6,0.3,Hold
+3855.0,Samana Sky Views,me'aisem first,38.0,area and project,49,43,46.0,67.0,30.0,16.0,3.7,-0.5,Hold
+2034.0,Azizi Mirage 1,al hebiah second,38.0,area and project,49,43,43.0,62.0,10.0,53.0,6.4,0.3,Hold
+2062.0,Marwa Heights,al barsha south fourth,38.0,area and project,49,43,36.0,21.0,17.0,57.0,6.6,0.3,Hold
+3435.0,Skyvue Solair,bukadra,38.0,area and project,49,43,64.0,52.0,100.0,33.0,1.4,-2.3,Wait
+2298.0,Elysee Lll By Pantheon,al barsha south fourth,38.0,area and project,49,43,36.0,21.0,17.0,57.0,6.6,0.3,Hold
+1660.0,Forte T1,burj khalifa,38.0,area and project,49,43,45.0,7.0,28.0,95.0,5.0,-0.1,Hold
+2582.0,Jomana 1,um suqaim third,37.0,area and project,49,43,57.0,49.0,20.0,75.0,3.3,-0.8,Hold
+1973.0,Time 1,wadi al safa 5,37.0,area and project,49,43,52.0,34.0,60.0,30.0,4.1,-0.2,Hold
+1545.0,Safeer Tower 2,business bay,37.0,area and project,49,43,49.0,15.0,33.0,85.0,4.0,-0.3,Hold
+2212.0,Cloud A,al barsha south fifth,37.0,area and project,49,43,48.0,57.0,27.0,47.0,4.3,-0.1,Hold
+2862.0,Binghatti Azure,al barsha south fourth,37.0,area and project,49,43,36.0,21.0,17.0,57.0,6.5,0.3,Hold
+2033.0,Mag Eye 910,hadaeq sheikh mohammed bin rashid,37.0,area and project,49,43,29.0,39.0,12.0,20.0,5.8,0.0,Hold
+2830.0,Azizi Venice 8 -B,madinat al mataar,37.0,area and project,49,43,52.0,64.0,57.0,3.0,4.5,-0.1,Hold
+2099.0,Bella Rose,al barshaa south second,37.0,area and project,49,43,55.0,82.0,25.0,44.0,3.8,-0.5,Hold
+4460.0,Enchante By Grid - Rt2,al barshaa south third,37.0,area and project,49,43,62.0,75.0,42.0,49.0,1.3,-2.3,Wait
+2149.0,Vincitore Benessere 2,al barshaa south third,37.0,area and project,49,43,62.0,75.0,42.0,49.0,1.3,-2.3,Wait
+3381.0,Terra Heights Building 1,madinat al mataar,37.0,area and project,49,43,52.0,64.0,57.0,3.0,4.5,-0.1,Hold
+3527.0,Celeste,al jadaf,37.0,area and project,49,43,56.0,10.0,62.0,67.0,2.0,-2.0,Wait
+1887.0,Park Heights Ii T1,hadaeq sheikh mohammed bin rashid,37.0,area and project,49,43,29.0,39.0,12.0,20.0,5.8,-0.0,Hold
+4073.0,Bond Living,wadi al safa 5,37.0,area and project,49,43,52.0,34.0,60.0,30.0,4.1,-0.3,Hold
+4416.0,Golf Vale,madinat al mataar,37.0,area and project,49,43,52.0,64.0,57.0,3.0,4.5,-0.1,Hold
+2681.0,The Residence By Prestige One,al barsha south fourth,37.0,area and project,49,43,36.0,21.0,17.0,57.0,6.5,0.3,Hold
+2135.0,Bayshore At Creek Beach Building 3,al khairan first,36.0,area and project,49,43,25.0,16.0,7.0,56.0,6.5,0.3,Hold
+2048.0,Azizi Riviera 37,al merkadh,36.0,area and project,49,43,29.0,13.0,5.0,66.0,6.5,0.3,Hold
+2211.0,Mesk 2,me'aisem first,36.0,area and project,49,43,46.0,67.0,30.0,16.0,3.6,-0.6,Hold
+1786.0,Vera Residences,business bay,36.0,area and project,49,43,49.0,15.0,33.0,85.0,3.8,-0.4,Hold
+2987.0,The Alba Resort Residences,palm jumeirah,36.0,area and project,49,43,64.0,43.0,37.0,74.0,0.0,-4.3,Wait
+1325.0,Rapunzel,wadi al safa 3,36.0,area and project,49,43,32.0,36.0,22.0,13.0,7.5,1.6,Buy
+3315.0,The Haven Ii,wadi al safa 3,36.0,area and project,49,43,32.0,36.0,22.0,13.0,7.5,1.6,Buy
+3364.0,Lexington,al yelayiss 2,36.0,area and project,49,43,52.0,87.0,35.0,10.0,2.0,-2.0,Wait
+3350.0,Condor Golf Links 18,al hebiah fourth,36.0,area and project,49,43,61.0,77.0,45.0,36.0,1.3,-2.4,Wait
+4024.0,Azizi Abraham,jabal ali industrial second,36.0,area and project,49,43,36.0,84.0,8.0,8.0,3.3,-0.8,Hold
+3683.0,Dreamlife Residences,palm deira,36.0,area and project,49,43,37.0,25.0,23.0,,6.1,0.2,Hold
+4459.0,Elanora By Zoya,saih shuaib 2,36.0,area and project,49,43,54.0,48.0,97.0,2.0,2.4,-1.5,Wait
+1405.0,Boulevard Point,burj khalifa,36.0,area and project,49,43,45.0,7.0,28.0,95.0,4.6,-0.1,Hold
+4302.0,Barari Parks By Bahat,wadi al safa 3,36.0,area and project,49,43,32.0,36.0,22.0,13.0,7.5,1.6,Buy
+3015.0,Milestone Residences,al barsha south fifth,35.0,area and project,49,43,48.0,57.0,27.0,47.0,3.8,-0.5,Hold
+3682.0,Samha Residence 2,al barsha south fourth,35.0,area and project,49,43,36.0,21.0,17.0,57.0,6.4,0.3,Hold
+3106.0,Muraba Veil,al wasl,35.0,area and project,49,43,63.0,23.0,48.0,90.0,0.8,-2.9,Wait
+2762.0,Sobha Seahaven - Tower B,marsa dubai,35.0,area and project,49,43,56.0,8.0,50.0,97.0,0.7,-3.1,Wait
+4250.0,09 Life Residences,wadi al safa 5,35.0,area and project,49,43,52.0,34.0,60.0,30.0,3.9,-0.4,Hold
+2977.0,Ozone 1 Residence,al barsha south fourth,35.0,area and project,49,43,36.0,21.0,17.0,57.0,6.4,0.3,Hold
+4010.0,Meriden Beach By Green Horizon,palm deira,35.0,area and project,49,43,37.0,25.0,23.0,,5.9,0.1,Hold
+1790.0,Jumeirah Gate Tower 1,marsa dubai,35.0,area and project,49,43,56.0,8.0,50.0,97.0,0.7,-3.0,Wait
+3775.0,Antalya By Karma,al hebiah fourth,35.0,area and project,49,43,61.0,77.0,45.0,36.0,1.1,-2.6,Wait
+624.0,Palazzo Versace,al jadaf,35.0,area and project,49,43,56.0,10.0,62.0,67.0,1.9,-2.1,Wait
+181.0,Al Madar Siraj Tower,al barshaa south third,35.0,area and project,49,43,62.0,75.0,42.0,49.0,0.9,-2.8,Hold
+2777.0,Pear House Ii By Imtiaz,al barsha south fourth,35.0,area and project,49,43,36.0,21.0,17.0,57.0,6.4,0.3,Hold
+3622.0,Dalmore Tower,wadi al safa 5,35.0,area and project,49,43,52.0,34.0,60.0,30.0,3.9,-0.4,Hold
+3880.0,Xenia Residence,al barsha south fourth,35.0,area and project,49,43,36.0,21.0,17.0,57.0,6.4,0.3,Hold
+3612.0,Reem By Vision,wadi al safa 2,35.0,area and project,49,43,60.0,95.0,32.0,43.0,0.5,-3.7,Wait
+2190.0,La Vie,marsa dubai,35.0,area and project,49,43,56.0,8.0,50.0,97.0,0.7,-3.0,Wait
+3184.0,Altus Tower 1,al khairan first,34.0,area and project,49,43,25.0,16.0,7.0,56.0,6.4,0.3,Hold
+1797.0,Dt1,burj khalifa,34.0,area and project,49,43,45.0,7.0,28.0,95.0,4.2,-0.2,Hold
+2193.0,Rosewater At Creek Beach Building 2,al khairan first,34.0,area and project,49,43,25.0,16.0,7.0,56.0,6.4,0.3,Hold
+2007.0,Urban Oasis,business bay,34.0,area and project,49,43,49.0,15.0,33.0,85.0,3.7,-0.5,Hold
+1745.0,Gemini Splendor,al merkadh,34.0,area and project,49,43,29.0,13.0,5.0,66.0,6.1,0.2,Hold
+2698.0,Damac Hills - Golf Gate 2,al hebiah third,34.0,area and project,49,43,32.0,31.0,18.0,28.0,8.2,2.7,Buy
+3360.0,Flamingo Lux Residence,nad al shiba first,34.0,area and project,49,43,38.0,18.0,38.0,39.0,7.3,1.3,Buy
+1333.0,Address Fountain Views Residences - Tower 1,burj khalifa,34.0,area and project,49,43,45.0,7.0,28.0,95.0,4.2,-0.2,Hold
+1587.0,REEF RESIDENCE,al barsha south fourth,34.0,area and project,49,43,36.0,21.0,17.0,57.0,6.3,0.2,Hold
+2510.0,399 Hills Park B,hadaeq sheikh mohammed bin rashid,34.0,area and project,49,43,29.0,39.0,12.0,20.0,5.7,-0.0,Hold
+2998.0,Casa Vista Residence By Golden Woods,al barsha south fourth,34.0,area and project,49,43,36.0,21.0,17.0,57.0,6.3,0.2,Hold
+1969.0,The Square,al barsha south fourth,34.0,area and project,49,43,36.0,21.0,17.0,57.0,6.3,0.2,Hold
+4117.0,Golf Hills,madinat al mataar,34.0,area and project,49,43,52.0,64.0,57.0,3.0,4.4,-0.1,Hold
+2448.0,Mama Shelter,business bay,34.0,area and project,49,43,49.0,15.0,33.0,85.0,3.7,-0.6,Hold
+2295.0,Azizi Riviera 45,al merkadh,34.0,area and project,49,43,29.0,13.0,5.0,66.0,6.1,0.1,Hold
+2524.0,The Diplomat Residences,al yelayiss 2,33.0,area and project,49,43,52.0,87.0,35.0,10.0,1.9,-2.1,Wait
+3734.0,Auresta Tower,al barsha south fourth,33.0,area and project,49,43,36.0,21.0,17.0,57.0,6.1,0.2,Hold
+4129.0,Pearl House Iv By Imtiaz,al barsha south fourth,33.0,area and project,49,43,36.0,21.0,17.0,57.0,6.1,0.2,Hold
+4513.0,Elinor,madinat al mataar,33.0,area and project,49,43,52.0,64.0,57.0,3.0,4.2,-0.1,Hold
+3317.0,W Residences At Dubai Harbour - Tower 1,marsa dubai,33.0,area and project,49,43,56.0,8.0,50.0,97.0,0.6,-3.3,Wait
+2778.0,Empire Estates,al barshaa south third,33.0,area and project,49,43,62.0,75.0,42.0,49.0,0.3,-4.0,Wait
+3632.0,Marquis Vista,wadi al safa 5,33.0,area and project,49,43,52.0,34.0,60.0,30.0,3.8,-0.4,Hold
+2864.0,Aveline Residences By Citi Developers,al barsha south fourth,33.0,area and project,49,43,36.0,21.0,17.0,57.0,6.1,0.2,Hold
+2284.0,Peninsula One,business bay,33.0,area and project,49,43,49.0,15.0,33.0,85.0,3.4,-0.7,Hold
+2327.0,Luma21,al barsha south fourth,33.0,area and project,49,43,36.0,21.0,17.0,57.0,6.2,0.2,Hold
+4105.0,Binghatti Hillcrest,al barshaa south third,33.0,area and project,49,43,62.0,75.0,42.0,49.0,0.3,-4.2,Wait
+3868.0,Sunset Bay Grand By Imtiaz,palm deira,33.0,area and project,49,43,37.0,25.0,23.0,,5.8,0.0,Hold
+2845.0,Sportz By Danube - 1,al hebiah fourth,33.0,area and project,49,43,61.0,77.0,45.0,36.0,0.8,-2.9,Wait
+2536.0,Elvira 1,hadaeq sheikh mohammed bin rashid,33.0,area and project,49,43,29.0,39.0,12.0,20.0,5.5,-0.0,Hold
+2950.0,Enaya Residences,al barsha south fifth,33.0,area and project,49,43,48.0,57.0,27.0,47.0,3.7,-0.6,Hold
+2842.0,Deansgate By Ade,wadi al safa 3,33.0,area and project,49,43,32.0,36.0,22.0,13.0,7.2,1.0,Buy
+4233.0,Azizi Leily,al jadaf,32.0,area and project,49,43,56.0,10.0,62.0,67.0,1.8,-2.2,Wait
+2466.0,Samana Santorini,al hebiah second,32.0,area and project,49,43,43.0,62.0,10.0,53.0,6.1,0.2,Hold
+3087.0,Samana Lake Views 2,me'aisem first,32.0,area and project,49,43,46.0,67.0,30.0,16.0,3.5,-0.7,Hold
+4523.0,Golf Trails,madinat al mataar,32.0,area and project,49,43,52.0,64.0,57.0,3.0,4.1,-0.3,Hold
+1957.0,Park Gate Residences 4,al kifaf,32.0,area and project,49,43,35.0,38.0,15.0,,5.1,-0.0,Hold
+1665.0,Paramount Tower Hotel & Residences,business bay,32.0,area and project,49,43,49.0,15.0,33.0,85.0,3.3,-0.8,Hold
+4076.0,Azizi Wares,jabal ali industrial second,32.0,area and project,49,43,36.0,84.0,8.0,8.0,2.7,-1.1,Hold
+1958.0,Azizi Riviera 1,al merkadh,32.0,area and project,49,43,29.0,13.0,5.0,66.0,5.8,0.0,Hold
+1672.0,Afnan 1,me'aisem first,32.0,area and project,49,43,46.0,67.0,30.0,16.0,3.5,-0.7,Hold
+2482.0,Sobha Hartland - Crest Grande,al merkadh,32.0,area and project,49,43,29.0,13.0,5.0,66.0,5.8,0.0,Hold
+3818.0,Aum 99 Residences,wadi al safa 5,32.0,area and project,49,43,52.0,34.0,60.0,30.0,3.3,-0.8,Hold
+4125.0,Sky Line By Peace Homes,wadi al safa 5,32.0,area and project,49,43,52.0,34.0,60.0,30.0,3.4,-0.7,Hold
+3626.0,Flora Shore By Calgary Properties,palm deira,32.0,area and project,49,43,37.0,25.0,23.0,,5.6,-0.0,Hold
+3414.0,Vega,al hebiah fourth,32.0,area and project,49,43,61.0,77.0,45.0,36.0,0.7,-3.1,Wait
+2705.0,Greenside Residence - Tower A,hadaeq sheikh mohammed bin rashid,31.0,area and project,49,43,29.0,39.0,12.0,20.0,5.2,-0.0,Hold
+1404.0,Vida Residence Downtown,burj khalifa,31.0,area and project,49,43,45.0,7.0,28.0,95.0,3.7,-0.5,Hold
+4480.0,Arancia Yards By Beyond - Building B,wadi al safa 4,31.0,area and project,49,43,36.0,59.0,13.0,31.0,3.1,-0.9,Hold
+3741.0,Azizi Venice 15 - Building B,madinat al mataar,31.0,area and project,49,43,52.0,64.0,57.0,3.0,3.9,-0.4,Hold
+2587.0,Samana Mykonos Signature,al barshaa south third,31.0,area and project,49,43,62.0,75.0,42.0,49.0,0.1,-4.3,Wait
+3537.0,Tulip Oasis 10,wadi al safa 3,31.0,area and project,49,43,32.0,36.0,22.0,13.0,7.0,0.7,Hold
+2955.0,Azizi Venice 10 - Building B,madinat al mataar,31.0,area and project,49,43,52.0,64.0,57.0,3.0,3.9,-0.4,Hold
+3749.0,Olbia,al yelayiss 2,31.0,area and project,49,43,52.0,87.0,35.0,10.0,1.8,-2.2,Wait
+2111.0,Sunset At Creek Beach Building 1,al khairan first,31.0,area and project,49,43,25.0,16.0,7.0,56.0,6.1,0.2,Hold
+3008.0,Sky Livings By Peace Homes,al barsha south fourth,31.0,area and project,49,43,36.0,21.0,17.0,57.0,6.0,0.1,Hold
+217.0,Diamond Views 2,al barsha south fourth,31.0,area and project,49,43,36.0,21.0,17.0,57.0,6.0,0.1,Hold
+2318.0,Two,business bay,31.0,area and project,49,43,49.0,15.0,33.0,85.0,3.1,-0.9,Hold
+4176.0,368 Park Ln,al barsha south fourth,31.0,area and project,49,43,36.0,21.0,17.0,57.0,6.0,0.1,Hold
+4006.0,Binghatti Flare 01,al barsha south fifth,31.0,area and project,49,43,48.0,57.0,27.0,47.0,3.2,-0.9,Hold
+4529.0,Arancia Yards 2 By Beyond - Building B,wadi al safa 4,31.0,area and project,49,43,36.0,59.0,13.0,31.0,3.1,-0.9,Hold
+3179.0,One Sky Park By Iman,al barsha south fourth,30.0,area and project,49,43,36.0,21.0,17.0,57.0,5.8,-0.0,Hold
+3230.0,Urban Park Residences,al hebiah fourth,30.0,area and project,49,43,61.0,77.0,45.0,36.0,0.5,-3.7,Wait
+4271.0,Verdania 4,wadi al safa 5,30.0,area and project,49,43,52.0,34.0,60.0,30.0,3.0,-0.9,Hold
+2535.0,Binghatti Crescent,al barsha south fourth,30.0,area and project,49,43,36.0,21.0,17.0,57.0,5.8,0.0,Hold
+4134.0,Building C,marsa dubai,30.0,area and project,49,43,56.0,8.0,50.0,97.0,0.3,-4.2,Wait
+3745.0,Akala Residences,zaabeel second,30.0,area and project,49,43,44.0,2.0,40.0,70.0,4.1,-0.2,Hold
+1795.0,Bluewaters Residences 3,marsa dubai,30.0,area and project,49,43,56.0,8.0,50.0,97.0,0.3,-4.0,Wait
+3383.0,Peace Lagoons Ii By Peace Homes,wadi al safa 5,30.0,area and project,49,43,52.0,34.0,60.0,30.0,3.2,-0.9,Hold
+3062.0,Sea Coral By Next Realty,palm deira,30.0,area and project,49,43,37.0,25.0,23.0,,5.4,-0.0,Hold
+2610.0,Binghatti Onyx,al barsha south fourth,30.0,area and project,49,43,36.0,21.0,17.0,57.0,5.8,0.0,Hold
+3480.0,Sky Hills Astra Tower A,al barshaa south second,30.0,area and project,49,43,55.0,82.0,25.0,44.0,1.6,-2.3,Wait
+3357.0,Empire Lake Views,wadi al safa 2,30.0,area and project,49,43,60.0,95.0,32.0,43.0,0.3,-4.2,Wait
+2917.0,Adeba Azizi,al jadaf,30.0,area and project,49,43,56.0,10.0,62.0,67.0,1.5,-2.3,Wait
+2892.0,"The Residences, Al Habtoor Grand",marsa dubai,30.0,area and project,49,43,56.0,8.0,50.0,97.0,0.3,-4.2,Wait
+4461.0,Al Haseen Residence 5,saih shuaib 2,30.0,area and project,49,43,54.0,48.0,97.0,2.0,0.5,-3.6,Wait
+1597.0,DCR North Tower 1,al khairan first,29.0,area and project,49,43,25.0,16.0,7.0,56.0,5.9,0.1,Hold
+2750.0,Samana Portofino,me'aisem first,29.0,area and project,49,43,46.0,67.0,30.0,16.0,3.4,-0.8,Hold
+3209.0,Lazord By Lapis,wadi al safa 3,29.0,area and project,49,43,32.0,36.0,22.0,13.0,6.3,0.3,Hold
+2232.0,Binghatti Gate,al barsha south fourth,29.0,area and project,49,43,36.0,21.0,17.0,57.0,5.7,-0.0,Hold
+1862.0,Golf Views Block A,madinat al mataar,29.0,area and project,49,43,52.0,64.0,57.0,3.0,3.5,-0.7,Hold
+2230.0,Azizi Riviera 25,al merkadh,29.0,area and project,49,43,29.0,13.0,5.0,66.0,5.6,-0.0,Hold
+3711.0,South Square - S3,madinat al mataar,29.0,area and project,49,43,52.0,64.0,57.0,3.0,3.5,-0.7,Hold
+2458.0,Sobha Creek Vistas Grande,al merkadh,29.0,area and project,49,43,29.0,13.0,5.0,66.0,5.6,-0.0,Hold
+3224.0,Beach Walk Residences 2,palm deira,29.0,area and project,49,43,37.0,25.0,23.0,,5.3,-0.0,Hold
+4120.0,Sky Gate Tower,al barsha south fifth,29.0,area and project,49,43,48.0,57.0,27.0,47.0,3.0,-0.9,Hold
+1941.0,Tonino Lamborghini 2,nad al shiba first,29.0,area and project,49,43,38.0,18.0,38.0,39.0,7.0,0.7,Hold
+2341.0,Azizi Riviera 42,al merkadh,29.0,area and project,49,43,29.0,13.0,5.0,66.0,5.6,-0.0,Hold
+3754.0,Norah Residence,al barsha south fourth,29.0,area and project,49,43,36.0,21.0,17.0,57.0,5.7,-0.0,Hold
+4149.0,Rosewell,al yelayiss 2,29.0,area and project,49,43,52.0,87.0,35.0,10.0,1.3,-2.4,Wait
+3237.0,Golf Hillside,hadaeq sheikh mohammed bin rashid,29.0,area and project,49,43,29.0,39.0,12.0,20.0,5.1,-0.0,Hold
+2326.0,Binghatti Rose,al barsha south fourth,28.0,area and project,49,43,36.0,21.0,17.0,57.0,5.6,-0.0,Hold
+1891.0,MAG 318,business bay,28.0,area and project,49,43,49.0,15.0,33.0,85.0,2.9,-1.0,Wait
+1773.0,Act One Act Two Tower 1,burj khalifa,28.0,area and project,49,43,45.0,7.0,28.0,95.0,3.4,-0.8,Hold
+1336.0,Address Fountain Views Residences - Tower 2,burj khalifa,28.0,area and project,49,43,45.0,7.0,28.0,95.0,3.4,-0.7,Hold
+4555.0,Raw District 2 Tower C By Imtiaz,jabal ali industrial second,28.0,area and project,49,43,36.0,84.0,8.0,8.0,2.3,-1.7,Hold
+2792.0,Royal Regency Suites Business Bay,business bay,28.0,area and project,49,43,49.0,15.0,33.0,85.0,2.9,-1.0,Hold
+2633.0,Seapoint Tower 1,marsa dubai,28.0,area and project,49,43,56.0,8.0,50.0,97.0,0.2,-4.3,Wait
+1608.0,AG Residence,al barsha south fourth,28.0,area and project,49,43,36.0,21.0,17.0,57.0,5.6,-0.0,Hold
+3366.0,ONE PARK SQUARE BY IMAN,al barsha south fourth,28.0,area and project,49,43,36.0,21.0,17.0,57.0,5.5,-0.0,Hold
+4040.0,Astra Residences,madinat al mataar,28.0,area and project,49,43,52.0,64.0,57.0,3.0,3.4,-0.8,Hold
+2200.0,Aykon City 3 - Tower D,business bay,28.0,area and project,49,43,49.0,15.0,33.0,85.0,2.9,-1.0,Wait
+3838.0,Aspirz By Danube,al hebiah fourth,28.0,area and project,49,43,61.0,77.0,45.0,36.0,0.2,-4.3,Wait
+1809.0,La Riviera Apartments,al barsha south fourth,28.0,area and project,49,43,36.0,21.0,17.0,57.0,5.5,-0.0,Hold
+2841.0,Samana Barari Views 2,wadi al safa 3,28.0,area and project,49,43,32.0,36.0,22.0,13.0,5.6,-0.0,Hold
+4519.0,Weston,wadi al safa 5,28.0,area and project,49,43,52.0,34.0,60.0,30.0,2.7,-1.1,Wait
+2656.0,Al Habtoor Tower,business bay,28.0,area and project,49,43,49.0,15.0,33.0,85.0,2.9,-1.0,Wait
+3837.0,997 Residences By Reef Luxury Development,palm deira,27.0,area and project,49,43,37.0,25.0,23.0,,5.1,-0.0,Hold
+4246.0,Empire Gardens,wadi al safa 5,27.0,area and project,49,43,52.0,34.0,60.0,30.0,2.3,-1.8,Wait
+1996.0,Azizi Riviera 18,al merkadh,27.0,area and project,49,43,29.0,13.0,5.0,66.0,5.4,-0.0,Hold
+4044.0,Azul,wadi al safa 5,27.0,area and project,49,43,52.0,34.0,60.0,30.0,2.6,-1.3,Wait
+1639.0,PARK VIEW TOWER,al barsha south fourth,27.0,area and project,49,43,36.0,21.0,17.0,57.0,5.4,-0.0,Hold
+4007.0,Expo Valley Views 07,madinat al mataar,27.0,area and project,49,43,52.0,64.0,57.0,3.0,2.9,-1.0,Wait
+3065.0,Palatium Residences,al barsha south fourth,27.0,area and project,49,43,36.0,21.0,17.0,57.0,5.4,-0.0,Hold
+3482.0,Azha Millennium Residences,al barsha south fifth,27.0,area and project,49,43,48.0,57.0,27.0,47.0,2.8,-1.0,Hold
+2882.0,Aeon Tower 1,al khairan first,27.0,area and project,49,43,25.0,16.0,7.0,56.0,5.8,0.0,Hold
+4434.0,Fala By Kasco,al jadaf,27.0,area and project,49,43,56.0,10.0,62.0,67.0,1.3,-2.4,Wait
+2914.0,Binghatti Galaxy - 1,al barsha south fourth,27.0,area and project,49,43,36.0,21.0,17.0,57.0,5.4,-0.0,Hold
+3667.0,Damac Riverside Views - Royal 1 -A,dubai investment park second,27.0,area and project,49,43,52.0,46.0,55.0,23.0,3.0,-0.9,Hold
+3664.0,Damac Riverside Views - Capri 2 -E,dubai investment park second,27.0,area and project,49,43,52.0,46.0,55.0,23.0,3.0,-1.0,Wait
+4491.0,Lawncrest By Zimaya,me'aisem first,27.0,area and project,49,43,46.0,67.0,30.0,16.0,3.3,-0.8,Hold
+3036.0,Waref residences by sido development,al barsha south fourth,26.0,area and project,49,43,36.0,21.0,17.0,57.0,5.3,-0.0,Hold
+2644.0,Damac Bay 2 - Tower B,marsa dubai,26.0,area and project,49,43,56.0,8.0,50.0,97.0,0.1,-4.3,Wait
+1750.0,Marquise Square Tower,business bay,26.0,area and project,49,43,49.0,15.0,33.0,85.0,2.6,-1.2,Wait
+2956.0,Azizi Venice 07 - Building C,madinat al mataar,26.0,area and project,49,43,52.0,64.0,57.0,3.0,2.8,-1.0,Wait
+2575.0,Stonehenge Residences,al barsha south fourth,26.0,area and project,49,43,36.0,21.0,17.0,57.0,5.3,-0.0,Hold
+2824.0,Violet Tower,al barsha south fourth,26.0,area and project,49,43,36.0,21.0,17.0,57.0,5.3,-0.0,Hold
+3150.0,One Residence,burj khalifa,26.0,area and project,49,43,45.0,7.0,28.0,95.0,2.7,-1.1,Wait
+4205.0,Blossom 40,wadi al safa 3,26.0,area and project,49,43,32.0,36.0,22.0,13.0,5.4,-0.0,Hold
+3552.0,Binghatti Amberhall,al barsha south fourth,26.0,area and project,49,43,36.0,21.0,17.0,57.0,5.3,-0.0,Hold
+551.0,Marina Star,marsa dubai,26.0,area and project,49,43,56.0,8.0,50.0,97.0,0.1,-4.3,Wait
+1362.0,Damac Hills - Golf Vista - Tower A,al hebiah third,26.0,area and project,49,43,32.0,31.0,18.0,28.0,7.4,1.4,Buy
+2561.0,Samana Mykonos,al hebiah second,26.0,area and project,49,43,43.0,62.0,10.0,53.0,5.2,-0.0,Hold
+2602.0,CANAL HEIGHTS,business bay,26.0,area and project,49,43,49.0,15.0,33.0,85.0,2.6,-1.3,Wait
+3879.0,Marea,palm deira,26.0,area and project,49,43,37.0,25.0,23.0,,5.0,-0.1,Hold
+1508.0,Damac Hills - Loreto 2 - B,al hebiah third,26.0,area and project,49,43,32.0,31.0,18.0,28.0,7.4,1.4,Buy
+2725.0,Jannat,me'aisem first,25.0,area and project,49,43,46.0,67.0,30.0,16.0,3.1,-0.9,Hold
+3839.0,Camden,al yelayiss 2,25.0,area and project,49,43,52.0,87.0,35.0,10.0,1.1,-2.6,Wait
+2340.0,Azizi Riviera 36,al merkadh,25.0,area and project,49,43,29.0,13.0,5.0,66.0,5.1,-0.0,Hold
+2383.0,Orchid At Creek Beach Building 1,al khairan first,25.0,area and project,49,43,25.0,16.0,7.0,56.0,5.7,-0.0,Hold
+4096.0,Azizi David,al jadaf,25.0,area and project,49,43,56.0,10.0,62.0,67.0,0.9,-2.8,Wait
+3738.0,Azizi Riviera 66,al merkadh,25.0,area and project,49,43,29.0,13.0,5.0,66.0,4.9,-0.1,Hold
+2529.0,Prive Residence,hadaeq sheikh mohammed bin rashid,25.0,area and project,49,43,29.0,39.0,12.0,20.0,5.0,-0.1,Hold
+4425.0,Arlington Park Ii By Majid,wadi al safa 5,25.0,area and project,49,43,52.0,34.0,60.0,30.0,1.7,-2.3,Wait
+2706.0,Golf Residences By Fortimo,hadaeq sheikh mohammed bin rashid,25.0,area and project,49,43,29.0,39.0,12.0,20.0,5.0,-0.1,Hold
+2829.0,Azizi Venice 9 -B,madinat al mataar,25.0,area and project,49,43,52.0,64.0,57.0,3.0,2.1,-1.9,Wait
+3620.0,Luzora Residences,palm deira,25.0,area and project,49,43,37.0,25.0,23.0,,4.6,-0.1,Hold
+4174.0,Le Blanc Residence By Imtiaz,wadi al safa 5,25.0,area and project,49,43,52.0,34.0,60.0,30.0,1.7,-2.3,Wait
+4008.0,Binghatti Flare 02,al barsha south fifth,25.0,area and project,49,43,48.0,57.0,27.0,47.0,2.6,-1.3,Wait
+1633.0,Acacia At Park Heights Building B,hadaeq sheikh mohammed bin rashid,25.0,area and project,49,43,29.0,39.0,12.0,20.0,5.0,-0.1,Hold
+3450.0,Odessa,al yelayiss 2,25.0,area and project,49,43,52.0,87.0,35.0,10.0,1.1,-2.6,Wait
+3481.0,Binghatti Hillside,al barshaa south second,25.0,area and project,49,43,55.0,82.0,25.0,44.0,0.7,-3.0,Wait
+2837.0,10 Oxford By Iman,al barsha south fourth,24.0,area and project,49,43,36.0,21.0,17.0,57.0,5.1,-0.0,Hold
+4141.0,Azizi Lina,jabal ali industrial second,24.0,area and project,49,43,36.0,84.0,8.0,8.0,1.9,-2.1,Wait
+4518.0,Samana South Haven 2,saih shuaib 2,24.0,area and project,49,43,54.0,48.0,97.0,2.0,0.4,-3.9,Wait
+1922.0,Belgravia III B,al barsha south fourth,24.0,area and project,49,43,36.0,21.0,17.0,57.0,5.2,-0.0,Hold
+1461.0,The Dubai Mall Residences,burj khalifa,24.0,area and project,49,43,45.0,7.0,28.0,95.0,2.6,-1.3,Wait
+4393.0,Binghatti Skyflame 1,wadi al safa 3,24.0,area and project,49,43,32.0,36.0,22.0,13.0,5.0,-0.0,Hold
+2929.0,One River Point,business bay,24.0,area and project,49,43,49.0,15.0,33.0,85.0,2.4,-1.6,Wait
+2461.0,Four,business bay,24.0,area and project,49,43,49.0,15.0,33.0,85.0,2.4,-1.5,Wait
+1816.0,The St. Regis Residences - Tower 1,burj khalifa,24.0,area and project,49,43,45.0,7.0,28.0,95.0,2.6,-1.2,Wait
+2639.0,Belmont Residences,al barsha south fifth,24.0,area and project,49,43,48.0,57.0,27.0,47.0,2.5,-1.3,Wait
+1554.0,Serenity Lakes 5,al barsha south fourth,24.0,area and project,49,43,36.0,21.0,17.0,57.0,5.2,-0.0,Hold
+2030.0,LAYA Mansion,al barsha south fourth,24.0,area and project,49,43,36.0,21.0,17.0,57.0,5.1,-0.0,Hold
+3696.0,Azizi Milan 55,wadi al safa 4,24.0,area and project,49,43,36.0,59.0,13.0,31.0,3.0,-1.0,Hold
+2011.0,Belgravia Heights I,al barsha south fourth,24.0,area and project,49,43,36.0,21.0,17.0,57.0,5.2,-0.0,Hold
+2551.0,Mangrove At Creek Beach Building 2,al khairan first,24.0,area and project,49,43,25.0,16.0,7.0,56.0,5.6,-0.0,Hold
+2646.0,Bayview Tower 1,marsa dubai,24.0,area and project,49,43,56.0,8.0,50.0,97.0,0.0,-4.3,Wait
+3105.0,Volna By Kasco,al jadaf,23.0,area and project,49,43,56.0,10.0,62.0,67.0,0.5,-3.5,Wait
+4455.0,Sera Gardens By Vision,me'aisem first,23.0,area and project,49,43,46.0,67.0,30.0,16.0,2.9,-1.0,Wait
+3483.0,Cove Edition Residence 4 By Imtiaz,wadi al safa 5,23.0,area and project,49,43,52.0,34.0,60.0,30.0,1.6,-2.3,Wait
+2622.0,WEST FIVE BUSINESSBAY RESIDENCE,business bay,23.0,area and project,49,43,49.0,15.0,33.0,85.0,2.3,-1.7,Wait
+4516.0,Rabdan Avenue,nad al shiba first,23.0,area and project,49,43,38.0,18.0,38.0,39.0,6.6,0.3,Hold
+1966.0,Azizi Riviera 20,al merkadh,23.0,area and project,49,43,29.0,13.0,5.0,66.0,4.8,-0.1,Hold
+2671.0,Binghatti Venus,al barsha south fourth,23.0,area and project,49,43,36.0,21.0,17.0,57.0,5.0,-0.1,Hold
+3474.0,Azizi Venice 6 - Building A,madinat al mataar,23.0,area and project,49,43,52.0,64.0,57.0,3.0,1.5,-2.3,Wait
+3278.0,Terra Tower,wadi al safa 5,23.0,area and project,49,43,52.0,34.0,60.0,30.0,1.6,-2.3,Wait
+3538.0,Tulip Oasis 11,wadi al safa 3,23.0,area and project,49,43,32.0,36.0,22.0,13.0,4.8,-0.1,Hold
+3651.0,Reef 998,wadi al safa 5,23.0,area and project,49,43,52.0,34.0,60.0,30.0,1.6,-2.3,Wait
+3814.0,Azizi Venice 16,madinat al mataar,23.0,area and project,49,43,52.0,64.0,57.0,3.0,1.5,-2.3,Wait
+4045.0,Cyan,wadi al safa 5,23.0,area and project,49,43,52.0,34.0,60.0,30.0,1.6,-2.3,Wait
+3878.0,Ocean Crest By Sd,palm deira,23.0,area and project,49,43,37.0,25.0,23.0,,4.5,-0.1,Hold
+2820.0,Azizi Venice 2,madinat al mataar,22.0,area and project,49,43,52.0,64.0,57.0,3.0,1.4,-2.3,Wait
+2042.0,Azizi Riviera 32,al merkadh,22.0,area and project,49,43,29.0,13.0,5.0,66.0,4.7,-0.1,Hold
+3830.0,Flow Residences,palm deira,22.0,area and project,49,43,37.0,25.0,23.0,,4.3,-0.1,Hold
+3289.0,Allura Residences By Citi Developers,al barsha south fourth,22.0,area and project,49,43,36.0,21.0,17.0,57.0,4.9,-0.1,Hold
+2492.0,Liva,al yelayiss 2,22.0,area and project,49,43,52.0,87.0,35.0,10.0,1.0,-2.7,Wait
+2188.0,Creek Crescent,al khairan first,22.0,area and project,49,43,25.0,16.0,7.0,56.0,5.5,-0.0,Hold
+2663.0,Stonehenge Residences 2,al barsha south fourth,22.0,area and project,49,43,36.0,21.0,17.0,57.0,4.9,-0.1,Hold
+2884.0,Palace Residences Dubai Hills Estate Building 3,hadaeq sheikh mohammed bin rashid,22.0,area and project,49,43,29.0,39.0,12.0,20.0,4.9,-0.1,Hold
+3310.0,105 Residences By Kamdar,al barsha south fourth,22.0,area and project,49,43,36.0,21.0,17.0,57.0,4.9,-0.1,Hold
+4150.0,Evelyn On The Park,al yelayiss 2,22.0,area and project,49,43,52.0,87.0,35.0,10.0,1.0,-2.6,Wait
+2372.0,Three,business bay,22.0,area and project,49,43,49.0,15.0,33.0,85.0,2.2,-1.8,Wait
+2321.0,Oxford 212,al barsha south fourth,22.0,area and project,49,43,36.0,21.0,17.0,57.0,4.8,-0.1,Hold
+1847.0,The 50,wadi al safa 3,22.0,area and project,49,43,32.0,36.0,22.0,13.0,4.6,-0.1,Hold
+1987.0,Beverly Residence,al barsha south fourth,22.0,area and project,49,43,36.0,21.0,17.0,57.0,4.8,-0.1,Hold
+1695.0,The Address Residences Dubai Opera T1,burj khalifa,22.0,area and project,49,43,45.0,7.0,28.0,95.0,2.4,-1.6,Wait
+2202.0,Samana Golf Avenue,al hebiah second,21.0,area and project,49,43,43.0,62.0,10.0,53.0,3.9,-0.4,Hold
+2210.0,Noor 3,me'aisem first,21.0,area and project,49,43,46.0,67.0,30.0,16.0,2.7,-1.1,Wait
+4160.0,Terra Gardens - Building 1,madinat al mataar,21.0,area and project,49,43,52.0,64.0,57.0,3.0,0.7,-3.0,Wait
+1328.0,The Address - The Blvd,burj khalifa,21.0,area and project,49,43,45.0,7.0,28.0,95.0,2.3,-1.7,Wait
+2693.0,Elitz 2 By Danube,al barsha south fourth,21.0,area and project,49,43,36.0,21.0,17.0,57.0,4.7,-0.1,Hold
+2815.0,The Quayside,business bay,21.0,area and project,49,43,49.0,15.0,33.0,85.0,2.1,-2.0,Wait
+2483.0,Park Horizon - Tower 2,hadaeq sheikh mohammed bin rashid,21.0,area and project,49,43,29.0,39.0,12.0,20.0,4.8,-0.1,Hold
+3642.0,Sol Levante,al barsha south fifth,21.0,area and project,49,43,48.0,57.0,27.0,47.0,2.2,-1.9,Wait
+3348.0,Treppan Tower,al barsha south fifth,21.0,area and project,49,43,48.0,57.0,27.0,47.0,2.2,-1.8,Wait
+3449.0,Vivanti Residences By Meteora,al barsha south fourth,21.0,area and project,49,43,36.0,21.0,17.0,57.0,4.7,-0.1,Hold
+3710.0,Silva,al khairan first,21.0,area and project,49,43,25.0,16.0,7.0,56.0,5.3,-0.0,Hold
+4189.0,Maravea Residences,palm deira,21.0,area and project,49,43,37.0,25.0,23.0,,4.1,-0.2,Hold
+2617.0,Sky Residences 2,madinat al mataar,21.0,area and project,49,43,52.0,64.0,57.0,3.0,0.8,-2.9,Wait
+2166.0,Sobha Hartland One Park Avenue,al merkadh,21.0,area and project,49,43,29.0,13.0,5.0,66.0,4.6,-0.1,Hold
+2616.0,DG1 Living,business bay,21.0,area and project,49,43,49.0,15.0,33.0,85.0,1.9,-2.1,Wait
+2630.0,Park Views Residences A,al kifaf,20.0,area and project,49,43,35.0,38.0,15.0,,4.8,-0.1,Hold
+4534.0,The Wow Tower,wadi al safa 5,20.0,area and project,49,43,52.0,34.0,60.0,30.0,1.3,-2.4,Wait
+1364.0,Damac Hills - Golf Veduta (B),al hebiah third,20.0,area and project,49,43,32.0,31.0,18.0,28.0,7.2,1.1,Buy
+4399.0,Binghatti Skyflame 2,wadi al safa 3,20.0,area and project,49,43,32.0,36.0,22.0,13.0,4.0,-0.3,Hold
+4487.0,Celesto Tower 3,wadi al safa 5,20.0,area and project,49,43,52.0,34.0,60.0,30.0,1.3,-2.4,Wait
+3643.0,Azizi Milan 51,wadi al safa 4,20.0,area and project,49,43,36.0,59.0,13.0,31.0,2.8,-1.0,Wait
+3681.0,Provenza Residences,al barsha south fourth,20.0,area and project,49,43,36.0,21.0,17.0,57.0,4.5,-0.1,Hold
+2447.0,Sobha Hartland - The Crest Tower B,al merkadh,20.0,area and project,49,43,29.0,13.0,5.0,66.0,4.2,-0.1,Hold
+2670.0,Binghatti House,al barsha south fourth,20.0,area and project,49,43,36.0,21.0,17.0,57.0,4.6,-0.1,Hold
+3533.0,Binghatti Ruby,al barsha south fourth,20.0,area and project,49,43,36.0,21.0,17.0,57.0,4.5,-0.1,Hold
+2344.0,Five,business bay,20.0,area and project,49,43,49.0,15.0,33.0,85.0,1.8,-2.2,Wait
+1916.0,Elwishy 2,wadi al safa 5,20.0,area and project,49,43,52.0,34.0,60.0,30.0,1.3,-2.4,Hold
+4261.0,Artistry Two Residences,zaabeel second,20.0,area and project,49,43,44.0,2.0,40.0,70.0,3.1,-0.9,Hold
+2564.0,Sobha Hartland Waves Opulence,al merkadh,20.0,area and project,49,43,29.0,13.0,5.0,66.0,4.2,-0.2,Hold
+2478.0,Binghatti Corner,al barsha south fourth,20.0,area and project,49,43,36.0,21.0,17.0,57.0,4.6,-0.1,Hold
+3286.0,Cove Edition Residence 2 By Imtiaz,wadi al safa 5,20.0,area and project,49,43,52.0,34.0,60.0,30.0,1.3,-2.4,Wait
+4367.0,Terra Woods - Building 2,madinat al mataar,19.0,area and project,40,36,52.0,64.0,57.0,3.0,0.6,-3.5,Wait
+1507.0,Opera Grand,burj khalifa,19.0,area and project,40,36,45.0,7.0,28.0,95.0,2.2,-1.8,Wait
+3649.0,Augusta,al yelayiss 2,19.0,area and project,40,36,52.0,87.0,35.0,10.0,0.9,-2.7,Wait
+3759.0,Divine Al Barari,wadi al safa 3,19.0,area and project,40,36,32.0,36.0,22.0,13.0,3.9,-0.4,Hold
+4230.0,Azizi Noura,jabal ali industrial second,19.0,area and project,40,36,36.0,84.0,8.0,8.0,1.8,-2.2,Wait
+2100.0,Belgravia Square B,al barsha south fourth,19.0,area and project,40,36,36.0,21.0,17.0,57.0,4.4,-0.1,Hold
+2107.0,Collective 2.0 Tower B,hadaeq sheikh mohammed bin rashid,19.0,area and project,40,36,29.0,39.0,12.0,20.0,4.5,-0.1,Hold
+4442.0,Tresora By Wadan,al barsha south fourth,19.0,area and project,40,36,36.0,21.0,17.0,57.0,4.4,-0.1,Hold
+3736.0,Voxa Residences,al barsha south fifth,19.0,area and project,40,36,48.0,57.0,27.0,47.0,1.7,-2.3,Wait
+2412.0,Maimoon Gardens,al barsha south fourth,19.0,area and project,40,36,36.0,21.0,17.0,57.0,4.4,-0.1,Hold
+3308.0,Sidr Residences 2,madinat al mataar,19.0,area and project,40,36,52.0,64.0,57.0,3.0,0.6,-3.5,Wait
+3504.0,Skyhall,business bay,19.0,area and project,40,36,49.0,15.0,33.0,85.0,1.3,-2.4,Wait
+2558.0,The East Crest By Meteora,al barsha south fourth,19.0,area and project,40,36,36.0,21.0,17.0,57.0,4.4,-0.1,Hold
+4505.0,Portside By Samana Developers,jabal ali industrial second,19.0,area and project,40,36,36.0,84.0,8.0,8.0,1.8,-2.2,Hold
+1772.0,Creek Horizon Tower 1,al khairan first,18.0,area and project,40,36,25.0,16.0,7.0,56.0,5.2,-0.0,Hold
+3774.0,Cove Grand Residence By Imtiaz,wadi al safa 5,18.0,area and project,40,36,52.0,34.0,60.0,30.0,0.9,-2.7,Wait
+2615.0,Canal Heights 2,business bay,18.0,area and project,40,36,49.0,15.0,33.0,85.0,1.1,-2.6,Wait
+2579.0,TIGER SKY TOWER,business bay,18.0,area and project,40,36,49.0,15.0,33.0,85.0,0.9,-2.7,Wait
+3320.0,311 Boulevard By Bam Eskan,al barsha south fourth,18.0,area and project,40,36,36.0,21.0,17.0,57.0,4.1,-0.2,Hold
+1888.0,Bloom Towers C,al barsha south fourth,18.0,area and project,40,36,36.0,21.0,17.0,57.0,4.0,-0.3,Hold
+1898.0,Vida Dubai Mall Tower 1,burj khalifa,18.0,area and project,40,36,45.0,7.0,28.0,95.0,2.0,-2.0,Wait
+1663.0,Creekside 18 Tower A,al khairan first,18.0,area and project,40,36,25.0,16.0,7.0,56.0,5.2,-0.0,Hold
+4147.0,Sky Harmony By Peace Homes,al barsha south fourth,18.0,area and project,40,36,36.0,21.0,17.0,57.0,4.0,-0.3,Hold
+4026.0,Wellington Ocean Walk,palm deira,18.0,area and project,40,36,37.0,25.0,23.0,,4.0,-0.3,Hold
+3874.0,Arya Residences By Citi Developers,palm deira,18.0,area and project,40,36,37.0,25.0,23.0,,4.0,-0.3,Hold
+4140.0,Ellington Sands Ii - Tower A,palm deira,18.0,area and project,40,36,37.0,25.0,23.0,,4.0,-0.3,Hold
+1812.0,Park Point Building C,hadaeq sheikh mohammed bin rashid,18.0,area and project,40,36,29.0,39.0,12.0,20.0,4.3,-0.1,Hold
+2415.0,Binghatti Heights,al barsha south fourth,18.0,area and project,40,36,36.0,21.0,17.0,57.0,4.0,-0.3,Hold
+3294.0,Viera Residences,me'aisem first,18.0,area and project,40,36,46.0,67.0,30.0,16.0,2.1,-1.9,Hold
+2821.0,Azizi Venice 1,madinat al mataar,18.0,area and project,40,36,52.0,64.0,57.0,3.0,0.1,-4.3,Wait
+4062.0,Reef 996,me'aisem first,18.0,area and project,40,36,46.0,67.0,30.0,16.0,2.1,-1.9,Wait
+3608.0,Altan,al khairan first,17.0,area and project,40,36,25.0,16.0,7.0,56.0,5.1,-0.0,Hold
+2640.0,Fashionz 1 By Danube,al barsha south fifth,17.0,area and project,40,36,48.0,57.0,27.0,47.0,1.6,-2.3,Wait
+3777.0,W Downtown The Residences,business bay,17.0,area and project,40,36,49.0,15.0,33.0,85.0,0.8,-2.8,Wait
+3050.0,Haya On The Park,al yelayiss 2,17.0,area and project,40,36,52.0,87.0,35.0,10.0,0.7,-3.1,Wait
+3592.0,Symphony By Chaimaa,wadi al safa 3,17.0,area and project,40,36,32.0,36.0,22.0,13.0,3.4,-0.7,Hold
+2112.0,Burj Royale,burj khalifa,17.0,area and project,40,36,45.0,7.0,28.0,95.0,1.2,-2.4,Wait
+4321.0,Maybach Six - Tower B,nad al shiba first,17.0,area and project,40,36,38.0,18.0,38.0,39.0,1.1,-2.5,Wait
+1489.0,Mulberry At Park Heights Building B1,hadaeq sheikh mohammed bin rashid,17.0,area and project,40,36,29.0,39.0,12.0,20.0,4.2,-0.2,Hold
+3372.0,Damac Riverside Views - Marine 1 -A,dubai investment park second,17.0,area and project,40,36,52.0,46.0,55.0,23.0,2.9,-1.0,Wait
+2765.0,Binghatti Tulip,al barsha south fourth,17.0,area and project,40,36,36.0,21.0,17.0,57.0,3.9,-0.4,Hold
+4164.0,Barari Palace,wadi al safa 3,17.0,area and project,40,36,32.0,36.0,22.0,13.0,3.4,-0.8,Hold
+3525.0,Capria 10,wadi al safa 4,17.0,area and project,40,36,36.0,59.0,13.0,31.0,1.9,-2.1,Wait
+2339.0,Catch Residences By Igo,al barsha south fourth,17.0,area and project,40,36,36.0,21.0,17.0,57.0,3.9,-0.4,Hold
+4319.0,Project Maybach,nad al shiba first,17.0,area and project,40,36,38.0,18.0,38.0,39.0,1.1,-2.5,Hold
+4013.0,Stax,al barsha south fourth,16.0,area and project,40,36,36.0,21.0,17.0,57.0,3.8,-0.5,Hold
+2009.0,Azizi Riviera 23,al merkadh,16.0,area and project,40,36,29.0,13.0,5.0,66.0,3.8,-0.5,Hold
+1798.0,Sobha Hartland Greens- Phase Ii (Building 01),al merkadh,16.0,area and project,40,36,29.0,13.0,5.0,66.0,3.8,-0.5,Hold
+3043.0,Beach Oasis 2 - Tower B,al hebiah second,16.0,area and project,40,36,43.0,62.0,10.0,53.0,3.3,-0.8,Hold
+2305.0,Sobha Hartland Waves Grande,al merkadh,16.0,area and project,40,36,29.0,13.0,5.0,66.0,3.8,-0.5,Hold
+3781.0,The Archive By Imtiaz,wadi al safa 5,16.0,area and project,40,36,52.0,34.0,60.0,30.0,0.8,-2.9,Wait
+3803.0,Cove Edition Residence 6 By Imtiaz,wadi al safa 5,16.0,area and project,40,36,52.0,34.0,60.0,30.0,0.8,-2.9,Wait
+4227.0,Avarra by Palace,business bay,16.0,area and project,40,36,49.0,15.0,33.0,85.0,0.6,-3.4,Wait
+2789.0,Red Square -B,al barsha south fifth,16.0,area and project,40,36,48.0,57.0,27.0,47.0,1.5,-2.3,Wait
+2178.0,Sobha Creek Vistas Reserve,al merkadh,16.0,area and project,40,36,29.0,13.0,5.0,66.0,3.8,-0.5,Hold
+4139.0,Ellington Sands I - Tower A,palm deira,16.0,area and project,40,36,37.0,25.0,23.0,,3.0,-0.9,Hold
+4454.0,Havencia,wadi al safa 5,16.0,area and project,40,36,52.0,34.0,60.0,30.0,0.8,-2.9,Wait
+1581.0,Sobha Hartland Greens- Phase I -1,al merkadh,16.0,area and project,40,36,29.0,13.0,5.0,66.0,3.8,-0.5,Hold
+2890.0,Helvetia Residences,al barsha south fourth,16.0,area and project,40,36,36.0,21.0,17.0,57.0,3.8,-0.5,Hold
+2817.0,Azizi Riviera 61,al merkadh,16.0,area and project,40,36,29.0,13.0,5.0,66.0,3.8,-0.4,Hold
+4251.0,Villa Dell Arte,palm deira,15.0,area and project,40,36,37.0,25.0,23.0,,2.2,-1.8,Wait
+1710.0,Harbour Views Tower 1,al khairan first,15.0,area and project,40,36,25.0,16.0,7.0,56.0,5.0,-0.1,Hold
+2520.0,Westwood Grande By Imtiaz,al barsha south fourth,15.0,area and project,40,36,36.0,21.0,17.0,57.0,3.6,-0.6,Hold
+1523.0,Damac Hills - Artesia Tower A,al hebiah third,15.0,area and project,40,36,32.0,31.0,18.0,28.0,7.1,0.9,Buy
+2438.0,The Autograph - South Place,al barsha south fourth,15.0,area and project,40,36,36.0,21.0,17.0,57.0,3.6,-0.6,Hold
+2414.0,Myka Residence,me'aisem first,15.0,area and project,40,36,46.0,67.0,30.0,16.0,1.7,-2.3,Wait
+2866.0,Cavendish Square,al barsha south fifth,15.0,area and project,40,36,48.0,57.0,27.0,47.0,1.3,-2.4,Hold
+3125.0,Bayz 102 By Danube,business bay,15.0,area and project,40,36,49.0,15.0,33.0,85.0,0.3,-4.1,Wait
+2599.0,Golf Grand,hadaeq sheikh mohammed bin rashid,15.0,area and project,40,36,29.0,39.0,12.0,20.0,4.1,-0.3,Hold
+3338.0,Olivo Park Residences by Evera,al barsha south fourth,15.0,area and project,40,36,36.0,21.0,17.0,57.0,3.6,-0.6,Hold
+3284.0,Estrella By Nexus,wadi al safa 3,15.0,area and project,40,36,32.0,36.0,22.0,13.0,3.1,-0.9,Hold
+2928.0,Solara Tower Dubai,burj khalifa,15.0,area and project,40,36,45.0,7.0,28.0,95.0,1.0,-2.7,Wait
+2676.0,LUMA PARK VIEWS,al barsha south fourth,15.0,area and project,40,36,36.0,21.0,17.0,57.0,3.6,-0.6,Hold
+2927.0,Bayz 101 By Danube,business bay,15.0,area and project,40,36,49.0,15.0,33.0,85.0,0.3,-4.3,Wait
+3705.0,Cove Edition Residence 5 By Imtiaz,wadi al safa 5,14.0,area and project,40,36,52.0,34.0,60.0,30.0,0.3,-4.1,Wait
+4386.0,Izel By Zoya,wadi al safa 5,14.0,area and project,40,36,52.0,34.0,60.0,30.0,0.3,-4.1,Wait
+2440.0,AURA by Grovy,al barsha south fourth,14.0,area and project,40,36,36.0,21.0,17.0,57.0,3.5,-0.6,Hold
+2053.0,Grande,burj khalifa,14.0,area and project,40,36,45.0,7.0,28.0,95.0,0.7,-3.0,Wait
+3646.0,Tetris Tower,al barsha south fourth,14.0,area and project,40,36,36.0,21.0,17.0,57.0,3.5,-0.7,Hold
+2213.0,Sun Point Dubai B,me'aisem first,14.0,area and project,40,36,46.0,67.0,30.0,16.0,1.3,-2.4,Wait
+4232.0,Azizi Gabriel,jabal ali industrial second,14.0,area and project,40,36,36.0,84.0,8.0,8.0,1.6,-2.3,Hold
+2571.0,Binghatti Emerald,al barsha south fourth,14.0,area and project,40,36,36.0,21.0,17.0,57.0,3.5,-0.7,Hold
+3735.0,Azizi Milan 9,wadi al safa 4,14.0,area and project,40,36,36.0,59.0,13.0,31.0,1.8,-2.2,Wait
+2436.0,Jumeirah Living Business Bay,business bay,14.0,area and project,40,36,49.0,15.0,33.0,85.0,0.2,-4.3,Wait
+1541.0,Hameni Tower,al barsha south fourth,14.0,area and project,40,36,36.0,21.0,17.0,57.0,3.4,-0.7,Hold
+3090.0,Vue By Crystal Bay,al barsha south fourth,14.0,area and project,40,36,36.0,21.0,17.0,57.0,3.4,-0.7,Hold
+3718.0,Treppan Serenique Residences Tower B,palm deira,14.0,area and project,40,36,37.0,25.0,23.0,,2.1,-1.9,Wait
+1818.0,Harbour Gate Tower 1,al khairan first,14.0,area and project,40,36,25.0,16.0,7.0,56.0,4.9,-0.1,Hold
+1338.0,Address Residences Sky View,burj khalifa,14.0,area and project,40,36,45.0,7.0,28.0,95.0,0.7,-3.2,Wait
+2852.0,Celia Heights,wadi al safa 3,14.0,area and project,40,36,32.0,36.0,22.0,13.0,2.9,-1.0,Hold
+2162.0,"Mohammed Bin Rashid Al Maktoum City, District One Phase Iii, Residences 13",al merkadh,13.0,area and project,40,36,29.0,13.0,5.0,66.0,3.7,-0.6,Hold
+4221.0,Bararigate By Ade,wadi al safa 3,13.0,area and project,40,36,32.0,36.0,22.0,13.0,2.2,-1.8,Wait
+2472.0,Bali Residences,al barsha south fifth,13.0,area and project,40,36,48.0,57.0,27.0,47.0,1.2,-2.4,Wait
+3717.0,Floarea Skies,al barsha south fourth,13.0,area and project,40,36,36.0,21.0,17.0,57.0,3.2,-0.9,Hold
+1177.0,The Opus By Omniyat,business bay,13.0,area and project,40,36,49.0,15.0,33.0,85.0,0.1,-4.3,Wait
+4437.0,Eira,me'aisem first,13.0,area and project,40,36,46.0,67.0,30.0,16.0,1.2,-2.4,Wait
+2825.0,Binghatti Lavender,al barsha south fourth,13.0,area and project,40,36,36.0,21.0,17.0,57.0,3.3,-0.8,Hold
+2388.0,One Za'Abeel The Residences,zaabeel first,13.0,area and project,40,36,26.0,3.0,3.0,70.0,0.5,-3.5,Wait
+2164.0,UPSIDE Living by SRG,business bay,13.0,area and project,40,36,49.0,15.0,33.0,85.0,0.1,-4.3,Wait
+4014.0,Aquora By Casa Vista Development,palm deira,13.0,area and project,40,36,37.0,25.0,23.0,,1.9,-2.1,Wait
+2547.0,Bugatti Residences,business bay,13.0,area and project,40,36,49.0,15.0,33.0,85.0,0.1,-4.3,Wait
+3458.0,Guzel Towers,al barsha south fifth,13.0,area and project,40,36,48.0,57.0,27.0,47.0,1.2,-2.4,Wait
+2662.0,Binghatti Gardenia,al barsha south fourth,13.0,area and project,40,36,36.0,21.0,17.0,57.0,3.3,-0.8,Hold
+2969.0,One Park Central By Iman,al barsha south fourth,13.0,area and project,40,36,36.0,21.0,17.0,57.0,3.2,-0.9,Hold
+2728.0,Parkside Views,hadaeq sheikh mohammed bin rashid,12.0,area and project,40,36,29.0,39.0,12.0,20.0,3.7,-0.5,Hold
+2641.0,The Highbury,al merkadh,12.0,area and project,40,36,29.0,13.0,5.0,66.0,3.0,-0.9,Wait
+2064.0,Belgravia Heights II,al barsha south fourth,12.0,area and project,40,36,36.0,21.0,17.0,57.0,3.0,-1.0,Wait
+1365.0,Damac Hills - Golf Terrace (A),al hebiah third,12.0,area and project,40,36,32.0,31.0,18.0,28.0,6.0,0.1,Hold
+4330.0,Oxford Cove,al barsha south fourth,12.0,area and project,40,36,36.0,21.0,17.0,57.0,3.1,-0.9,Hold
+1813.0,Creek Gate Tower 1,al khairan first,12.0,area and project,40,36,25.0,16.0,7.0,56.0,4.6,-0.1,Hold
+2710.0,V1TER RESIDENCE,al barsha south fourth,12.0,area and project,40,36,36.0,21.0,17.0,57.0,3.1,-0.9,Hold
+2428.0,Hills Park,hadaeq sheikh mohammed bin rashid,12.0,area and project,40,36,29.0,39.0,12.0,20.0,3.7,-0.5,Hold
+4177.0,Tower A,zaabeel second,12.0,area and project,40,36,44.0,2.0,40.0,70.0,0.4,-3.8,Wait
+1921.0,17 Icon Bay,al khairan first,12.0,area and project,40,36,25.0,16.0,7.0,56.0,4.7,-0.1,Hold
+3216.0,Arisha Terraces - 1,al hebiah second,12.0,area and project,40,36,43.0,62.0,10.0,53.0,2.0,-2.0,Wait
+4500.0,Raw District By Imtiaz R - Building B,jabal ali industrial second,12.0,area and project,40,36,36.0,84.0,8.0,8.0,1.2,-2.4,Wait
+3729.0,Gate Eleven Residences -A,wadi al safa 3,12.0,area and project,40,36,32.0,36.0,22.0,13.0,2.1,-1.9,Wait
+4210.0,Hado By Beyond Tower A,palm deira,12.0,area and project,40,36,37.0,25.0,23.0,,1.5,-2.3,Wait
+1678.0,Hyati Residences Apartment Building,al barsha south fourth,12.0,area and project,40,36,36.0,21.0,17.0,57.0,3.1,-0.9,Hold
+1970.0,Wilton Terraces I,al merkadh,12.0,area and project,40,36,29.0,13.0,5.0,66.0,2.9,-1.0,Wait
+3534.0,Vida Residences Hillside Tower B,hadaeq sheikh mohammed bin rashid,12.0,area and project,40,36,29.0,39.0,12.0,20.0,3.7,-0.6,Hold
+4544.0,Vision Iconic,nad al shiba first,11.0,area and project,40,36,38.0,18.0,38.0,39.0,0.9,-2.7,Wait
+2343.0,Azizi Riviera 41,al merkadh,11.0,area and project,40,36,29.0,13.0,5.0,66.0,2.6,-1.2,Wait
+3503.0,Distrikt-1,wadi al safa 4,11.0,area and project,40,36,36.0,59.0,13.0,31.0,1.7,-2.3,Wait
+2480.0,Burj Binghatti Jacob & Co Residences,business bay,11.0,area and project,40,36,49.0,15.0,33.0,85.0,0.0,-4.3,Wait
+2738.0,Rove Home Residences By Irth,burj khalifa,11.0,area and project,40,36,45.0,7.0,28.0,95.0,0.6,-3.3,Wait
+3842.0,Alta View Skyhomes,al barsha south fourth,11.0,area and project,40,36,36.0,21.0,17.0,57.0,2.7,-1.1,Wait
+3477.0,Azurline Residences By Maas Developers,al barsha south fourth,11.0,area and project,40,36,36.0,21.0,17.0,57.0,2.9,-1.0,Wait
+2724.0,Baccarat Residence T1,burj khalifa,11.0,area and project,40,36,45.0,7.0,28.0,95.0,0.6,-3.4,Wait
+2885.0,Vela Viento,business bay,11.0,area and project,40,36,49.0,15.0,33.0,85.0,0.0,-4.3,Wait
+4313.0,Nirvana Residences - I,me'aisem first,11.0,area and project,40,36,46.0,67.0,30.0,16.0,0.9,-2.8,Wait
+4299.0,Binghatti Luxuria,al barsha south fifth,11.0,area and project,40,36,48.0,57.0,27.0,47.0,0.5,-3.6,Wait
+3058.0,Skyhills Residences 3 - TOWER B,al barsha south fourth,11.0,area and project,40,36,36.0,21.0,17.0,57.0,2.7,-1.1,Wait
+3337.0,Avenue Park Towers - A,al kifaf,11.0,area and project,40,36,35.0,38.0,15.0,,3.0,-0.9,Hold
+2919.0,Squarex Residence,al barsha south fourth,11.0,area and project,40,36,36.0,21.0,17.0,57.0,2.7,-1.2,Wait
+2545.0,Mercedes-Benz Places/Binghatti,burj khalifa,11.0,area and project,40,36,45.0,7.0,28.0,95.0,0.6,-3.3,Wait
+2060.0,Al Andalus Building D,me'aisem first,10.0,area and project,40,36,46.0,67.0,30.0,16.0,0.7,-3.1,Wait
+3473.0,Oakyard Residences,al barsha south fourth,10.0,area and project,40,36,36.0,21.0,17.0,57.0,2.6,-1.2,Wait
+4346.0,Meriva Sunset,palm deira,10.0,area and project,40,36,37.0,25.0,23.0,,1.4,-2.3,Wait
+1505.0,GHALIA,al barsha south fourth,10.0,area and project,40,36,36.0,21.0,17.0,57.0,2.5,-1.4,Hold
+3045.0,Park Boulevard By Meteora,al barsha south fourth,10.0,area and project,40,36,36.0,21.0,17.0,57.0,2.5,-1.5,Wait
+1907.0,Sobha Hartland Greens - Phase Iii - 2,al merkadh,10.0,area and project,40,36,29.0,13.0,5.0,66.0,2.5,-1.5,Wait
+2404.0,Park Field Tower 2,hadaeq sheikh mohammed bin rashid,10.0,area and project,40,36,29.0,39.0,12.0,20.0,3.6,-0.6,Hold
+3265.0,Sea Legend One By M V S Real Estate,palm deira,10.0,area and project,40,36,37.0,25.0,23.0,,1.4,-2.3,Hold
+4102.0,Binghatti Vintage,wadi al safa 3,10.0,area and project,40,36,32.0,36.0,22.0,13.0,1.9,-2.1,Wait
+1722.0,Terhab Hotel & Towers - Tower 1,al barsha south fifth,10.0,area and project,40,36,48.0,57.0,27.0,47.0,0.0,-4.3,Wait
+2562.0,Palace Residences North,al khairan first,10.0,area and project,40,36,25.0,16.0,7.0,56.0,4.3,-0.1,Hold
+4104.0,Binghatti Titania,wadi al safa 3,10.0,area and project,40,36,32.0,36.0,22.0,13.0,1.8,-2.2,Wait
+3177.0,Edgewater Residences 3 - Building B,palm deira,10.0,area and project,40,36,37.0,25.0,23.0,,1.4,-2.3,Wait
+1995.0,Azizi Riviera 8,al merkadh,10.0,area and project,40,36,29.0,13.0,5.0,66.0,2.5,-1.4,Wait
+2304.0,Oakley Square Residences - Tower A,al barsha south fourth,10.0,area and project,40,36,36.0,21.0,17.0,57.0,2.5,-1.4,Wait
+2881.0,Electra,al barsha south fourth,9.0,area and project,40,36,36.0,21.0,17.0,57.0,2.4,-1.6,Wait
+3147.0,Palace Residences Creek Blue Tower 1,al khairan first,9.0,area and project,40,36,25.0,16.0,7.0,56.0,4.2,-0.2,Hold
+2773.0,Beverly Residence 2,al barsha south fourth,9.0,area and project,40,36,36.0,21.0,17.0,57.0,2.4,-1.5,Wait
+3725.0,Binghatti Skyblade,burj khalifa,9.0,area and project,40,36,45.0,7.0,28.0,95.0,0.4,-3.8,Wait
+2871.0,Laya Courtyard-A,al hebiah second,9.0,area and project,40,36,43.0,62.0,10.0,53.0,1.8,-2.2,Wait
+2353.0,Luxury Family Residence,al barsha south fourth,9.0,area and project,40,36,36.0,21.0,17.0,57.0,2.4,-1.6,Wait
+2358.0,Damac Hills - Golf Gate,al hebiah third,9.0,area and project,40,36,32.0,31.0,18.0,28.0,5.9,0.1,Hold
+4051.0,Ivy At Park Five,me'aisem first,9.0,area and project,40,36,46.0,67.0,30.0,16.0,0.4,-3.9,Wait
+4191.0,Liv Oceanside,palm deira,9.0,area and project,40,36,37.0,25.0,23.0,,1.0,-2.7,Wait
+2194.0,The Haven - Tower B,wadi al safa 3,9.0,area and project,40,36,32.0,36.0,22.0,13.0,1.6,-2.3,Wait
+2722.0,Elitz 3 By Danube,al barsha south fourth,9.0,area and project,40,36,36.0,21.0,17.0,57.0,2.4,-1.6,Wait
+3834.0,Rosehill Block B,hadaeq sheikh mohammed bin rashid,9.0,area and project,40,36,29.0,39.0,12.0,20.0,3.4,-0.7,Hold
+2603.0,CONCEPT 7 RESIDENCES,al barsha south fourth,9.0,area and project,40,36,36.0,21.0,17.0,57.0,2.3,-1.6,Wait
+4226.0,Inaura Hotels & Residences,burj khalifa,9.0,area and project,40,36,45.0,7.0,28.0,95.0,0.4,-3.9,Wait
+4526.0,Raw District 2 By Imtiaz - Residential,jabal ali industrial second,8.0,area and project,40,36,36.0,84.0,8.0,8.0,1.0,-2.6,Wait
+4320.0,Maybach Ultimate Luxury - Tower B,nad al shiba first,8.0,area and project,40,36,38.0,18.0,38.0,39.0,0.5,-3.5,Wait
+2907.0,1wood Residence,al barsha south fourth,8.0,area and project,40,36,36.0,21.0,17.0,57.0,1.9,-2.1,Hold
+3695.0,Azizi Milan 53,wadi al safa 4,8.0,area and project,40,36,36.0,59.0,13.0,31.0,1.4,-2.3,Hold
+4514.0,Beverly Crown,al barsha south fourth,8.0,area and project,40,36,36.0,21.0,17.0,57.0,2.0,-2.0,Hold
+4498.0,Raw District By Imtiaz Cr - Building C,jabal ali industrial second,8.0,area and project,40,36,36.0,84.0,8.0,8.0,1.0,-2.7,Wait
+3218.0,Rome By Sd,wadi al safa 3,8.0,area and project,40,36,32.0,36.0,22.0,13.0,1.4,-2.3,Wait
+2125.0,Azizi Riviera 40,al merkadh,8.0,area and project,40,36,29.0,13.0,5.0,66.0,2.2,-1.8,Wait
+3550.0,Lume Residences,al barsha south fourth,8.0,area and project,40,36,36.0,21.0,17.0,57.0,2.2,-1.9,Wait
+3744.0,Montiva,al khairan first,8.0,area and project,40,36,25.0,16.0,7.0,56.0,3.6,-0.6,Hold
+3040.0,VITALITY RESIDENCE,al barsha south fourth,8.0,area and project,40,36,36.0,21.0,17.0,57.0,2.0,-2.0,Wait
+2239.0,Sobha Hartland Waves,al merkadh,8.0,area and project,40,36,29.0,13.0,5.0,66.0,2.4,-1.5,Wait
+1876.0,Park Heights I,hadaeq sheikh mohammed bin rashid,8.0,area and project,40,36,29.0,39.0,12.0,20.0,3.2,-0.9,Hold
+2296.0,Azizi Riviera 44,al merkadh,8.0,area and project,40,36,29.0,13.0,5.0,66.0,2.4,-1.5,Wait
+2223.0,The Haven Residences,al barsha south fourth,8.0,area and project,40,36,36.0,21.0,17.0,57.0,1.9,-2.1,Wait
+3196.0,Pearl House Iii By Imtiaz,al barsha south fourth,8.0,area and project,40,36,36.0,21.0,17.0,57.0,2.0,-2.0,Wait
+3012.0,Azizi Riviera 69,al merkadh,7.0,area and project,40,36,29.0,13.0,5.0,66.0,2.1,-1.9,Wait
+3563.0,Wasel By Azizi,palm deira,7.0,area and project,40,36,37.0,25.0,23.0,,0.8,-2.9,Wait
+2191.0,Creek Palace,al khairan first,7.0,area and project,40,36,25.0,16.0,7.0,56.0,3.3,-0.8,Hold
+1937.0,Park Ridge Tower C,hadaeq sheikh mohammed bin rashid,7.0,area and project,40,36,29.0,39.0,12.0,20.0,3.1,-0.9,Hold
+1951.0,Azizi Riviera 3,al merkadh,7.0,area and project,40,36,29.0,13.0,5.0,66.0,2.1,-2.0,Wait
+3804.0,Do Residences,palm deira,7.0,area and project,40,36,37.0,25.0,23.0,,0.8,-2.8,Wait
+3057.0,Skyhills Residences 2,al barsha south fourth,7.0,area and project,40,36,36.0,21.0,17.0,57.0,1.8,-2.2,Wait
+4011.0,Villa Del Brunello Residences,palm deira,7.0,area and project,40,36,37.0,25.0,23.0,,0.8,-2.9,Wait
+3291.0,PARK LANE 2 BY HEILBRONN,al barsha south fourth,7.0,area and project,40,36,36.0,21.0,17.0,57.0,1.8,-2.2,Wait
+3282.0,The Collection By Naser,wadi al safa 3,7.0,area and project,40,36,32.0,36.0,22.0,13.0,1.3,-2.3,Wait
+1796.0,BLOOM HEIGHTS A,al barsha south fourth,7.0,area and project,40,36,36.0,21.0,17.0,57.0,1.8,-2.2,Wait
+2297.0,Azizi Riviera Beachfront - Tower C,al merkadh,7.0,area and project,40,36,29.0,13.0,5.0,66.0,2.1,-1.9,Wait
+2555.0,Creek Beach - Moor Building 4,al khairan first,7.0,area and project,40,36,25.0,16.0,7.0,56.0,3.3,-0.8,Hold
+1757.0,Il Primo,burj khalifa,7.0,area and project,40,36,45.0,7.0,28.0,95.0,0.2,-4.3,Wait
+2812.0,Cubix Residences,al barsha south fourth,7.0,area and project,40,36,36.0,21.0,17.0,57.0,1.8,-2.2,Hold
+4377.0,The Wilds Residences 2,wadi al safa 3,7.0,area and project,40,36,32.0,36.0,22.0,13.0,1.3,-2.4,Wait
+4388.0,Villa Del Garda Residences,palm deira,6.0,area and project,40,36,37.0,25.0,23.0,,0.6,-3.4,Wait
+1820.0,BELGRAVIA 2,al barsha south fourth,6.0,area and project,40,36,36.0,21.0,17.0,57.0,1.4,-2.3,Wait
+4457.0,Cheval Residences,palm deira,6.0,area and project,40,36,37.0,25.0,23.0,,0.2,-4.3,Wait
+3571.0,The Willows Residences,wadi al safa 3,6.0,area and project,40,36,32.0,36.0,22.0,13.0,1.1,-2.5,Wait
+3096.0,Mak I'Sola Bella,al barsha south fourth,6.0,area and project,40,36,36.0,21.0,17.0,57.0,1.5,-2.3,Wait
+3076.0,Serra Tower 9,wadi al safa 4,6.0,area and project,40,36,36.0,59.0,13.0,31.0,1.2,-2.4,Wait
+4486.0,Sky Level 1,al barsha south fourth,6.0,area and project,40,36,36.0,21.0,17.0,57.0,1.7,-2.3,Wait
+2979.0,Sky Vista By Peace Homes,al barsha south fourth,6.0,area and project,40,36,36.0,21.0,17.0,57.0,1.5,-2.3,Wait
+2665.0,Sky Suites By Peace Homes,al barsha south fourth,6.0,area and project,40,36,36.0,21.0,17.0,57.0,1.7,-2.3,Wait
+1932.0,Damac Hills - Golf Vita - A,al hebiah third,6.0,area and project,40,36,32.0,31.0,18.0,28.0,5.7,-0.0,Hold
+2026.0,PLAZZO HEIGHTS,al barsha south fourth,6.0,area and project,40,36,36.0,21.0,17.0,57.0,1.6,-2.3,Hold
+2224.0,Elysee Ii,al barsha south fourth,6.0,area and project,40,36,36.0,21.0,17.0,57.0,1.7,-2.3,Wait
+3411.0,Hillsedge Tower A,hadaeq sheikh mohammed bin rashid,6.0,area and project,40,36,29.0,39.0,12.0,20.0,3.0,-0.9,Hold
+4015.0,Palace Residences Hillside A,hadaeq sheikh mohammed bin rashid,6.0,area and project,40,36,29.0,39.0,12.0,20.0,2.9,-1.0,Wait
+1826.0,The Cove Building 1,al khairan first,5.0,area and project,40,36,25.0,16.0,7.0,56.0,3.2,-0.9,Hold
+4507.0,Samana Downtown One,jabal ali industrial second,5.0,area and project,40,36,36.0,84.0,8.0,8.0,0.2,-4.3,Wait
+2770.0,LUXOR TOWER BY IMTIAZ,al barsha south fourth,5.0,area and project,40,36,36.0,21.0,17.0,57.0,1.1,-2.5,Wait
+2398.0,Azizi Riviera 47,al merkadh,5.0,area and project,40,36,29.0,13.0,5.0,66.0,2.0,-2.1,Wait
+3493.0,High Best Tower - Building A,wadi al safa 3,5.0,area and project,40,36,32.0,36.0,22.0,13.0,1.0,-2.7,Wait
+2226.0,"Mohammed Bin Rashid Al Maktoum City, District One Phase Iii, Residences 11",al merkadh,5.0,area and project,40,36,29.0,13.0,5.0,66.0,2.0,-2.0,Wait
+3033.0,Valo,al khairan first,5.0,area and project,40,36,25.0,16.0,7.0,56.0,3.2,-0.9,Hold
+3819.0,Binghatti Circle,al barsha south fourth,5.0,area and project,40,36,36.0,21.0,17.0,57.0,1.1,-2.5,Wait
+2392.0,Q Gardens Lofts,al barsha south fourth,5.0,area and project,40,36,36.0,21.0,17.0,57.0,1.2,-2.5,Hold
+1929.0,Signature Livings - South,al barsha south fourth,5.0,area and project,40,36,36.0,21.0,17.0,57.0,1.2,-2.4,Wait
+2122.0,Azizi Riviera 29,al merkadh,5.0,area and project,40,36,29.0,13.0,5.0,66.0,2.0,-2.0,Wait
+2079.0,Regina,al barsha south fourth,5.0,area and project,40,36,36.0,21.0,17.0,57.0,1.2,-2.5,Wait
+2047.0,Collective Tower 1,hadaeq sheikh mohammed bin rashid,5.0,area and project,40,36,29.0,39.0,12.0,20.0,2.8,-1.0,Wait
+3805.0,The Weave,al barsha south fourth,5.0,area and project,40,36,36.0,21.0,17.0,57.0,1.2,-2.4,Wait
+4275.0,Art House Private Residences By Viva,wadi al safa 3,5.0,area and project,40,36,32.0,36.0,22.0,13.0,1.0,-2.6,Wait
+2128.0,Palace Residences Towers 1-2,al khairan first,5.0,area and project,40,36,25.0,16.0,7.0,56.0,3.2,-0.9,Hold
+3228.0,Address Residences L Dubai Hills Estate Tower B,hadaeq sheikh mohammed bin rashid,4.0,area and project,40,36,29.0,39.0,12.0,20.0,2.7,-1.1,Wait
+2905.0,Maison Elysee I,al barsha south fourth,4.0,area and project,40,36,36.0,21.0,17.0,57.0,0.8,-2.9,Wait
+2024.0,"Mohammed Bin Rashid Al Maktoum City, District One Phase Iii, Residences 14",al merkadh,4.0,area and project,40,36,29.0,13.0,5.0,66.0,1.9,-2.1,Wait
+4496.0,Avenue Park Towers Ii,al kifaf,4.0,area and project,40,36,35.0,38.0,15.0,,2.5,-1.4,Wait
+2574.0,Samana Waves 2,al barsha south fourth,4.0,area and project,40,36,36.0,21.0,17.0,57.0,0.8,-2.9,Wait
+2028.0,Socio Tower 1,hadaeq sheikh mohammed bin rashid,4.0,area and project,40,36,29.0,39.0,12.0,20.0,2.5,-1.4,Wait
+2600.0,Oxford Terraces 2,al barsha south fourth,4.0,area and project,40,36,36.0,21.0,17.0,57.0,1.0,-2.7,Wait
+4148.0,Vincitore Wellness Estate - Tower A,wadi al safa 3,4.0,area and project,40,36,32.0,36.0,22.0,13.0,0.9,-2.8,Wait
+1620.0,Damac Hills - Carson (A),al hebiah third,4.0,area and project,40,36,32.0,31.0,18.0,28.0,5.3,-0.0,Hold
+2539.0,Golden Wood Views 5,al barsha south fourth,4.0,area and project,40,36,36.0,21.0,17.0,57.0,1.0,-2.6,Wait
+4497.0,S'Vn Residences,al barsha south fourth,4.0,area and project,40,36,36.0,21.0,17.0,57.0,0.9,-2.8,Wait
+3850.0,Trevino,al barsha south fourth,4.0,area and project,40,36,36.0,21.0,17.0,57.0,0.9,-2.8,Wait
+3628.0,Zenith Tower J1,al barsha south fourth,4.0,area and project,40,36,36.0,21.0,17.0,57.0,1.0,-2.6,Wait
+2066.0,Sobha Creek Vistas ? Tower A,al merkadh,4.0,area and project,40,36,29.0,13.0,5.0,66.0,1.7,-2.3,Wait
+1928.0,Azizi Riviera 16,al merkadh,4.0,area and project,40,36,29.0,13.0,5.0,66.0,1.7,-2.3,Wait
+3871.0,Samana Barari Heights,wadi al safa 3,3.0,area and project,40,36,32.0,36.0,22.0,13.0,0.5,-3.6,Wait
+3135.0,Havelock Heights,al barsha south fourth,3.0,area and project,40,36,36.0,21.0,17.0,57.0,0.5,-3.6,Wait
+3529.0,Azizi Ruby,al barsha south fourth,3.0,area and project,40,36,36.0,21.0,17.0,57.0,0.4,-4.0,Wait
+3790.0,Avana Residences By Deca Real Estate Development,al barsha south fourth,3.0,area and project,40,36,36.0,21.0,17.0,57.0,0.5,-3.7,Wait
+2780.0,Damac Hills - Golf Greens 2 -Tower A,al hebiah third,3.0,area and project,40,36,32.0,31.0,18.0,28.0,5.0,-0.1,Hold
+4303.0,Binghatti Etherea,al barsha south fourth,3.0,area and project,40,36,36.0,21.0,17.0,57.0,0.6,-3.4,Wait
+4435.0,1wood Residence 2,al barsha south fourth,3.0,area and project,40,36,36.0,21.0,17.0,57.0,0.6,-3.4,Wait
+2418.0,Lime Gardens,hadaeq sheikh mohammed bin rashid,3.0,area and project,40,36,29.0,39.0,12.0,20.0,2.1,-1.9,Wait
+1896.0,Island Park II,al khairan first,3.0,area and project,40,36,25.0,16.0,7.0,56.0,2.8,-1.0,Wait
+1901.0,Dusit Princess Rijas,al barsha south fourth,3.0,area and project,40,36,36.0,21.0,17.0,57.0,0.4,-3.9,Wait
+4335.0,The Hudson,al barsha south fourth,3.0,area and project,40,36,36.0,21.0,17.0,57.0,0.5,-3.5,Wait
+2058.0,Living Garden II,al barsha south fourth,3.0,area and project,40,36,36.0,21.0,17.0,57.0,0.5,-3.7,Hold
+2345.0,Samana Waves,al barsha south fourth,3.0,area and project,40,36,36.0,21.0,17.0,57.0,0.5,-3.6,Wait
+1850.0,Creek Rise Tower 1,al khairan first,3.0,area and project,40,36,25.0,16.0,7.0,56.0,2.8,-1.0,Wait
+2158.0,Wilton Park Residences I,al merkadh,3.0,area and project,40,36,29.0,13.0,5.0,66.0,1.6,-2.3,Wait
+1482.0,Seventh Heaven,wadi al safa 3,2.0,area and project,40,36,32.0,36.0,22.0,13.0,0.2,-4.3,Wait
+3309.0,Vida Residences Club Point-Building B,hadaeq sheikh mohammed bin rashid,2.0,area and project,40,36,29.0,39.0,12.0,20.0,1.5,-2.3,Wait
+1833.0,Platinum Residence,al barsha south fourth,2.0,area and project,40,36,36.0,21.0,17.0,57.0,0.2,-4.3,Wait
+3371.0,Squarex One,al barsha south fourth,2.0,area and project,40,36,36.0,21.0,17.0,57.0,0.2,-4.3,Wait
+3229.0,Address Residences | Dubai Creek Harbour,al khairan first,2.0,area and project,40,36,25.0,16.0,7.0,56.0,2.7,-1.1,Wait
+1324.0,Cinderella,wadi al safa 3,2.0,area and project,40,36,32.0,36.0,22.0,13.0,0.2,-4.3,Wait
+3763.0,J-Haus Residences,al barsha south fourth,2.0,area and project,40,36,36.0,21.0,17.0,57.0,0.1,-4.3,Wait
+3488.0,Parkwood Tower B,hadaeq sheikh mohammed bin rashid,2.0,area and project,40,36,29.0,39.0,12.0,20.0,1.4,-2.3,Wait
+2091.0,"Mohammed Bin Rashid Al Maktoum City-District One, Phase Iii, Residences 12",al merkadh,2.0,area and project,40,36,29.0,13.0,5.0,66.0,1.5,-2.3,Wait
+1998.0,"Mohammed Bin Rashid Al Maktoum City, District One Phase Iii, Residences 15",al merkadh,2.0,area and project,40,36,29.0,13.0,5.0,66.0,1.5,-2.3,Wait
+1983.0,The Grand,al khairan first,2.0,area and project,40,36,25.0,16.0,7.0,56.0,2.5,-1.4,Wait
+3433.0,Dusit Rijas,wadi al safa 3,2.0,area and project,40,36,32.0,36.0,22.0,13.0,0.4,-4.0,Wait
+3422.0,Samana Barari Lagoons,wadi al safa 3,2.0,area and project,40,36,32.0,36.0,22.0,13.0,0.2,-4.3,Wait
+4338.0,Serenz By Danube,al barsha south fourth,2.0,area and project,40,36,36.0,21.0,17.0,57.0,0.1,-4.3,Wait
+2013.0,The Terraces N,al merkadh,2.0,area and project,40,36,29.0,13.0,5.0,66.0,1.5,-2.3,Wait
+2742.0,Azizi Riviera 65,al merkadh,1.0,area and project,40,36,29.0,13.0,5.0,66.0,1.1,-2.5,Wait
+4448.0,Valia - Tower,al khairan first,1.0,area and project,40,36,25.0,16.0,7.0,56.0,2.3,-1.7,Wait
+3148.0,City View Dubai Hills Residences,hadaeq sheikh mohammed bin rashid,1.0,area and project,40,36,29.0,39.0,12.0,20.0,0.5,-3.6,Wait
+2464.0,Ellington House Ii,hadaeq sheikh mohammed bin rashid,1.0,area and project,40,36,29.0,39.0,12.0,20.0,1.1,-2.5,Wait
+2795.0,Vida Residences Dubai Hills Estate,hadaeq sheikh mohammed bin rashid,1.0,area and project,40,36,29.0,39.0,12.0,20.0,0.9,-2.7,Wait
+3197.0,Club Place Building B,hadaeq sheikh mohammed bin rashid,1.0,area and project,40,36,29.0,39.0,12.0,20.0,0.1,-4.3,Wait
+2051.0,Azizi Riviera 38,al merkadh,1.0,area and project,40,36,29.0,13.0,5.0,66.0,1.0,-2.7,Wait
+3795.0,Azizi Riviera 68,al merkadh,1.0,area and project,40,36,29.0,13.0,5.0,66.0,1.4,-2.3,Hold
+4258.0,The Cape - A,wadi al safa 3,1.0,area and project,40,36,32.0,36.0,22.0,13.0,0.1,-4.3,Wait
+4064.0,Damac District Tower A,al hebiah third,1.0,area and project,40,36,32.0,31.0,18.0,28.0,3.6,-0.6,Hold
+4198.0,Creek Bay Tower A,al khairan first,1.0,area and project,40,36,25.0,16.0,7.0,56.0,2.3,-1.7,Wait
+2174.0,Vida Residences At Creek Beach,al khairan first,1.0,area and project,40,36,25.0,16.0,7.0,56.0,1.6,-2.3,Wait
+2300.0,Kensington Waters A,al merkadh,1.0,area and project,40,36,29.0,13.0,5.0,66.0,1.3,-2.4,Wait
+3618.0,Azizi Riviera 60,al merkadh,1.0,area and project,40,36,29.0,13.0,5.0,66.0,0.7,-3.2,Wait
+2083.0,Creek Edge Tower 1,al khairan first,1.0,area and project,40,36,25.0,16.0,7.0,56.0,2.3,-1.7,Wait
+2508.0,Azizi Riviera Azure,al merkadh,0.0,area and project,40,36,29.0,13.0,5.0,66.0,0.3,-4.1,Wait
+2434.0,Azizi Riviera Reve Tower-3,al merkadh,0.0,area and project,40,36,29.0,13.0,5.0,66.0,0.2,-4.3,Wait
+1870.0,Address Harbour Point - north low-rise,al khairan first,0.0,area and project,40,36,25.0,16.0,7.0,56.0,0.9,-2.8,Wait
+3613.0,Azizi Riviera 49,al merkadh,0.0,area and project,40,36,29.0,13.0,5.0,66.0,0.4,-4.0,Wait
+3614.0,Azizi Riviera 50,al merkadh,0.0,area and project,40,36,29.0,13.0,5.0,66.0,0.4,-3.9,Wait
+3104.0,Arlo,al khairan first,0.0,area and project,40,36,25.0,16.0,7.0,56.0,0.7,-3.2,Wait
+4225.0,Creek Haven Tower A,al khairan first,0.0,area and project,40,36,25.0,16.0,7.0,56.0,1.2,-2.5,Wait
