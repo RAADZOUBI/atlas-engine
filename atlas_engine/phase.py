@@ -118,6 +118,23 @@ def build(B, cfg, write=True):
     cur["occupancy_rank"], cur["renewals_rank"] = 100 * lay["occupancy"], 100 * lay["renewals"]
     cur["yield_rank"] = (rk("yield") * 100).round()
     cur = cur.sort_values("reading_now", ascending=False)
+    # Money Gravity v1 and Gravity (atlas_engine/money.py): the parts that passed, ranked among these areas
+    from . import money
+    MS = money.signals(B, end, f.index, f["completed_homes"]).xs(y, level="year").reindex(cur.index)
+    for c in MS.columns:
+        cur["m_" + c] = MS[c]
+    mr = {k: rk("m_" + k) for k in ("gifts_per_home", "family_share", "family_pull")}
+    mm = pd.concat(mr, axis=1)
+    cur["money"] = (mm.mean(axis=1, skipna=True).where(mm.notna().sum(axis=1) >= 2).rank(pct=True) * 100).round()
+    for k, v in mr.items():
+        cur["mr_" + k] = 100 * v
+    cur["land_rank"] = 100 * rk("m_land_growth")
+    try:
+        rp = money.ripple(B, f.xs(y, level="year").momentum.dropna(), y)
+        cur["m_ripple"] = rp.reindex(cur.index)
+        cur["ripple_rank"] = 100 * rk("m_ripple")
+    except Exception:
+        cur["m_ripple"], cur["ripple_rank"] = np.nan, np.nan
     SA = supply_ahead(B, end)
     cur["supply_pct"] = SA.supply_pct.reindex(cur.index)
     cur["units_due_5y"] = SA.due_5y.reindex(cur.index)
@@ -125,6 +142,12 @@ def build(B, cfg, write=True):
     lf = {}
     if os.path.exists(f"{B}/out/engine-life.json"):          # Life Gravity per area (atlas_engine/life.py)
         lf = {r["area"]: r for r in json.load(open(f"{B}/out/engine-life.json"))["areas"]}
+    # Gravity: Money, People and Life at a third each (each ranked among these areas), ranked again; and which are strong
+    cur["life_g"] = [lf.get(names.get(a, a), {}).get("life") for a in cur.index]
+    cur["life_g"] = pd.to_numeric(cur.life_g, errors="coerce")
+    G3 = pd.DataFrame({"money": cur.money.rank(pct=True), "people": cur.people.rank(pct=True), "life": cur.life_g.rank(pct=True)})
+    cur["gravity"] = (G3.mean(axis=1).where(G3.notna().all(axis=1)).rank(pct=True) * 100).round()
+    cur["g_money"], cur["g_people"], cur["g_life"] = 100 * G3.money, 100 * G3.people, 100 * G3.life
     rows = []
     for a, v in cur.iterrows():
         labels = []
@@ -135,6 +158,9 @@ def build(B, cfg, write=True):
             labels.append("high_life")
         if pd.notna(v.supply_rank) and v.supply_rank >= 67:
             labels.append("heavy_supply_ahead")
+        strong = [k for k in ("money", "people", "life") if pd.notna(v["g_" + k]) and v["g_" + k] >= 200 / 3]
+        if len(strong) == 3:
+            labels.append("gravity_all_three")
         if v.yield_rank >= 67:
             labels.append("led_last_rise" if up else "fell_most_in_last_fall")
             if up:
@@ -147,6 +173,19 @@ def build(B, cfg, write=True):
                          life=L.get("life"), arrivals=L.get("arrivals"), life_why=L.get("why"),
                          supply_pct=_r(v.supply_pct, 0), units_due_5y=None if pd.isna(v.units_due_5y) else int(v.units_due_5y),
                          supply_rank=_r(v.supply_rank, 0), labels=labels,
+                         money=_r(v.money, 0), gravity=_r(v.gravity, 0), gravity_strong=strong,
+                         watch=dict(land=_r(v.land_rank, 0), ripple=_r(v.ripple_rank, 0)),
+                         money_parts=dict(gifts_2y=int(v.m_gifts_2y) if pd.notna(v.m_gifts_2y) else None,
+                                          gifts_per_1000_homes=_r(1000 * v.m_gifts_per_home, 1) if pd.notna(v.m_gifts_per_home) else None,
+                                          family_share_pct=_r(100 * v.m_family_share, 1) if pd.notna(v.m_family_share) else None,
+                                          family_aed_m_2y=_r(v.m_family_aed_m_2y, 0), investor_aed_m_2y=_r(v.m_investor_aed_m_2y, 0),
+                                          family_growth_pct=_r(100 * (np.exp(v.m_family_growth) - 1), 1) if pd.notna(v.m_family_growth) else None,
+                                          investor_growth_pct=_r(100 * (np.exp(v.m_investor_growth) - 1), 1) if pd.notna(v.m_investor_growth) else None,
+                                          family_pull=_r(v.m_family_pull, 3),
+                                          r_gifts=_r(v.mr_gifts_per_home, 0), r_family_share=_r(v.mr_family_share, 0), r_family_pull=_r(v.mr_family_pull, 0),
+                                          land_aed_m_2y=_r(v.m_land_aed_m_2y, 0), land_growth_pct=_r(100 * (np.exp(v.m_land_growth) - 1), 0) if pd.notna(v.m_land_growth) else None,
+                                          ripple_pct=_r(100 * (np.exp(v.m_ripple) - 1), 1) if pd.notna(v.m_ripple) else None),
+                         gravity_parts=dict(money=_r(v.g_money, 0), people=_r(v.g_people, 0), life=_r(v.g_life, 0)),
                          parts=dict(price_rank=_r(v.price_rank, 2), momentum_rank=_r(v.momentum_rank, 2), momentum_read=bool(v.momentum_read),
                                     occupancy_rank=_r(v.occupancy_rank, 0), renewals_rank=_r(v.renewals_rank, 0))))
     hist = [dict(year=int(i), phase=v.phase, price_change_pct=_r(100 * (np.exp(v.dP) - 1)), sales_change_pct=_r(100 * (np.exp(v.dV) - 1)),
@@ -178,10 +217,22 @@ def build(B, cfg, write=True):
         life=("Life: what a resident can reach from home (shops, cafes, chain brands, parks, beach, metro, destinations, schools "
               "and clinics), ranked among these areas, 0-100. Arrivals: new places and chains against two years earlier. "
               "From OpenStreetMap; see engine-life.json."),
+        money=("Money Gravity: where the money goes, from the DLD transactions. The mean of three ranks among these areas: family "
+               "transfers (property handed within families, per finished home, last 2 years), family homes' share of the area's "
+               "home sales value (flats of 2 bedrooms or more and villas, against studios and 1-bedrooms, last 2 years), and "
+               "family pull (the area's growth in Dubai's family-home money against its growth in Dubai's investor-unit money). "
+               "Watched beside it, not in it: land purchases and the price ripple from neighbouring areas."),
+        gravity=("Gravity: Money, People and Life at a third each, each ranked among these areas, ranked again (0-100). Strong = "
+                 "in the top third. Tested 10 Dec 2026 on 2018-2023: against the next 3 years' price change, beyond price level "
+                 "and momentum, +0.21, right 6 of 6 years (rising +0.19, falling +0.22). Areas strong on 0, 1, 2 and 3 layers "
+                 "ended at the 42nd, 52nd, 61st and 68th percentile. Money's parts were chosen with data through 2023: the "
+                 "live record is the clean check."),
         supply=("Supply ahead: homes due within 5 years against homes already finished, from the DLD project register, "
                 "weighted by how soon (years 1-2 in full, 3-4 at half, year 5 at a quarter). A warning, not part of the "
                 "reading: it cannot be back-tested fairly, because the register keeps only projects that went ahead."),
-        labels={"heavy_supply_ahead": "Supply ahead in the top third of these areas: more homes coming against homes built",
+        labels={"gravity_all_three": "Money, People and Life all in the top third: such areas ended at the 68th percentile "
+                                     "of the next 3 years' price change, 2018-2023 (one or two areas a year)",
+                "heavy_supply_ahead": "Supply ahead in the top third of these areas: more homes coming against homes built",
                 "high_life": "Life in the top third: such areas held value best in the 2018-2020 falls (3 of 3 years)",
                 "held_up_in_last_fall": "People in the top third: such areas lost least in the 2015-2020 fall (4 of 5 years)",
                 "led_last_rise": "Yield in the top third: such areas led the 2021-2023 rise",
@@ -207,6 +258,8 @@ def record(B, doc):
     new = pd.DataFrame([dict(as_of=doc["data_as_of"], phase=doc["now"]["phase"], area=a["area"], reading_now=a["reading_now"],
                              reading_if_turns=a["reading_if_turns"], people=a["people"], holding=a["holding"], yield_rank=a["yield_rank"],
                              life=a.get("life"), arrivals=a.get("arrivals"), supply_pct=a.get("supply_pct"),
+                             money=a.get("money"), gravity=a.get("gravity"), land_watch=(a.get("watch") or {}).get("land"),
+                             ripple_watch=(a.get("watch") or {}).get("ripple"),
                              price_aed_sqm=a["price_aed_sqm"], momentum_pct=a["momentum_pct"]) for a in doc["areas"]])
     if os.path.exists(f):
         old = pd.read_csv(f)

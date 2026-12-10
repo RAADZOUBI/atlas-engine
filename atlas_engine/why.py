@@ -71,6 +71,23 @@ def _show(f, v, row=None):
         return f"{v:.3g}"
 
 
+def _money(a):
+    m = a.get("money_parts") or {}
+    if a.get("money") is None:
+        return None
+    pct = lambda v: None if v is None else (f"×{1 + v / 100:.1f}" if v >= 100 else f"{v:+.0f}%")
+    return dict(value=a.get("money"), parts=[
+        ["gifts", m.get("r_gifts"), f"{m['gifts_2y']} gifts in 2 years · {m['gifts_per_1000_homes']} per 1,000 finished homes"
+         if m.get("gifts_per_1000_homes") is not None else (f"{m['gifts_2y']} gifts in 2 years · finished homes not known" if m.get("gifts_2y") is not None else None)],
+        ["family_share", m.get("r_family_share"), f"{m['family_share_pct']}% of AED {m['family_aed_m_2y'] + m['investor_aed_m_2y']:,.0f}m into family homes, 2 years"
+         if m.get("family_share_pct") is not None else None],
+        ["family_pull", m.get("r_family_pull"), f"its share of Dubai's family-home money {pct(m.get('family_growth_pct'))}, of investor-unit money {pct(m.get('investor_growth_pct'))}, 2 years on the 2 before"
+         if m.get("family_growth_pct") is not None else None]],
+        watch=[["land", (a.get("watch") or {}).get("land"), f"AED {m['land_aed_m_2y']:,.0f}m of land in 2 years, {pct(m.get('land_growth_pct'))} on the 2 before"
+                if m.get("land_aed_m_2y") is not None else None],
+               ["ripple", (a.get("watch") or {}).get("ripple"), f"neighbours' prices {m['ripple_pct']:+.1f}% last year" if m.get("ripple_pct") is not None else None]])
+
+
 def _areas(B, cfg, D):
     ph = json.load(open(f"{B}/out/engine-phase.json"))
     lf = {a["area"]: a for a in json.load(open(f"{B}/out/engine-life.json"))["areas"]} if os.path.exists(f"{B}/out/engine-life.json") else {}
@@ -117,6 +134,9 @@ def _areas(B, cfg, D):
             life=dict(value=L.get("life"), arrivals=L.get("arrivals"), parts=lp) if L else None,
             area_score=asc,
             supply=dict(pct=a.get("supply_pct"), units_due_5y=a.get("units_due_5y"), rank=a.get("supply_rank")),
+            money=_money(a),
+            gravity=dict(value=a.get("gravity"), strong=a.get("gravity_strong") or [],
+                         parts=[[k, (a.get("gravity_parts") or {}).get(k)] for k in ("money", "people", "life")]) if a.get("money") is not None else None,
             labels=a.get("labels", []))
     return out, dict(phase=ph["now"]["phase"], side=ph["now"]["side"], if_turns=ph["now"]["if_turns"], areas=n)
 
@@ -228,7 +248,11 @@ def build(B, cfg, areas, top=60):
                                          f"at its stage not negative. Wait: bottom {cfg['forward']['timing']['wait_bottom']:.0%} and that path not positive. Hold: the rest."),
                labels=dict(inputs=LABELS, forward={"model": "The model", "cheap": "Cheaper than its area", "lookalike": "Look-alike projects"},
                            people={"holding": "Holding: few resales of ready homes per finished home", "occupancy": "Occupancy: leases per finished home",
-                                   "renewals": "Renewals: share of leases renewed"}, life=dict(LIFE)),
+                                   "renewals": "Renewals: share of leases renewed"}, life=dict(LIFE),
+                           money={"gifts": "Family transfers: property handed within families", "family_share": "Family homes' share of the money",
+                                  "family_pull": "Family pull: gaining Dubai's family money", "land": "Land purchases (watched)",
+                                  "ripple": "Price ripple from neighbours (watched)"},
+                           gravity={"money": "Money Gravity", "people": "People Gravity", "life": "Life Gravity"}),
                rating_bands={n: dict(zip(("from", "to"), v)) for n, v in
                                          {n: (lo, ([100] + [l for l, _ in BANDS])[i] - 1 if i else 100) for i, (lo, n) in enumerate(BANDS)}.items()},
                rating_cap=cfg["rating"]["cap"], forward_weights=dict(model=cfg["forward"]["w_model"], lookalike=cfg["forward"]["w_analog"]),
@@ -236,6 +260,9 @@ def build(B, cfg, areas, top=60):
                    reading="constant + price-level rank × weight + momentum rank × weight, with the weights learned for the market's side; "
                            "the total is then ranked among the areas (0-100).",
                    people="the mean of the three ranks the area has, ranked again among the areas.",
+                   money="the mean of its three part ranks (at least two), ranked again among the areas. Land purchases and the price "
+                         "ripple are watched beside it, not in it.",
+                   gravity="Money, People and Life, each ranked among the areas, at a third each; the mean ranked again. Strong = top third.",
                    life="the mean of its six part ranks, ranked again among the areas.",
                    area_score="the mean of its phase reading, People and Life, each first ranked across Dubai's projects with a Forward Score, "
                               "so busier areas weigh more.",

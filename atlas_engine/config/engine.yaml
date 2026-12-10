@@ -130,6 +130,13 @@ life:                               # Life Gravity (atlas_engine/life.py), teste
   tested: "Across 53 areas, 2018-2023 starts: Life against the next 3 years' price change, beyond price level and momentum, +0.16, right 5 of 6 years (falling years +0.45 before that adjustment, 3 of 3). Arrivals against the next year's price change in rising years +0.22, 5 of 5. Inside an area: no edge."
   study: studies/life_proof_2026-12-10.py
 
+money:                              # Money Gravity v1 and Gravity (atlas_engine/money.py, in the phase step), 10 Dec 2026
+  parts: [family transfers per finished home, family homes' share of the money, family pull]
+  watched: [land purchases, price ripple from neighbours]
+  gravity: equal thirds of Money, People and Life (the learned phase switch tested worse)
+  tested: "Money: +0.20 before 2021 (5/5 years), +0.19 after (3/3), 3-year price change beyond price level and momentum; parts chosen with data through 2023. Gravity: +0.21, right 6 of 6 years 2018-2023."
+  study: [studies/money_ideas_2026-12-10.py, studies/money_types_2026-12-10.py, studies/gravity_full_2026-12-10.py]
+
 v3:                                 # Atlas Outlook side by side (atlas_engine/v3.py), decided by Raed 10 Dec 2026
   forward_min_sales_6m: 5          # Forward read from projects with 5+ flat sales in 6 months (coverage test 10 Dec 2026)
   side_by_side_from: 2026-12-10    # one month side by side, then the switch; ratings restart on the switch date
@@ -146,4 +153,5 @@ publish:                           # `python3 -m atlas_engine publish`: the file
     engine-today.json: out/engine-today.json        # the Desk's Yesterday / Today / Tomorrow (`today` command)
     engine-outlook.json: out/engine-outlook.json
     engine-graph.json: out/engine-graph.json
+    engine-money.json: out/engine-money.json        # the money map: home sales value by area and home type
     engine-why.json: out/engine-why.json            # the Desk's Engine tab: why this score (`why`, run by `today`)

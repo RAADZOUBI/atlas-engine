@@ -235,6 +235,11 @@ def build(B, cfg, areas, today_date=None):
             for a in doc["phase"]["areas"]:
                 v = sc.get(str(a["area"]).lower())
                 a["area_score"] = None if v is None or pd.isna(v) else float(v)
+        from . import money as _money_map
+        _mm = _money_map.money_map(B, cfg["data"]["complete_to"], {x["area"].lower(): x["area"] for x in doc["phase"]["areas"]},
+                                   {x["area"].lower() for x in doc["phase"]["areas"]})
+        _mm.update(engine=str(cfg["version"]), data_as_of=str(cfg["data"]["complete_to"]))
+        json.dump(_mm, open(f"{B}/out/engine-money.json", "w"), ensure_ascii=False, default=str, separators=(",", ":"))
         from . import graph, why
         graph.build(B, cfg, areas)
         why.build(B, cfg, areas)              # "why this score": each score's parts (out/engine-why.json)

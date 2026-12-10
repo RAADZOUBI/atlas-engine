@@ -190,8 +190,11 @@
  "reading": "Where the area should rank among these areas for price change over the next 3 years, 0 to 100 (100 = best), from its price level and last year's same-building price change. In a rising market cheaper areas with momentum led; in a falling market expensive, established areas held.",
  "layers": "Ranks among the same areas, 0 to 100. People: holding (few resales of ready homes per finished home), occupancy (leases per finished home) and renewals. Yield: rent per m2 against sale price per m2.",
  "life": "Life: what a resident can reach from home (shops, cafes, chain brands, parks, beach, metro, destinations, schools and clinics), ranked among these areas, 0-100. Arrivals: new places and chains against two years earlier. From OpenStreetMap; see engine-life.json.",
+ "money": "Money Gravity: where the money goes, from the DLD transactions. The mean of three ranks among these areas: family transfers (property handed within families, per finished home, last 2 years), family homes' share of the area's home sales value (flats of 2 bedrooms or more and villas, against studios and 1-bedrooms, last 2 years), and family pull (the area's growth in Dubai's family-home money against its growth in Dubai's investor-unit money). Watched beside it, not in it: land purchases and the price ripple from neighbouring areas.",
+ "gravity": "Gravity: Money, People and Life at a third each, each ranked among these areas, ranked again (0-100). Strong = in the top third. Tested 10 Dec 2026 on 2018-2023: against the next 3 years' price change, beyond price level and momentum, +0.21, right 6 of 6 years (rising +0.19, falling +0.22). Areas strong on 0, 1, 2 and 3 layers ended at the 42nd, 52nd, 61st and 68th percentile. Money's parts were chosen with data through 2023: the live record is the clean check.",
  "supply": "Supply ahead: homes due within 5 years against homes already finished, from the DLD project register, weighted by how soon (years 1-2 in full, 3-4 at half, year 5 at a quarter). A warning, not part of the reading: it cannot be back-tested fairly, because the register keeps only projects that went ahead.",
  "labels": {
+  "gravity_all_three": "Money, People and Life all in the top third: such areas ended at the 68th percentile of the next 3 years' price change, 2018-2023 (one or two areas a year)",
   "heavy_supply_ahead": "Supply ahead in the top third of these areas: more homes coming against homes built",
   "high_life": "Life in the top third: such areas held value best in the 2018-2020 falls (3 of 3 years)",
   "held_up_in_last_fall": "People in the top third: such areas lost least in the 2015-2020 fall (4 of 5 years)",
@@ -220,6 +223,36 @@
    "labels": [
     "held_up_in_last_fall"
    ],
+   "money": 41.0,
+   "gravity": 67.0,
+   "gravity_strong": [
+    "people"
+   ],
+   "watch": {
+    "land": 54.0,
+    "ripple": 33.0
+   },
+   "money_parts": {
+    "gifts_2y": 38,
+    "gifts_per_1000_homes": 20.9,
+    "family_share_pct": 57.6,
+    "family_aed_m_2y": 209.0,
+    "investor_aed_m_2y": 154.0,
+    "family_growth_pct": 29.0,
+    "investor_growth_pct": -10.2,
+    "family_pull": 0.362,
+    "r_gifts": 35.0,
+    "r_family_share": 38.0,
+    "r_family_pull": 64.0,
+    "land_aed_m_2y": 103.0,
+    "land_growth_pct": 1.0,
+    "ripple_pct": 1.4
+   },
+   "gravity_parts": {
+    "money": 41.0,
+    "people": 73.0,
+    "life": 62.0
+   },
    "parts": {
     "price_rank": 1.64,
     "momentum_rank": 100.0,
@@ -250,6 +283,37 @@
     "held_up_in_last_fall",
     "heavy_supply_ahead"
    ],
+   "money": 67.0,
+   "gravity": 69.0,
+   "gravity_strong": [
+    "money",
+    "people"
+   ],
+   "watch": {
+    "land": 72.0,
+    "ripple": 35.0
+   },
+   "money_parts": {
+    "gifts_2y": 76,
+    "gifts_per_1000_homes": 47.8,
+    "family_share_pct": 82.9,
+    "family_aed_m_2y": 2981.0,
+    "investor_aed_m_2y": 614.0,
+    "family_growth_pct": 77.7,
+    "investor_growth_pct": 109.6,
+    "family_pull": -0.165,
+    "r_gifts": 67.0,
+    "r_family_share": 80.0,
+    "r_family_pull": 30.0,
+    "land_aed_m_2y": 926.0,
+    "land_growth_pct": 56.0,
+    "ripple_pct": 1.5
+   },
+   "gravity_parts": {
+    "money": 67.0,
+    "people": 92.0,
+    "life": 17.0
+   },
    "parts": {
     "price_rank": 3.28,
     "momentum_rank": 98.15,
@@ -281,6 +345,36 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 20.0,
+   "gravity": 48.0,
+   "gravity_strong": [
+    "people"
+   ],
+   "watch": {
+    "land": 79.0,
+    "ripple": 44.0
+   },
+   "money_parts": {
+    "gifts_2y": 342,
+    "gifts_per_1000_homes": 43.1,
+    "family_share_pct": 19.9,
+    "family_aed_m_2y": 373.0,
+    "investor_aed_m_2y": 1500.0,
+    "family_growth_pct": -31.9,
+    "investor_growth_pct": -16.2,
+    "family_pull": -0.207,
+    "r_gifts": 62.0,
+    "r_family_share": 3.0,
+    "r_family_pull": 28.0,
+    "land_aed_m_2y": 534.0,
+    "land_growth_pct": 93.0,
+    "ripple_pct": 1.6
+   },
+   "gravity_parts": {
+    "money": 20.0,
+    "people": 78.0,
+    "life": 50.0
+   },
    "parts": {
     "price_rank": 9.84,
     "momentum_rank": 94.44,
@@ -311,6 +405,34 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 18.0,
+   "gravity": 23.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 10.0,
+    "ripple": 58.0
+   },
+   "money_parts": {
+    "gifts_2y": 131,
+    "gifts_per_1000_homes": 27.6,
+    "family_share_pct": 53.3,
+    "family_aed_m_2y": 2121.0,
+    "investor_aed_m_2y": 1855.0,
+    "family_growth_pct": 33.2,
+    "investor_growth_pct": 186.3,
+    "family_pull": -0.765,
+    "r_gifts": 46.0,
+    "r_family_share": 34.0,
+    "r_family_pull": 11.0,
+    "land_aed_m_2y": 1637.0,
+    "land_growth_pct": -70.0,
+    "ripple_pct": 2.0
+   },
+   "gravity_parts": {
+    "money": 18.0,
+    "people": 32.0,
+    "life": 40.0
+   },
    "parts": {
     "price_rank": 16.39,
     "momentum_rank": 87.04,
@@ -343,6 +465,36 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 30.0,
+   "gravity": 58.0,
+   "gravity_strong": [
+    "life"
+   ],
+   "watch": {
+    "land": 15.0,
+    "ripple": 85.0
+   },
+   "money_parts": {
+    "gifts_2y": 173,
+    "gifts_per_1000_homes": 14.3,
+    "family_share_pct": 38.4,
+    "family_aed_m_2y": 2203.0,
+    "investor_aed_m_2y": 3539.0,
+    "family_growth_pct": 122.2,
+    "investor_growth_pct": 0.4,
+    "family_pull": 0.794,
+    "r_gifts": 12.0,
+    "r_family_share": 20.0,
+    "r_family_pull": 85.0,
+    "land_aed_m_2y": 327.0,
+    "land_growth_pct": -58.0,
+    "ripple_pct": 2.8
+   },
+   "gravity_parts": {
+    "money": 30.0,
+    "people": 67.0,
+    "life": 73.0
+   },
    "parts": {
     "price_rank": 6.56,
     "momentum_rank": 79.63,
@@ -373,6 +525,36 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 90.0,
+   "gravity": 60.0,
+   "gravity_strong": [
+    "money"
+   ],
+   "watch": {
+    "land": 20.0,
+    "ripple": 54.0
+   },
+   "money_parts": {
+    "gifts_2y": 102,
+    "gifts_per_1000_homes": 129.9,
+    "family_share_pct": 95.7,
+    "family_aed_m_2y": 4266.0,
+    "investor_aed_m_2y": 191.0,
+    "family_growth_pct": -6.7,
+    "investor_growth_pct": -2.7,
+    "family_pull": -0.042,
+    "r_gifts": 100.0,
+    "r_family_share": 95.0,
+    "r_family_pull": 36.0,
+    "land_aed_m_2y": 4427.0,
+    "land_growth_pct": -46.0,
+    "ripple_pct": 2.0
+   },
+   "gravity_parts": {
+    "money": 90.0,
+    "people": 58.0,
+    "life": 21.0
+   },
    "parts": {
     "price_rank": 8.2,
     "momentum_rank": 77.78,
@@ -403,6 +585,36 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 79.0,
+   "gravity": 50.0,
+   "gravity_strong": [
+    "money"
+   ],
+   "watch": {
+    "land": 31.0,
+    "ripple": 56.0
+   },
+   "money_parts": {
+    "gifts_2y": 150,
+    "gifts_per_1000_homes": 71.8,
+    "family_share_pct": 46.2,
+    "family_aed_m_2y": 141.0,
+    "investor_aed_m_2y": 164.0,
+    "family_growth_pct": -67.5,
+    "investor_growth_pct": -86.7,
+    "family_pull": 0.895,
+    "r_gifts": 88.0,
+    "r_family_share": 26.0,
+    "r_family_pull": 87.0,
+    "land_aed_m_2y": 7073.0,
+    "land_growth_pct": -27.0,
+    "ripple_pct": 2.0
+   },
+   "gravity_parts": {
+    "money": 79.0,
+    "people": 65.0,
+    "life": 6.0
+   },
    "parts": {
     "price_rank": 11.48,
     "momentum_rank": 75.93,
@@ -435,6 +647,36 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 61.0,
+   "gravity": 54.0,
+   "gravity_strong": [
+    "people"
+   ],
+   "watch": {
+    "land": 97.0,
+    "ripple": 94.0
+   },
+   "money_parts": {
+    "gifts_2y": 134,
+    "gifts_per_1000_homes": 57.9,
+    "family_share_pct": 19.3,
+    "family_aed_m_2y": 424.0,
+    "investor_aed_m_2y": 1768.0,
+    "family_growth_pct": 299.5,
+    "investor_growth_pct": 137.1,
+    "family_pull": 0.522,
+    "r_gifts": 79.0,
+    "r_family_share": 2.0,
+    "r_family_pull": 80.0,
+    "land_aed_m_2y": 4175.0,
+    "land_growth_pct": 332.0,
+    "ripple_pct": 3.3
+   },
+   "gravity_parts": {
+    "money": 61.0,
+    "people": 68.0,
+    "life": 33.0
+   },
    "parts": {
     "price_rank": 13.11,
     "momentum_rank": 74.07,
@@ -462,6 +704,34 @@
    "units_due_5y": 5004,
    "supply_rank": 44.0,
    "labels": [],
+   "money": 57.0,
+   "gravity": 31.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 5.0,
+    "ripple": 69.0
+   },
+   "money_parts": {
+    "gifts_2y": 137,
+    "gifts_per_1000_homes": 19.6,
+    "family_share_pct": 78.7,
+    "family_aed_m_2y": 5286.0,
+    "investor_aed_m_2y": 1429.0,
+    "family_growth_pct": -15.9,
+    "investor_growth_pct": -32.5,
+    "family_pull": 0.219,
+    "r_gifts": 29.0,
+    "r_family_share": 70.0,
+    "r_family_pull": 54.0,
+    "land_aed_m_2y": 0.0,
+    "land_growth_pct": -98.0,
+    "ripple_pct": 2.3
+   },
+   "gravity_parts": {
+    "money": 57.0,
+    "people": 35.0,
+    "life": 10.0
+   },
    "parts": {
     "price_rank": 31.15,
     "momentum_rank": 81.48,
@@ -491,9 +761,42 @@
    "labels": [
     "held_up_in_last_fall",
     "high_life",
+    "gravity_all_three",
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 70.0,
+   "gravity": 98.0,
+   "gravity_strong": [
+    "money",
+    "people",
+    "life"
+   ],
+   "watch": {
+    "land": 90.0,
+    "ripple": 96.0
+   },
+   "money_parts": {
+    "gifts_2y": 32,
+    "gifts_per_1000_homes": 9.0,
+    "family_share_pct": 92.3,
+    "family_aed_m_2y": 844.0,
+    "investor_aed_m_2y": 71.0,
+    "family_growth_pct": 407.1,
+    "investor_growth_pct": -1.7,
+    "family_pull": 1.641,
+    "r_gifts": 8.0,
+    "r_family_share": 89.0,
+    "r_family_pull": 93.0,
+    "land_aed_m_2y": 850.0,
+    "land_growth_pct": 185.0,
+    "ripple_pct": 3.5
+   },
+   "gravity_parts": {
+    "money": 70.0,
+    "people": 80.0,
+    "life": 98.0
+   },
    "parts": {
     "price_rank": 4.92,
     "momentum_rank": 66.67,
@@ -523,6 +826,34 @@
    "labels": [
     "heavy_supply_ahead"
    ],
+   "money": 7.0,
+   "gravity": 2.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 95.0,
+    "ripple": 92.0
+   },
+   "money_parts": {
+    "gifts_2y": 23,
+    "gifts_per_1000_homes": 18.4,
+    "family_share_pct": 26.6,
+    "family_aed_m_2y": 828.0,
+    "investor_aed_m_2y": 2284.0,
+    "family_growth_pct": 297.8,
+    "investor_growth_pct": 254.7,
+    "family_pull": 0.115,
+    "r_gifts": 21.0,
+    "r_family_share": 8.0,
+    "r_family_pull": 48.0,
+    "land_aed_m_2y": 998.0,
+    "land_growth_pct": 287.0,
+    "ripple_pct": 3.1
+   },
+   "gravity_parts": {
+    "money": 7.0,
+    "people": 8.0,
+    "life": 8.0
+   },
    "parts": {
     "price_rank": 42.62,
     "momentum_rank": 85.19,
@@ -552,6 +883,34 @@
    "labels": [
     "heavy_supply_ahead"
    ],
+   "money": 3.0,
+   "gravity": 8.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 44.0,
+    "ripple": 65.0
+   },
+   "money_parts": {
+    "gifts_2y": 64,
+    "gifts_per_1000_homes": 13.8,
+    "family_share_pct": 25.5,
+    "family_aed_m_2y": 2174.0,
+    "investor_aed_m_2y": 6340.0,
+    "family_growth_pct": 38.7,
+    "investor_growth_pct": 79.8,
+    "family_pull": -0.259,
+    "r_gifts": 10.0,
+    "r_family_share": 7.0,
+    "r_family_pull": 25.0,
+    "land_aed_m_2y": 998.0,
+    "land_growth_pct": -13.0,
+    "ripple_pct": 2.1
+   },
+   "gravity_parts": {
+    "money": 3.0,
+    "people": 25.0,
+    "life": 42.0
+   },
    "parts": {
     "price_rank": 45.9,
     "momentum_rank": 83.33,
@@ -581,6 +940,36 @@
    "labels": [
     "held_up_in_last_fall"
    ],
+   "money": 64.0,
+   "gravity": null,
+   "gravity_strong": [
+    "people"
+   ],
+   "watch": {
+    "land": 67.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 21,
+    "gifts_per_1000_homes": null,
+    "family_share_pct": 67.0,
+    "family_aed_m_2y": 2352.0,
+    "investor_aed_m_2y": 1160.0,
+    "family_growth_pct": -40.9,
+    "investor_growth_pct": -55.0,
+    "family_pull": 0.272,
+    "r_gifts": null,
+    "r_family_share": 54.0,
+    "r_family_pull": 57.0,
+    "land_aed_m_2y": 812.0,
+    "land_growth_pct": 50.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 64.0,
+    "people": 87.0,
+    "life": null
+   },
    "parts": {
     "price_rank": 67.21,
     "momentum_rank": 92.59,
@@ -609,8 +998,41 @@
    "supply_rank": 8.0,
    "labels": [
     "held_up_in_last_fall",
-    "high_life"
+    "high_life",
+    "gravity_all_three"
    ],
+   "money": 75.0,
+   "gravity": 90.0,
+   "gravity_strong": [
+    "money",
+    "people",
+    "life"
+   ],
+   "watch": {
+    "land": 51.0,
+    "ripple": 67.0
+   },
+   "money_parts": {
+    "gifts_2y": 213,
+    "gifts_per_1000_homes": 110.9,
+    "family_share_pct": 72.3,
+    "family_aed_m_2y": 2276.0,
+    "investor_aed_m_2y": 871.0,
+    "family_growth_pct": -23.8,
+    "investor_growth_pct": -30.9,
+    "family_pull": 0.098,
+    "r_gifts": 94.0,
+    "r_family_share": 61.0,
+    "r_family_pull": 44.0,
+    "land_aed_m_2y": 0.0,
+    "land_growth_pct": 0.0,
+    "ripple_pct": 2.1
+   },
+   "gravity_parts": {
+    "money": 75.0,
+    "people": 70.0,
+    "life": 83.0
+   },
    "parts": {
     "price_rank": 63.93,
     "momentum_rank": 88.89,
@@ -641,6 +1063,34 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 10.0,
+   "gravity": 21.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 26.0,
+    "ripple": 38.0
+   },
+   "money_parts": {
+    "gifts_2y": 262,
+    "gifts_per_1000_homes": 14.9,
+    "family_share_pct": 58.6,
+    "family_aed_m_2y": 4334.0,
+    "investor_aed_m_2y": 3059.0,
+    "family_growth_pct": -20.3,
+    "investor_growth_pct": -1.7,
+    "family_pull": -0.21,
+    "r_gifts": 13.0,
+    "r_family_share": 41.0,
+    "r_family_pull": 26.0,
+    "land_aed_m_2y": 6961.0,
+    "land_growth_pct": -38.0,
+    "ripple_pct": 1.5
+   },
+   "gravity_parts": {
+    "money": 10.0,
+    "people": 45.0,
+    "life": 35.0
+   },
    "parts": {
     "price_rank": 18.03,
     "momentum_rank": 64.81,
@@ -671,6 +1121,34 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 16.0,
+   "gravity": 33.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 57.0,
+    "ripple": 81.0
+   },
+   "money_parts": {
+    "gifts_2y": 233,
+    "gifts_per_1000_homes": 17.0,
+    "family_share_pct": 28.2,
+    "family_aed_m_2y": 1922.0,
+    "investor_aed_m_2y": 4887.0,
+    "family_growth_pct": -16.9,
+    "investor_growth_pct": -39.3,
+    "family_pull": 0.314,
+    "r_gifts": 19.0,
+    "r_family_share": 10.0,
+    "r_family_pull": 61.0,
+    "land_aed_m_2y": 1940.0,
+    "land_growth_pct": 3.0,
+    "ripple_pct": 2.7
+   },
+   "gravity_parts": {
+    "money": 16.0,
+    "people": 42.0,
+    "life": 48.0
+   },
    "parts": {
     "price_rank": 34.43,
     "momentum_rank": 68.52,
@@ -698,6 +1176,34 @@
    "units_due_5y": 3481,
    "supply_rank": 17.0,
    "labels": [],
+   "money": 46.0,
+   "gravity": 42.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 18.0,
+    "ripple": 48.0
+   },
+   "money_parts": {
+    "gifts_2y": 314,
+    "gifts_per_1000_homes": 26.6,
+    "family_share_pct": 43.1,
+    "family_aed_m_2y": 2078.0,
+    "investor_aed_m_2y": 2746.0,
+    "family_growth_pct": 77.7,
+    "investor_growth_pct": 11.4,
+    "family_pull": 0.467,
+    "r_gifts": 42.0,
+    "r_family_share": 23.0,
+    "r_family_pull": 75.0,
+    "land_aed_m_2y": 8769.0,
+    "land_growth_pct": -49.0,
+    "ripple_pct": 1.7
+   },
+   "gravity_parts": {
+    "money": 46.0,
+    "people": 47.0,
+    "life": 37.0
+   },
    "parts": {
     "price_rank": 49.18,
     "momentum_rank": 72.22,
@@ -727,6 +1233,34 @@
    "labels": [
     "heavy_supply_ahead"
    ],
+   "money": 52.0,
+   "gravity": 52.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 41.0,
+    "ripple": 50.0
+   },
+   "money_parts": {
+    "gifts_2y": 144,
+    "gifts_per_1000_homes": 124.9,
+    "family_share_pct": 34.1,
+    "family_aed_m_2y": 3926.0,
+    "investor_aed_m_2y": 7574.0,
+    "family_growth_pct": 141.4,
+    "investor_growth_pct": 170.6,
+    "family_pull": -0.114,
+    "r_gifts": 98.0,
+    "r_family_share": 16.0,
+    "r_family_pull": 33.0,
+    "land_aed_m_2y": 1297.0,
+    "land_growth_pct": -15.0,
+    "ripple_pct": 1.8
+   },
+   "gravity_parts": {
+    "money": 52.0,
+    "people": 43.0,
+    "life": 60.0
+   },
    "parts": {
     "price_rank": 47.54,
     "momentum_rank": 70.37,
@@ -756,6 +1290,37 @@
    "labels": [
     "held_up_in_last_fall"
    ],
+   "money": 89.0,
+   "gravity": null,
+   "gravity_strong": [
+    "money",
+    "people"
+   ],
+   "watch": {
+    "land": 16.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 23,
+    "gifts_per_1000_homes": 42.9,
+    "family_share_pct": 82.5,
+    "family_aed_m_2y": 2204.0,
+    "investor_aed_m_2y": 468.0,
+    "family_growth_pct": -22.9,
+    "investor_growth_pct": -56.3,
+    "family_pull": 0.568,
+    "r_gifts": 60.0,
+    "r_family_share": 79.0,
+    "r_family_pull": 82.0,
+    "land_aed_m_2y": 406.0,
+    "land_growth_pct": -57.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 89.0,
+    "people": 82.0,
+    "life": null
+   },
    "parts": {
     "price_rank": 88.52,
     "momentum_rank": 90.74,
@@ -784,8 +1349,41 @@
    "supply_rank": null,
    "labels": [
     "held_up_in_last_fall",
-    "high_life"
+    "high_life",
+    "gravity_all_three"
    ],
+   "money": 98.0,
+   "gravity": 100.0,
+   "gravity_strong": [
+    "money",
+    "people",
+    "life"
+   ],
+   "watch": {
+    "land": 11.0,
+    "ripple": 18.0
+   },
+   "money_parts": {
+    "gifts_2y": 21,
+    "gifts_per_1000_homes": null,
+    "family_share_pct": 98.5,
+    "family_aed_m_2y": 10711.0,
+    "investor_aed_m_2y": 165.0,
+    "family_growth_pct": 601.3,
+    "investor_growth_pct": 94.1,
+    "family_pull": 1.284,
+    "r_gifts": null,
+    "r_family_share": 100.0,
+    "r_family_pull": 92.0,
+    "land_aed_m_2y": 102.0,
+    "land_growth_pct": -62.0,
+    "ripple_pct": -0.3
+   },
+   "gravity_parts": {
+    "money": 98.0,
+    "people": 88.0,
+    "life": 80.0
+   },
    "parts": {
     "price_rank": 100.0,
     "momentum_rank": 96.3,
@@ -813,6 +1411,34 @@
    "units_due_5y": 6789,
    "supply_rank": 46.0,
    "labels": [],
+   "money": 25.0,
+   "gravity": 6.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 89.0,
+    "ripple": 62.0
+   },
+   "money_parts": {
+    "gifts_2y": 417,
+    "gifts_per_1000_homes": 40.8,
+    "family_share_pct": 44.1,
+    "family_aed_m_2y": 4108.0,
+    "investor_aed_m_2y": 5201.0,
+    "family_growth_pct": 10.3,
+    "investor_growth_pct": 99.0,
+    "family_pull": -0.591,
+    "r_gifts": 56.0,
+    "r_family_share": 25.0,
+    "r_family_pull": 20.0,
+    "land_aed_m_2y": 10459.0,
+    "land_growth_pct": 119.0,
+    "ripple_pct": 2.0
+   },
+   "gravity_parts": {
+    "money": 25.0,
+    "people": 30.0,
+    "life": 13.0
+   },
    "parts": {
     "price_rank": 21.31,
     "momentum_rank": 55.56,
@@ -842,6 +1468,36 @@
    "labels": [
     "held_up_in_last_fall"
    ],
+   "money": 59.0,
+   "gravity": 79.0,
+   "gravity_strong": [
+    "people"
+   ],
+   "watch": {
+    "land": 75.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 15,
+    "gifts_per_1000_homes": null,
+    "family_share_pct": 83.7,
+    "family_aed_m_2y": 206.0,
+    "investor_aed_m_2y": 40.0,
+    "family_growth_pct": 30.8,
+    "investor_growth_pct": 120.9,
+    "family_pull": -0.524,
+    "r_gifts": null,
+    "r_family_share": 82.0,
+    "r_family_pull": 23.0,
+    "land_aed_m_2y": 980.0,
+    "land_growth_pct": 70.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 59.0,
+    "people": 95.0,
+    "life": 45.0
+   },
    "parts": {
     "price_rank": 14.75,
     "momentum_rank": 50.0,
@@ -873,6 +1529,34 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 11.0,
+   "gravity": 10.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 61.0,
+    "ripple": 71.0
+   },
+   "money_parts": {
+    "gifts_2y": 298,
+    "gifts_per_1000_homes": 20.2,
+    "family_share_pct": 61.5,
+    "family_aed_m_2y": 23113.0,
+    "investor_aed_m_2y": 14455.0,
+    "family_growth_pct": 24.5,
+    "investor_growth_pct": 276.9,
+    "family_pull": -1.108,
+    "r_gifts": 33.0,
+    "r_family_share": 46.0,
+    "r_family_pull": 7.0,
+    "land_aed_m_2y": 8648.0,
+    "land_growth_pct": 23.0,
+    "ripple_pct": 2.3
+   },
+   "gravity_parts": {
+    "money": 11.0,
+    "people": 57.0,
+    "life": 4.0
+   },
    "parts": {
     "price_rank": 40.98,
     "momentum_rank": 61.11,
@@ -904,6 +1588,34 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 13.0,
+   "gravity": 12.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 13.0,
+    "ripple": 75.0
+   },
+   "money_parts": {
+    "gifts_2y": 72,
+    "gifts_per_1000_homes": 19.9,
+    "family_share_pct": 30.7,
+    "family_aed_m_2y": 738.0,
+    "investor_aed_m_2y": 1664.0,
+    "family_growth_pct": 31.8,
+    "investor_growth_pct": 26.3,
+    "family_pull": 0.043,
+    "r_gifts": 31.0,
+    "r_family_share": 15.0,
+    "r_family_pull": 41.0,
+    "land_aed_m_2y": 166.0,
+    "land_growth_pct": -61.0,
+    "ripple_pct": 2.4
+   },
+   "gravity_parts": {
+    "money": 13.0,
+    "people": 10.0,
+    "life": 53.0
+   },
    "parts": {
     "price_rank": 32.79,
     "momentum_rank": 51.85,
@@ -935,6 +1647,36 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 36.0,
+   "gravity": 62.0,
+   "gravity_strong": [
+    "people"
+   ],
+   "watch": {
+    "land": 48.0,
+    "ripple": 73.0
+   },
+   "money_parts": {
+    "gifts_2y": 381,
+    "gifts_per_1000_homes": 35.5,
+    "family_share_pct": 61.1,
+    "family_aed_m_2y": 12187.0,
+    "investor_aed_m_2y": 7756.0,
+    "family_growth_pct": 53.5,
+    "investor_growth_pct": 74.6,
+    "family_pull": -0.129,
+    "r_gifts": 54.0,
+    "r_family_share": 44.0,
+    "r_family_pull": 31.0,
+    "land_aed_m_2y": 7506.0,
+    "land_growth_pct": -1.0,
+    "ripple_pct": 2.3
+   },
+   "gravity_parts": {
+    "money": 36.0,
+    "people": 72.0,
+    "life": 63.0
+   },
    "parts": {
     "price_rank": 36.07,
     "momentum_rank": 50.0,
@@ -964,6 +1706,34 @@
    "labels": [
     "heavy_supply_ahead"
    ],
+   "money": 23.0,
+   "gravity": 4.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 100.0,
+    "ripple": 52.0
+   },
+   "money_parts": {
+    "gifts_2y": 26,
+    "gifts_per_1000_homes": 30.4,
+    "family_share_pct": 53.8,
+    "family_aed_m_2y": 5091.0,
+    "investor_aed_m_2y": 4366.0,
+    "family_growth_pct": 84.6,
+    "investor_growth_pct": 294.6,
+    "family_pull": -0.76,
+    "r_gifts": 50.0,
+    "r_family_share": 36.0,
+    "r_family_pull": 13.0,
+    "land_aed_m_2y": 3330.0,
+    "land_growth_pct": 745.0,
+    "ripple_pct": 1.9
+   },
+   "gravity_parts": {
+    "money": 23.0,
+    "people": 13.0,
+    "life": 29.0
+   },
    "parts": {
     "price_rank": 44.26,
     "momentum_rank": 53.7,
@@ -993,6 +1763,34 @@
    "labels": [
     "heavy_supply_ahead"
    ],
+   "money": 8.0,
+   "gravity": 13.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 56.0,
+    "ripple": 42.0
+   },
+   "money_parts": {
+    "gifts_2y": 162,
+    "gifts_per_1000_homes": 19.1,
+    "family_share_pct": 36.8,
+    "family_aed_m_2y": 3478.0,
+    "investor_aed_m_2y": 5974.0,
+    "family_growth_pct": 39.4,
+    "investor_growth_pct": 53.8,
+    "family_pull": -0.098,
+    "r_gifts": 25.0,
+    "r_family_share": 18.0,
+    "r_family_pull": 34.0,
+    "land_aed_m_2y": 672.0,
+    "land_growth_pct": 1.0,
+    "ripple_pct": 1.6
+   },
+   "gravity_parts": {
+    "money": 8.0,
+    "people": 27.0,
+    "life": 45.0
+   },
    "parts": {
     "price_rank": 37.7,
     "momentum_rank": 48.15,
@@ -1022,6 +1820,36 @@
    "labels": [
     "held_up_in_last_fall"
    ],
+   "money": 66.0,
+   "gravity": null,
+   "gravity_strong": [
+    "people"
+   ],
+   "watch": {
+    "land": 38.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 1,
+    "gifts_per_1000_homes": 1.7,
+    "family_share_pct": 82.0,
+    "family_aed_m_2y": 381.0,
+    "investor_aed_m_2y": 84.0,
+    "family_growth_pct": 1663.1,
+    "investor_growth_pct": 111.8,
+    "family_pull": 2.119,
+    "r_gifts": 2.0,
+    "r_family_share": 77.0,
+    "r_family_pull": 97.0,
+    "land_aed_m_2y": 160.0,
+    "land_growth_pct": -20.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 66.0,
+    "people": 90.0,
+    "life": null
+   },
    "parts": {
     "price_rank": 50.82,
     "momentum_rank": 50.0,
@@ -1049,6 +1877,34 @@
    "units_due_5y": null,
    "supply_rank": null,
    "labels": [],
+   "money": 54.0,
+   "gravity": null,
+   "gravity_strong": [],
+   "watch": {
+    "land": 92.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 129,
+    "gifts_per_1000_homes": null,
+    "family_share_pct": 97.9,
+    "family_aed_m_2y": 12849.0,
+    "investor_aed_m_2y": 278.0,
+    "family_growth_pct": -14.2,
+    "investor_growth_pct": 12195.1,
+    "family_pull": -4.965,
+    "r_gifts": null,
+    "r_family_share": 98.0,
+    "r_family_pull": 2.0,
+    "land_aed_m_2y": 12688.0,
+    "land_growth_pct": 185.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 54.0,
+    "people": 2.0,
+    "life": null
+   },
    "parts": {
     "price_rank": 52.46,
     "momentum_rank": 50.0,
@@ -1078,6 +1934,36 @@
    "labels": [
     "held_up_in_last_fall"
    ],
+   "money": 44.0,
+   "gravity": 65.0,
+   "gravity_strong": [
+    "people"
+   ],
+   "watch": {
+    "land": 82.0,
+    "ripple": 8.0
+   },
+   "money_parts": {
+    "gifts_2y": 34,
+    "gifts_per_1000_homes": null,
+    "family_share_pct": 50.7,
+    "family_aed_m_2y": 7209.0,
+    "investor_aed_m_2y": 7002.0,
+    "family_growth_pct": 68.4,
+    "investor_growth_pct": 20.1,
+    "family_pull": 0.338,
+    "r_gifts": null,
+    "r_family_share": 30.0,
+    "r_family_pull": 62.0,
+    "land_aed_m_2y": 5037.0,
+    "land_growth_pct": 100.0,
+    "ripple_pct": -0.9
+   },
+   "gravity_parts": {
+    "money": 44.0,
+    "people": 100.0,
+    "life": 31.0
+   },
    "parts": {
     "price_rank": 72.13,
     "momentum_rank": 59.26,
@@ -1105,6 +1991,36 @@
    "units_due_5y": null,
    "supply_rank": null,
    "labels": [],
+   "money": 100.0,
+   "gravity": 63.0,
+   "gravity_strong": [
+    "money"
+   ],
+   "watch": {
+    "land": 87.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 0,
+    "gifts_per_1000_homes": null,
+    "family_share_pct": 95.6,
+    "family_aed_m_2y": 3785.0,
+    "investor_aed_m_2y": 174.0,
+    "family_growth_pct": 96299.4,
+    "investor_growth_pct": 7639.7,
+    "family_pull": 2.522,
+    "r_gifts": null,
+    "r_family_share": 93.0,
+    "r_family_pull": 100.0,
+    "land_aed_m_2y": 3595.0,
+    "land_growth_pct": 106.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 100.0,
+    "people": 52.0,
+    "life": 23.0
+   },
    "parts": {
     "price_rank": 54.1,
     "momentum_rank": 50.0,
@@ -1135,6 +2051,37 @@
     "high_life",
     "heavy_supply_ahead"
    ],
+   "money": 82.0,
+   "gravity": 71.0,
+   "gravity_strong": [
+    "money",
+    "life"
+   ],
+   "watch": {
+    "land": 34.0,
+    "ripple": 83.0
+   },
+   "money_parts": {
+    "gifts_2y": 122,
+    "gifts_per_1000_homes": 49.8,
+    "family_share_pct": 76.0,
+    "family_aed_m_2y": 2259.0,
+    "investor_aed_m_2y": 712.0,
+    "family_growth_pct": -55.4,
+    "investor_growth_pct": -69.0,
+    "family_pull": 0.363,
+    "r_gifts": 73.0,
+    "r_family_share": 66.0,
+    "r_family_pull": 66.0,
+    "land_aed_m_2y": 53.0,
+    "land_growth_pct": -22.0,
+    "ripple_pct": 2.7
+   },
+   "gravity_parts": {
+    "money": 82.0,
+    "people": 20.0,
+    "life": 77.0
+   },
    "parts": {
     "price_rank": 75.41,
     "momentum_rank": 57.41,
@@ -1164,6 +2111,36 @@
    "labels": [
     "held_up_in_last_fall"
    ],
+   "money": 2.0,
+   "gravity": 29.0,
+   "gravity_strong": [
+    "people"
+   ],
+   "watch": {
+    "land": 66.0,
+    "ripple": 100.0
+   },
+   "money_parts": {
+    "gifts_2y": 18,
+    "gifts_per_1000_homes": null,
+    "family_share_pct": 24.2,
+    "family_aed_m_2y": 322.0,
+    "investor_aed_m_2y": 1010.0,
+    "family_growth_pct": 193.6,
+    "investor_growth_pct": 427.5,
+    "family_pull": -0.586,
+    "r_gifts": null,
+    "r_family_share": 5.0,
+    "r_family_pull": 21.0,
+    "land_aed_m_2y": 2039.0,
+    "land_growth_pct": 46.0,
+    "ripple_pct": 4.9
+   },
+   "gravity_parts": {
+    "money": 2.0,
+    "people": 97.0,
+    "life": 2.0
+   },
    "parts": {
     "price_rank": 24.59,
     "momentum_rank": 31.48,
@@ -1193,6 +2170,34 @@
    "labels": [
     "heavy_supply_ahead"
    ],
+   "money": 15.0,
+   "gravity": 19.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 93.0,
+    "ripple": 98.0
+   },
+   "money_parts": {
+    "gifts_2y": 40,
+    "gifts_per_1000_homes": 26.2,
+    "family_share_pct": 61.6,
+    "family_aed_m_2y": 7898.0,
+    "investor_aed_m_2y": 4927.0,
+    "family_growth_pct": 59.8,
+    "investor_growth_pct": 8218.8,
+    "family_pull": -3.952,
+    "r_gifts": 38.0,
+    "r_family_share": 48.0,
+    "r_family_pull": 3.0,
+    "land_aed_m_2y": 14295.0,
+    "land_growth_pct": 222.0,
+    "ripple_pct": 3.6
+   },
+   "gravity_parts": {
+    "money": 15.0,
+    "people": 55.0,
+    "life": 19.0
+   },
    "parts": {
     "price_rank": 22.95,
     "momentum_rank": 27.78,
@@ -1223,6 +2228,37 @@
     "held_up_in_last_fall",
     "heavy_supply_ahead"
    ],
+   "money": 72.0,
+   "gravity": null,
+   "gravity_strong": [
+    "money",
+    "people"
+   ],
+   "watch": {
+    "land": 98.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 6,
+    "gifts_per_1000_homes": 7.1,
+    "family_share_pct": 93.6,
+    "family_aed_m_2y": 1692.0,
+    "investor_aed_m_2y": 116.0,
+    "family_growth_pct": 840.0,
+    "investor_growth_pct": 11.7,
+    "family_pull": 2.13,
+    "r_gifts": 6.0,
+    "r_family_share": 92.0,
+    "r_family_pull": 98.0,
+    "land_aed_m_2y": 1123.0,
+    "land_growth_pct": 507.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 72.0,
+    "people": 75.0,
+    "life": null
+   },
    "parts": {
     "price_rank": 70.49,
     "momentum_rank": 50.0,
@@ -1252,6 +2288,37 @@
    "labels": [
     "high_life"
    ],
+   "money": 85.0,
+   "gravity": 77.0,
+   "gravity_strong": [
+    "money",
+    "life"
+   ],
+   "watch": {
+    "land": 23.0,
+    "ripple": 60.0
+   },
+   "money_parts": {
+    "gifts_2y": 526,
+    "gifts_per_1000_homes": 52.9,
+    "family_share_pct": 91.5,
+    "family_aed_m_2y": 20751.0,
+    "investor_aed_m_2y": 1916.0,
+    "family_growth_pct": -33.7,
+    "investor_growth_pct": -43.6,
+    "family_pull": 0.163,
+    "r_gifts": 75.0,
+    "r_family_share": 87.0,
+    "r_family_pull": 52.0,
+    "land_aed_m_2y": 4424.0,
+    "land_growth_pct": -42.0,
+    "ripple_pct": 2.0
+   },
+   "gravity_parts": {
+    "money": 85.0,
+    "people": 37.0,
+    "life": 75.0
+   },
    "parts": {
     "price_rank": 96.72,
     "momentum_rank": 62.96,
@@ -1282,6 +2349,37 @@
     "held_up_in_last_fall",
     "high_life"
    ],
+   "money": 31.0,
+   "gravity": 85.0,
+   "gravity_strong": [
+    "people",
+    "life"
+   ],
+   "watch": {
+    "land": 25.0,
+    "ripple": 4.0
+   },
+   "money_parts": {
+    "gifts_2y": 138,
+    "gifts_per_1000_homes": 83.6,
+    "family_share_pct": 28.5,
+    "family_aed_m_2y": 1138.0,
+    "investor_aed_m_2y": 2853.0,
+    "family_growth_pct": 234.2,
+    "investor_growth_pct": 570.6,
+    "family_pull": -0.697,
+    "r_gifts": 90.0,
+    "r_family_share": 11.0,
+    "r_family_pull": 16.0,
+    "land_aed_m_2y": 1229.0,
+    "land_growth_pct": -42.0,
+    "ripple_pct": -1.2
+   },
+   "gravity_parts": {
+    "money": 31.0,
+    "people": 83.0,
+    "life": 100.0
+   },
    "parts": {
     "price_rank": 60.66,
     "momentum_rank": 44.44,
@@ -1309,6 +2407,36 @@
    "units_due_5y": 12302,
    "supply_rank": 65.0,
    "labels": [],
+   "money": 87.0,
+   "gravity": 37.0,
+   "gravity_strong": [
+    "money"
+   ],
+   "watch": {
+    "land": 70.0,
+    "ripple": 88.0
+   },
+   "money_parts": {
+    "gifts_2y": 524,
+    "gifts_per_1000_homes": 59.5,
+    "family_share_pct": 74.8,
+    "family_aed_m_2y": 14963.0,
+    "investor_aed_m_2y": 5039.0,
+    "family_growth_pct": -31.0,
+    "investor_growth_pct": -55.8,
+    "family_pull": 0.445,
+    "r_gifts": 83.0,
+    "r_family_share": 62.0,
+    "r_family_pull": 74.0,
+    "land_aed_m_2y": 16560.0,
+    "land_growth_pct": 54.0,
+    "ripple_pct": 2.8
+   },
+   "gravity_parts": {
+    "money": 87.0,
+    "people": 12.0,
+    "life": 15.0
+   },
    "parts": {
     "price_rank": 65.57,
     "momentum_rank": 46.3,
@@ -1336,6 +2464,36 @@
    "units_due_5y": 1762,
    "supply_rank": 50.0,
    "labels": [],
+   "money": 74.0,
+   "gravity": null,
+   "gravity_strong": [
+    "money"
+   ],
+   "watch": {
+    "land": 51.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 40,
+    "gifts_per_1000_homes": 26.3,
+    "family_share_pct": 87.1,
+    "family_aed_m_2y": 2883.0,
+    "investor_aed_m_2y": 426.0,
+    "family_growth_pct": -16.5,
+    "investor_growth_pct": -43.7,
+    "family_pull": 0.394,
+    "r_gifts": 40.0,
+    "r_family_share": 85.0,
+    "r_family_pull": 72.0,
+    "land_aed_m_2y": 0.0,
+    "land_growth_pct": 0.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 74.0,
+    "people": 15.0,
+    "life": null
+   },
    "parts": {
     "price_rank": 59.02,
     "momentum_rank": 37.04,
@@ -1365,6 +2523,34 @@
    "labels": [
     "heavy_supply_ahead"
    ],
+   "money": 49.0,
+   "gravity": 15.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 59.0,
+    "ripple": 46.0
+   },
+   "money_parts": {
+    "gifts_2y": 334,
+    "gifts_per_1000_homes": 66.9,
+    "family_share_pct": 64.9,
+    "family_aed_m_2y": 13573.0,
+    "investor_aed_m_2y": 7331.0,
+    "family_growth_pct": 16.5,
+    "investor_growth_pct": 198.5,
+    "family_pull": -0.941,
+    "r_gifts": 85.0,
+    "r_family_share": 51.0,
+    "r_family_pull": 8.0,
+    "land_aed_m_2y": 12167.0,
+    "land_growth_pct": 14.0,
+    "ripple_pct": 1.7
+   },
+   "gravity_parts": {
+    "money": 49.0,
+    "people": 22.0,
+    "life": 12.0
+   },
    "parts": {
     "price_rank": 27.87,
     "momentum_rank": 20.37,
@@ -1394,6 +2580,34 @@
    "labels": [
     "heavy_supply_ahead"
    ],
+   "money": 38.0,
+   "gravity": 40.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 46.0,
+    "ripple": 90.0
+   },
+   "money_parts": {
+    "gifts_2y": 369,
+    "gifts_per_1000_homes": 48.0,
+    "family_share_pct": 62.8,
+    "family_aed_m_2y": 16567.0,
+    "investor_aed_m_2y": 9797.0,
+    "family_growth_pct": -9.1,
+    "investor_growth_pct": 90.5,
+    "family_pull": -0.74,
+    "r_gifts": 69.0,
+    "r_family_share": 49.0,
+    "r_family_pull": 15.0,
+    "land_aed_m_2y": 6887.0,
+    "land_growth_pct": -5.0,
+    "ripple_pct": 2.9
+   },
+   "gravity_parts": {
+    "money": 38.0,
+    "people": 60.0,
+    "life": 27.0
+   },
    "parts": {
     "price_rank": 26.23,
     "momentum_rank": 18.52,
@@ -1427,6 +2641,37 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 39.0,
+   "gravity": 88.0,
+   "gravity_strong": [
+    "people",
+    "life"
+   ],
+   "watch": {
+    "land": 74.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 3,
+    "gifts_per_1000_homes": 5.5,
+    "family_share_pct": 71.7,
+    "family_aed_m_2y": 1526.0,
+    "investor_aed_m_2y": 601.0,
+    "family_growth_pct": 38828.2,
+    "investor_growth_pct": 26344.6,
+    "family_pull": 0.387,
+    "r_gifts": 4.0,
+    "r_family_share": 59.0,
+    "r_family_pull": 70.0,
+    "land_aed_m_2y": 810.0,
+    "land_growth_pct": 62.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 39.0,
+    "people": 93.0,
+    "life": 88.0
+   },
    "parts": {
     "price_rank": 90.16,
     "momentum_rank": 50.0,
@@ -1454,6 +2699,34 @@
    "units_due_5y": 2557,
    "supply_rank": 12.0,
    "labels": [],
+   "money": 43.0,
+   "gravity": 17.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 39.0,
+    "ripple": 79.0
+   },
+   "money_parts": {
+    "gifts_2y": 161,
+    "gifts_per_1000_homes": 26.7,
+    "family_share_pct": 60.4,
+    "family_aed_m_2y": 2870.0,
+    "investor_aed_m_2y": 1885.0,
+    "family_growth_pct": -14.9,
+    "investor_growth_pct": -26.9,
+    "family_pull": 0.153,
+    "r_gifts": 44.0,
+    "r_family_share": 43.0,
+    "r_family_pull": 51.0,
+    "land_aed_m_2y": 3163.0,
+    "land_growth_pct": -19.0,
+    "ripple_pct": 2.6
+   },
+   "gravity_parts": {
+    "money": 43.0,
+    "people": 18.0,
+    "life": 25.0
+   },
    "parts": {
     "price_rank": 39.34,
     "momentum_rank": 24.07,
@@ -1483,6 +2756,36 @@
    "labels": [
     "high_life"
    ],
+   "money": 48.0,
+   "gravity": 75.0,
+   "gravity_strong": [
+    "life"
+   ],
+   "watch": {
+    "land": 8.0,
+    "ripple": 27.0
+   },
+   "money_parts": {
+    "gifts_2y": 497,
+    "gifts_per_1000_homes": 18.5,
+    "family_share_pct": 57.8,
+    "family_aed_m_2y": 7696.0,
+    "investor_aed_m_2y": 5623.0,
+    "family_growth_pct": -3.1,
+    "investor_growth_pct": -41.3,
+    "family_pull": 0.502,
+    "r_gifts": 23.0,
+    "r_family_share": 39.0,
+    "r_family_pull": 79.0,
+    "land_aed_m_2y": 532.0,
+    "land_growth_pct": -82.0,
+    "ripple_pct": 0.3
+   },
+   "gravity_parts": {
+    "money": 48.0,
+    "people": 53.0,
+    "life": 92.0
+   },
    "parts": {
     "price_rank": 62.3,
     "momentum_rank": 33.33,
@@ -1513,6 +2816,36 @@
     "held_up_in_last_fall",
     "heavy_supply_ahead"
    ],
+   "money": 62.0,
+   "gravity": null,
+   "gravity_strong": [
+    "people"
+   ],
+   "watch": {
+    "land": 33.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 202,
+    "gifts_per_1000_homes": 108.5,
+    "family_share_pct": 52.4,
+    "family_aed_m_2y": 11858.0,
+    "investor_aed_m_2y": 10757.0,
+    "family_growth_pct": 23.7,
+    "investor_growth_pct": 25.9,
+    "family_pull": -0.017,
+    "r_gifts": 92.0,
+    "r_family_share": 33.0,
+    "r_family_pull": 38.0,
+    "land_aed_m_2y": 3400.0,
+    "land_growth_pct": -24.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 62.0,
+    "people": 77.0,
+    "life": null
+   },
    "parts": {
     "price_rank": 83.61,
     "momentum_rank": 42.59,
@@ -1543,6 +2876,37 @@
     "held_up_in_last_fall",
     "high_life"
    ],
+   "money": 33.0,
+   "gravity": 87.0,
+   "gravity_strong": [
+    "people",
+    "life"
+   ],
+   "watch": {
+    "land": 3.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 50,
+    "gifts_per_1000_homes": null,
+    "family_share_pct": 80.6,
+    "family_aed_m_2y": 4353.0,
+    "investor_aed_m_2y": 1045.0,
+    "family_growth_pct": 1394.1,
+    "investor_growth_pct": 3333.5,
+    "family_pull": -0.832,
+    "r_gifts": null,
+    "r_family_share": 72.0,
+    "r_family_pull": 10.0,
+    "land_aed_m_2y": 0.0,
+    "land_growth_pct": -100.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 33.0,
+    "people": 98.0,
+    "life": 88.0
+   },
    "parts": {
     "price_rank": 98.36,
     "momentum_rank": 50.0,
@@ -1570,6 +2934,34 @@
    "units_due_5y": 9198,
    "supply_rank": null,
    "labels": [],
+   "money": 51.0,
+   "gravity": null,
+   "gravity_strong": [],
+   "watch": {
+    "land": 43.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 61,
+    "gifts_per_1000_homes": 31.4,
+    "family_share_pct": 67.8,
+    "family_aed_m_2y": 17094.0,
+    "investor_aed_m_2y": 8114.0,
+    "family_growth_pct": 335.6,
+    "investor_growth_pct": 324.9,
+    "family_pull": 0.025,
+    "r_gifts": 52.0,
+    "r_family_share": 56.0,
+    "r_family_pull": 39.0,
+    "land_aed_m_2y": 10505.0,
+    "land_growth_pct": -15.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 51.0,
+    "people": 23.0,
+    "life": null
+   },
    "parts": {
     "price_rank": 77.05,
     "momentum_rank": 38.89,
@@ -1599,6 +2991,37 @@
    "labels": [
     "high_life"
    ],
+   "money": 69.0,
+   "gravity": 83.0,
+   "gravity_strong": [
+    "money",
+    "life"
+   ],
+   "watch": {
+    "land": 21.0,
+    "ripple": 29.0
+   },
+   "money_parts": {
+    "gifts_2y": 207,
+    "gifts_per_1000_homes": 44.6,
+    "family_share_pct": 81.2,
+    "family_aed_m_2y": 13719.0,
+    "investor_aed_m_2y": 3186.0,
+    "family_growth_pct": 9.2,
+    "investor_growth_pct": 2.1,
+    "family_pull": 0.067,
+    "r_gifts": 63.0,
+    "r_family_share": 74.0,
+    "r_family_pull": 43.0,
+    "land_aed_m_2y": 1789.0,
+    "land_growth_pct": -46.0,
+    "ripple_pct": 0.8
+   },
+   "gravity_parts": {
+    "money": 69.0,
+    "people": 48.0,
+    "life": 88.0
+   },
    "parts": {
     "price_rank": 86.89,
     "momentum_rank": 40.74,
@@ -1629,6 +3052,34 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 21.0,
+   "gravity": 25.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 28.0,
+    "ripple": 77.0
+   },
+   "money_parts": {
+    "gifts_2y": 1116,
+    "gifts_per_1000_homes": 24.4,
+    "family_share_pct": 28.8,
+    "family_aed_m_2y": 8563.0,
+    "investor_aed_m_2y": 21125.0,
+    "family_growth_pct": -11.4,
+    "investor_growth_pct": -21.7,
+    "family_pull": 0.124,
+    "r_gifts": 37.0,
+    "r_family_share": 13.0,
+    "r_family_pull": 49.0,
+    "land_aed_m_2y": 2615.0,
+    "land_growth_pct": -36.0,
+    "ripple_pct": 2.6
+   },
+   "gravity_parts": {
+    "money": 21.0,
+    "people": 17.0,
+    "life": 58.0
+   },
    "parts": {
     "price_rank": 29.51,
     "momentum_rank": 11.11,
@@ -1658,6 +3109,37 @@
    "labels": [
     "held_up_in_last_fall"
    ],
+   "money": 93.0,
+   "gravity": 94.0,
+   "gravity_strong": [
+    "money",
+    "people"
+   ],
+   "watch": {
+    "land": 85.0,
+    "ripple": 31.0
+   },
+   "money_parts": {
+    "gifts_2y": 78,
+    "gifts_per_1000_homes": 55.7,
+    "family_share_pct": 92.6,
+    "family_aed_m_2y": 982.0,
+    "investor_aed_m_2y": 78.0,
+    "family_growth_pct": -44.6,
+    "investor_growth_pct": -68.7,
+    "family_pull": 0.569,
+    "r_gifts": 77.0,
+    "r_family_share": 90.0,
+    "r_family_pull": 84.0,
+    "land_aed_m_2y": 503.0,
+    "land_growth_pct": 103.0,
+    "ripple_pct": 1.0
+   },
+   "gravity_parts": {
+    "money": 93.0,
+    "people": 85.0,
+    "life": 53.0
+   },
    "parts": {
     "price_rank": 19.67,
     "momentum_rank": 5.56,
@@ -1685,6 +3167,34 @@
    "units_due_5y": 1297,
    "supply_rank": 54.0,
    "labels": [],
+   "money": 34.0,
+   "gravity": 35.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 80.0,
+    "ripple": 12.0
+   },
+   "money_parts": {
+    "gifts_2y": 118,
+    "gifts_per_1000_homes": 48.5,
+    "family_share_pct": 65.7,
+    "family_aed_m_2y": 6278.0,
+    "investor_aed_m_2y": 3284.0,
+    "family_growth_pct": 33.7,
+    "investor_growth_pct": 397.0,
+    "family_pull": -1.313,
+    "r_gifts": 71.0,
+    "r_family_share": 52.0,
+    "r_family_pull": 5.0,
+    "land_aed_m_2y": 14570.0,
+    "land_growth_pct": 93.0,
+    "ripple_pct": -0.7
+   },
+   "gravity_parts": {
+    "money": 34.0,
+    "people": 38.0,
+    "life": 38.0
+   },
    "parts": {
     "price_rank": 91.8,
     "momentum_rank": 35.19,
@@ -1712,6 +3222,34 @@
    "units_due_5y": 7375,
    "supply_rank": 27.0,
    "labels": [],
+   "money": 56.0,
+   "gravity": 38.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 7.0,
+    "ripple": 2.0
+   },
+   "money_parts": {
+    "gifts_2y": 359,
+    "gifts_per_1000_homes": 29.6,
+    "family_share_pct": 71.3,
+    "family_aed_m_2y": 14216.0,
+    "investor_aed_m_2y": 5715.0,
+    "family_growth_pct": -16.5,
+    "investor_growth_pct": -25.0,
+    "family_pull": 0.107,
+    "r_gifts": 48.0,
+    "r_family_share": 57.0,
+    "r_family_pull": 46.0,
+    "land_aed_m_2y": 259.0,
+    "land_growth_pct": -92.0,
+    "ripple_pct": -1.8
+   },
+   "gravity_parts": {
+    "money": 56.0,
+    "people": 7.0,
+    "life": 56.0
+   },
    "parts": {
     "price_rank": 73.77,
     "momentum_rank": 25.93,
@@ -1743,6 +3281,36 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 28.0,
+   "gravity": 46.0,
+   "gravity_strong": [
+    "life"
+   ],
+   "watch": {
+    "land": 36.0,
+    "ripple": 10.0
+   },
+   "money_parts": {
+    "gifts_2y": 828,
+    "gifts_per_1000_homes": 16.4,
+    "family_share_pct": 52.3,
+    "family_aed_m_2y": 20733.0,
+    "investor_aed_m_2y": 18936.0,
+    "family_growth_pct": 2.6,
+    "investor_growth_pct": -29.9,
+    "family_pull": 0.381,
+    "r_gifts": 15.0,
+    "r_family_share": 31.0,
+    "r_family_pull": 69.0,
+    "land_aed_m_2y": 3425.0,
+    "land_growth_pct": -22.0,
+    "ripple_pct": -0.8
+   },
+   "gravity_parts": {
+    "money": 28.0,
+    "people": 33.0,
+    "life": 85.0
+   },
    "parts": {
     "price_rank": 68.85,
     "momentum_rank": 22.22,
@@ -1773,6 +3341,34 @@
     "led_last_rise",
     "fell_most_in_last_fall"
    ],
+   "money": 26.0,
+   "gravity": 27.0,
+   "gravity_strong": [],
+   "watch": {
+    "land": 30.0,
+    "ripple": 25.0
+   },
+   "money_parts": {
+    "gifts_2y": 446,
+    "gifts_per_1000_homes": 19.2,
+    "family_share_pct": 49.7,
+    "family_aed_m_2y": 4288.0,
+    "investor_aed_m_2y": 4342.0,
+    "family_growth_pct": -62.1,
+    "investor_growth_pct": -72.2,
+    "family_pull": 0.308,
+    "r_gifts": 27.0,
+    "r_family_share": 28.0,
+    "r_family_pull": 59.0,
+    "land_aed_m_2y": 3783.0,
+    "land_growth_pct": -32.0,
+    "ripple_pct": 0.2
+   },
+   "gravity_parts": {
+    "money": 26.0,
+    "people": 5.0,
+    "life": 65.0
+   },
    "parts": {
     "price_rank": 57.38,
     "momentum_rank": 12.96,
@@ -1800,6 +3396,36 @@
    "units_due_5y": null,
    "supply_rank": null,
    "labels": [],
+   "money": 92.0,
+   "gravity": null,
+   "gravity_strong": [
+    "money"
+   ],
+   "watch": {
+    "land": 62.0,
+    "ripple": null
+   },
+   "money_parts": {
+    "gifts_2y": 0,
+    "gifts_per_1000_homes": null,
+    "family_share_pct": 81.2,
+    "family_aed_m_2y": 1937.0,
+    "investor_aed_m_2y": 447.0,
+    "family_growth_pct": 49275.1,
+    "investor_growth_pct": 19600.0,
+    "family_pull": 0.919,
+    "r_gifts": null,
+    "r_family_share": 75.0,
+    "r_family_pull": 89.0,
+    "land_aed_m_2y": 27150.0,
+    "land_growth_pct": 34.0,
+    "ripple_pct": null
+   },
+   "gravity_parts": {
+    "money": 92.0,
+    "people": null,
+    "life": null
+   },
    "parts": {
     "price_rank": 93.44,
     "momentum_rank": 29.63,
@@ -1829,6 +3455,36 @@
    "labels": [
     "high_life"
    ],
+   "money": 5.0,
+   "gravity": 44.0,
+   "gravity_strong": [
+    "life"
+   ],
+   "watch": {
+    "land": 84.0,
+    "ripple": 6.0
+   },
+   "money_parts": {
+    "gifts_2y": 132,
+    "gifts_per_1000_homes": 17.0,
+    "family_share_pct": 39.5,
+    "family_aed_m_2y": 2994.0,
+    "investor_aed_m_2y": 4584.0,
+    "family_growth_pct": -23.5,
+    "investor_growth_pct": 53.2,
+    "family_pull": -0.695,
+    "r_gifts": 17.0,
+    "r_family_share": 21.0,
+    "r_family_pull": 18.0,
+    "land_aed_m_2y": 3607.0,
+    "land_growth_pct": 102.0,
+    "ripple_pct": -0.9
+   },
+   "gravity_parts": {
+    "money": 5.0,
+    "people": 62.0,
+    "life": 67.0
+   },
    "parts": {
     "price_rank": 55.74,
     "momentum_rank": 3.7,
@@ -1858,6 +3514,37 @@
    "labels": [
     "high_life"
    ],
+   "money": 84.0,
+   "gravity": 92.0,
+   "gravity_strong": [
+    "money",
+    "life"
+   ],
+   "watch": {
+    "land": 2.0,
+    "ripple": 40.0
+   },
+   "money_parts": {
+    "gifts_2y": 1835,
+    "gifts_per_1000_homes": 67.4,
+    "family_share_pct": 75.7,
+    "family_aed_m_2y": 29146.0,
+    "investor_aed_m_2y": 9377.0,
+    "family_growth_pct": -41.2,
+    "investor_growth_pct": -54.2,
+    "family_pull": 0.249,
+    "r_gifts": 87.0,
+    "r_family_share": 64.0,
+    "r_family_pull": 56.0,
+    "land_aed_m_2y": 0.0,
+    "land_growth_pct": -100.0,
+    "ripple_pct": 1.5
+   },
+   "gravity_parts": {
+    "money": 84.0,
+    "people": 50.0,
+    "life": 96.0
+   },
    "parts": {
     "price_rank": 78.69,
     "momentum_rank": 14.81,
@@ -1887,6 +3574,37 @@
    "labels": [
     "high_life"
    ],
+   "money": 80.0,
+   "gravity": 81.0,
+   "gravity_strong": [
+    "money",
+    "life"
+   ],
+   "watch": {
+    "land": 77.0,
+    "ripple": 15.0
+   },
+   "money_parts": {
+    "gifts_2y": 830,
+    "gifts_per_1000_homes": 42.2,
+    "family_share_pct": 78.3,
+    "family_aed_m_2y": 18740.0,
+    "investor_aed_m_2y": 5204.0,
+    "family_growth_pct": -20.5,
+    "investor_growth_pct": -50.5,
+    "family_pull": 0.472,
+    "r_gifts": 58.0,
+    "r_family_share": 69.0,
+    "r_family_pull": 77.0,
+    "land_aed_m_2y": 2359.0,
+    "land_growth_pct": 89.0,
+    "ripple_pct": -0.4
+   },
+   "gravity_parts": {
+    "money": 80.0,
+    "people": 28.0,
+    "life": 94.0
+   },
    "parts": {
     "price_rank": 80.33,
     "momentum_rank": 9.26,
@@ -1916,6 +3634,37 @@
    "labels": [
     "high_life"
    ],
+   "money": 97.0,
+   "gravity": 96.0,
+   "gravity_strong": [
+    "money",
+    "life"
+   ],
+   "watch": {
+    "land": 69.0,
+    "ripple": 18.0
+   },
+   "money_parts": {
+    "gifts_2y": 94,
+    "gifts_per_1000_homes": 59.5,
+    "family_share_pct": 95.9,
+    "family_aed_m_2y": 8277.0,
+    "investor_aed_m_2y": 351.0,
+    "family_growth_pct": 299.7,
+    "investor_growth_pct": -36.2,
+    "family_pull": 1.835,
+    "r_gifts": 81.0,
+    "r_family_share": 97.0,
+    "r_family_pull": 95.0,
+    "land_aed_m_2y": 2800.0,
+    "land_growth_pct": 50.0,
+    "ripple_pct": -0.3
+   },
+   "gravity_parts": {
+    "money": 97.0,
+    "people": 63.0,
+    "life": 80.0
+   },
    "parts": {
     "price_rank": 95.08,
     "momentum_rank": 16.67,
@@ -1946,6 +3695,37 @@
     "high_life",
     "heavy_supply_ahead"
    ],
+   "money": 95.0,
+   "gravity": 56.0,
+   "gravity_strong": [
+    "money",
+    "life"
+   ],
+   "watch": {
+    "land": 51.0,
+    "ripple": 22.0
+   },
+   "money_parts": {
+    "gifts_2y": 57,
+    "gifts_per_1000_homes": 117.3,
+    "family_share_pct": 85.6,
+    "family_aed_m_2y": 1136.0,
+    "investor_aed_m_2y": 191.0,
+    "family_growth_pct": -79.2,
+    "investor_growth_pct": -92.5,
+    "family_pull": 1.017,
+    "r_gifts": 96.0,
+    "r_family_share": 84.0,
+    "r_family_pull": 90.0,
+    "land_aed_m_2y": 0.0,
+    "land_growth_pct": 0.0,
+    "ripple_pct": -0.1
+   },
+   "gravity_parts": {
+    "money": 95.0,
+    "people": 3.0,
+    "life": 70.0
+   },
    "parts": {
     "price_rank": 81.97,
     "momentum_rank": 7.41,
@@ -1975,6 +3755,37 @@
    "labels": [
     "high_life"
    ],
+   "money": 77.0,
+   "gravity": 73.0,
+   "gravity_strong": [
+    "money",
+    "life"
+   ],
+   "watch": {
+    "land": 64.0,
+    "ripple": 22.0
+   },
+   "money_parts": {
+    "gifts_2y": 89,
+    "gifts_per_1000_homes": 44.6,
+    "family_share_pct": 78.2,
+    "family_aed_m_2y": 4725.0,
+    "investor_aed_m_2y": 1318.0,
+    "family_growth_pct": 51.9,
+    "investor_growth_pct": 4.1,
+    "family_pull": 0.378,
+    "r_gifts": 65.0,
+    "r_family_share": 67.0,
+    "r_family_pull": 67.0,
+    "land_aed_m_2y": 810.0,
+    "land_growth_pct": 35.0,
+    "ripple_pct": -0.1
+   },
+   "gravity_parts": {
+    "money": 77.0,
+    "people": 40.0,
+    "life": 70.0
+   },
    "parts": {
     "price_rank": 85.25,
     "momentum_rank": 1.85,

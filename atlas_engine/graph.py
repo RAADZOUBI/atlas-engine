@@ -8,6 +8,7 @@ there is one), and where its values are in the files the Desk already reads. Eve
 outputs and study files here; nothing is typed in twice. The Desk draws what this file says.
 """
 import json, os
+import numpy as np
 import pandas as pd
 
 STATUS = {"proven": "Works: passed its clean test", "modest": "Works, modestly", "partial": "Partly works",
@@ -34,6 +35,12 @@ def build(B, cfg, areas):
     end = str(cfg["data"]["complete_to"])
     acc, pr, cal = _j(B, "out/engine-accuracy.json"), _j(B, "out/proof.json"), _j(B, "registry/outlook_calibration.json")
     gl, lp, od = _j(B, "studies/gravity_layers_2026-12-10.json"), _j(B, "studies/life_proof_2026-12-10.json"), _j(B, "studies/outlook_dubai_2026-12-10.json")
+    mt, gf = _j(B, "studies/money_types_2026-12-10.json"), _j(B, "studies/gravity_full_2026-12-10.json")
+    mv = (mt.get("signals", {}).get("gifts + passed", {}) or {}).get("3y_net", {})
+    ge = (gf.get("scores", {}).get("G_EQ", {}) or {})
+    ov = [v.get("by_count", {}) for v in (gf.get("overlap") or {}).values()]
+    ladder = {str(k): round(100 * float(np.mean([o[str(k)] if str(k) in o else o.get(k) for o in ov if (str(k) in o or k in o)])))
+              for k in range(4)} if ov else None          # mean outcome percentile by number of strong layers, 2018-2023
     ph, lf, ol = _j(B, "out/engine-phase.json"), _j(B, "out/engine-life.json"), _j(B, "out/engine-outlook.json")
     sm = _j(B, "data/store/manifest.json")
     fd, ps = pr.get("forward_dubai", {}), pr.get("project_scores", {})
@@ -68,19 +75,35 @@ def build(B, cfg, areas):
                      by_year=yrs(gl.get("models", {}).get("A price | 3y", {}).get("phase", {}).get("years")),
                      measure="area rank against its 3-year price change, weights frozen from 2008-2020, scored on 2021-2023"),
           now=ph.get("now", {}).get("phase"), table="phase"),
-        L(id="people", name="People Gravity", question="Who stays?", level="area, passed down", status="proven", inputs=["area_rents", "register", "sales"],
+        L(id="people", name="People Gravity", question="Who stays?", level="area, passed down", status="proven", inputs=["area_rents", "register", "sales"], group="gravity",
           what="Holding (few resales per finished home), occupancy (leases per finished home) and renewals.",
           proof=dict(figure="+0.20 over 3 years across Dubai", years_right=od.get("signals", {}).get("r_people | 3y", {}).get("right"),
                      by_year=yrs(od.get("signals", {}).get("r_people | 3y", {}).get("by_year")), measure="projects ranked by their area's People, clean outcome; protects in falls (4 of 5 years in 2015-2020); no edge inside an area"),
           table="people"),
-        L(id="life", name="Life Gravity", question="What can a resident reach?", level="area and building", status="proven", inputs=["osm"],
+        L(id="life", name="Life Gravity", question="What can a resident reach?", level="area and building", status="proven", inputs=["osm"], group="gravity",
           what="Everyday shops and cafes within a 10-minute walk, chain brands, parks and beach, metro and bus, destinations, schools and clinics. Arrivals: new places against two years earlier.",
           proof=dict(figure="+0.16 over 3 years beyond price", years_right=lp.get("across", {}).get("life -> price_3_net", {}).get("all", {}).get("right"),
                      by_year=yrs(lp.get("across", {}).get("life -> price_3_net", {}).get("years")), measure="53 areas, 2018-2023 starts, net of price level and momentum; no edge inside an area"),
           table="life"),
-        L(id="money", name="Money Gravity", question="Where is capital going?", level="area", status="partial", inputs=["sales", "register"],
-          what="Land purchases (value, last 2 years against the 2 before) pass. Six other money signals together did not (Money v2, 10 Dec 2026).",
-          proof=dict(figure="land purchases +0.10 / +0.19 (2008-2020 / 2021-2023)", measure="3-year price change; Money v2 combined -0.12"), table=None),
+        L(id="money", name="Money Gravity", question="Where is the money going?", level="area", status="modest", inputs=["sales", "register"], group="gravity",
+          what=("Where the money goes, from the DLD transactions: family transfers (property handed within families, per finished "
+                "home), family homes' share of the area's money (2-bedroom-plus flats and villas against studios and 1-bedrooms) and "
+                "family pull (gaining Dubai's family money faster than its investor money). Land purchases and the price ripple "
+                "from neighbours are watched beside it. 18 money signals were tested on 10 Dec 2026; these three passed."),
+          proof=dict(figure=f"{sg((mv.get('base') or {}).get('mean'))} / {sg((mv.get('test') or {}).get('mean'))} over 3 years (before / after 2021)",
+                     years_right=f"{(mv.get('base') or {}).get('right')} · {(mv.get('test') or {}).get('right')}",
+                     by_year={**{str(k): v for k, v in (mv.get('base_years') or {}).items()}, **{str(k): v for k, v in (mv.get('test_years') or {}).items()}},
+                     measure="area rank against the next 3 years' price change, beyond price level and momentum; the parts were chosen "
+                             "with data through 2023, so the live record is the clean check"), table="money"),
+        L(id="gravity", name="Gravity", question="Where do money, people and life meet?", level="area", status="proven", inputs=["money", "people", "life"], group="gravity",
+          what=("Money, People and Life at a third each, ranked again among the areas. Strong = in the top third; the more layers "
+                "strong, the better the next 3 years. A learned market-phase switch was tested and did worse, so the thirds stay equal."),
+          proof=dict(figure=f"{sg((ge.get('3y_net') or {}).get('mean'))} over 3 years",
+                     years_right=(ge.get("3y_net") or {}).get("right"),
+                     by_year={str(k): v for k, v in ((ge.get("3y_net") or {}).get("years") or {}).items()},
+                     measure="2018-2023 starts, area rank against the next 3 years' price change, beyond price level and momentum; "
+                             "rising years " + sg((ge.get("3y_net_rising") or {}).get("mean")) + ", falling " + sg((ge.get("3y_net_falling") or {}).get("mean"))),
+          table="gravity", ladder=ladder),
         L(id="supply", name="Supply ahead", question="How much is coming?", level="area", status="warning", inputs=["register"],
           what="Homes due within 5 years against homes finished, weighted by how soon. Shown as a warning; the register's history cannot test it fairly.",
           proof=dict(figure="not back-tested", measure="the register keeps only projects that went ahead"), table="supply"),
@@ -135,7 +158,9 @@ def build(B, cfg, areas):
              ("forward", "outlook", "1/2 across Dubai; all inside an area"), ("area_score", "outlook", "1/2 across Dubai"),
              ("outlook", "atlas_rating", "rank bands"), ("risk", "atlas_rating", "caps the band"), ("forward", "timing", "top / bottom 30%"),
              ("quality", "market_atlas", "45%"), ("liquidity", "market_atlas", "30%"), ("alpha", "market_atlas", "25%"),
-             ("gravity_old", "alpha", "10% (dropped in Atlas Outlook)"), ("supply", "outlook", "warning beside it"), ("money", "outlook", "not yet")]
+             ("gravity_old", "alpha", "10% (dropped in Atlas Outlook)"), ("supply", "outlook", "warning beside it"),
+             ("money", "gravity", "1/3"), ("people", "gravity", "1/3"), ("life", "gravity", "1/3"),
+             ("gravity", "area_score", "not yet: tested slightly better, waits for the trial's end")]
     # dashed: an arrow that is not carried into Atlas Outlook (today's Market Atlas, the old Gravity, a warning, a gap kept without weight)
     lab = lambda e: e[2] if len(e) > 2 else ""
     E = [dict(src=e[0], dst=e[1], label=lab(e), weak=e[1] == "market_atlas" or e[0] == "gravity_old"
@@ -152,7 +177,8 @@ def build(B, cfg, areas):
                columns=[["source", "Data"], ["layer", "Layers"], ["output", "What agents see"]],
                nodes=nodes, edges=E, status=STATUS,
                tables=dict(phase="engine-today.json: phase.areas", people="engine-today.json: phase.areas", life="engine-today.json: phase.areas",
-                           supply="engine-today.json: phase.areas", buildings="engine-today.json: outlook.areas[].buildings",
+                           supply="engine-today.json: phase.areas", money="engine-today.json: phase.areas", gravity="engine-today.json: phase.areas",
+                           money_map="engine-money.json", buildings="engine-today.json: outlook.areas[].buildings",
                            dubai="engine-today.json: outlook.dubai", value="engine-accuracy.json: fair_price.by_area_pct"))
     json.dump(doc, open(f"{B}/out/engine-graph.json", "w"), ensure_ascii=False, default=str, separators=(",", ":"))
     return doc
