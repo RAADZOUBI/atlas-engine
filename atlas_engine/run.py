@@ -5,6 +5,7 @@
   python3 -m atlas_engine add-project AREA --pn N [--lat .. --lon .. --name ..]
   python3 -m atlas_engine add-area-pins AREA          key every pinned project in the area's pack
   python3 -m atlas_engine score AREA [--legacy] [--as-of YYYY-MM-DD] [--no-publish]
+  python3 -m atlas_engine v3                          engine v3 side by side (Outlook, odds, rating v3, area layer) -> out/v3/
   python3 -m atlas_engine life                        Life Gravity for every area and engine building -> out/engine-life.json
   python3 -m atlas_engine phase                       Dubai market phase and each area's phase reading -> out/engine-phase.json
   python3 -m atlas_engine today                       Yesterday / Today / Tomorrow (and the phase) for the Desk -> out/engine-today.json
@@ -165,6 +166,7 @@ def main(argv=None):
     a = sp.add_parser("forward"); a.add_argument("--rebuild", action="store_true", help="rebuild the Dubai-wide panel from the store")
     sp.add_parser("learn")
     sp.add_parser("life")
+    sp.add_parser("v3")
     sp.add_parser("phase")
     sp.add_parser("today")
     a = sp.add_parser("publish"); a.add_argument("--to", help="the app repo (default: publish.to in engine.yaml)")
@@ -216,6 +218,12 @@ def main(argv=None):
         print("promoted:", d["promoted"] or "none (the current set-up stays)")
     elif x.cmd == "map":
         print(mapfile.build(B, x.area, areas))
+    elif x.cmd == "v3":
+        from . import v3
+        d = v3.build(B, cfg, areas)
+        for a in d["areas"]:
+            print(f"{a['area']}: {a['with_outlook']} of {a['buildings']} with Outlook (the rest pending); "
+                  f"rating v3 {a['rating_v3']}; {a['rating_differs_from_today']} differ from today")
     elif x.cmd == "life":
         from . import life
         d = life.build(B, cfg)

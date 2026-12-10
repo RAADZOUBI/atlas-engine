@@ -1,0 +1,51 @@
+{
+ "made": "2026-12-10",
+ "study": "studies/outlook_test_2026-12-10.py",
+ "basis": "Business Bay, JVC and Creek projects with a Forward Score at 24 dates (Mar and Sep 2014-2025). Outcome: the project's price in the 6 months starting 1 or 3 years after the date against the 6 months after it, beating its area's median that date.",
+ "bands": {
+  "1c": {
+   "bottom fifth": {
+    "beat_area_pct": 41,
+    "cases": 267
+   },
+   "4th fifth": {
+    "beat_area_pct": 44,
+    "cases": 298
+   },
+   "middle fifth": {
+    "beat_area_pct": 45,
+    "cases": 296
+   },
+   "2nd fifth": {
+    "beat_area_pct": 53,
+    "cases": 293
+   },
+   "top fifth": {
+    "beat_area_pct": 61,
+    "cases": 319
+   }
+  },
+  "3c": {
+   "bottom fifth": {
+    "beat_area_pct": 30,
+    "cases": 139
+   },
+   "4th fifth": {
+    "beat_area_pct": 40,
+    "cases": 154
+   },
+   "middle fifth": {
+    "beat_area_pct": 49,
+    "cases": 146
+   },
+   "2nd fifth": {
+    "beat_area_pct": 60,
+    "cases": 146
+   },
+   "top fifth": {
+    "beat_area_pct": 62,
+    "cases": 156
+   }
+  }
+ }
+}

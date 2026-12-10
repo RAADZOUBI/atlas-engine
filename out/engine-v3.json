@@ -1,0 +1,173 @@
+{
+ "engine": "2.0.0-beta.2+v3-shadow",
+ "data_as_of": "2026-11-30",
+ "note": "Engine v3 side by side: nothing here replaces today's scores until Raed decides (spec: Atlas Engine v3, score structure).",
+ "odds": {
+  "made": "2026-12-10",
+  "study": "studies/outlook_test_2026-12-10.py",
+  "basis": "Business Bay, JVC and Creek projects with a Forward Score at 24 dates (Mar and Sep 2014-2025). Outcome: the project's price in the 6 months starting 1 or 3 years after the date against the 6 months after it, beating its area's median that date.",
+  "bands": {
+   "1c": {
+    "bottom fifth": {
+     "beat_area_pct": 41,
+     "cases": 267
+    },
+    "4th fifth": {
+     "beat_area_pct": 44,
+     "cases": 298
+    },
+    "middle fifth": {
+     "beat_area_pct": 45,
+     "cases": 296
+    },
+    "2nd fifth": {
+     "beat_area_pct": 53,
+     "cases": 293
+    },
+    "top fifth": {
+     "beat_area_pct": 61,
+     "cases": 319
+    }
+   },
+   "3c": {
+    "bottom fifth": {
+     "beat_area_pct": 30,
+     "cases": 139
+    },
+    "4th fifth": {
+     "beat_area_pct": 40,
+     "cases": 154
+    },
+    "middle fifth": {
+     "beat_area_pct": 49,
+     "cases": 146
+    },
+    "2nd fifth": {
+     "beat_area_pct": 60,
+     "cases": 146
+    },
+    "top fifth": {
+     "beat_area_pct": 62,
+     "cases": 156
+    }
+   }
+  }
+ },
+ "rating_bands": {
+  "AAA": "Outlook rank 95+",
+  "AA": "Outlook rank 85+",
+  "A": "Outlook rank 70+",
+  "BBB": "Outlook rank 50+",
+  "BB": "Outlook rank 30+",
+  "B": "Outlook rank 15+",
+  "C": "Outlook rank 0+"
+ },
+ "rating_cap": {
+  "High": "BBB",
+  "Severe": "B"
+ },
+ "areas": [
+  {
+   "area": "Creek Island",
+   "dld_area": "Al Khairan First",
+   "buildings": 58,
+   "with_outlook": 52,
+   "from_forward": 52,
+   "pending": 6,
+   "rating_v3": {
+    "BB": 9,
+    "AA": 8,
+    "A": 8,
+    "BBB": 8,
+    "C": 8,
+    "B": 7,
+    "": 6,
+    "AAA": 4
+   },
+   "timing_v3": {
+    "Hold": 28,
+    "Buy": 12,
+    "Wait": 12,
+    "": 6
+   },
+   "rating_differs_from_today": 42,
+   "area_layer": {
+    "phase": "Peak",
+    "reading_now": 16.0,
+    "reading_if_turns": 85.0,
+    "people": 7.0,
+    "life": 56,
+    "arrivals": 100,
+    "why": "7 shops, cafes and services within a 10-minute walk · 3 chain brands within 1.5 km · metro or tram 1.0 km · beach 2.4 km · 2 schools and clinics within 2 km"
+   }
+  },
+  {
+   "area": "Business Bay",
+   "dld_area": "Business Bay",
+   "buildings": 106,
+   "with_outlook": 51,
+   "from_forward": 51,
+   "pending": 55,
+   "rating_v3": {
+    "": 55,
+    "BBB": 11,
+    "BB": 11,
+    "B": 9,
+    "C": 7,
+    "A": 6,
+    "AA": 5,
+    "AAA": 2
+   },
+   "timing_v3": {
+    "": 55,
+    "Hold": 23,
+    "Wait": 16,
+    "Buy": 12
+   },
+   "rating_differs_from_today": 42,
+   "area_layer": {
+    "phase": "Peak",
+    "reading_now": 15.0,
+    "reading_if_turns": 82.0,
+    "people": 33.0,
+    "life": 85,
+    "arrivals": 59,
+    "why": "37 shops, cafes and services within a 10-minute walk · 37 chain brands within 1.5 km · metro or tram 1.0 km · 14 schools and clinics within 2 km"
+   }
+  },
+  {
+   "area": "Jumeirah Village Circle",
+   "dld_area": "Al Barsha South Fourth",
+   "buildings": 238,
+   "with_outlook": 83,
+   "from_forward": 83,
+   "pending": 155,
+   "rating_v3": {
+    "": 155,
+    "B": 19,
+    "BBB": 16,
+    "BB": 14,
+    "C": 12,
+    "A": 11,
+    "AA": 7,
+    "AAA": 4
+   },
+   "timing_v3": {
+    "": 155,
+    "Hold": 39,
+    "Wait": 24,
+    "Buy": 20
+   },
+   "rating_differs_from_today": 69,
+   "area_layer": {
+    "phase": "Peak",
+    "reading_now": 21.0,
+    "reading_if_turns": 62.0,
+    "people": 17.0,
+    "life": 57,
+    "arrivals": 77,
+    "why": "19 shops, cafes and services within a 10-minute walk · 7 chain brands within 1.5 km · no metro or tram within 3 km · 8 schools and clinics within 2 km"
+   }
+  }
+ ]
+}
