@@ -63,6 +63,8 @@ def load(B, cfg):
     rent = pd.read_csv(f"{B}/data/dubai/rent_area_year.csv"); rent["area_l"] = rent.area.str.strip().str.lower()
     return dict(S=S, M=M, SA=SA, launch=launch, handover=handover, dev=dev, units=units, rent=rent)
 
+MIN_N6 = 10       # flat sales in the last 6 months for a project to be read (engine.yaml forward.min_sales_6m)
+
 def features_at(D, T):
     S = D["S"]
     w6 = S[(S.date > T - pd.Timedelta(days=182)) & (S.date <= T)]
@@ -72,7 +74,7 @@ def features_at(D, T):
     g = w6.groupby("pn").agg(ppsm=("ppsm", "median"), n6=("ppsm", "size"), area_l=("area_l", lambda v: v.mode().iat[0]),
                              median_size=("size", "median"), studio_share=("rooms", lambda v: (v == "Studio").mean()),
                              offplan_share=("reg", lambda v: (v == "Off-Plan Properties").mean()))
-    g = g[g.n6 >= 10].copy()
+    g = g[g.n6 >= MIN_N6].copy()
     if g.empty:
         return g
     area_med = w6.groupby("area_l").ppsm.median(); dubai_med = w6.ppsm.median()

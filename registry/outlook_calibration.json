@@ -47,5 +47,49 @@
     "cases": 156
    }
   }
+ },
+ "bands_5_9_sales": {
+  "basis": "Projects with 5-9 flat sales in 6 months, Dubai-wide walk-forward 2017-2025 (each year scored by a model trained on earlier years), clean outcome: the 6 months starting 1 year after the date against the 6 months after it, beating the area's median. Rank in Dubai at each date.",
+  "1c": {
+   "bottom fifth": {
+    "beat_area_pct": 46
+   },
+   "4th fifth": {
+    "beat_area_pct": 47
+   },
+   "middle fifth": {
+    "beat_area_pct": 54
+   },
+   "2nd fifth": {
+    "beat_area_pct": 55
+   },
+   "top fifth": {
+    "beat_area_pct": 52
+   }
+  },
+  "rank": 0.061,
+  "right": "7/9"
+ },
+ "bands_10plus_dubai_clean": {
+  "basis": "Projects with 10+ flat sales, same Dubai-wide clean test",
+  "1c": {
+   "bottom fifth": {
+    "beat_area_pct": 41
+   },
+   "4th fifth": {
+    "beat_area_pct": 43
+   },
+   "middle fifth": {
+    "beat_area_pct": 46
+   },
+   "2nd fifth": {
+    "beat_area_pct": 51
+   },
+   "top fifth": {
+    "beat_area_pct": 57
+   }
+  },
+  "rank": 0.084,
+  "right": "7/9"
  }
 }

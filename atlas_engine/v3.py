@@ -50,16 +50,28 @@ def build(B, cfg, areas, write=True):
         T = pd.read_csv(f"{B}/{A['out']}", dtype={"dld_project_no": str})
         T = T[T.market_atlas.notna()].copy()
         dld = A["dld_areas"][0]
+        # Forward read from projects with 5+ flat sales in 6 months (out/v3/forward_scores_min5.csv, 10 Dec coverage test);
+        # today's live Forward reads 10+. Projects with 5-9 sales carry their own, weaker odds.
+        f5 = f"{B}/out/v3/forward_scores_min5.csv"
+        if os.path.exists(f5):
+            F5 = pd.read_csv(f5).set_index("pn")
+            pn = pd.to_numeric(T.dld_project_no, errors="coerce")
+            T["forward_score"], T["forward_vs_area_pct"] = pn.map(F5.forward_score), pn.map(F5.forward_vs_area_pct)
+            T["timing_learned"], T["n6"] = pn.map(F5.timing_learned), pn.map(F5.n6)
+        else:
+            T["n6"] = np.nan
         T["outlook"] = (100 * T.forward_score.rank(pct=True)).round()       # Forward only: the tested source of odds
-        T["outlook_source"] = np.where(T.forward_score.notna(), "forward", "")
+        T["outlook_source"] = np.where(T.forward_score.isna(), "", np.where(T.n6.fillna(10) >= 10, "forward", "forward (5-9 sales)"))
         # buildings without a Forward Score: a value signal is shown (Alpha's yield and cheapness, else cheapness against
         # the area), but no Outlook, odds or rating v3: in the back-test those cases had no reliable edge.
         v_a, v_q = T.alpha.rank(pct=True), 1 - T.asset.rank(pct=True)
         T["value_signal"] = (100 * np.where(T.alpha.notna(), v_a, v_q)).round()
         T["value_signal_source"] = np.where(T.alpha.notna(), "alpha", np.where(T.asset.notna(), "cheap_vs_area", ""))
         T["outlook_fifth"] = T.outlook.map(lambda x: _band(x, FIFTHS) if pd.notna(x) else "")
-        T["odds_beat_area_1y_pct"] = T.outlook_fifth.map(lambda b: cal["bands"]["1c"].get(b, {}).get("beat_area_pct"))
-        T["odds_beat_area_3y_pct"] = T.outlook_fifth.map(lambda b: cal["bands"]["3c"].get(b, {}).get("beat_area_pct"))
+        thin = T.outlook_source == "forward (5-9 sales)"
+        T["odds_beat_area_1y_pct"] = [cal["bands_5_9_sales"]["1c"].get(b, {}).get("beat_area_pct") if t else cal["bands"]["1c"].get(b, {}).get("beat_area_pct")
+                                      for b, t in zip(T.outlook_fifth, thin)]
+        T["odds_beat_area_3y_pct"] = np.where(thin, np.nan, T.outlook_fifth.map(lambda b: cal["bands"]["3c"].get(b, {}).get("beat_area_pct")))
         T["rating_v3_uncapped"] = T.outlook.map(lambda x: _band(x, BANDS) if pd.notna(x) else "")
         T["rating_v3"] = [_cap(r, k, caps) if r else "" for r, k in zip(T.rating_v3_uncapped, T.risk)]
         tl = T.get("timing_learned", pd.Series("", index=T.index)).fillna("")
@@ -82,6 +94,7 @@ def build(B, cfg, areas, write=True):
                 "timing_v3", "timing_v3_basis", "risk", "quality", "liquidity", "pulse_zone", "value_yield", "life_in_area", "life_why",
                 "area_phase", "area_reading_now", "area_reading_if_turns", "area_people", "area_life", "area_arrivals", "area_labels",
                 "area_life_why", "market_atlas", "data_as_of", "engine_version"]
+        cols.insert(cols.index("outlook_fifth"), "n6")
         V = T[[c for c in cols if c in T.columns]].sort_values("outlook", ascending=False)
         if write:
             V.to_csv(f"{B}/out/v3/{aid}-v3.csv", index=False)

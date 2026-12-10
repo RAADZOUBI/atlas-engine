@@ -51,6 +51,50 @@
      "cases": 156
     }
    }
+  },
+  "bands_5_9_sales": {
+   "basis": "Projects with 5-9 flat sales in 6 months, Dubai-wide walk-forward 2017-2025 (each year scored by a model trained on earlier years), clean outcome: the 6 months starting 1 year after the date against the 6 months after it, beating the area's median. Rank in Dubai at each date.",
+   "1c": {
+    "bottom fifth": {
+     "beat_area_pct": 46
+    },
+    "4th fifth": {
+     "beat_area_pct": 47
+    },
+    "middle fifth": {
+     "beat_area_pct": 54
+    },
+    "2nd fifth": {
+     "beat_area_pct": 55
+    },
+    "top fifth": {
+     "beat_area_pct": 52
+    }
+   },
+   "rank": 0.061,
+   "right": "7/9"
+  },
+  "bands_10plus_dubai_clean": {
+   "basis": "Projects with 10+ flat sales, same Dubai-wide clean test",
+   "1c": {
+    "bottom fifth": {
+     "beat_area_pct": 41
+    },
+    "4th fifth": {
+     "beat_area_pct": 43
+    },
+    "middle fifth": {
+     "beat_area_pct": 46
+    },
+    "2nd fifth": {
+     "beat_area_pct": 51
+    },
+    "top fifth": {
+     "beat_area_pct": 57
+    }
+   },
+   "rank": 0.084,
+   "right": "7/9"
   }
  },
  "rating_bands": {
@@ -71,26 +115,26 @@
    "area": "Creek Island",
    "dld_area": "Al Khairan First",
    "buildings": 58,
-   "with_outlook": 52,
+   "with_outlook": 56,
    "from_forward": 52,
-   "pending": 6,
+   "pending": 2,
    "rating_v3": {
+    "BBB": 10,
     "BB": 9,
+    "B": 9,
     "AA": 8,
     "A": 8,
-    "BBB": 8,
     "C": 8,
-    "B": 7,
-    "": 6,
-    "AAA": 4
+    "AAA": 4,
+    "": 2
    },
    "timing_v3": {
-    "Hold": 28,
-    "Buy": 12,
+    "Hold": 40,
     "Wait": 12,
-    "": 6
+    "Buy": 4,
+    "": 2
    },
-   "rating_differs_from_today": 42,
+   "rating_differs_from_today": 51,
    "area_layer": {
     "phase": "Peak",
     "reading_now": 16.0,
@@ -105,26 +149,26 @@
    "area": "Business Bay",
    "dld_area": "Business Bay",
    "buildings": 106,
-   "with_outlook": 51,
+   "with_outlook": 78,
    "from_forward": 51,
-   "pending": 55,
+   "pending": 28,
    "rating_v3": {
-    "": 55,
-    "BBB": 11,
-    "BB": 11,
-    "B": 9,
-    "C": 7,
-    "A": 6,
-    "AA": 5,
-    "AAA": 2
+    "": 28,
+    "BBB": 16,
+    "BB": 15,
+    "B": 13,
+    "A": 12,
+    "C": 11,
+    "AA": 7,
+    "AAA": 4
    },
    "timing_v3": {
-    "": 55,
-    "Hold": 23,
-    "Wait": 16,
-    "Buy": 12
+    "Hold": 29,
+    "": 28,
+    "Buy": 25,
+    "Wait": 24
    },
-   "rating_differs_from_today": 42,
+   "rating_differs_from_today": 66,
    "area_layer": {
     "phase": "Peak",
     "reading_now": 15.0,
@@ -139,26 +183,26 @@
    "area": "Jumeirah Village Circle",
    "dld_area": "Al Barsha South Fourth",
    "buildings": 238,
-   "with_outlook": 83,
+   "with_outlook": 157,
    "from_forward": 83,
-   "pending": 155,
+   "pending": 81,
    "rating_v3": {
-    "": 155,
-    "B": 19,
-    "BBB": 16,
-    "BB": 14,
-    "C": 12,
-    "A": 11,
-    "AA": 7,
-    "AAA": 4
+    "": 81,
+    "BBB": 35,
+    "B": 34,
+    "BB": 28,
+    "C": 22,
+    "AA": 16,
+    "A": 16,
+    "AAA": 6
    },
    "timing_v3": {
-    "": 155,
-    "Hold": 39,
-    "Wait": 24,
-    "Buy": 20
+    "": 81,
+    "Hold": 79,
+    "Wait": 42,
+    "Buy": 36
    },
-   "rating_differs_from_today": 69,
+   "rating_differs_from_today": 130,
    "area_layer": {
     "phase": "Peak",
     "reading_now": 21.0,
