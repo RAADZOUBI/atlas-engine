@@ -1,0 +1,44 @@
+{
+ "area": "bb",
+ "as_of": "2025-03-31",
+ "age_days": 0,
+ "freshness": {
+  "dld": 1.0,
+  "ejari": 1.0
+ },
+ "rows": 4460,
+ "peers": 146,
+ "scored": 108,
+ "market_atlas_shown": 102,
+ "new_projects_inherited": 6,
+ "timing": {
+  "": 4352,
+  "Hold": 70,
+  "Wait": 23,
+  "Buy": 9,
+  "pending": 6
+ },
+ "conf_median": {
+  "market_atlas_conf_pct": 53.5,
+  "asset_conf_pct": 55.5,
+  "pulse_conf_pct": 76.0,
+  "alpha_conf_pct": 12.5,
+  "gravity_conf_pct": 46.5
+ },
+ "signal_coverage_projects": {
+  "growth3": 49,
+  "rent_mom": 56,
+  "yield": 57,
+  "renewal": 58,
+  "mortgage_share": 129,
+  "formation": 87,
+  "resist_2020": 19,
+  "fv_gap": 0
+ },
+ "published": false,
+ "failed_checks": [],
+ "warnings": [
+  "O8 changes"
+ ],
+ "legacy": false
+}

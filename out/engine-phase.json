@@ -189,7 +189,9 @@
  },
  "reading": "Where the area should rank among these areas for price change over the next 3 years, 0 to 100 (100 = best), from its price level and last year's same-building price change. In a rising market cheaper areas with momentum led; in a falling market expensive, established areas held.",
  "layers": "Ranks among the same areas, 0 to 100. People: holding (few resales of ready homes per finished home), occupancy (leases per finished home) and renewals. Yield: rent per m2 against sale price per m2.",
+ "life": "Life: what a resident can reach from home (shops, cafes, chain brands, parks, beach, metro, destinations, schools and clinics), ranked among these areas, 0-100. Arrivals: new places and chains against two years earlier. From OpenStreetMap; see engine-life.json.",
  "labels": {
+  "high_life": "Life in the top third: such areas held value best in the 2018-2020 falls (3 of 3 years)",
   "held_up_in_last_fall": "People in the top third: such areas lost least in the 2015-2020 fall (4 of 5 years)",
   "led_last_rise": "Yield in the top third: such areas led the 2021-2023 rise",
   "fell_most_in_last_fall": "Yield in the top third: such areas fell most in the 2015-2020 fall (0 of 5 years held)"
@@ -207,6 +209,9 @@
    "people": 73.0,
    "holding": 60.0,
    "yield_rank": null,
+   "life": 61,
+   "arrivals": 46,
+   "life_why": "13 shops, cafes and services within a 10-minute walk · 11 chain brands within 1.5 km · metro or tram 2.7 km · 8 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall"
    ]
@@ -223,6 +228,9 @@
    "people": 92.0,
    "holding": 98.0,
    "yield_rank": null,
+   "life": 21,
+   "arrivals": 15,
+   "life_why": "3 shops, cafes and services within a 10-minute walk · 1 chain brands within 1.5 km · metro or tram 2.4 km · 3 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall"
    ]
@@ -239,6 +247,9 @@
    "people": 78.0,
    "holding": 73.0,
    "yield_rank": 82.0,
+   "life": 51,
+   "arrivals": 98,
+   "life_why": "15 shops, cafes and services within a 10-minute walk · 5 chain brands within 1.5 km · metro or tram 0.9 km · 7 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall",
     "led_last_rise",
@@ -257,6 +268,9 @@
    "people": 32.0,
    "holding": 8.0,
    "yield_rank": 71.0,
+   "life": 43,
+   "arrivals": 92,
+   "life_why": "13 shops, cafes and services within a 10-minute walk · 18 chain brands within 1.5 km · metro or tram 2.6 km · 6 schools and clinics within 2 km",
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
@@ -274,8 +288,12 @@
    "people": 67.0,
    "holding": 46.0,
    "yield_rank": 73.0,
+   "life": 72,
+   "arrivals": 90,
+   "life_why": "52 shops, cafes and services within a 10-minute walk · 22 chain brands within 1.5 km · metro or tram 1.2 km · 21 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall",
+    "high_life",
     "led_last_rise",
     "fell_most_in_last_fall"
    ]
@@ -292,6 +310,9 @@
    "people": 58.0,
    "holding": 13.0,
    "yield_rank": 67.0,
+   "life": 25,
+   "arrivals": 74,
+   "life_why": "3 shops, cafes and services within a 10-minute walk · 3 chain brands within 1.5 km · no metro or tram within 3 km · 4 schools and clinics within 2 km",
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
@@ -309,6 +330,9 @@
    "people": 65.0,
    "holding": 75.0,
    "yield_rank": 69.0,
+   "life": 5,
+   "arrivals": 69,
+   "life_why": "0 shops, cafes and services within a 10-minute walk · 0 chain brands within 1.5 km · no metro or tram within 3 km · 0 schools and clinics within 2 km",
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
@@ -326,6 +350,9 @@
    "people": 68.0,
    "holding": 42.0,
    "yield_rank": 98.0,
+   "life": 34,
+   "arrivals": 79,
+   "life_why": "14 shops, cafes and services within a 10-minute walk · 1 chain brands within 1.5 km · metro or tram 1.1 km · beach 2.2 km · 7 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall",
     "led_last_rise",
@@ -344,6 +371,9 @@
    "people": 35.0,
    "holding": 12.0,
    "yield_rank": 44.0,
+   "life": 10,
+   "arrivals": 95,
+   "life_why": "1 shops, cafes and services within a 10-minute walk · 1 chain brands within 1.5 km · no metro or tram within 3 km · 0 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -358,8 +388,12 @@
    "people": 80.0,
    "holding": 94.0,
    "yield_rank": 93.0,
+   "life": 98,
+   "arrivals": 66,
+   "life_why": "95 shops, cafes and services within a 10-minute walk · 29 chain brands within 1.5 km · metro or tram 0.5 km · beach 1.9 km · 41 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall",
+    "high_life",
     "led_last_rise",
     "fell_most_in_last_fall"
    ]
@@ -376,6 +410,9 @@
    "people": 8.0,
    "holding": 10.0,
    "yield_rank": 56.0,
+   "life": 8,
+   "arrivals": 13,
+   "life_why": "1 shops, cafes and services within a 10-minute walk · 1 chain brands within 1.5 km · metro or tram 2.7 km · 0 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -390,6 +427,9 @@
    "people": 25.0,
    "holding": 79.0,
    "yield_rank": 27.0,
+   "life": 44,
+   "arrivals": 84,
+   "life_why": "4 shops, cafes and services within a 10-minute walk · 6 chain brands within 1.5 km · no metro or tram within 3 km · 14 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -404,6 +444,9 @@
    "people": 87.0,
    "holding": null,
    "yield_rank": null,
+   "life": null,
+   "arrivals": null,
+   "life_why": null,
    "labels": [
     "held_up_in_last_fall"
    ]
@@ -420,8 +463,12 @@
    "people": 70.0,
    "holding": 67.0,
    "yield_rank": 36.0,
+   "life": 84,
+   "arrivals": 48,
+   "life_why": "52 shops, cafes and services within a 10-minute walk · 28 chain brands within 1.5 km · metro or tram 1.2 km · beach 2.2 km · 38 schools and clinics within 2 km",
    "labels": [
-    "held_up_in_last_fall"
+    "held_up_in_last_fall",
+    "high_life"
    ]
   },
   {
@@ -436,6 +483,9 @@
    "people": 45.0,
    "holding": 50.0,
    "yield_rank": 78.0,
+   "life": 36,
+   "arrivals": 26,
+   "life_why": "7 shops, cafes and services within a 10-minute walk · 4 chain brands within 1.5 km · no metro or tram within 3 km · 7 schools and clinics within 2 km",
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
@@ -453,6 +503,9 @@
    "people": 42.0,
    "holding": 21.0,
    "yield_rank": 87.0,
+   "life": 49,
+   "arrivals": 80,
+   "life_why": "17 shops, cafes and services within a 10-minute walk · 5 chain brands within 1.5 km · no metro or tram within 3 km · 12 schools and clinics within 2 km",
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
@@ -470,6 +523,9 @@
    "people": 47.0,
    "holding": 90.0,
    "yield_rank": 33.0,
+   "life": 38,
+   "arrivals": 93,
+   "life_why": "15 shops, cafes and services within a 10-minute walk · 7 chain brands within 1.5 km · no metro or tram within 3 km · 4 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -484,6 +540,9 @@
    "people": 43.0,
    "holding": 19.0,
    "yield_rank": 22.0,
+   "life": 59,
+   "arrivals": 33,
+   "life_why": "33 shops, cafes and services within a 10-minute walk · 12 chain brands within 1.5 km · no metro or tram within 3 km · 11 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -498,6 +557,9 @@
    "people": 82.0,
    "holding": 88.0,
    "yield_rank": 60.0,
+   "life": null,
+   "arrivals": null,
+   "life_why": null,
    "labels": [
     "held_up_in_last_fall"
    ]
@@ -514,8 +576,12 @@
    "people": 88.0,
    "holding": null,
    "yield_rank": null,
+   "life": 81,
+   "arrivals": 55,
+   "life_why": "38 shops, cafes and services within a 10-minute walk · 32 chain brands within 1.5 km · metro or tram 2.3 km · beach 0.7 km · 54 schools and clinics within 2 km",
    "labels": [
-    "held_up_in_last_fall"
+    "held_up_in_last_fall",
+    "high_life"
    ]
   },
   {
@@ -530,6 +596,9 @@
    "people": 30.0,
    "holding": 29.0,
    "yield_rank": null,
+   "life": 16,
+   "arrivals": 82,
+   "life_why": "2 shops, cafes and services within a 10-minute walk · 2 chain brands within 1.5 km · no metro or tram within 3 km · 1 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -544,6 +613,9 @@
    "people": 95.0,
    "holding": null,
    "yield_rank": 29.0,
+   "life": 47,
+   "arrivals": 34,
+   "life_why": "6 shops, cafes and services within a 10-minute walk · 7 chain brands within 1.5 km · metro or tram 2.2 km · 9 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall"
    ]
@@ -560,6 +632,9 @@
    "people": 57.0,
    "holding": 81.0,
    "yield_rank": 91.0,
+   "life": 3,
+   "arrivals": 2,
+   "life_why": "0 shops, cafes and services within a 10-minute walk · 0 chain brands within 1.5 km · no metro or tram within 3 km · 0 schools and clinics within 2 km",
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
@@ -577,6 +652,9 @@
    "people": 10.0,
    "holding": 15.0,
    "yield_rank": 76.0,
+   "life": 53,
+   "arrivals": 30,
+   "life_why": "6 shops, cafes and services within a 10-minute walk · 10 chain brands within 1.5 km · no metro or tram within 3 km · 8 schools and clinics within 2 km",
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
@@ -594,6 +672,9 @@
    "people": 72.0,
    "holding": 56.0,
    "yield_rank": 84.0,
+   "life": 62,
+   "arrivals": 20,
+   "life_why": "11 shops, cafes and services within a 10-minute walk · 6 chain brands within 1.5 km · metro or tram 1.0 km · 8 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall",
     "led_last_rise",
@@ -612,6 +693,9 @@
    "people": 13.0,
    "holding": 63.0,
    "yield_rank": null,
+   "life": 31,
+   "arrivals": 3,
+   "life_why": "90 shops, cafes and services within a 10-minute walk · 4 chain brands within 1.5 km · no metro or tram within 3 km · 0 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -626,6 +710,9 @@
    "people": 27.0,
    "holding": 65.0,
    "yield_rank": 18.0,
+   "life": 47,
+   "arrivals": 7,
+   "life_why": "11 shops, cafes and services within a 10-minute walk · 9 chain brands within 1.5 km · no metro or tram within 3 km · 3 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -640,6 +727,9 @@
    "people": 90.0,
    "holding": 98.0,
    "yield_rank": 24.0,
+   "life": null,
+   "arrivals": null,
+   "life_why": null,
    "labels": [
     "held_up_in_last_fall"
    ]
@@ -656,6 +746,9 @@
    "people": 2.0,
    "holding": null,
    "yield_rank": 13.0,
+   "life": null,
+   "arrivals": null,
+   "life_why": null,
    "labels": []
   },
   {
@@ -670,6 +763,9 @@
    "people": 100.0,
    "holding": null,
    "yield_rank": null,
+   "life": 33,
+   "arrivals": 18,
+   "life_why": "2 shops, cafes and services within a 10-minute walk · 3 chain brands within 1.5 km · no metro or tram within 3 km · beach 2.2 km · 2 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall"
    ]
@@ -686,6 +782,9 @@
    "people": 52.0,
    "holding": null,
    "yield_rank": null,
+   "life": 26,
+   "arrivals": 31,
+   "life_why": "8 shops, cafes and services within a 10-minute walk · 4 chain brands within 1.5 km · no metro or tram within 3 km · 0 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -700,7 +799,12 @@
    "people": 20.0,
    "holding": 35.0,
    "yield_rank": 31.0,
-   "labels": []
+   "life": 75,
+   "arrivals": 36,
+   "life_why": "19 shops, cafes and services within a 10-minute walk · 12 chain brands within 1.5 km · metro or tram 1.9 km · beach 0.9 km · 63 schools and clinics within 2 km",
+   "labels": [
+    "high_life"
+   ]
   },
   {
    "area": "Saih Shuaib 2",
@@ -714,6 +818,9 @@
    "people": 97.0,
    "holding": null,
    "yield_rank": null,
+   "life": 2,
+   "arrivals": 7,
+   "life_why": "0 shops, cafes and services within a 10-minute walk · 0 chain brands within 1.5 km · no metro or tram within 3 km · 0 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall"
    ]
@@ -730,6 +837,9 @@
    "people": 55.0,
    "holding": 2.0,
    "yield_rank": null,
+   "life": 23,
+   "arrivals": 11,
+   "life_why": "4 shops, cafes and services within a 10-minute walk · 1 chain brands within 1.5 km · no metro or tram within 3 km · 2 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -744,6 +854,9 @@
    "people": 75.0,
    "holding": 87.0,
    "yield_rank": 9.0,
+   "life": null,
+   "arrivals": null,
+   "life_why": null,
    "labels": [
     "held_up_in_last_fall"
    ]
@@ -760,7 +873,12 @@
    "people": 37.0,
    "holding": 69.0,
    "yield_rank": 38.0,
-   "labels": []
+   "life": 74,
+   "arrivals": 85,
+   "life_why": "34 shops, cafes and services within a 10-minute walk · 14 chain brands within 1.5 km · metro or tram 0.5 km · beach 0.5 km · 12 schools and clinics within 2 km",
+   "labels": [
+    "high_life"
+   ]
   },
   {
    "area": "Al Satwa",
@@ -774,8 +892,12 @@
    "people": 83.0,
    "holding": 83.0,
    "yield_rank": 20.0,
+   "life": 100,
+   "arrivals": 38,
+   "life_why": "65 shops, cafes and services within a 10-minute walk · 54 chain brands within 1.5 km · metro or tram 0.9 km · beach 1.8 km · 53 schools and clinics within 2 km",
    "labels": [
-    "held_up_in_last_fall"
+    "held_up_in_last_fall",
+    "high_life"
    ]
   },
   {
@@ -790,6 +912,9 @@
    "people": 12.0,
    "holding": 6.0,
    "yield_rank": 62.0,
+   "life": 20,
+   "arrivals": 64,
+   "life_why": "1 shops, cafes and services within a 10-minute walk · 3 chain brands within 1.5 km · no metro or tram within 3 km · 3 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -804,6 +929,9 @@
    "people": 15.0,
    "holding": 44.0,
    "yield_rank": 42.0,
+   "life": null,
+   "arrivals": null,
+   "life_why": null,
    "labels": []
   },
   {
@@ -818,6 +946,9 @@
    "people": 22.0,
    "holding": 4.0,
    "yield_rank": null,
+   "life": 13,
+   "arrivals": 21,
+   "life_why": "0 shops, cafes and services within a 10-minute walk · 0 chain brands within 1.5 km · no metro or tram within 3 km · 1 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -832,6 +963,9 @@
    "people": 60.0,
    "holding": 40.0,
    "yield_rank": 58.0,
+   "life": 30,
+   "arrivals": 62,
+   "life_why": "2 shops, cafes and services within a 10-minute walk · 3 chain brands within 1.5 km · no metro or tram within 3 km · 1 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -846,8 +980,12 @@
    "people": 93.0,
    "holding": 98.0,
    "yield_rank": 100.0,
+   "life": 90,
+   "arrivals": 24,
+   "life_why": "58 shops, cafes and services within a 10-minute walk · 45 chain brands within 1.5 km · metro or tram 0.3 km · beach 2.6 km · 28 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall",
+    "high_life",
     "led_last_rise",
     "fell_most_in_last_fall"
    ]
@@ -864,6 +1002,9 @@
    "people": 18.0,
    "holding": 33.0,
    "yield_rank": 49.0,
+   "life": 28,
+   "arrivals": 67,
+   "life_why": "2 shops, cafes and services within a 10-minute walk · 5 chain brands within 1.5 km · no metro or tram within 3 km · 4 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -878,7 +1019,12 @@
    "people": 53.0,
    "holding": 85.0,
    "yield_rank": 16.0,
-   "labels": []
+   "life": 93,
+   "arrivals": 49,
+   "life_why": "101 shops, cafes and services within a 10-minute walk · 57 chain brands within 1.5 km · metro or tram 0.4 km · beach 1.5 km · 25 schools and clinics within 2 km",
+   "labels": [
+    "high_life"
+   ]
   },
   {
    "area": "Madinat Dubai Almelaheyah",
@@ -892,6 +1038,9 @@
    "people": 77.0,
    "holding": 77.0,
    "yield_rank": null,
+   "life": null,
+   "arrivals": null,
+   "life_why": null,
    "labels": [
     "held_up_in_last_fall"
    ]
@@ -908,8 +1057,12 @@
    "people": 98.0,
    "holding": null,
    "yield_rank": null,
+   "life": 90,
+   "arrivals": 24,
+   "life_why": "58 shops, cafes and services within a 10-minute walk · 45 chain brands within 1.5 km · metro or tram 0.3 km · beach 2.6 km · 28 schools and clinics within 2 km",
    "labels": [
-    "held_up_in_last_fall"
+    "held_up_in_last_fall",
+    "high_life"
    ]
   },
   {
@@ -924,6 +1077,9 @@
    "people": 23.0,
    "holding": 92.0,
    "yield_rank": null,
+   "life": null,
+   "arrivals": null,
+   "life_why": null,
    "labels": []
   },
   {
@@ -938,7 +1094,12 @@
    "people": 48.0,
    "holding": 37.0,
    "yield_rank": 11.0,
-   "labels": []
+   "life": 90,
+   "arrivals": 70,
+   "life_why": "40 shops, cafes and services within a 10-minute walk · 43 chain brands within 1.5 km · metro or tram 1.1 km · beach 1.8 km · 65 schools and clinics within 2 km",
+   "labels": [
+    "high_life"
+   ]
   },
   {
    "area": "Al Barsha South Fourth",
@@ -952,6 +1113,9 @@
    "people": 17.0,
    "holding": 25.0,
    "yield_rank": 89.0,
+   "life": 57,
+   "arrivals": 77,
+   "life_why": "19 shops, cafes and services within a 10-minute walk · 7 chain brands within 1.5 km · no metro or tram within 3 km · 8 schools and clinics within 2 km",
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
@@ -969,6 +1133,9 @@
    "people": 85.0,
    "holding": 62.0,
    "yield_rank": 7.0,
+   "life": 53,
+   "arrivals": 52,
+   "life_why": "11 shops, cafes and services within a 10-minute walk · 10 chain brands within 1.5 km · metro or tram 1.1 km · 6 schools and clinics within 2 km",
    "labels": [
     "held_up_in_last_fall"
    ]
@@ -985,6 +1152,9 @@
    "people": 38.0,
    "holding": 38.0,
    "yield_rank": 4.0,
+   "life": 39,
+   "arrivals": 61,
+   "life_why": "7 shops, cafes and services within a 10-minute walk · 5 chain brands within 1.5 km · no metro or tram within 3 km · 2 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -999,6 +1169,9 @@
    "people": 7.0,
    "holding": 17.0,
    "yield_rank": 51.0,
+   "life": 56,
+   "arrivals": 100,
+   "life_why": "7 shops, cafes and services within a 10-minute walk · 3 chain brands within 1.5 km · metro or tram 1.0 km · beach 2.4 km · 2 schools and clinics within 2 km",
    "labels": []
   },
   {
@@ -1013,7 +1186,11 @@
    "people": 33.0,
    "holding": 71.0,
    "yield_rank": 96.0,
+   "life": 85,
+   "arrivals": 59,
+   "life_why": "37 shops, cafes and services within a 10-minute walk · 37 chain brands within 1.5 km · metro or tram 1.0 km · 14 schools and clinics within 2 km",
    "labels": [
+    "high_life",
     "led_last_rise",
     "fell_most_in_last_fall"
    ]
@@ -1030,6 +1207,9 @@
    "people": 5.0,
    "holding": 23.0,
    "yield_rank": 80.0,
+   "life": 66,
+   "arrivals": 97,
+   "life_why": "13 shops, cafes and services within a 10-minute walk · 7 chain brands within 1.5 km · no metro or tram within 3 km · 2 schools and clinics within 2 km",
    "labels": [
     "led_last_rise",
     "fell_most_in_last_fall"
@@ -1047,6 +1227,9 @@
    "people": null,
    "holding": null,
    "yield_rank": null,
+   "life": null,
+   "arrivals": null,
+   "life_why": null,
    "labels": []
   },
   {
@@ -1061,7 +1244,12 @@
    "people": 62.0,
    "holding": 48.0,
    "yield_rank": 64.0,
-   "labels": []
+   "life": 67,
+   "arrivals": 39,
+   "life_why": "6 shops, cafes and services within a 10-minute walk · 27 chain brands within 1.5 km · metro or tram 1.1 km · beach 1.0 km · 16 schools and clinics within 2 km",
+   "labels": [
+    "high_life"
+   ]
   },
   {
    "area": "Marsa Dubai",
@@ -1075,7 +1263,12 @@
    "people": 50.0,
    "holding": 58.0,
    "yield_rank": 53.0,
-   "labels": []
+   "life": 97,
+   "arrivals": 44,
+   "life_why": "123 shops, cafes and services within a 10-minute walk · 55 chain brands within 1.5 km · metro or tram 0.3 km · beach 0.7 km · 22 schools and clinics within 2 km",
+   "labels": [
+    "high_life"
+   ]
   },
   {
    "area": "Burj Khalifa",
@@ -1089,7 +1282,12 @@
    "people": 28.0,
    "holding": 52.0,
    "yield_rank": 47.0,
-   "labels": []
+   "life": 95,
+   "arrivals": 57,
+   "life_why": "90 shops, cafes and services within a 10-minute walk · 70 chain brands within 1.5 km · metro or tram 0.4 km · 14 schools and clinics within 2 km",
+   "labels": [
+    "high_life"
+   ]
   },
   {
    "area": "Jumeirah First",
@@ -1103,7 +1301,12 @@
    "people": 63.0,
    "holding": 27.0,
    "yield_rank": 2.0,
-   "labels": []
+   "life": 81,
+   "arrivals": 55,
+   "life_why": "38 shops, cafes and services within a 10-minute walk · 32 chain brands within 1.5 km · metro or tram 2.3 km · beach 0.7 km · 54 schools and clinics within 2 km",
+   "labels": [
+    "high_life"
+   ]
   },
   {
    "area": "Zaabeel First",
@@ -1117,7 +1320,12 @@
    "people": 3.0,
    "holding": 31.0,
    "yield_rank": null,
-   "labels": []
+   "life": 70,
+   "arrivals": 42,
+   "life_why": "9 shops, cafes and services within a 10-minute walk · 31 chain brands within 1.5 km · metro or tram 1.4 km · 18 schools and clinics within 2 km",
+   "labels": [
+    "high_life"
+   ]
   },
   {
    "area": "Zaabeel Second",
@@ -1131,7 +1339,12 @@
    "people": 40.0,
    "holding": 54.0,
    "yield_rank": 40.0,
-   "labels": []
+   "life": 70,
+   "arrivals": 42,
+   "life_why": "9 shops, cafes and services within a 10-minute walk · 31 chain brands within 1.5 km · metro or tram 1.4 km · 18 schools and clinics within 2 km",
+   "labels": [
+    "high_life"
+   ]
   }
  ],
  "notes": [

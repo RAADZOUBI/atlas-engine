@@ -1,0 +1,44 @@
+{
+ "area": "creek",
+ "as_of": "2020-03-31",
+ "age_days": 0,
+ "freshness": {
+  "dld": 1.0,
+  "ejari": 1.0
+ },
+ "rows": 79,
+ "peers": 21,
+ "scored": 44,
+ "market_atlas_shown": 40,
+ "new_projects_inherited": 4,
+ "timing": {
+  "": 35,
+  "Hold": 30,
+  "Wait": 10,
+  "pending": 4
+ },
+ "conf_median": {
+  "market_atlas_conf_pct": 50.5,
+  "asset_conf_pct": 53.0,
+  "pulse_conf_pct": 67.0,
+  "alpha_conf_pct": 8.0,
+  "gravity_conf_pct": 62.0
+ },
+ "signal_coverage_projects": {
+  "growth3": 6,
+  "rent_mom": 1,
+  "yield": 1,
+  "renewal": 1,
+  "mortgage_share": 13,
+  "formation": 11,
+  "resist_2020": 10,
+  "fv_gap": 0
+ },
+ "published": false,
+ "failed_checks": [],
+ "warnings": [
+  "A2 months",
+  "O8 changes"
+ ],
+ "legacy": false
+}

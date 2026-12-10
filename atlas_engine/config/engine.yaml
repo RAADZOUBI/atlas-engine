@@ -122,6 +122,12 @@ phase:                              # market phase and the phase reading (atlas_
   tested: "2021-2023, frozen: rank correlation +0.25, right 3 of 3 years (one model for all years: -0.41)"
   study: studies/gravity_layers_2026-12-10.py
 
+life:                               # Life Gravity (atlas_engine/life.py), tested 10 Dec 2026
+  snapshot: latest                 # data/osm/dubai_<snapshot>_pois.csv (Geofabrik GCC extract, 9 Dec 2026)
+  min_sales: 30                    # home sales this year for an area to be read
+  tested: "Across 53 areas, 2018-2023 starts: Life against the next 3 years' price change, beyond price level and momentum, +0.16, right 5 of 6 years (falling years +0.45 before that adjustment, 3 of 3). Arrivals against the next year's price change in rising years +0.22, 5 of 5. Inside an area: no edge."
+  study: studies/life_proof_2026-12-10.py
+
 publish:                           # `python3 -m atlas_engine publish`: the files the app (Lens, Desk, 3D map) reads
   to: ../atlas-lens                # the app repo, cloned next to this one
   dir: data/engine                 # the app loads these from GitHub main, so they go live once pushed to main

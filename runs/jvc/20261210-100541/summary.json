@@ -1,0 +1,44 @@
+{
+ "area": "jvc",
+ "as_of": "2025-09-30",
+ "age_days": 0,
+ "freshness": {
+  "dld": 1.0,
+  "ejari": 1.0
+ },
+ "rows": 247,
+ "peers": 311,
+ "scored": 245,
+ "market_atlas_shown": 209,
+ "new_projects_inherited": 36,
+ "timing": {
+  "Hold": 197,
+  "pending": 36,
+  "Buy": 11,
+  "": 2,
+  "Wait": 1
+ },
+ "conf_median": {
+  "market_atlas_conf_pct": 48.0,
+  "asset_conf_pct": 49.0,
+  "pulse_conf_pct": 68.0,
+  "alpha_conf_pct": 8.0,
+  "gravity_conf_pct": 38.0
+ },
+ "signal_coverage_projects": {
+  "growth3": 95,
+  "rent_mom": 127,
+  "yield": 142,
+  "renewal": 142,
+  "mortgage_share": 260,
+  "formation": 191,
+  "resist_2020": 27,
+  "fv_gap": 0
+ },
+ "published": false,
+ "failed_checks": [],
+ "warnings": [
+  "O8 changes"
+ ],
+ "legacy": false
+}

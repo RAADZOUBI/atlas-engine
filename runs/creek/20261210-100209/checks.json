@@ -1,0 +1,77 @@
+[
+ {
+  "id": "A1 prices",
+  "level": "ok",
+  "message": "0.1% of residential sales have an impossible size, price or price per sq m and are left out",
+  "detail": {
+   "left_out": 22
+  }
+ },
+ {
+  "id": "A2 months",
+  "level": "ok",
+  "message": "no gaps in the last 36 months"
+ },
+ {
+  "id": "A3 DLD vs pack",
+  "level": "ok",
+  "message": "DLD off-plan sales per quarter vs the area pack's registrations: all within range",
+  "detail": {
+   "ratios": {
+    "2022Q1": 1.0,
+    "2022Q2": 1.0,
+    "2022Q3": 1.0,
+    "2022Q4": 1.0,
+    "2023Q1": 1.0,
+    "2023Q2": 1.0,
+    "2023Q3": 0.99,
+    "2023Q4": 0.98
+   }
+  }
+ },
+ {
+  "id": "O1 ranges",
+  "level": "ok",
+  "message": "0 scores or confidences outside 0\u201310 / 0\u2013100"
+ },
+ {
+  "id": "O2 no score without data",
+  "level": "ok",
+  "message": "0 scores shown under 20% confidence, 0 unscored rows with numbers, 0 scored rows without a DLD project"
+ },
+ {
+  "id": "O3 timing",
+  "level": "ok",
+  "message": "0 Timing calls that break the Buy / Wait / pending rules"
+ },
+ {
+  "id": "O4 keys",
+  "level": "ok",
+  "message": "0 duplicate keys, 0 keys missing from the output"
+ },
+ {
+  "id": "O5 project scores",
+  "level": "ok",
+  "message": "0 projects whose Alpha, Gravity or Risk differs between its buildings"
+ },
+ {
+  "id": "O6 composite",
+  "level": "ok",
+  "message": "Market Atlas recomputed from its parts: largest difference 0.00e+00"
+ },
+ {
+  "id": "O7 inherited",
+  "level": "ok",
+  "message": "0 rows scored from a parent (new projects); 0 of them claim 40%+ confidence"
+ },
+ {
+  "id": "O9 rating",
+  "level": "ok",
+  "message": "0 ratings that break the band and Risk-cap rules"
+ },
+ {
+  "id": "O8 changes",
+  "level": "warn",
+  "message": "54 buildings with a score moving over 1.5 points or turning pending since the last run; 0 new keys, 0 keys gone"
+ }
+]

@@ -216,6 +216,9 @@ def build(B, cfg, areas, today_date=None):
                note="Written by the Atlas Engine for the Desk. Every number comes from the engine's files or the DLD data behind them; "
                     "the Desk shows it as written.",
                yesterday=yesterday(B, cfg, areas), today=today(B, cfg, areas), tomorrow=tomorrow(B, cfg, areas))
+    if cfg.get("life") and not os.path.exists(f"{B}/out/engine-life.json"):
+        from . import life
+        life.build(B, cfg)
     if cfg.get("phase"):
         from . import phase
         p = phase.build(B, cfg)

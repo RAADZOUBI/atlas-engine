@@ -115,11 +115,17 @@ def build(B, cfg, write=True):
     cur["holding_rank"] = (lay["holding"] * 100).round()
     cur["yield_rank"] = (rk("yield") * 100).round()
     cur = cur.sort_values("reading_now", ascending=False)
+    lf = {}
+    if os.path.exists(f"{B}/out/engine-life.json"):          # Life Gravity per area (atlas_engine/life.py)
+        lf = {r["area"]: r for r in json.load(open(f"{B}/out/engine-life.json"))["areas"]}
     rows = []
     for a, v in cur.iterrows():
         labels = []
         if v.people >= 67:
             labels.append("held_up_in_last_fall")
+        L = lf.get(names.get(a, a), {})
+        if L.get("life") is not None and L["life"] >= 67:
+            labels.append("high_life")
         if v.yield_rank >= 67:
             labels.append("led_last_rise" if up else "fell_most_in_last_fall")
             if up:
@@ -128,7 +134,8 @@ def build(B, cfg, write=True):
                          momentum_pct=_r(100 * (np.exp(v.momentum) - 1)) if pd.notna(v.momentum) else None,
                          rent_aed_sqm=_r(v.rent_ppsm, 0), yield_pct=_r(100 * v["yield"], 2) if pd.notna(v["yield"]) else None,
                          reading_now=_r(v.reading_now, 0), reading_if_turns=_r(v.reading_if_turns, 0),
-                         people=_r(v.people, 0), holding=_r(v.holding_rank, 0), yield_rank=_r(v.yield_rank, 0), labels=labels))
+                         people=_r(v.people, 0), holding=_r(v.holding_rank, 0), yield_rank=_r(v.yield_rank, 0),
+                         life=L.get("life"), arrivals=L.get("arrivals"), life_why=L.get("why"), labels=labels))
     hist = [dict(year=int(i), phase=v.phase, price_change_pct=_r(100 * (np.exp(v.dP) - 1)), sales_change_pct=_r(100 * (np.exp(v.dV) - 1)),
                  offplan_share_pct=_r(100 * v.offplan, 0), to_date=str(end.date()) if i == y else None) for i, v in ph.iterrows()]
     H3 = pd.read_parquet(f"{B}/data/store/tx.parquet", columns=["grp", "date", "ptype", "usage"])
@@ -155,7 +162,11 @@ def build(B, cfg, write=True):
                  "led; in a falling market expensive, established areas held."),
         layers=("Ranks among the same areas, 0 to 100. People: holding (few resales of ready homes per finished home), occupancy "
                 "(leases per finished home) and renewals. Yield: rent per m2 against sale price per m2."),
-        labels={"held_up_in_last_fall": "People in the top third: such areas lost least in the 2015-2020 fall (4 of 5 years)",
+        life=("Life: what a resident can reach from home (shops, cafes, chain brands, parks, beach, metro, destinations, schools "
+              "and clinics), ranked among these areas, 0-100. Arrivals: new places and chains against two years earlier. "
+              "From OpenStreetMap; see engine-life.json."),
+        labels={"high_life": "Life in the top third: such areas held value best in the 2018-2020 falls (3 of 3 years)",
+                "held_up_in_last_fall": "People in the top third: such areas lost least in the 2015-2020 fall (4 of 5 years)",
                 "led_last_rise": "Yield in the top third: such areas led the 2021-2023 rise",
                 "fell_most_in_last_fall": "Yield in the top third: such areas fell most in the 2015-2020 fall (0 of 5 years held)"},
         areas=rows,
@@ -178,6 +189,7 @@ def record(B, doc):
     f = f"{B}/registry/phase_readings.csv"
     new = pd.DataFrame([dict(as_of=doc["data_as_of"], phase=doc["now"]["phase"], area=a["area"], reading_now=a["reading_now"],
                              reading_if_turns=a["reading_if_turns"], people=a["people"], holding=a["holding"], yield_rank=a["yield_rank"],
+                             life=a.get("life"), arrivals=a.get("arrivals"),
                              price_aed_sqm=a["price_aed_sqm"], momentum_pct=a["momentum_pct"]) for a in doc["areas"]])
     if os.path.exists(f):
         old = pd.read_csv(f)

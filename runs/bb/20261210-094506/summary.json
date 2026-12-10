@@ -1,0 +1,45 @@
+{
+ "area": "bb",
+ "as_of": "2016-09-30",
+ "age_days": 0,
+ "freshness": {
+  "dld": 1.0,
+  "ejari": 1.0
+ },
+ "rows": 4460,
+ "peers": 144,
+ "scored": 75,
+ "market_atlas_shown": 41,
+ "new_projects_inherited": 34,
+ "timing": {
+  "": 4385,
+  "pending": 34,
+  "Hold": 23,
+  "Wait": 16,
+  "Buy": 2
+ },
+ "conf_median": {
+  "market_atlas_conf_pct": 33.0,
+  "asset_conf_pct": 34.0,
+  "pulse_conf_pct": 56.0,
+  "alpha_conf_pct": 2.0,
+  "gravity_conf_pct": 13.0
+ },
+ "signal_coverage_projects": {
+  "growth3": 20,
+  "rent_mom": 19,
+  "yield": 20,
+  "renewal": 21,
+  "mortgage_share": 63,
+  "formation": 28,
+  "resist_2020": 0,
+  "fv_gap": 22
+ },
+ "published": false,
+ "failed_checks": [],
+ "warnings": [
+  "A2 months",
+  "O8 changes"
+ ],
+ "legacy": false
+}
