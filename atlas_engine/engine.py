@@ -326,7 +326,13 @@ def score_area(B, area_id, cfg, areas, run_date, as_of=None, legacy=False, ctx=N
     if legacy:
         fv = pd.read_csv(f"{B}/{cfg['alpha']['fair_value_gap_file']}")
     else:
-        fv = fair_value_gap(B, A["pack"], A["dld_areas"], sal_all, ctx["projects"], complete_to)
+        # Sales up to the scoring date only. The list prices are the area pack's (one date), so at an earlier date they
+        # count only within `list_prices_max_age_days` of it; otherwise the gap is left out (it would see the future).
+        lp = pd.Timestamp(cfg["alpha"].get("list_prices_as_of", complete_to))
+        if (lp - AS_OF).days <= cfg["alpha"].get("list_prices_max_age_days", 90):
+            fv = fair_value_gap(B, A["pack"], A["dld_areas"], sal_all, ctx["projects"], AS_OF)
+        else:
+            fv = pd.DataFrame(columns=["dld_project_no", "fair_value_gap_pct", "status"])
     fv_ok = fv[fv.status == "ok"].drop_duplicates("dld_project_no") if len(fv) else fv
     proj["fv_gap"] = fv_ok.set_index("dld_project_no").fair_value_gap_pct.reindex(ISL) if len(fv_ok) else np.nan
     fv_p = pctP(proj.fv_gap).values

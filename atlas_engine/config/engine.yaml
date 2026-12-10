@@ -44,6 +44,8 @@ alpha:
   weights: {gravity_gap: 0.10, fair_value_gap: 0.58, yield_vs_peers: 0.32}   # Gravity 10% until it passes a backtest (cap 30%)
   min_rent_contracts_yield: 5
   fair_value_gap_file: out/alpha_fair_value_gap_offplan.csv
+  list_prices_as_of: 2026-12-02    # the area packs' developer list prices (2 Dec 2026 export)
+  list_prices_max_age_days: 90     # at an earlier scoring date the list prices count only within this many days
 
 timing:
   # learned (beta): Buy = top 30% Forward Score with a stage path that is not negative; Wait = bottom 30% with a path that
