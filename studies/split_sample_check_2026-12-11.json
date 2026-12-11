@@ -1,0 +1,66 @@
+{
+ "offplan": {
+  "shared noise (signal and start from the same sales)": {
+   "base": 0.438,
+   "test": 0.284,
+   "test_by_year": {
+    "2021": 0.094,
+    "2022": 0.377,
+    "2023": 0.381
+   },
+   "rows": 2134
+  },
+  "same half (A and A)": {
+   "base": 0.44,
+   "test": 0.295,
+   "test_by_year": {
+    "2021": 0.12,
+    "2022": 0.373,
+    "2023": 0.392
+   },
+   "rows": 2134
+  },
+  "split (signal from B, start from A)": {
+   "base": 0.39,
+   "test": 0.273,
+   "test_by_year": {
+    "2021": 0.082,
+    "2022": 0.374,
+    "2023": 0.362
+   },
+   "rows": 2134
+  }
+ },
+ "ready": {
+  "shared noise (signal and start from the same sales)": {
+   "base": 0.331,
+   "test": 0.351,
+   "test_by_year": {
+    "2021": 0.391,
+    "2022": 0.319,
+    "2023": 0.342
+   },
+   "rows": 5707
+  },
+  "same half (A and A)": {
+   "base": 0.338,
+   "test": 0.357,
+   "test_by_year": {
+    "2021": 0.389,
+    "2022": 0.321,
+    "2023": 0.362
+   },
+   "rows": 5707
+  },
+  "split (signal from B, start from A)": {
+   "base": 0.255,
+   "test": 0.307,
+   "test_by_year": {
+    "2021": 0.341,
+    "2022": 0.275,
+    "2023": 0.304
+   },
+   "rows": 5707
+  }
+ }
+}

@@ -59,7 +59,10 @@ def build(B, cfg, out="out/v4"):
     done = pd.to_datetime(pr.completion_date.where(pr.completion_date.notna(), pr.project_end_date), errors="coerce")
     finished = pr.project_status.str.upper().isin(["FINISHED", "COMPLETED"])
     p["status"] = pr.project_status.reindex(p.index)
-    p["developer"] = pr.developer_name.reindex(p.index)
+    dn = pd.DataFrame(json.load(open(f"{B}/data/dld/developers_2026-12-01.json")))
+    dn["num"] = pd.to_numeric(dn.developer_number, errors="coerce")
+    en = dn.dropna(subset=["num"]).drop_duplicates("num").set_index("num").developer_name_en.str.title()
+    p["developer"] = pd.to_numeric(pr.developer_number.reindex(p.index), errors="coerce").map(en).fillna(pr.developer_name.reindex(p.index))
     p["project_name"] = pr.project_name.reindex(p.index)
     p["handover"] = done.reindex(p.index)
     RA = pd.read_parquet(f"{B}/data/v4/store/rent_all.parquet", columns=["project_no", "home", "start"])
@@ -110,19 +113,35 @@ def build(B, cfg, out="out/v4"):
     p["edge_3y"] = p.dec.map(cal["50%"])
     p["edge_low"], p["edge_high"] = p.dec.map(cal["25%"]), p.dec.map(cal["75%"])
     p["confidence"] = np.select([p.y_own.notna() & (p.ns >= 20) & (p.nr >= 30), p.y_own.notna()], ["High", "Medium"], "Low")
+    # off-plan projects get the off-plan model (tested on its own); ready buildings are ranked among ready buildings only
+    from . import offplan
+    O, cal_off = offplan.build(B, cfg)
+    is_off = p.index.isin(O.index)
+    p["model"] = np.where(is_off, "off-plan", "ready")
+    rd = ~is_off
+    p.loc[rd, "return_score"] = (p.loc[rd, "score_raw"].rank(pct=True) * 100).round()
+    d_r = np.minimum((p.loc[rd, "return_score"].fillna(50) / 10).astype(int), 9)
+    p.loc[rd, "edge_3y"], p.loc[rd, "edge_low"], p.loc[rd, "edge_high"] = d_r.map(cal["50%"]), d_r.map(cal["25%"]), d_r.map(cal["75%"])
+    for c in ("return_score", "edge_3y", "edge_low", "edge_high", "confidence"):
+        p.loc[is_off, c] = O[c].reindex(p.index[is_off]).values
+    for c in ("dev_track", "dev_projects_handed_over", "discount", "pipeline", "off_aed_m2", "off_sales_12m", "area_ready_aed_m2"):
+        p[c] = O[c].reindex(p.index)
+    p.loc[is_off & p.developer.isna(), "developer"] = O.developer.reindex(p.index[is_off & p.developer.isna()]).values
     p["note"] = np.select([~has_lease & p.years_to_handover.isna(), ~has_lease, p.y_own.isna()],
                           ["off-plan, handover date not in the register: no rent counted; yield from the area",
                            "off-plan: rent counted from handover; yield from the area", "few sales or leases: yield mostly from the area"], "")
     keep = p[(p.ns.fillna(0) >= 3) | (p.nr.fillna(0) >= 10)].copy()
-    keep = keep[keep["yield"].notna()]
+    keep = keep[keep["yield"].notna() | (keep.model == "off-plan")]
     cols = ["area", "building", "project_name", "developer", "status", "handover", "years_to_handover", "ns", "sp", "nr", "rp", "y_own", "y_area",
-            "yield", "charge_aed_m2", "charge_year", "charge_source", "charge_drag", "net_yield", "rent_years", "rent_part", "rent_part_net", "premium", "reading_v", "return_score", "edge_3y", "edge_low", "edge_high", "confidence", "note", "offplan_share"]
+            "yield", "charge_aed_m2", "charge_year", "charge_source", "charge_drag", "net_yield", "rent_years", "rent_part", "rent_part_net", "premium", "reading_v", "model", "return_score", "edge_3y", "edge_low", "edge_high", "confidence", "note", "offplan_share", "dev_track", "dev_projects_handed_over", "discount", "pipeline", "off_aed_m2", "off_sales_12m", "area_ready_aed_m2"]
     keep = keep[cols].rename(columns=dict(ns="sales_12m", sp="sale_aed_m2", nr="new_leases_12m", rp="rent_aed_m2_yr", y_own="yield_own",
                                          y_area="yield_area", reading_v="area_reading"))
     keep.index.name = "project_number"
     os.makedirs(f"{B}/{out}", exist_ok=True)
     keep.sort_values("return_score", ascending=False).to_csv(f"{B}/{out}/return_projects.csv", float_format="%.4f")
-    summ = dict(as_of=str(end.date()), projects=int(len(keep)), confidence=keep.confidence.value_counts().to_dict(),
+    summ = dict(as_of=str(end.date()), projects=int(len(keep)), models=keep.model.value_counts().to_dict(),
+                confidence={m: keep[keep.model == m].confidence.value_counts().to_dict() for m in ("ready", "off-plan")},
+                offplan_calibration=cal_off,
                 median_yield=round(float(keep["yield"].median()), 4), median_net_yield=round(float(keep["net_yield"].median()), 4),
                 charges=keep.charge_source.value_counts().to_dict(), calibration={int(k): {c: round(float(v), 3) for c, v in r.items()} for k, r in cal.iterrows()},
                 weights=W, phase=str(ph.loc[end.year].phase))
