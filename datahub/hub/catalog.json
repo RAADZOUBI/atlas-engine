@@ -1,5 +1,5 @@
 {
- "note": "Starting list, 11 Dec 2026. API names marked guess follow data.dubai's pattern (<entity>/<entity>_<name>-open-api) and must pass Check; if one fails, copy the real name from the dataset page (log in, Additional Information, Data API, API Access) into Edit.",
+ "note": "Starting list, 11 Dec 2026. 'confirmed' names come from data.dubai's API Access popup and are added on first start. The rest are suggestions: open the page, press API Access, copy the API Endpoint and paste it in the hub.",
  "datasets": [
   {
    "key": "dld_transactions",
@@ -15,7 +15,8 @@
    ],
    "overlap_days": 14,
    "schedule": "daily",
-   "why": "Every sale, mortgage and gift: the engine's main source."
+   "why": "Every sale, mortgage and gift: the engine's main source.",
+   "confirmed": true
   },
   {
    "key": "dld_rent_contracts",
@@ -32,7 +33,8 @@
    ],
    "overlap_days": 60,
    "schedule": "daily",
-   "why": "Every Ejari lease: homes-only rents, renewals and yields for all of Dubai (People and yield)."
+   "why": "Every Ejari lease: homes-only rents, renewals and yields for all of Dubai (People and yield).",
+   "confirmed": true
   },
   {
    "key": "dld_valuations",
@@ -407,8 +409,8 @@
    "sort": "",
    "keys": [],
    "schedule": "monthly",
-   "confirmed": true,
-   "why": "Residents per community by year (People: demand against supply)."
+   "why": "Residents per community by year (People: demand against supply).",
+   "confirmed": true
   },
   {
    "key": "stats_population_sex_community",

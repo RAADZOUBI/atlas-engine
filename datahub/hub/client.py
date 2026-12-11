@@ -16,9 +16,12 @@ PAGE = 1000
 
 
 class ApiError(Exception):
-    def __init__(self, msg, status=None, body=None):
+    """kind: network (couldn't reach data.dubai), auth (refused the token or keys), keys (none saved), name (dataset not
+    found), api (anything else)"""
+
+    def __init__(self, msg, status=None, body=None, kind="api"):
         super().__init__(msg)
-        self.status, self.body = status, body
+        self.status, self.body, self.kind = status, body, kind
 
 
 class Client:
@@ -54,25 +57,31 @@ class Client:
                 j = {"message": raw[:300].decode("utf-8", "replace")}
             return e.code, j
         except (urllib.error.URLError, TimeoutError, OSError) as e:
-            raise ApiError(f"could not reach {urllib.parse.urlparse(url).netloc}: {getattr(e, 'reason', e)}. "
-                           "The data.dubai APIs answer only from inside the UAE.")
+            raise ApiError(f"couldn't reach {urllib.parse.urlparse(url).netloc} ({getattr(e, 'reason', e)}). data.dubai's API "
+                           "answers only from inside the UAE: check the internet connection, and turn off any VPN.", kind="network")
 
     # -- token ------------------------------------------------------------------------------------------------------
+    def mode(self):
+        if self.get_key("client_id") and self.get_key("client_secret") and self.get_key("app_identifier"):
+            return "client"
+        return "token" if self.get_key("bearer_token") else None
+
     def token(self, force=False):
-        manual = self.get_key("bearer_token")
-        cid, sec, app = self.get_key("client_id"), self.get_key("client_secret"), self.get_key("app_identifier")
-        if not (cid and sec and app):
-            if manual:
-                return manual
-            raise ApiError("Keys missing: add the application identifier, client ID and client secret on the Keys page.")
+        """client mode: a 1-hour token from the gateway; token mode: the Access Token from data.dubai's API Access popup"""
+        m = self.mode()
+        if m is None:
+            raise ApiError("No access token yet: paste the Access Token on the Connection page.", kind="keys")
+        if m == "token":
+            return self.get_key("bearer_token")
         if self._tok and not force and time.time() < self._exp - 60:
             return self._tok
         st, j = self._http("POST", f"{self.base}/secure/ssis/dubaiai/gatewaytoken/1.0.0/getAccessToken",
-                           {"Content-Type": "application/json", "x-DDA-SecurityApplicationIdentifier": app},
-                           json.dumps({"grant_type": "client_credentials", "client_id": cid, "client_secret": sec}).encode())
+                           {"Content-Type": "application/json", "x-DDA-SecurityApplicationIdentifier": self.get_key("app_identifier")},
+                           json.dumps({"grant_type": "client_credentials", "client_id": self.get_key("client_id"),
+                                       "client_secret": self.get_key("client_secret")}).encode())
         if st != 200 or not (j or {}).get("access_token"):
             msg = (j or {}).get("error_description") or (j or {}).get("message") or (j or {}).get("error") or f"HTTP {st}"
-            raise ApiError(f"data.dubai refused the keys: {msg}", st, j)
+            raise ApiError(f"data.dubai refused the client ID and secret (HTTP {st}: {msg})", st, j, kind="auth")
         self._tok, self._exp = j["access_token"], time.time() + int(j.get("expires_in", 3600))
         return self._tok
 
@@ -107,7 +116,13 @@ class Client:
         if st == 204:
             return []
         if st != 200:
-            raise ApiError(f"{entity}/{name}: {(j or {}).get('message') or ('HTTP %s' % st)}", st, j)
+            msg = (j or {}).get("message") or (j or {}).get("error") or ""
+            if st in (401, 403):
+                what = "access token" if self.mode() == "token" else "keys"
+                raise ApiError(f"data.dubai refused the {what} (HTTP {st}{': ' + msg if msg else ''})", st, j, kind="auth")
+            if st == 404:
+                raise ApiError(f"{entity}/{name}: {msg or 'not found (HTTP 404)'}", st, j, kind="name")
+            raise ApiError(f"{entity}/{name}: {msg or 'HTTP %s' % st}", st, j)
         rows = (j or {}).get("results")
         if rows is None and isinstance(j, list):
             rows = j

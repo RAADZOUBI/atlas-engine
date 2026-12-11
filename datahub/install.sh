@@ -51,10 +51,10 @@ echo "Started; it will start again by itself whenever you log in."
 
 for i in $(seq 1 40); do
   if curl -s -o /dev/null "http://127.0.0.1:$PORT/"; then
-    open "http://127.0.0.1:$PORT/#keys"
+    open "http://127.0.0.1:$PORT/#home"
     echo
     echo "Atlas Data Hub is running: http://127.0.0.1:$PORT"
-    echo "Next: paste your three data.dubai keys on the Keys page and press Test connection."
+    echo "Next: follow the 4 setup steps on the Home page (start with Connect: paste your Access Token)."
     exit 0
   fi
   sleep 0.5

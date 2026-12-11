@@ -1,7 +1,8 @@
 """A stand-in for apis.data.dubai, for tests: the same token, health and /open/<entity>/<name> calls and answers.
 
   python3 tests/fake_api.py 8901
-Keys it accepts: application identifier TESTAPP, client ID cid, client secret sec.
+Keys it accepts: the portal access token 11111111-2222-4333-8444-555555555555 (used directly as the Bearer token), or
+application identifier TESTAPP + client ID cid + client secret sec (for a 1-hour gateway token).
 POST /_add?ds=dld/dld_transactions-open-api&n=50 adds new records; /_fail?n=3 makes the next n data calls fail with 503.
 """
 import datetime as dt, json, random, sys, threading
@@ -10,7 +11,8 @@ from urllib.parse import urlparse, parse_qs
 
 random.seed(7)
 LOCK = threading.Lock()
-TOKENS = set()
+PORTAL = "11111111-2222-4333-8444-555555555555"
+TOKENS = {PORTAL}
 FAIL = {"n": 0, "after": 0}
 CALLS = {"data": 0}
 
@@ -25,8 +27,20 @@ def make_tx(n, start_id=1, end=dt.datetime(2026, 12, 10)):
     return rows
 
 
+def make_rent(n):
+    out = []
+    for i in range(n):
+        t = dt.datetime(2026, 12, 20) - dt.timedelta(hours=3 * i)          # some contracts start in the future
+        out.append({"contract_id": f"CNT{100000 + i // 2}", "line_number": str(1 + i % 2), "contract_start_date": t.strftime("%Y-%m-%d"),
+                    "annual_amount": 40000 + i % 90000, "area_name_en": random.choice(["Business Bay", "Al Barsha First"])})
+    return out
+
+
 DATA = {
     "dld/dld_transactions-open-api": make_tx(2500),
+    "dld/dld_rent_contracts-open-api": make_rent(30500),
+    "dha/dha_sheryan_facility_detail_v2-open-api": [{"facility_id": str(i), "facility_name": f"Clinic {i}"} for i in range(70)],
+    "dm/dm_communities-open-api": [{"community_number": str(i), "community_name": f"Comm {i}"} for i in range(12345)],
     "stats/stats_estimated_population_by_community-open-api": [
         {"community_name": f"Community {i}", "year": y, "population": 1000 + i * 37 + (y - 2018) * 11} for i in range(40) for y in range(2018, 2026)],
 }

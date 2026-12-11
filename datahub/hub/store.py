@@ -2,18 +2,20 @@
 delivered for Atlas.
 
 Delivery folder (your Google Drive folder by default), one folder per dataset:
-  <dataset>/latest.csv.gz            full datasets: the whole table, replaced on each run
-  <dataset>/parts/<date_time>.csv.gz  growing datasets: only the records that are new since the last run
+  <dataset>/latest.csv.gz            whole-table datasets: the whole table, replaced on each run
+  <dataset>/parts/<date_time>.csv.gz  new-records datasets: only the records that are new since the last run
   <dataset>/manifest.json            what is there: columns, rows, date range, files with row counts and SHA-256
   hub-manifest.json                  every dataset's state, for the Atlas Health engine
 """
-import csv, datetime as dt, gzip, hashlib, io, json, os, sqlite3, threading, time
+import csv, datetime as dt, gzip, hashlib, json, os, sqlite3, threading
 
 from . import client as api
 
+SCHEMA = 2
 COLS = ["key", "title", "provider", "page", "entity", "name", "mode", "sort", "keys", "overlap_days", "schedule", "enabled",
         "check_status", "check_msg", "check_at", "columns", "rows_total", "last_run_at", "last_status", "last_rows_new",
-        "last_max", "resume_page", "why", "added"]
+        "last_max", "resume_page", "why", "added", "expected_rows", "paused", "confirmed", "part_rows"]
+NEW_COLS = {"expected_rows": "integer", "paused": "integer default 0", "confirmed": "integer default 0", "part_rows": "integer"}
 
 
 def now():
@@ -37,7 +39,17 @@ def parse_date(v):
     return None
 
 
+class Paused(Exception):
+    def __init__(self, rows_seen=0, rows_new=0, pages=0):
+        super().__init__("paused")
+        self.rows_seen, self.rows_new, self.pages = rows_seen, rows_new, pages
+
+
 class Store:
+    ORDER = ["Dubai Land Department", "Dubai Municipality", "Dubai Data and Statistics Establishment", "Roads and Transport Authority",
+             "Knowledge and Human Development Authority", "Dubai Health Authority", "Dubai Department of Economy and Tourism",
+             "Dubai Electricity and Water Authority"]
+
     def __init__(self, home):
         self.home = home
         os.makedirs(home, exist_ok=True)
@@ -55,6 +67,10 @@ class Store:
             create table if not exists alerts(id integer primary key autoincrement, at text, dataset text, level text, msg text,
               seen integer default 0);
             """)
+            have = {r["name"] for r in c.execute("pragma table_info(datasets)")}
+            for col, typ in NEW_COLS.items():
+                if col not in have:
+                    c.execute(f"alter table datasets add column {col} {typ}")
 
     def db(self):
         c = sqlite3.connect(self.path, timeout=30)
@@ -72,10 +88,6 @@ class Store:
             c.execute("insert or replace into settings values(?,?)", (k, json.dumps(v)))
 
     # -- datasets ---------------------------------------------------------------------------------------------------
-    ORDER = ["Dubai Land Department", "Dubai Municipality", "Dubai Data and Statistics Establishment", "Roads and Transport Authority",
-             "Knowledge and Human Development Authority", "Dubai Health Authority", "Dubai Department of Economy and Tourism",
-             "Dubai Electricity and Water Authority"]
-
     def datasets(self):
         with self.db() as c:
             out = [self._ds(r) for r in c.execute("select * from datasets order by added, rowid")]
@@ -92,7 +104,8 @@ class Store:
         d = dict(r)
         d["keys"] = json.loads(d["keys"] or "[]")
         d["columns"] = json.loads(d["columns"] or "[]")
-        d["enabled"] = bool(d["enabled"])
+        for k in ("enabled", "paused", "confirmed"):
+            d[k] = bool(d.get(k))
         return d
 
     def save_dataset(self, d):
@@ -101,17 +114,19 @@ class Store:
         d["keys"] = json.dumps(d.get("keys") or [])
         d["columns"] = json.dumps(d.get("columns") or [])
         d["enabled"] = 1 if d.get("enabled", True) else 0
+        d["paused"] = 1 if d.get("paused") else 0
+        d["confirmed"] = 1 if d.get("confirmed") else 0
         vals = [d.get(c) for c in COLS]
         with self.lock, self.db() as c:
             c.execute(f"insert or replace into datasets({','.join(COLS)}) values({','.join('?' * len(COLS))})", vals)
 
     def update(self, key, **kw):
-        if "keys" in kw or "columns" in kw:
-            for k in ("keys", "columns"):
-                if k in kw:
-                    kw[k] = json.dumps(kw[k])
-        if "enabled" in kw:
-            kw["enabled"] = 1 if kw["enabled"] else 0
+        for k in ("keys", "columns"):
+            if k in kw:
+                kw[k] = json.dumps(kw[k])
+        for k in ("enabled", "paused", "confirmed"):
+            if k in kw:
+                kw[k] = 1 if kw[k] else 0
         with self.lock, self.db() as c:
             c.execute(f"update datasets set {','.join(k + '=?' for k in kw)} where key=?", [*kw.values(), key])
 
@@ -127,7 +142,8 @@ class Store:
             return cur.lastrowid
 
     def end_run(self, rid, **kw):
-        kw["finished"] = now()
+        if kw.get("status") != "running":
+            kw["finished"] = now()
         with self.lock, self.db() as c:
             c.execute(f"update runs set {','.join(k + '=?' for k in kw)} where id=?", [*kw.values(), rid])
 
@@ -157,13 +173,16 @@ class Store:
 
 # -- writing files ------------------------------------------------------------------------------------------------------
 class GzCsv:
-    def __init__(self, path, columns):
+    """writes <path>.part, then renames it to <path> on close; pause() keeps the .part so a whole-table pull can resume"""
+
+    def __init__(self, path, columns, append=False, start_rows=0):
         self.path, self.tmp = path, path + ".part"
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        self.fh = gzip.open(self.tmp, "wt", newline="", encoding="utf-8")
+        self.fh = gzip.open(self.tmp, "at" if append else "wt", newline="", encoding="utf-8")
         self.w = csv.DictWriter(self.fh, fieldnames=columns, extrasaction="ignore")
-        self.w.writeheader()
-        self.rows, self.columns = 0, columns
+        if not append:
+            self.w.writeheader()
+        self.rows, self.columns = start_rows, columns
 
     def write(self, rows):
         for r in rows:
@@ -175,9 +194,15 @@ class GzCsv:
         os.replace(self.tmp, self.path)
         return self.path
 
+    def pause(self):
+        self.fh.close()
+
     def abort(self):
         try:
             self.fh.close()
+        except OSError:
+            pass
+        try:
             os.remove(self.tmp)
         except OSError:
             pass
@@ -211,7 +236,7 @@ def read_manifest(delivery, key):
 
 def write_hub_manifest(store, delivery):
     out = dict(updated=now(), delivery=delivery, datasets=[
-        {k: d.get(k) for k in ("key", "title", "provider", "entity", "name", "mode", "schedule", "enabled", "check_status",
+        {k: d.get(k) for k in ("key", "title", "provider", "entity", "name", "mode", "schedule", "enabled", "paused", "check_status",
                                "rows_total", "last_run_at", "last_status", "last_rows_new", "last_max")} for d in store.datasets()])
     os.makedirs(delivery, exist_ok=True)
     tmp = os.path.join(delivery, "hub-manifest.json.part")
@@ -242,26 +267,65 @@ def preview(delivery, key, n=50):
 
 # -- one pull -----------------------------------------------------------------------------------------------------------
 class Puller:
-    """pulls one dataset; full: the whole table into latest.csv.gz; incremental: newest first, until it reaches records it
-    has already (less an overlap window), into a new part file. A first incremental pull walks the whole history and can
-    resume where it stopped."""
+    """pulls one dataset.
+    whole table: every page into latest.csv.gz (replaced when complete; a paused pull continues where it stopped).
+    new records: newest first, until it reaches records it has already (less a look-back window), into a new part file.
+    A first new-records pull walks the whole history, saves every CHUNK_PAGES pages, and resumes where it stopped.
+    Big pulls first measure the table's size (about 2 calls per doubling) so the page can show time left."""
 
     CHUNK_PAGES = 100
 
-    def __init__(self, store, client, delivery, log=lambda *a: None):
-        self.s, self.c, self.delivery, self.log = store, client, delivery, log
+    def __init__(self, store, client, delivery, progress=None, stop=None):
+        self.s, self.c, self.delivery = store, client, delivery
+        self.progress = progress or (lambda key, **kw: None)
+        self.stop = stop or (lambda key: False)
 
     def check(self, d):
         rows = self.c.page(d["entity"], d["name"], page=1, size=5)
         cols = list(rows[0].keys()) if rows else []
         msg = f"{len(cols)} columns" if cols else "answered, but no records"
         if d.get("sort") and cols and d["sort"] not in cols:
-            msg += f"; the sort column '{d['sort']}' is not among them"
+            msg += f"; the date column '{d['sort']}' is not among them"
         for k in d.get("keys") or []:
             if cols and k not in cols:
                 msg += f"; the key column '{k}' is not among them"
         self.s.update(d["key"], check_status="ok", check_msg=msg, check_at=now(), columns=cols or d.get("columns") or [])
         return {"columns": cols, "rows": rows}
+
+    def count(self, d):
+        """records in the dataset, found by probing page numbers (no count call exists)"""
+        seen = {}
+
+        def n(p):
+            if p not in seen:
+                try:
+                    seen[p] = len(self.c.page(d["entity"], d["name"], page=p, size=api.PAGE))
+                except api.ApiError as e:
+                    if p > 1 and e.status in (400, 404, 416, 422):
+                        seen[p] = 0
+                    else:
+                        raise
+            return seen[p]
+
+        if n(1) < api.PAGE:
+            return n(1)
+        lo, hi = 1, 2
+        while n(hi) == api.PAGE:
+            lo, hi = hi, hi * 2
+            if hi > 1 << 16:
+                return None
+        if n(hi) > 0:
+            return (hi - 1) * api.PAGE + n(hi)
+        while hi - lo > 1:
+            mid = (lo + hi) // 2
+            c = n(mid)
+            if c == api.PAGE:
+                lo = mid
+            elif c == 0:
+                hi = mid
+            else:
+                return (mid - 1) * api.PAGE + c
+        return lo * api.PAGE
 
     def run(self, key, trigger="manual"):
         d = self.s.dataset(key)
@@ -269,8 +333,13 @@ class Puller:
         try:
             res = self._full(d, rid) if d["mode"] == "full" else self._incremental(d, rid)
             self.s.end_run(rid, status="ok", **res)
-            self.s.update(key, last_run_at=now(), last_status="ok", last_rows_new=res.get("rows_new", 0))
+            self.s.update(key, last_run_at=now(), last_status="ok", last_rows_new=res.get("rows_new", 0), check_status="ok",
+                          check_msg=f"{len(d.get('columns') or [])} columns", check_at=now())
             return res
+        except Paused as p:
+            self.s.end_run(rid, status="paused", rows_seen=p.rows_seen, rows_new=p.rows_new, pages=p.pages)
+            self.s.update(key, last_status="paused")
+            return {"paused": True}
         except Exception as e:
             msg = str(e)[:500]
             if isinstance(e, PermissionError):
@@ -295,12 +364,31 @@ class Puller:
         self.s.update(d["key"], columns=cols)
         d["columns"] = cols
 
-    def _full(self, d, rid):
-        folder = os.path.join(self.delivery, d["key"])
-        out, rows, pages = None, 0, 0
-        order = (d.get("keys") or [None])[0]
+    def _measure(self, d, base):
+        self.progress(d["key"], phase="measuring", seen=0, base=base)
         try:
-            p = 1
+            exp = self.count(d)
+        except api.ApiError:
+            raise
+        except Exception:
+            exp = None
+        if exp is not None:
+            self.s.update(d["key"], expected_rows=exp)
+        return exp
+
+    def _full(self, d, rid):
+        key = d["key"]
+        folder = os.path.join(self.delivery, key)
+        final = os.path.join(folder, "latest.csv.gz")
+        resuming = bool(d.get("resume_page")) and os.path.exists(final + ".part") and d.get("columns")
+        exp = self._measure(d, 0)
+        order = (d.get("keys") or [None])[0]
+        p = int(d["resume_page"]) if resuming else 1
+        rows = int(d.get("part_rows") or 0) if resuming else 0
+        out = GzCsv(final, d["columns"], append=True, start_rows=rows) if resuming else None
+        pages, seen = 0, 0
+        self.progress(key, phase="pulling", seen=0, base=rows, expected=exp, pages=0)
+        try:
             while True:
                 batch = self.c.page(d["entity"], d["name"], page=p, size=api.PAGE, order_by=order, order_dir="asc" if order else None)
                 pages += 1
@@ -308,36 +396,46 @@ class Puller:
                     break
                 if out is None:
                     self._schema(d, list(batch[0].keys()))
-                    out = GzCsv(os.path.join(folder, "latest.csv.gz"), d["columns"])
+                    out = GzCsv(final, d["columns"])
                 out.write(batch)
-                rows += len(batch)
-                self.s.end_run(rid, status="running", rows_seen=rows, pages=pages) if pages % 10 == 0 else None
+                seen += len(batch)
+                self.progress(key, phase="pulling", seen=seen, base=rows, expected=exp, pages=pages)
+                if pages % 10 == 0:
+                    self.s.end_run(rid, status="running", rows_seen=seen, pages=pages)
                 if len(batch) < api.PAGE:
                     break
                 p += 1
-        except Exception:
-            if out:
-                out.abort()
+                if self.stop(key):
+                    out.pause()
+                    self.s.update(key, resume_page=p, part_rows=out.rows)
+                    raise Paused(seen, 0, pages)
+        except Paused:
             raise
-        prev = d.get("rows_total") or 0
+        except Exception:
+            if out is not None:
+                out.abort()
+            self.s.update(key, resume_page=None, part_rows=None)
+            raise
         if out is None:
             raise api.ApiError("the dataset answered with no records")
+        prev = d.get("rows_total") or 0
+        total = out.rows
         path = out.close()
-        if prev and rows < 0.9 * prev:
-            self.s.alert(d["key"], "warning", f"{d['title']}: {rows:,} records, down from {prev:,} last time")
-        f = dict(name="latest.csv.gz", rows=rows, bytes=os.path.getsize(path), sha256=sha256(path), written=now())
-        self.s.update(d["key"], rows_total=rows)
-        d["rows_total"] = rows
+        if prev and total < 0.9 * prev:
+            self.s.alert(key, "warning", f"{d['title']}: {total:,} records, down from {prev:,} last time")
+        f = dict(name="latest.csv.gz", rows=total, bytes=os.path.getsize(path), sha256=sha256(path), written=now())
+        self.s.update(key, rows_total=total, resume_page=None, part_rows=None)
+        d["rows_total"] = total
         write_manifest(self.delivery, d, [f])
-        return dict(rows_seen=rows, rows_new=rows - prev if prev else rows, pages=pages, file=f["name"])
+        return dict(rows_seen=seen, rows_new=max(total - prev, 0) if prev else total, pages=pages, file=f["name"])
 
     def _incremental(self, d, rid):
         """newest first by the date column. A normal run stops once a page reaches records older than the look-back
-        window (the newest date seen, or today if that is later in the future, less overlap_days); records inside the window
-        that were already delivered are skipped by their key columns. A first run walks the whole history, saving a part
-        file every CHUNK_PAGES pages, and resumes from its last saved page if it is stopped."""
-        folder = os.path.join(self.delivery, d["key"])
-        ovf = os.path.join(self.s.home, "overlap", d["key"] + ".json")
+        window (the newest date seen, or today if that is later, less overlap_days); records inside the window that were
+        already delivered are skipped by their key columns."""
+        key = d["key"]
+        folder = os.path.join(self.delivery, key)
+        ovf = os.path.join(self.s.home, "overlap", key + ".json")
         try:
             seen = json.load(open(ovf))                    # key -> date, for records inside the look-back window
         except (OSError, ValueError):
@@ -352,9 +450,12 @@ class Puller:
         kcols, scol = d.get("keys") or [], d["sort"]
         stamp = dt.datetime.now().strftime("%Y-%m-%d_%H%M%S")
         p = int(d["resume_page"]) if resuming else 1
+        base = int(d.get("rows_total") or 0)
+        exp = self._measure(d, base) if first_run else None
         out, pages, seen_n, new_n, mx, keep = None, 0, 0, 0, last, {}
-        files = list((read_manifest(self.delivery, d["key"]) or {}).get("files") or [])
+        files = list((read_manifest(self.delivery, key) or {}).get("files") or [])
         fmt = lambda t: t.strftime("%Y-%m-%d %H:%M:%S") if t else None
+        self.progress(key, phase="pulling", seen=0, base=base, expected=exp, pages=0)
 
         def close_chunk():
             nonlocal out
@@ -375,6 +476,13 @@ class Puller:
             json.dump(w, open(tmp, "w"))
             os.replace(tmp, ovf)
             return w
+
+        def checkpoint(next_page):
+            nonlocal seen, keep
+            close_chunk()
+            seen, keep = save_window(), {}
+            self.s.update(key, resume_page=next_page, last_max=fmt(mx), rows_total=base + new_n)
+            write_manifest(self.delivery, {**d, "rows_total": base + new_n, "last_max": fmt(mx)}, files)
 
         try:
             while True:
@@ -410,12 +518,9 @@ class Puller:
                         out = GzCsv(path, d["columns"])
                     out.write(new)
                     new_n += len(new)
+                self.progress(key, phase="pulling", seen=seen_n, base=base, expected=exp, pages=pages)
                 if first_run and pages % self.CHUNK_PAGES == 0:     # save as it goes, so a stopped first pull resumes
-                    close_chunk()
-                    seen = save_window()
-                    keep = {}
-                    self.s.update(d["key"], resume_page=p + 1, last_max=fmt(mx), rows_total=(d.get("rows_total") or 0) + new_n)
-                    write_manifest(self.delivery, {**d, "rows_total": (d.get("rows_total") or 0) + new_n, "last_max": fmt(mx)}, files)
+                    checkpoint(p + 1)
                 if pages % 10 == 0:
                     self.s.end_run(rid, status="running", rows_seen=seen_n, rows_new=new_n, pages=pages)
                 if len(batch) < api.PAGE:
@@ -423,14 +528,23 @@ class Puller:
                 if cutoff is not None and pmin is not None and pmin < cutoff:
                     break
                 p += 1
+                if self.stop(key):
+                    if first_run:
+                        checkpoint(p)
+                    elif out is not None:
+                        out.abort()
+                        out = None
+                    raise Paused(seen_n, new_n if first_run else 0, pages)
+        except Paused:
+            raise
         except Exception:
             if out is not None:          # drop the unfinished part: the next run reads it again from the last saved point
                 out.abort()
             raise
         close_chunk()
         save_window()
-        total = (d.get("rows_total") or 0) + new_n
-        self.s.update(d["key"], rows_total=total, resume_page=None, last_max=fmt(mx))
+        total = base + new_n
+        self.s.update(key, rows_total=total, resume_page=None, last_max=fmt(mx))
         d.update(rows_total=total, last_max=fmt(mx))
         write_manifest(self.delivery, d, files)
         return dict(rows_seen=seen_n, rows_new=new_n, pages=pages, file=files[-1]["name"] if new_n and files else None)

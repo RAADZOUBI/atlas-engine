@@ -6,13 +6,13 @@
 <title>Atlas Data Hub</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
-:root{--bg:#0B0E13;--panel:#11151C;--line:#1E2530;--line2:#2A3340;--tx:#E6EAF0;--mut:#8792A2;--dim:#5B6575;
+:root{--bg:#0B0E13;--panel:#11151C;--panel2:#151A22;--line:#1E2530;--line2:#2A3340;--tx:#E6EAF0;--mut:#8792A2;--dim:#5B6575;
 --blue:#1A56DB;--blue2:#3B76F0;--ok:#0EA47A;--warn:#F59E0B;--bad:#EF4444;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
 *{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--tx);font:13px/1.45 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif}
 header{display:flex;align-items:center;gap:18px;padding:14px 22px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
 header h1{font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin:0;font-weight:600}
 header h1 span{color:var(--mut);font-weight:400}
-.stat{display:flex;gap:14px;margin-left:auto;align-items:center;color:var(--mut);font-size:12px}
+.stat{display:flex;gap:16px;margin-left:auto;align-items:center;color:var(--mut);font-size:12px}
 .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;background:var(--dim)}
 .dot.ok{background:var(--ok)}.dot.warn{background:var(--warn)}.dot.bad{background:var(--bad)}.dot.run{background:var(--blue2);animation:p 1s infinite}
 @keyframes p{50%{opacity:.3}}
@@ -22,11 +22,11 @@ nav button.on{color:var(--tx);border-bottom-color:var(--blue)}
 nav .n{background:var(--bad);color:#fff;border-radius:8px;padding:0 6px;font-size:11px;margin-left:6px}
 main{padding:20px 22px 60px;max-width:1400px}
 h2{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600;margin:0 0 12px}
-.bar{display:flex;gap:8px;align-items:center;margin-bottom:14px;flex-wrap:wrap}
-.bar .sp{flex:1}
-button.b{background:var(--panel);border:1px solid var(--line2);color:var(--tx);padding:6px 12px;border-radius:4px;font:inherit;cursor:pointer}
+h3{font-size:15px;margin:0 0 4px;font-weight:600}
+.bar{display:flex;gap:8px;align-items:center;margin-bottom:14px;flex-wrap:wrap}.bar .sp{flex:1}
+button.b{background:var(--panel2);border:1px solid var(--line2);color:var(--tx);padding:6px 12px;border-radius:4px;font:inherit;cursor:pointer;white-space:nowrap}
 button.b:hover{border-color:var(--mut)}button.b.pri{background:var(--blue);border-color:var(--blue)}button.b.pri:hover{background:var(--blue2)}
-button.b.dang{color:var(--bad)}button.b.sm{padding:3px 8px;font-size:12px}button.b:disabled{opacity:.4;cursor:default}
+button.b.big{padding:9px 18px;font-size:14px}button.b.dang{color:var(--bad)}button.b.sm{padding:3px 8px;font-size:12px}button.b:disabled{opacity:.4;cursor:default}
 table{width:100%;border-collapse:collapse}
 th{text-align:left;font-weight:500;color:var(--mut);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:8px 10px;border-bottom:1px solid var(--line)}
 td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -36,11 +36,12 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .pill{display:inline-block;padding:1px 7px;border-radius:3px;font-size:11px;border:1px solid var(--line2);color:var(--mut);white-space:nowrap}
 .pill.ok{color:var(--ok);border-color:#0EA47A55}.pill.bad{color:var(--bad);border-color:#EF444455}.pill.warn{color:var(--warn);border-color:#F59E0B55}.pill.run{color:var(--blue2);border-color:#3B76F055}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;margin-bottom:16px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 label.f{display:block;margin-bottom:12px}label.f span{display:block;color:var(--mut);font-size:12px;margin-bottom:4px}
 input,select,textarea{background:var(--bg);border:1px solid var(--line2);color:var(--tx);padding:7px 9px;border-radius:4px;font:inherit;width:100%}
+textarea{font-family:var(--mono);font-size:12px;resize:vertical}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue)}
-.krow{display:grid;grid-template-columns:200px 170px 1fr auto auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.krow{display:grid;grid-template-columns:200px 150px 1fr auto auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
 .msg{padding:10px 12px;border-radius:4px;margin:10px 0;font-size:12px;white-space:pre-wrap}
 .msg.ok{background:#0EA47A18;color:#5FD3AE}.msg.bad{background:#EF444418;color:#FF8A8A}.msg.info{background:#1A56DB18;color:#9DB9F5}
 .sw{position:relative;width:30px;height:16px;display:inline-block;cursor:pointer}
@@ -48,15 +49,27 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue)}
 .sw i:after{content:"";position:absolute;width:12px;height:12px;left:2px;top:2px;background:var(--mut);border-radius:50%;transition:.15s}
 .sw input:checked+i{background:var(--blue)}.sw input:checked+i:after{left:16px;background:#fff}
 .modal{position:fixed;inset:0;background:#000a;display:none;align-items:flex-start;justify-content:center;padding-top:6vh;z-index:20}
-.modal.on{display:flex}.modal .card{width:640px;max-height:86vh;overflow:auto}
+.modal.on{display:flex}.modal .card{width:660px;max-height:86vh;overflow:auto}
 .scroll{overflow:auto;max-height:60vh;border:1px solid var(--line);border-radius:4px}
 .scroll td,.scroll th{white-space:nowrap;font-size:12px}
-.why{color:var(--dim);font-size:12px;margin-top:2px;max-width:420px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.dst td{padding:8px 10px}.dst .api{word-break:break-all;max-width:300px;color:var(--mut)}
+.why{color:var(--dim);font-size:12px;margin-top:2px;max-width:440px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dst .api{word-break:break-all;max-width:260px;color:var(--mut)}
 a{color:var(--blue2)}
 .alert{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
-.prog{height:3px;background:var(--line);border-radius:2px;margin-top:5px;overflow:hidden}.prog b{display:block;height:100%;background:var(--blue2);width:30%;animation:mv 1.2s infinite linear}
+.prog{height:4px;background:var(--line);border-radius:2px;margin:6px 0 4px;overflow:hidden;min-width:140px}
+.prog b{display:block;height:100%;background:var(--blue2)}.prog.ind b{width:30%;animation:mv 1.2s infinite linear}
 @keyframes mv{from{margin-left:-30%}to{margin-left:100%}}
+.step{display:grid;grid-template-columns:34px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:0}
+.stepn{width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;color:var(--mut);font-weight:600}
+.step.done .stepn{background:var(--ok);border-color:var(--ok);color:#fff}.step.now .stepn{border-color:var(--blue2);color:var(--blue2)}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.tile .k{color:var(--mut);font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.tile .v{font-size:15px;font-weight:600}
+details summary{cursor:pointer;color:var(--mut);margin:4px 0}
+.sg{display:grid;grid-template-columns:1fr 360px auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--panel2);border:1px solid var(--line2);padding:10px 16px;border-radius:6px;display:none;z-index:30}
+.toast.on{display:block}
 </style>
 </head>
 <body>
@@ -66,200 +79,289 @@ a{color:var(--blue2)}
 </header>
 <nav id="nav"></nav>
 <main id="main"></main>
-
 <div class="modal" id="modal"><div class="card" id="mbody"></div></div>
+<div class="toast" id="toast"></div>
 
 <script>
-const TABS=[["datasets","Datasets"],["keys","Keys"],["runs","Runs"],["data","Data"],["settings","Settings"]];
-let S=null, tab=location.hash.slice(1)||"datasets", note={}, dataKey=null, dataCache=null, busy={};
+const TABS=[["home","Home"],["datasets","Datasets"],["runs","Runs"],["data","Data"],["connection","Connection"],["settings","Settings"]];
+let S=null, tab=location.hash.slice(1)||"home", note={}, busy={}, dataKey=null, dataCache=null, lastTab=null, linkRes=null;
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=n=>n==null||n===""?"—":Number(n).toLocaleString("en-US");
 const ago=t=>{if(!t)return"never";const s=(Date.now()-new Date(t.replace(" ","T")))/1000;if(s<90)return"just now";if(s<3600)return Math.round(s/60)+" min ago";if(s<86400)return Math.round(s/3600)+" h ago";return Math.round(s/86400)+" d ago"};
-async function post(p,b){const r=await fetch(p,{method:"POST",headers:{"Content-Type":"application/json","X-Atlas-Hub":"1"},body:JSON.stringify(b||{})});return r.json()}
+const dur=s=>{if(s==null)return"";if(s<90)return"about a minute";if(s<3600)return Math.round(s/60)+" min";const h=Math.floor(s/3600),m=Math.round(s%3600/60);return h+" h"+(m?" "+m+" min":"")};
+const short=p=>({"Dubai Land Department":"DLD","Dubai Municipality":"Municipality","Roads and Transport Authority":"RTA","Knowledge and Human Development Authority":"KHDA","Dubai Health Authority":"DHA","Dubai Department of Economy and Tourism":"DET","Dubai Electricity and Water Authority":"DEWA","Dubai Data and Statistics Establishment":"Statistics"}[p]||p||"");
+const nextS=t=>{if(!t)return"";if(t==="due now")return"due now";const d=new Date(t.replace(" ","T"));return d.toLocaleDateString("en-GB",{day:"numeric",month:"short"})+" "+t.slice(11,16)};
+const title=k=>(S.datasets.find(d=>d.key===k)||{}).title||k;
+async function post(p,b){try{const r=await fetch(p,{method:"POST",headers:{"Content-Type":"application/json","X-Atlas-Hub":"1"},body:JSON.stringify(b||{})});return await r.json()}catch(e){return{ok:false,error:"The hub didn't answer. Is it running?"}}}
 async function load(){try{S=await (await fetch("/api/state")).json();render()}catch(e){$("#stat").innerHTML='<span><i class="dot bad"></i>hub not answering</span>'}}
-function go(t){tab=t;location.hash=t;render()}
+function go(t){tab=t;location.hash=t;render(true)}
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),3500)}
+const connected=()=>!!(S.keys._mode&&S.settings.connected_at);
 
-function render(){
+function paint(html,fresh){
+  const m=$("#main"),vals={},a=document.activeElement;
+  if(!fresh){m.querySelectorAll("input[id],textarea[id],select[id]").forEach(e=>{if(e.type!=="checkbox")vals[e.id]=e.value})}
+  const fid=!fresh&&a&&m.contains(a)&&a.id?a.id:null, ss=fid&&typeof a.selectionStart==="number"?[a.selectionStart,a.selectionEnd]:null;
+  const open=[...m.querySelectorAll("details[id]")].filter(d=>d.open).map(d=>d.id);
+  m.innerHTML=html;
+  for(const id in vals){const e=document.getElementById(id);if(e)e.value=vals[id]}
+  open.forEach(id=>{const d=document.getElementById(id);if(d)d.open=true});
+  if(fid){const e=document.getElementById(fid);if(e){e.focus();if(ss)try{e.setSelectionRange(ss[0],ss[1])}catch(_){}}}
+}
+function render(fresh){
   if(!S)return;
-  const k=S.keys, keysOk=k.app_identifier&&k.app_identifier.set&&((k.client_id.set&&k.client_secret.set)||k.bearer_token.set);
-  const unseen=S.alerts.filter(a=>!a.seen).length, ds=S.datasets, on=ds.filter(d=>d.enabled);
+  if(lastTab!==tab){fresh=true;lastTab=tab}
+  const unseen=S.alerts.filter(a=>!a.seen).length, on=S.datasets.filter(d=>d.enabled);
   const okN=on.filter(d=>d.last_status==="ok").length, failN=on.filter(d=>d.last_status==="failed").length;
+  const run=S.running?S.datasets.find(d=>d.key===S.running):null, lv=run&&run.live;
   $("#stat").innerHTML=
-   `<span><i class="dot ${keysOk?"ok":"bad"}"></i>${keysOk?"keys set":"keys missing"}</span>`+
-   `<span><i class="dot ${S.running?"run":""}"></i>${S.running?"pulling "+esc(title(S.running)):"idle"}${S.queue.length?" · "+S.queue.length+" queued":""}</span>`+
+   `<span><i class="dot ${connected()?"ok":S.keys._mode?"warn":"bad"}"></i>${connected()?"connected":S.keys._mode?"token saved, not tested":"not connected"}</span>`+
+   `<span><i class="dot ${run?"run":""}"></i>${run?"pulling "+esc(run.title)+(lv&&lv.pct!=null?" · "+lv.pct+"%":""):"idle"}${S.queue.length?" · "+S.queue.length+" queued":""}</span>`+
    `<span><i class="dot ${failN?"bad":okN?"ok":""}"></i>${okN}/${on.length} fresh${failN?" · "+failN+" failed":""}</span>`+
    `<span class="mono">${esc(S.settings.env)}</span>`;
-  $("#nav").innerHTML=TABS.map(([id,l])=>`<button class="${tab===id?"on":""}" onclick="go('${id}')">${l}${id==="runs"&&unseen?`<span class="n">${unseen}</span>`:""}${id==="keys"&&!keysOk?`<span class="n">!</span>`:""}</button>`).join("");
-  const f={datasets:vDatasets,keys:vKeys,runs:vRuns,data:vData,settings:vSettings}[tab]||vDatasets;
-  const a=document.activeElement, keep=a&&a.id&&a.tagName!=="BUTTON"?[a.id,a.value,a.selectionStart]:null;
-  if(keep&&tab!=="datasets"&&tab!=="data")return;         // don't re-render a form under the cursor
-  $("#main").innerHTML=f();
+  const todo=S.setup.filter(s=>!s.done).length;
+  $("#nav").innerHTML=TABS.map(([id,l])=>`<button class="${tab===id?"on":""}" onclick="go('${id}')">${l}${id==="home"&&todo?`<span class="n">${todo}</span>`:""}${id==="runs"&&unseen?`<span class="n">${unseen}</span>`:""}${id==="connection"&&!connected()?`<span class="n">!</span>`:""}</button>`).join("");
+  if($("#modal").classList.contains("on"))return;
+  paint(({home:vHome,datasets:vDatasets,runs:vRuns,data:vData,connection:vConn,settings:vSettings}[tab]||vHome)(),fresh);
 }
-const short=p=>({"Dubai Land Department":"DLD","Dubai Municipality":"Municipality","Roads and Transport Authority":"RTA","Knowledge and Human Development Authority":"KHDA","Dubai Health Authority":"DHA","Dubai Department of Economy and Tourism":"DET","Dubai Electricity and Water Authority":"DEWA","Dubai Data and Statistics Establishment":"Statistics"}[p]||p||"");
-const nextS=t=>{if(!t)return"";const d=new Date(t.replace(" ","T"));return d.toLocaleDateString("en-GB",{day:"numeric",month:"short"})+" "+t.slice(11,16)};
-const title=k=>(S.datasets.find(d=>d.key===k)||{}).title||k;
 
-function chk(d){
-  const s=d.check_status||"not checked";
-  const c=s==="ok"||s==="confirmed name"?"ok":s==="failed"?"bad":"";
-  return `<span class="pill ${c}" title="${esc(d.check_msg||"")}">${s==="ok"?"name works":s==="failed"?"name fails":esc(s)}</span>`;
-}
-function last(d){
-  if(d.running)return `<span class="pill run">pulling</span>${d.live?`<div class="sm mut">${fmt(d.live.rows_seen)} read · ${fmt(d.live.pages)} pages</div>`:""}<div class="prog"><b></b></div>`;
+/* ---------- live progress ---------- */
+function liveCell(d){
+  const l=d.live;
+  if(d.running&&(!l||l.phase==="measuring"))return `<span class="pill run">measuring size…</span><div class="prog ind"><b></b></div>`;
+  if(d.running){
+    const bar=l.pct!=null?`<div class="prog"><b style="width:${l.pct}%"></b></div>`:`<div class="prog ind"><b></b></div>`;
+    return `<span class="pill run">pulling${l.pct!=null?" · "+l.pct+"%":""}</span>${bar}<div class="sm mut">${fmt((l.base||0)+(l.seen||0))}${l.expected?" of "+fmt(l.expected):""} records${l.per_min?" · "+fmt(l.per_min)+"/min":""}${l.eta_s?" · "+dur(l.eta_s)+" left":""}</div>`;
+  }
   if(d.queued)return `<span class="pill run">queued</span>`;
+  if(d.paused){const pc=d.expected_rows&&d.rows_total?Math.round(d.rows_total/d.expected_rows*100):null;return `<span class="pill warn">paused</span>${d.resume_page?`<div class="sm mut">${pc!=null?pc+"% done · ":""}continues where it stopped</div>`:""}`}
   if(!d.last_run_at)return `<span class="dim">never</span>`;
-  return `<span class="pill ${d.last_status==="ok"?"ok":"bad"}">${d.last_status==="ok"?"ok":"failed"}</span> <span class="mut sm">${ago(d.last_run_at)}</span>`;
+  return `<span class="pill ${d.last_status==="ok"?"ok":"bad"}">${d.last_status==="ok"?"ok":esc(d.last_status||"")}</span> <span class="mut sm">${ago(d.last_run_at)}</span>`;
+}
+
+/* ---------- home ---------- */
+function vHome(){
+  const st=S.setup, done=st.every(s=>s.done), cur=st.findIndex(s=>!s.done);
+  const on=S.datasets.filter(d=>d.enabled), ready=on.filter(d=>d.check_status==="ok"||d.check_status==="confirmed name");
+  const fc=S.settings.delivery_check||{};
+  const desc={
+    connect:connected()?`Connected with your ${S.keys._mode==="client"?"client credentials":"access token ····"+esc(S.keys.bearer_token.tail)} · last worked ${ago(S.settings.connected_at)}`:"Paste the Access Token from any dataset's API Access popup on data.dubai.",
+    folder:`<span class="mono sm">${esc(S.settings.delivery)}</span><div class="sm ${fc.ok?"mut":""}" style="${fc.ok?"":"color:#FF8A8A"}">${fc.ok?"the hub can write here":esc(fc.msg||"not checked yet")}</div>`,
+    datasets:`${ready.length} ready: ${esc(ready.map(d=>d.title).join(", ")||"none")}. Add more by pasting API Endpoint links.`,
+    run:"Pulls everything that's due. Transactions and rent take a few hours the first time; you can pause and it continues where it stopped."};
+  const act={
+    connect:`<button class="b ${cur===0?"pri":""}" onclick="go('connection')">${connected()?"Change":"Connect"}</button>`,
+    folder:`<button class="b ${cur===1?"pri":""}" ${busy.folder?"disabled":""} onclick="checkFolder()">${busy.folder?"Checking…":"Check folder"}</button> <button class="b" onclick="go('settings')">Change</button>`,
+    datasets:`<button class="b ${cur===2?"pri":""}" onclick="go('datasets')">Datasets</button>`,
+    run:`<button class="b ${cur===3?"pri":""}" ${connected()?"":"disabled"} onclick="runDue()">Start</button>`};
+  let h="";
+  if(!done)h+=`<div class="card"><h2>Get set up · ${st.filter(s=>s.done).length} of 4 done</h2>${st.map((s,i)=>`<div class="step ${s.done?"done":i===cur?"now":""}"><div class="stepn">${s.done?"✓":i+1}</div><div><h3>${esc(s.title)}</h3><div class="mut sm">${desc[s.id]}</div></div><div>${act[s.id]}</div></div>`).join("")}${note.home?`<div class="msg ${note.home[0]}">${esc(note.home[1])}</div>`:""}</div>`;
+  const run=S.running?S.datasets.find(d=>d.key===S.running):null;
+  const fresh=on.filter(d=>d.last_status==="ok").length, failed=on.filter(d=>d.last_status==="failed"), paused=S.datasets.filter(d=>d.paused).length;
+  const nexts=on.map(d=>d.next_slot).filter(x=>x&&x!=="due now").sort();
+  h+=`<div class="grid4" style="margin-bottom:16px">
+    <div class="tile"><div class="k">Connection</div><div class="v">${connected()?`<span style="color:var(--ok)">Connected</span>`:`<span style="color:var(--bad)">Not connected</span>`}</div><div class="sm mut">${S.keys._mode==="client"?"client credentials":S.keys._mode==="token"?"access token":"no token"} · ${esc(S.settings.env)}</div></div>
+    <div class="tile"><div class="k">Delivery</div><div class="v">${fc.ok?"Folder OK":`<span style="color:var(--bad)">Check folder</span>`}</div><div class="sm mut" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc((S.settings.delivery||"").replace(/^.*\/CloudStorage\/GoogleDrive-[^/]+\//,"Drive/"))}</div></div>
+    <div class="tile"><div class="k">Datasets</div><div class="v">${fresh} of ${on.length} fresh</div><div class="sm mut">${failed.length?`<span style="color:#FF8A8A">${failed.length} failed</span> · `:""}${paused?paused+" paused · ":""}daily at ${esc(S.settings.run_time)}</div></div>
+    <div class="tile"><div class="k">Now</div>${run?`<div class="v">${esc(run.title)}</div>${liveCell(run)}<div style="margin-top:6px"><button class="b sm" onclick="pause('${run.key}')">Pause</button></div>`:`<div class="v">Idle</div><div class="sm mut">${S.queue.length?S.queue.length+" queued":nexts.length?"next run "+nextS(nexts[0]):"nothing scheduled"}</div>`}</div></div>`;
+  const al=S.alerts.filter(a=>!a.seen).slice(0,6);
+  if(al.length)h+=`<div class="card"><div class="bar"><h2 style="margin:0">Needs a look</h2><span class="sp"></span><button class="b sm" onclick="go('runs')">All runs</button></div>${al.map(a=>`<div class="alert"><span class="pill ${a.level==="error"?"bad":"warn"}">${esc(a.level)}</span><span class="mut sm mono">${esc(a.at.slice(5,16))}</span><span>${esc(a.msg)}</span></div>`).join("")}</div>`;
+  h+=`<div class="bar"><span class="sp"></span><button class="b" onclick="diag()">Copy diagnostics</button></div>`;
+  return h;
+}
+async function checkFolder(){busy.folder=1;render();const r=await post("/api/settings",{delivery:S.settings.delivery});busy.folder=0;note.home=r.ok?["ok","The hub can write to the folder."]:["bad",r.error];await load()}
+async function runDue(){const r=await post("/api/run",{});note.home=note.ds=r.ok===false?["bad",r.error]:["info",r.queued&&r.queued.length?`Started: ${r.queued.map(title).join(", ")}. They run one at a time.`:"Nothing is due right now."];await load()}
+async function pause(k){await post("/api/pause",{key:k});toast(title(k)+": pausing after this page…");load()}
+async function resume(k){await post("/api/resume",{key:k});toast(title(k)+": resuming");load()}
+async function diag(){let t="";try{t=await (await fetch("/api/diagnostics")).text()}catch(e){return toast("The hub didn't answer.")}
+  try{await navigator.clipboard.writeText(t);toast("Diagnostics copied (no keys in it). Paste them to Claude.")}
+  catch(e){$("#mbody").innerHTML=`<h2>Diagnostics</h2><div class="mut sm" style="margin-bottom:8px">No keys in here. Copy it all and paste it to Claude.</div><textarea style="height:50vh">${esc(t)}</textarea><div class="bar" style="margin-top:10px"><span class="sp"></span><button class="b" onclick="closeM()">Close</button></div>`;$("#modal").classList.add("on")}}
+
+/* ---------- connection ---------- */
+function vConn(){
+  const k=S.keys, lc=note.conn||S.last_connect;
+  const res=lc?`<div class="msg ${lc.ok?"ok":"bad"}">${esc(lc.message||lc.error||"")}</div>${(lc.results||[]).map(r=>`<div class="alert"><span class="pill ${r.ok?"ok":"bad"}">${r.ok?"works":"failed"}</span><b>${esc(r.title)}</b><span class="mut sm">${esc(r.msg)}</span></div>`).join("")}`:"";
+  const CK=[["app_identifier","Application identifier","x-DDA-SecurityApplicationIdentifier"],["client_id","Client ID",""],["client_secret","Client secret",""]];
+  return `<div class="card"><h2>Connect to data.dubai</h2>
+   <div style="margin-bottom:14px">${k._mode==="token"?`<span class="pill ok">token saved ····${esc(k.bearer_token.tail)}</span>`:k._mode==="client"?`<span class="pill ok">using client credentials</span>`:`<span class="pill bad">no token yet</span>`}
+    ${S.settings.connected_at?`<span class="mut sm"> · last worked ${ago(S.settings.connected_at)}</span>`:""}</div>
+   <label class="f"><span>Access Token</span>
+    <div style="display:flex;gap:8px"><input id="tok" type="password" autocomplete="off" spellcheck="false" placeholder="${k.bearer_token.set?"paste a new token to replace the saved one":"paste the Access Token here"}" onkeydown="if(event.key==='Enter')connect()">
+    <button class="b" onclick="const t=$('#tok');t.type=t.type==='password'?'text':'password'">Show</button>
+    <button class="b pri big" ${busy.conn?"disabled":""} onclick="connect()">${busy.conn?"Connecting…":"Connect"}</button></div></label>
+   <div class="mut sm">On data.dubai, open any dataset (for example Rent Contracts) → <b>API Access</b> → press the copy button next to <b>Access Token</b>. One token works for every dataset you have access to. Connect saves it and pulls 3 real records to prove it works.</div>
+   ${res}
+   <div class="bar" style="margin-top:14px"><button class="b" ${k._mode?"":"disabled"} onclick="connect(true)">Test again</button>
+    <button class="b dang" ${k.bearer_token.set?"":"disabled"} onclick="rmKey('bearer_token')">Remove token</button><span class="sp"></span>
+    <label class="f" style="margin:0;width:260px"><select id="env" onchange="setEnv(this.value)"><option value="prod" ${S.settings.env==="prod"?"selected":""}>Production · apis.data.dubai</option><option value="staging" ${S.settings.env==="staging"?"selected":""}>Staging · stg-apis.data.dubai</option></select></label></div></div>
+  <details class="card" id="adv"><summary>Advanced: client credentials (only if data.dubai's team sent you these)</summary>
+   <div class="mut sm" style="margin:10px 0">When all three are saved they're used instead of the access token. Kept in ${esc(k._backend)}.</div>
+   ${CK.map(([id,l,h])=>{const s=k[id]||{};return `<div class="krow"><div><b>${l}</b>${h?`<div class="dim sm">${h}</div>`:""}</div>
+     <div>${s.set?`<span class="pill ok">set ····${esc(s.tail)}</span>`:`<span class="pill">not set</span>`}</div>
+     <input id="k_${id}" type="password" autocomplete="off" placeholder="${s.set?"paste to replace":"paste here"}">
+     <button class="b sm" onclick="saveKey('${id}')">Save</button><button class="b sm dang" ${s.set?"":"disabled"} onclick="rmKey('${id}')">Remove</button></div>`}).join("")}
+   ${note.keys?`<div class="msg ${note.keys[0]}">${esc(note.keys[1])}</div>`:""}</details>`;
+}
+async function connect(again){
+  const t=again?"":($("#tok")?$("#tok").value.trim():"");
+  if(!again&&!t&&!S.keys._mode){note.conn={ok:false,message:"Paste the Access Token first."};return render()}
+  busy.conn=1;render();
+  const r=await post("/api/connect",{token:t});busy.conn=0;
+  note.conn=r.error?{ok:false,message:r.error}:r;
+  if(r.ok){toast("Connected")}
+  await load();render(true);
+}
+async function saveKey(id){const v=$("#k_"+id).value.trim();if(!v)return;const r=await post("/api/keys",{set:{[id]:v}});
+  note.keys=r.ok?["ok","Saved."]:["bad",r.error];await load();render(true)}
+async function rmKey(id){if(!confirm("Remove this key from the hub?"))return;await post("/api/keys",{remove:[id]});note.conn=null;await load();render(true)}
+async function setEnv(v){await post("/api/settings",{env:v});load()}
+
+/* ---------- datasets ---------- */
+function chk(d){
+  const s=d.check_status||"not checked", c=s==="ok"||s==="confirmed name"?"ok":s==="failed"?"bad":"";
+  return `<span class="pill ${c}" title="${esc(d.check_msg||"")}">${s==="ok"?"works":s==="failed"?"fails":s==="confirmed name"?"name confirmed":esc(s)}</span>${s==="failed"?`<div class="sm" style="color:#FF8A8A;max-width:220px">${esc((d.check_msg||"").slice(0,120))}</div>`:""}`;
 }
 function vDatasets(){
-  const ds=S.datasets, n=note.ds;
-  return `<div class="bar"><h2 style="margin:0">Datasets · ${ds.filter(d=>d.enabled).length} on, ${ds.length} total</h2><span class="sp"></span>
-   <button class="b" ${busy.all?"disabled":""} onclick="checkAll()">${busy.all?"Checking…":"Check all names"}</button>
-   <button class="b" onclick="runDue()">Run what's due</button>
-   <button class="b pri" onclick="edit()">Add dataset</button></div>
-   ${n?`<div class="msg ${n[0]}">${esc(n[1])}</div>`:""}
-   <table class="dst"><thead><tr><th></th><th style="min-width:300px">Dataset</th><th>API name</th><th>Name</th><th>Pull</th><th>Last run</th><th class="num">New</th><th class="num">Total</th><th>Next</th><th></th></tr></thead><tbody>
-   ${ds.map(d=>`<tr style="${d.enabled?"":"opacity:.45"}">
-     <td><label class="sw"><input type="checkbox" ${d.enabled?"checked":""} onchange="tog('${d.key}',this.checked)"><i></i></label></td>
-     <td><b>${esc(d.title)}</b> <span class="mut sm">· ${esc(short(d.provider))}${d.page?` · <a href="${esc(d.page)}" target="_blank" rel="noopener">page</a>`:""}</span><div class="why" title="${esc(d.why||"")}">${esc(d.why||"")}</div></td>
-     <td class="mono sm api">${esc(d.entity)}/${esc(d.name)}</td>
-     <td>${chk(d)}</td>
-     <td class="sm">${d.mode==="incremental"?"new records":"whole table"}<div class="mut">${esc(d.schedule)}</div></td>
-     <td>${last(d)}</td>
-     <td class="num">${d.last_run_at?fmt(d.last_rows_new):"—"}</td>
-     <td class="num">${fmt(d.rows_total)}${d.last_max?`<div class="mut sm">to ${esc(d.last_max.slice(0,10))}</div>`:""}</td>
-     <td class="sm mut" style="white-space:nowrap">${nextS(d.next_slot)}</td>
-     <td style="white-space:nowrap"><button class="b sm" ${busy[d.key]?"disabled":""} onclick="check1('${d.key}')">${busy[d.key]?"…":"Check"}</button>
-       <button class="b sm" onclick="run1('${d.key}')" ${d.running||d.queued?"disabled":""}>Run</button>
-       <button class="b sm" onclick="edit('${d.key}')">Edit</button></td></tr>`).join("")}
-   </tbody></table>`;
+  const ds=S.datasets, n=note.ds, sg=S.suggestions;
+  let h=`<div class="card"><h2>Add datasets</h2>
+   <div class="mut sm" style="margin-bottom:8px">On a dataset's page on data.dubai press <b>API Access</b> and copy the <b>API Endpoint</b>. Paste one or many here; the hub reads the name and checks it right away.</div>
+   <textarea id="links" rows="3" placeholder="https://apis.data.dubai/open/dld/dld_rent_contracts-open-api"></textarea>
+   <div class="bar" style="margin:8px 0 0"><button class="b pri" ${busy.links?"disabled":""} onclick="addLinks()">${busy.links?"Adding and checking…":"Add"}</button></div>
+   ${linkRes?linkRes.map(r=>`<div class="alert"><span class="pill ${r.ok?"ok":"bad"}">${r.ok?(r.added?"added":"already there"):"fails"}</span><b>${esc(r.title||"")}</b><span class="mut sm">${esc(r.msg)}</span></div>`).join(""):""}</div>
+  <div class="bar"><h2 style="margin:0">Your datasets · ${ds.filter(d=>d.enabled).length} on</h2><span class="sp"></span>
+   <button class="b" ${busy.all?"disabled":""} onclick="checkAll()">${busy.all?"Checking…":"Check all"}</button>
+   <button class="b" onclick="runDue()">Run what's due</button></div>
+  ${n?`<div class="msg ${n[0]}">${esc(n[1])}</div>`:""}
+  <table class="dst"><thead><tr><th></th><th style="min-width:280px">Dataset</th><th>API name</th><th>Check</th><th>Pull</th><th style="min-width:220px">Status</th><th class="num">New</th><th class="num">Total</th><th>Next</th><th></th></tr></thead><tbody>
+  ${ds.map(d=>`<tr style="${d.enabled?"":"opacity:.45"}">
+    <td><label class="sw"><input type="checkbox" ${d.enabled?"checked":""} onchange="tog('${d.key}',this.checked)"><i></i></label></td>
+    <td><b>${esc(d.title)}</b> <span class="mut sm">· ${esc(short(d.provider))}${d.page?` · <a href="${esc(d.page)}" target="_blank" rel="noopener">page</a>`:""}</span><div class="why" title="${esc(d.why||"")}">${esc(d.why||"")}</div></td>
+    <td class="mono sm api">${esc(d.entity)}/${esc(d.name)}</td>
+    <td>${chk(d)}</td>
+    <td class="sm">${d.mode==="incremental"?"new records":"whole table"}<div class="mut">${esc(d.schedule)}</div></td>
+    <td>${liveCell(d)}</td>
+    <td class="num">${d.last_run_at?fmt(d.last_rows_new):"—"}</td>
+    <td class="num">${fmt(d.rows_total)}${d.last_max?`<div class="mut sm">to ${esc(d.last_max.slice(0,10))}</div>`:""}</td>
+    <td class="sm mut" style="white-space:nowrap">${nextS(d.next_slot)}</td>
+    <td style="white-space:nowrap">${d.running?`<button class="b sm" onclick="pause('${d.key}')">Pause</button>`:d.paused?`<button class="b sm pri" onclick="resume('${d.key}')">Resume</button>`:`<button class="b sm" ${d.queued?"disabled":""} onclick="run1('${d.key}')">Run</button>`}
+      <button class="b sm" ${busy[d.key]?"disabled":""} onclick="check1('${d.key}')">${busy[d.key]?"…":"Check"}</button>
+      <button class="b sm" onclick="edit('${d.key}')">Edit</button></td></tr>`).join("")||`<tr><td colspan="10" class="dim">No datasets yet. Paste an API Endpoint link above.</td></tr>`}
+  </tbody></table>`;
+  if(sg.length)h+=`<div class="card" style="margin-top:20px"><h2>Suggested for Atlas · ${sg.length}</h2>
+   <div class="mut sm" style="margin-bottom:4px">Open the page → <b>API Access</b> → copy <b>API Endpoint</b> → paste it next to the dataset → Add. It keeps the Atlas settings for that dataset.</div>
+   ${sg.map(s=>`<div class="sg"><div><b>${esc(s.title)}</b> <span class="mut sm">· ${esc(short(s.provider))}${s.page?` · <a href="${esc(s.page)}" target="_blank" rel="noopener">open page ↗</a>`:""}</span><div class="why">${esc(s.why||"")}</div></div>
+     <input id="sg_${s.key}" placeholder="paste API Endpoint" onkeydown="if(event.key==='Enter')addSg('${s.key}')"><button class="b sm" onclick="addSg('${s.key}')">Add</button></div>`).join("")}</div>`;
+  return h;
 }
+async function addLinks(){const t=$("#links").value;if(!t.trim())return;busy.links=1;render();const r=await post("/api/dataset/add_links",{text:t});busy.links=0;
+  if(r.ok===false){linkRes=[{ok:false,title:"",msg:r.error}]}else{linkRes=r.results;if(r.results.every(x=>x.ok))$("#links").value=""}await load()}
+async function addSg(k){const i=$("#sg_"+k),t=i.value;if(!t.trim())return;const r=await post("/api/dataset/add_links",{text:t,for_key:k});
+  linkRes=r.ok===false?[{ok:false,title:"",msg:r.error}]:r.results;i.value="";await load();window.scrollTo(0,0)}
 async function tog(k,v){await post("/api/dataset/toggle",{key:k,enabled:v});load()}
 async function check1(k){busy[k]=1;render();const r=await post("/api/dataset/check",{key:k});busy[k]=0;
-  note.ds=r.ok?["ok",`${title(k)}: the name works · ${r.columns.length} columns: ${r.columns.join(", ")}`]:["bad",`${title(k)}: ${r.error}`];load()}
-async function checkAll(){busy.all=1;note.ds=["info","Checking every name, one call each (about a second apart)…"];render();
+  note.ds=r.ok?["ok",`${title(k)} works · ${r.columns.length} columns: ${r.columns.join(", ")}`]:["bad",`${title(k)}: ${r.error}`];load()}
+async function checkAll(){busy.all=1;note.ds=["info","Checking each dataset with one small call…"];render();
   const r=await post("/api/check_all");busy.all=0;
-  if(r.ok){const v=Object.values(r.results);const ok=v.filter(x=>x==="ok").length;note.ds=[ok===v.length?"ok":"info",`${ok} of ${v.length} names work.`+(ok<v.length?" For the ones that fail, open the dataset page, log in, find API Access, and paste the real name in Edit.":"")]}
+  if(r.ok){const v=Object.values(r.results),ok=v.filter(x=>x==="ok").length;note.ds=[ok===v.length?"ok":"bad",`${ok} of ${v.length} work.`+(ok<v.length?" "+Object.entries(r.results).filter(([k,x])=>x!=="ok").map(([k,x])=>title(k)+": "+x).join(" · "):"")]}
   else note.ds=["bad",r.error];load()}
-async function run1(k){await post("/api/run",{key:k});note.ds=["info",`${title(k)} queued. Datasets are pulled one at a time.`];load()}
-async function runDue(){const r=await post("/api/run",{});note.ds=["info",r.queued&&r.queued.length?`Queued ${r.queued.length}: ${r.queued.map(title).join(", ")}`:"Nothing is due."];load()}
+async function run1(k){const r=await post("/api/run",{key:k});note.ds=r.ok===false?["bad",r.error]:["info",`${title(k)} started.`];load()}
 
 function edit(k){
-  const d=k?S.datasets.find(x=>x.key===k):{key:"",title:"",provider:"",page:"",entity:"",name:"",mode:"full",sort:"",keys:[],overlap_days:14,schedule:"monthly",why:""};
-  const fld=(id,l,v,h)=>`<label class="f"><span>${l}</span><input id="e_${id}" value="${esc(v??"")}" ${id==="key"&&k?"disabled":""}>${h?`<div class="dim sm" style="margin-top:3px">${h}</div>`:""}</label>`;
-  $("#mbody").innerHTML=`<h2>${k?"Edit dataset":"Add a dataset"}</h2>
-   <div class="msg info">On data.dubai, open the dataset page and log in. Under Additional Information → Data API → API Access, copy the entity and the dataset name. The API address looks like /open/<b>entity</b>/<b>dataset_name</b>.</div>
-   <div class="grid2">${fld("title","Title",d.title)}${fld("key","Short key (folder name)",d.key,"letters, numbers and _ only")}</div>
-   <div class="grid2">${fld("entity","Entity",d.entity,"e.g. dld, dm, rta, stats")}${fld("name","Dataset API name",d.name,"e.g. dld_transactions-open-api")}</div>
+  const d=S.datasets.find(x=>x.key===k);
+  const fld=(id,l,v,h)=>`<label class="f"><span>${l}</span><input id="e_${id}" value="${esc(v??"")}" ${id==="key"?"disabled":""}>${h?`<div class="dim sm" style="margin-top:3px">${h}</div>`:""}</label>`;
+  $("#mbody").innerHTML=`<h2>Edit · ${esc(d.title)}</h2>
+   <label class="f"><span>API Endpoint link (fills entity and name)</span><input id="e_link" placeholder="https://apis.data.dubai/open/…" oninput="fromLink(this.value)"></label>
+   <div class="grid2">${fld("entity","Entity",d.entity)}${fld("name","Dataset API name",d.name)}</div>
+   <div class="grid2">${fld("title","Title",d.title)}${fld("key","Short key (folder name)",d.key)}</div>
    <div class="grid2">
     <label class="f"><span>Pull</span><select id="e_mode"><option value="full" ${d.mode==="full"?"selected":""}>Whole table each time</option><option value="incremental" ${d.mode==="incremental"?"selected":""}>Only new records (needs a date column)</option></select></label>
     <label class="f"><span>Schedule</span><select id="e_schedule">${["daily","weekly","monthly","manual"].map(s=>`<option ${d.schedule===s?"selected":""}>${s}</option>`).join("")}</select></label></div>
-   <div class="grid2">${fld("sort","Date column (for new records)",d.sort,"newest first by this column")}${fld("keys","Key columns",(d.keys||[]).join(", "),"comma separated; used to drop repeats")}</div>
-   <div class="grid2">${fld("overlap_days","Look-back days",d.overlap_days,"records can arrive late; re-read this many days")}${fld("provider","Provider",d.provider)}</div>
+   <div class="grid2">${fld("sort","Date column (for new records)",d.sort,(d.columns||[]).length?"columns: "+esc(d.columns.join(", ")):"")}${fld("keys","Key columns",(d.keys||[]).join(", "),"comma separated; used to drop repeats")}</div>
+   <div class="grid2">${fld("overlap_days","Look-back days",d.overlap_days,"late records: re-read this many days")}${fld("provider","Provider",d.provider)}</div>
    ${fld("page","Dataset page link",d.page)}${fld("why","Why Atlas needs it",d.why)}
    <div id="e_msg"></div>
-   <div class="bar" style="margin:6px 0 0">${k?`<button class="b dang" onclick="del('${k}')">Remove</button>`:""}<span class="sp"></span>
-    <button class="b" onclick="closeM()">Cancel</button><button class="b pri" onclick="save(${k?`'${k}'`:"null"})">Save</button></div>`;
+   <div class="bar" style="margin:6px 0 0"><button class="b dang" onclick="del('${k}')">Remove</button><span class="sp"></span>
+    <button class="b" onclick="closeM()">Cancel</button><button class="b pri" onclick="save('${k}')">Save</button></div>`;
   $("#modal").classList.add("on");
 }
-function closeM(){$("#modal").classList.remove("on")}
+function fromLink(v){const m=v.match(/apis\.data\.dubai\/(?:open|secure\/ddads\/openapi\/1\.0\.0)\/([\w-]+)\/([\w.-]+)/);if(m){$("#e_entity").value=m[1];$("#e_name").value=m[2]}}
+function closeM(){$("#modal").classList.remove("on");render(true)}
 $("#modal").addEventListener("click",e=>{if(e.target.id==="modal")closeM()});
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeM()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#modal").classList.contains("on"))closeM()});
 async function save(k){
   const g=id=>$("#e_"+id).value.trim();
-  const key=k||g("key");
-  if(!/^[A-Za-z0-9_]+$/.test(key)){$("#e_msg").innerHTML='<div class="msg bad">The short key can only have letters, numbers and _.</div>';return}
   if(g("mode")==="incremental"&&!g("sort")){$("#e_msg").innerHTML='<div class="msg bad">Pulling only new records needs a date column.</div>';return}
-  const d={key,title:g("title")||key,provider:g("provider"),page:g("page"),entity:g("entity"),name:g("name"),mode:g("mode"),sort:g("sort"),
-    keys:g("keys").split(",").map(s=>s.trim()).filter(Boolean),overlap_days:parseInt(g("overlap_days"))||14,schedule:g("schedule"),why:g("why"),enabled:true};
+  const d={key:k,title:g("title")||k,provider:g("provider"),page:g("page"),entity:g("entity"),name:g("name"),mode:g("mode"),sort:g("sort"),
+    keys:g("keys").split(",").map(s=>s.trim()).filter(Boolean),overlap_days:parseInt(g("overlap_days"))||14,schedule:g("schedule"),why:g("why")};
   const r=await post("/api/dataset/save",{dataset:d});
   if(r.ok===false||r.error){$("#e_msg").innerHTML=`<div class="msg bad">${esc(r.error)}</div>`;return}
-  closeM();note.ds=["ok",`${d.title} saved. Press Check to test its name.`];load()}
+  closeM();note.ds=["ok",`${d.title} saved. Press Check to test it.`];load()}
 async function del(k){if(!confirm(`Remove ${title(k)} from the hub? Files already delivered stay where they are.`))return;
   await post("/api/dataset/delete",{key:k});closeM();load()}
 
-const KEYS=[["app_identifier","Application identifier","x-DDA-SecurityApplicationIdentifier"],["client_id","Client ID",""],["client_secret","Client secret",""],["bearer_token","Access token (optional)","only if you were given a ready token instead of a client ID and secret; it lasts one hour"]];
-function vKeys(){
-  const k=S.keys, n=note.keys;
-  return `<div class="card"><h2>data.dubai API keys</h2>
-   <div class="mut sm" style="margin-bottom:10px">Kept in this Mac's Keychain (${esc(k._backend||"")}). The hub shows only the last 4 characters and never writes them to files or logs. data.dubai only answers from inside the UAE.</div>
-   ${KEYS.map(([id,l,h])=>{const s=k[id]||{};return `<div class="krow"><div><b>${l}</b>${h?`<div class="dim sm">${h}</div>`:""}</div>
-     <div>${s.set?`<span class="pill ok">set ····${esc(s.tail)}</span>`:`<span class="pill">not set</span>`}</div>
-     <input id="k_${id}" type="password" autocomplete="off" placeholder="${s.set?"paste to replace":"paste here"}">
-     <button class="b sm" onclick="saveKey('${id}')">Save</button>
-     <button class="b sm dang" ${s.set?"":"disabled"} onclick="rmKey('${id}')">Remove</button></div>`}).join("")}
-   <div class="bar" style="margin-top:14px"><label class="f" style="margin:0;width:220px"><span>Server</span>
-     <select id="env" onchange="setEnv(this.value)"><option value="prod" ${S.settings.env==="prod"?"selected":""}>Production (apis.data.dubai)</option><option value="staging" ${S.settings.env==="staging"?"selected":""}>Staging (stg-apis.data.dubai)</option></select></label>
-     <span class="sp"></span><button class="b pri" ${busy.test?"disabled":""} onclick="testKeys()">${busy.test?"Testing…":"Test connection"}</button></div>
-   ${n?`<div class="msg ${n[0]}">${esc(n[1])}</div>`:""}</div>`;
-}
-async function saveKey(id){const v=$("#k_"+id).value.trim();if(!v)return;const r=await post("/api/keys",{set:{[id]:v}});$("#k_"+id).value="";
-  note.keys=r.ok?["ok","Saved."]:["bad",r.error];S.keys=r.keys||S.keys;$("#main").innerHTML=vKeys()}
-async function rmKey(id){if(!confirm("Remove this key from the Keychain?"))return;const r=await post("/api/keys",{remove:[id]});note.keys=["ok","Removed."];S.keys=r.keys||S.keys;$("#main").innerHTML=vKeys()}
-async function setEnv(v){await post("/api/settings",{env:v});load()}
-async function testKeys(){busy.test=1;$("#main").innerHTML=vKeys();const r=await post("/api/keys/test");busy.test=0;
-  note.keys=r.ok?["ok","Connected: got a token and the health check answered.\n"+JSON.stringify(r.health).slice(0,300)]:["bad",r.error];$("#main").innerHTML=vKeys()}
-
+/* ---------- runs ---------- */
 function vRuns(){
   const al=S.alerts, n=al.filter(a=>!a.seen).length;
   return `${al.length?`<div class="card"><div class="bar"><h2 style="margin:0">Alerts${n?` · ${n} new`:""}</h2><span class="sp"></span>${n?`<button class="b sm" onclick="clearA()">Mark all seen</button>`:""}</div>
    ${al.slice(0,30).map(a=>`<div class="alert" style="${a.seen?"opacity:.5":""}"><span class="pill ${a.level==="error"?"bad":"warn"}">${esc(a.level)}</span><span class="mut sm mono">${esc(a.at)}</span><span>${esc(a.msg)}</span></div>`).join("")}</div>`:""}
-   <h2>Run history</h2>
+   <div class="bar"><h2 style="margin:0">Run history</h2><span class="sp"></span><button class="b sm" onclick="diag()">Copy diagnostics</button></div>
    <table><thead><tr><th>Started</th><th>Dataset</th><th>Why</th><th>Status</th><th class="num">Read</th><th class="num">New</th><th class="num">Pages</th><th>Took</th><th>File / error</th></tr></thead><tbody>
    ${S.runs.map(r=>{const t=r.finished&&r.started?Math.round((new Date(r.finished.replace(" ","T"))-new Date(r.started.replace(" ","T")))/1000):null;
+     const c=r.status==="ok"?"ok":r.status==="running"?"run":r.status==="paused"?"warn":"bad";
      return `<tr><td class="mono sm">${esc(r.started)}</td><td>${esc(title(r.dataset))}</td><td class="mut sm">${esc(r.trigger)}</td>
-     <td><span class="pill ${r.status==="ok"?"ok":r.status==="running"?"run":"bad"}">${esc(r.status)}</span></td>
+     <td><span class="pill ${c}">${esc(r.status)}</span></td>
      <td class="num">${fmt(r.rows_seen)}</td><td class="num">${fmt(r.rows_new)}</td><td class="num">${fmt(r.pages)}</td>
-     <td class="sm mut">${t==null||r.status==="running"?"":t<90?t+" s":Math.round(t/60)+" min"}</td>
+     <td class="sm mut">${t==null||r.status==="running"?"":t<90?t+" s":dur(t)}</td>
      <td class="sm ${r.error?"":"mono mut"}" style="${r.error?"color:#FF8A8A":""}">${esc(r.error||r.file||"")}</td></tr>`}).join("")||`<tr><td colspan="9" class="dim">No runs yet.</td></tr>`}
    </tbody></table>`;
 }
 async function clearA(){await post("/api/alerts/clear");load()}
 
+/* ---------- data ---------- */
 function vData(){
-  const ds=S.datasets.filter(d=>d.last_run_at||d.rows_total);
-  if(!dataKey&&ds.length)dataKey=ds[0].key;
-  let h=`<div class="bar"><label class="f" style="margin:0;width:340px"><span>Dataset</span><select onchange="pick(this.value)">${S.datasets.map(d=>`<option value="${d.key}" ${d.key===dataKey?"selected":""}>${esc(d.title)}${d.rows_total?" · "+fmt(d.rows_total):""}</option>`).join("")}</select></label>
+  if(!dataKey&&S.datasets.length)dataKey=(S.datasets.find(d=>d.rows_total)||S.datasets[0]).key;
+  let h=`<div class="bar"><label class="f" style="margin:0;width:340px"><span>Dataset</span><select id="dsel" onchange="pick(this.value)">${S.datasets.map(d=>`<option value="${d.key}" ${d.key===dataKey?"selected":""}>${esc(d.title)}${d.rows_total?" · "+fmt(d.rows_total):""}</option>`).join("")}</select></label>
    <span class="sp"></span><button class="b" onclick="openF('${dataKey||""}')">Open its folder</button></div>`;
   if(!dataKey)return h+`<div class="dim">Nothing pulled yet.</div>`;
   if(!dataCache||dataCache.key!==dataKey){fetchData();return h+`<div class="dim">Loading…</div>`}
   const m=dataCache.manifest, p=dataCache.preview;
   if(!m)return h+`<div class="dim">No files yet for this dataset. Run it first.</div>`;
   h+=`<div class="grid2"><div class="card"><h2>What's there</h2><table>
-   <tr><td class="mut">API</td><td class="mono sm">${esc(m.api)}</td></tr>
-   <tr><td class="mut">Records</td><td>${fmt(m.rows_total)}</td></tr>
-   <tr><td class="mut">Newest record</td><td>${esc(m.last_max||"—")}</td></tr>
-   <tr><td class="mut">Updated</td><td>${esc(m.updated)}</td></tr>
+   <tr><td class="mut">API</td><td class="mono sm">${esc(m.api)}</td></tr><tr><td class="mut">Records</td><td>${fmt(m.rows_total)}</td></tr>
+   <tr><td class="mut">Newest record</td><td>${esc(m.last_max||"—")}</td></tr><tr><td class="mut">Updated</td><td>${esc(m.updated)}</td></tr>
    <tr><td class="mut">Columns</td><td class="mono sm">${esc((m.columns||[]).join(", "))}</td></tr></table></div>
    <div class="card"><h2>Files · ${m.files.length}</h2><div class="scroll" style="max-height:260px"><table><tr><th>File</th><th class="num">Records</th><th class="num">Size</th><th>Written</th></tr>
    ${m.files.slice().reverse().map(f=>`<tr><td class="mono">${esc(f.name)}</td><td class="num">${fmt(f.rows)}</td><td class="num">${f.bytes<1048576?Math.max(1,Math.round(f.bytes/1024))+" KB":(f.bytes/1048576).toFixed(1)+" MB"}</td><td class="mut">${esc(f.written)}</td></tr>`).join("")}</table></div></div></div>`;
-  if(p&&p.rows){h+=`<h2>First ${p.rows.length} records of ${esc(p.file.name)}</h2><div class="scroll"><table><tr>${p.columns.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>
-    ${p.rows.map(r=>`<tr>${p.columns.map(c=>`<td>${esc(r[c])}</td>`).join("")}</tr>`).join("")}</table></div>`}
+  if(p&&p.rows)h+=`<h2>First ${p.rows.length} records of ${esc(p.file.name)}</h2><div class="scroll"><table><tr>${p.columns.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>
+    ${p.rows.map(r=>`<tr>${p.columns.map(c=>`<td>${esc(r[c])}</td>`).join("")}</tr>`).join("")}</table></div>`;
   return h;
 }
-async function fetchData(){const k=dataKey;try{const r=await (await fetch("/api/preview/"+encodeURIComponent(k))).json();dataCache={key:k,...r}}catch(e){dataCache={key:k,manifest:null}}if(tab==="data")render()}
-function pick(k){dataKey=k;dataCache=null;render()}
+async function fetchData(){const k=dataKey;try{const r=await (await fetch("/api/preview/"+encodeURIComponent(k))).json();dataCache={key:k,...r}}catch(e){dataCache={key:k,manifest:null}}if(tab==="data")render(true)}
+function pick(k){dataKey=k;dataCache=null;render(true)}
 async function openF(k){await post("/api/open",{key:k})}
 
+/* ---------- settings ---------- */
 function vSettings(){
-  const st=S.settings, n=note.set, dr=S.drive_folders;
+  const st=S.settings, n=note.set, dr=S.drive_folders, fc=st.delivery_check||{};
   return `<div class="card"><h2>Where files go</h2>
    <label class="f"><span>Delivery folder</span><input id="s_delivery" value="${esc(st.delivery)}"></label>
-   ${dr.length?`<div class="sm mut" style="margin:-4px 0 10px">Google Drive on this Mac: ${dr.map(d=>`<a href="#" onclick="$('#s_delivery').value='${esc(d.replace(/'/g,"\\'"))}/Atlas Data';return false">${esc(d)}</a>`).join(" · ")}</div>`:`<div class="sm" style="color:var(--warn);margin:-4px 0 10px">Google Drive for desktop wasn't found on this Mac; files stay in the folder above.</div>`}
+   ${dr.length?`<div class="sm mut" style="margin:-4px 0 10px">Google Drive on this Mac: ${dr.map(d=>`<a href="#" onclick="$('#s_delivery').value='${esc(d.replace(/'/g,"\\'"))}/Atlas Data';return false">${esc(d.replace(/^.*\/CloudStorage\//,""))}</a>`).join(" · ")}</div>`:`<div class="sm" style="color:var(--warn);margin:-4px 0 10px">Google Drive for desktop wasn't found on this Mac; files stay in the folder above.</div>`}
+   <div class="sm" style="margin-bottom:10px">${fc.path===st.delivery?(fc.ok?`<span class="pill ok">writable</span>`:`<span class="pill bad">can't write</span> <span style="color:#FF8A8A">${esc(fc.msg)}</span>`):""}</div>
    <div class="grid2"><label class="f"><span>Daily run time</span><input id="s_run_time" type="time" value="${esc(st.run_time)}"></label>
    <label class="f"><span>Mac notification when a run fails</span><select id="s_notify"><option value="1" ${st.notify?"selected":""}>On</option><option value="0" ${st.notify?"":"selected"}>Off</option></select></label></div>
-   <div class="bar"><button class="b" onclick="openF('')">Open delivery folder</button><span class="sp"></span><button class="b pri" onclick="saveSet()">Save</button></div>
+   <div class="bar"><button class="b" onclick="openF('')">Open delivery folder</button><span class="sp"></span><button class="b pri" onclick="saveSet()">Check and save</button></div>
    ${n?`<div class="msg ${n[0]}">${esc(n[1])}</div>`:""}</div>
-   <div class="card"><h2>Schedule</h2><div class="sm mut">Daily datasets run every day at the time above; weekly ones on Mondays; monthly ones on the 1st. If the Mac was asleep, they run when it wakes. A failed run retries after an hour, up to 3 times. Requests go about one a second, under data.dubai's limit of 60 a minute.</div></div>
-   <div class="card"><h2>About</h2><table><tr><td class="mut">Version</td><td>${esc(S.version)}</td></tr><tr><td class="mut">Hub data</td><td class="mono sm">${esc(S.home)}</td></tr></table>
-   <div class="bar" style="margin-top:10px"><button class="b" onclick="reloadCat()">Add any missing datasets from the starting list</button></div></div>`;
+   <div class="card"><h2>Schedule</h2><div class="sm mut">Daily datasets run every day at the time above; weekly ones on Mondays; monthly ones on the 1st. If the Mac was asleep, they run when it wakes. A failed run tries again after an hour, up to 3 times. A paused dataset waits until you press Resume. Calls go about one a second, under data.dubai's limit of 60 a minute.</div></div>
+   <div class="card"><h2>Help</h2><div class="sm mut" style="margin-bottom:10px">If something doesn't work, press Copy diagnostics and paste it to Claude. It has no keys in it.</div>
+   <button class="b" onclick="diag()">Copy diagnostics</button>
+   <table style="margin-top:12px"><tr><td class="mut">Version</td><td>${esc(S.version)}</td></tr><tr><td class="mut">Hub data</td><td class="mono sm">${esc(S.home)}</td></tr></table></div>`;
 }
 async function saveSet(){const r=await post("/api/settings",{delivery:$("#s_delivery").value,run_time:$("#s_run_time").value,notify:$("#s_notify").value==="1"});
-  note.set=r.ok?["ok","Saved."]:["bad",r.error];await load();$("#main").innerHTML=vSettings()}
-async function reloadCat(){const r=await post("/api/catalog/reload");note.set=["ok",`${r.added} added.`];await load();$("#main").innerHTML=vSettings()}
+  note.set=r.ok?["ok","Saved. The hub can write to the folder."]:["bad",r.error];await load();render(true)}
 
-window.addEventListener("hashchange",()=>{tab=location.hash.slice(1)||"datasets";render()});
-load();setInterval(()=>{if(!$("#modal").classList.contains("on"))load()},3000);
+window.addEventListener("hashchange",()=>{tab=location.hash.slice(1)||"home";render(true)});
+load();setInterval(load,2500);
 </script>
 </body>
 </html>
