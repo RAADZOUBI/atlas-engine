@@ -86,8 +86,11 @@ def seed_v1(home):
     s = Store(home)
     for c in json.load(open(os.path.join(ROOT, "hub", "catalog.json")))["datasets"]:
         d = {k: v for k, v in c.items() if k != "confirmed"}
-        d.update(enabled=True, check_status="not checked", columns=[])
+        d.update(enabled=True, check_status="not checked", columns=[], last_run_at="2026-12-11 10:00:00", last_status="failed")
         s.save_dataset(d)
+        rid = s.start_run(d["key"], "schedule")
+        s.end_run(rid, status="failed", error="Keys missing: add the application identifier, client ID and client secret on the Keys page.")
+        s.alert(d["key"], "error", d["title"] + ": Keys missing")
 
 
 def main():
@@ -124,6 +127,8 @@ def run(home, delivery, tmp):
     check("v1's unchecked guesses are removed", "dld_valuations" not in keys_, keys_)
     check("confirmed datasets are there: transactions, rent, population",
           {"dld_transactions", "dld_rent_contracts", "stats_population_community"} <= keys_, keys_)
+    check("…including the ones v1 ran and failed with no keys, with their runs and alerts", len(s["runs"]) == 3 and
+          not any(a["dataset"] not in keys_ for a in s["alerts"]) and all(a["seen"] for a in s["alerts"]), (len(s["runs"]), s["alerts"][:2]))
     check("the rest are suggestions with page links", len(s["suggestions"]) == 29 and all(x["page"] for x in s["suggestions"]), len(s["suggestions"]))
     check("setup at first: not connected, no datasets checked, no runs; folder checked on start",
           [x["done"] for x in s["setup"]] == [False, True, False, False], s["setup"])
@@ -149,6 +154,10 @@ def run(home, delivery, tmp):
     check("the token's file is private (0600)", oct(os.stat(os.path.join(home, "keys.json")).st_mode & 0o777) == "0o600")
     r = hub("/api/connect", {})
     check("Test again works with the saved token", r.get("ok") is True, r)
+
+    from hub.app import Hub
+    check("Start queues every dataset that hasn't pulled yet, even if the schedule says not due",
+          sorted(Hub(home).due(unfinished=True)) == ["dld_rent_contracts", "dld_transactions", "stats_population_community"])
 
     print("client credentials (advanced)")
     hub("/api/keys", {"set": {"app_identifier": "TESTAPP", "client_id": "cid", "client_secret": "WRONGSECRET1"}})

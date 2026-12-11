@@ -11,7 +11,7 @@ import csv, datetime as dt, gzip, hashlib, json, os, sqlite3, threading
 
 from . import client as api
 
-SCHEMA = 2
+SCHEMA = 3
 COLS = ["key", "title", "provider", "page", "entity", "name", "mode", "sort", "keys", "overlap_days", "schedule", "enabled",
         "check_status", "check_msg", "check_at", "columns", "rows_total", "last_run_at", "last_status", "last_rows_new",
         "last_max", "resume_page", "why", "added", "expected_rows", "paused", "confirmed", "part_rows"]

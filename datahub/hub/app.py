@@ -12,7 +12,7 @@ from urllib.parse import urlparse
 from . import client as api, secrets_store as keys
 from .store import SCHEMA, Store, Puller, preview, read_manifest, write_hub_manifest, now
 
-VERSION = "2.1.1"
+VERSION = "2.1.2"
 HERE = os.path.dirname(os.path.abspath(__file__))
 HOME = os.environ.get("ATLAS_HUB_HOME") or os.path.expanduser("~/Library/Application Support/Atlas Data Hub")
 PORT = int(os.environ.get("ATLAS_HUB_PORT", "8765"))
@@ -31,6 +31,10 @@ def drive_folders():
             p = os.path.join(g, sub)
             if os.path.isdir(p):
                 out.append(p)
+    for p in ("~/Google Drive/My Drive", "~/Google Drive", "/Volumes/GoogleDrive/My Drive"):   # older Drive apps
+        p = os.path.expanduser(p)
+        if os.path.isdir(p) and p not in out and not any(o.startswith(p + "/") for o in out):
+            out.append(p)
     return out
 
 
@@ -94,11 +98,18 @@ class Hub:
         ok. The rest become suggestions, added by pasting their API Endpoint link."""
         confirmed = {d["key"] for d in self.catalog if d.get("confirmed")}
         if (self.s.setting("schema") or 1) < SCHEMA:
+            gone = []
             for d in self.s.datasets():
                 if d["key"] in confirmed:
                     self.s.update(d["key"], confirmed=True, **({} if d.get("check_status") == "ok" else {"check_status": "confirmed name"}))
-                elif not d.get("last_run_at") and d.get("check_status") != "ok":
-                    self.s.delete_dataset(d["key"])
+                elif not d.get("confirmed") and not d.get("rows_total") and d.get("check_status") != "ok" and d.get("last_status") != "ok":
+                    self.s.delete_dataset(d["key"])         # v1's guessed names, including the ones it ran and failed with no keys
+                    gone.append(d["key"])
+            if gone:
+                with self.s.lock, self.s.db() as c:
+                    q = ",".join("?" * len(gone))
+                    c.execute(f"delete from runs where dataset in ({q})", gone)
+                    c.execute(f"delete from alerts where dataset in ({q})", gone)
             self.s.set_setting("schema", SCHEMA)
         with self.s.lock, self.s.db() as c:            # v1 ran every dataset with no keys; those alerts are noise now
             c.execute("update alerts set seen=1 where msg like '%Keys missing%' or msg like '%No access token yet%'")
@@ -333,10 +344,17 @@ class Hub:
             nxt = (ls.replace(day=28) + dt.timedelta(days=4)).replace(day=1)
         return nxt.strftime("%Y-%m-%d %H:%M")
 
-    def due(self):
+    def due(self, unfinished=False):
+        """what the schedule should run now; with unfinished=True (the Start / Run what's due buttons) also every dataset
+        that has never pulled successfully, whatever the schedule says"""
         out = []
         for d in self.s.datasets():
-            if not d["enabled"] or d["paused"] or d["schedule"] in (None, "", "manual"):
+            if not d["enabled"] or d["paused"]:
+                continue
+            if unfinished and d.get("last_status") != "ok":
+                out.append(d["key"])
+                continue
+            if d["schedule"] in (None, "", "manual"):
                 continue
             slot = self.last_slot(d["schedule"])
             last = dt.datetime.strptime(d["last_run_at"], "%Y-%m-%d %H:%M:%S") if d.get("last_run_at") else None
@@ -591,7 +609,7 @@ class Handler(BaseHTTPRequestHandler):
         if p == "/api/run":
             if not keys.status(HUB.home)["_mode"]:
                 raise ValueError("Connect first: paste the Access Token on the Connection page.")
-            keys_ = b.get("keys") or ([b["key"]] if b.get("key") else HUB.due())
+            keys_ = b.get("keys") or ([b["key"]] if b.get("key") else HUB.due(unfinished=True))
             return {"ok": True, "queued": [k for k in keys_ if HUB.enqueue(k, b.get("trigger", "manual"))]}
         if p == "/api/pause":
             HUB.pause(b["key"])
