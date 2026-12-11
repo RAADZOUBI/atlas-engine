@@ -1,0 +1,14 @@
+{
+ "as_of": "2026-11-30",
+ "projects": 2076,
+ "confidence": {
+  "High": 1492,
+  "Medium": 584
+ },
+ "reading": {
+  "about fair": 1594,
+  "above fair": 332,
+  "below fair": 150
+ },
+ "median_gap": 0.0078
+}
