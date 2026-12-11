@@ -1,0 +1,2184 @@
+{
+ "ready": {
+  "signals": {
+   "AREA_FALL": {
+    "by_year": {
+     "2013": {
+      "n": 195,
+      "loss_rate": 0.082,
+      "auc_loss": null,
+      "rho_down": 0.026,
+      "rho_R3": 0.022
+     },
+     "2014": {
+      "n": 228,
+      "loss_rate": 0.228,
+      "auc_loss": 0.435,
+      "rho_down": 0.15,
+      "rho_R3": 0.205
+     },
+     "2015": {
+      "n": 224,
+      "loss_rate": 0.348,
+      "auc_loss": 0.403,
+      "rho_down": 0.093,
+      "rho_R3": 0.178
+     },
+     "2016": {
+      "n": 253,
+      "loss_rate": 0.632,
+      "auc_loss": 0.445,
+      "rho_down": 0.066,
+      "rho_R3": 0.171
+     },
+     "2017": {
+      "n": 296,
+      "loss_rate": 0.801,
+      "auc_loss": 0.509,
+      "rho_down": 0.03,
+      "rho_R3": 0.049
+     },
+     "2018": {
+      "n": 386,
+      "loss_rate": 0.505,
+      "auc_loss": 0.493,
+      "rho_down": 0.036,
+      "rho_R3": 0.083
+     },
+     "2019": {
+      "n": 444,
+      "loss_rate": 0.095,
+      "auc_loss": null,
+      "rho_down": -0.046,
+      "rho_R3": 0.063
+     },
+     "2020": {
+      "n": 475,
+      "loss_rate": 0.027,
+      "auc_loss": null,
+      "rho_down": 0.107,
+      "rho_R3": 0.202
+     },
+     "2021": {
+      "n": 664,
+      "loss_rate": 0.008,
+      "auc_loss": null,
+      "rho_down": 0.198,
+      "rho_R3": 0.275
+     },
+     "2022": {
+      "n": 834,
+      "loss_rate": 0.005,
+      "auc_loss": null,
+      "rho_down": 0.172,
+      "rho_R3": 0.229
+     },
+     "2023": {
+      "n": 1040,
+      "loss_rate": 0.036,
+      "auc_loss": null,
+      "rho_down": 0.161,
+      "rho_R3": 0.21
+     }
+    },
+    "chosen": false,
+    "coverage": 0.878
+   },
+   "PROJ_FALL": {
+    "by_year": {
+     "2011": {
+      "n": 38,
+      "loss_rate": 0.0,
+      "auc_loss": null,
+      "rho_down": -0.13,
+      "rho_R3": -0.165
+     },
+     "2012": {
+      "n": 103,
+      "loss_rate": 0.019,
+      "auc_loss": null,
+      "rho_down": 0.032,
+      "rho_R3": 0.022
+     },
+     "2013": {
+      "n": 207,
+      "loss_rate": 0.082,
+      "auc_loss": null,
+      "rho_down": 0.093,
+      "rho_R3": 0.122
+     },
+     "2014": {
+      "n": 246,
+      "loss_rate": 0.236,
+      "auc_loss": 0.37,
+      "rho_down": 0.094,
+      "rho_R3": 0.196
+     },
+     "2015": {
+      "n": 255,
+      "loss_rate": 0.353,
+      "auc_loss": 0.36,
+      "rho_down": 0.091,
+      "rho_R3": 0.237
+     },
+     "2016": {
+      "n": 287,
+      "loss_rate": 0.62,
+      "auc_loss": 0.527,
+      "rho_down": -0.173,
+      "rho_R3": -0.008
+     },
+     "2017": {
+      "n": 319,
+      "loss_rate": 0.803,
+      "auc_loss": 0.56,
+      "rho_down": -0.188,
+      "rho_R3": -0.094
+     },
+     "2018": {
+      "n": 419,
+      "loss_rate": 0.506,
+      "auc_loss": 0.495,
+      "rho_down": -0.08,
+      "rho_R3": 0.074
+     },
+     "2019": {
+      "n": 489,
+      "loss_rate": 0.1,
+      "auc_loss": 0.331,
+      "rho_down": 0.072,
+      "rho_R3": 0.284
+     },
+     "2020": {
+      "n": 524,
+      "loss_rate": 0.025,
+      "auc_loss": null,
+      "rho_down": 0.255,
+      "rho_R3": 0.387
+     },
+     "2021": {
+      "n": 703,
+      "loss_rate": 0.007,
+      "auc_loss": null,
+      "rho_down": 0.246,
+      "rho_R3": 0.33
+     },
+     "2022": {
+      "n": 866,
+      "loss_rate": 0.005,
+      "auc_loss": null,
+      "rho_down": 0.232,
+      "rho_R3": 0.302
+     },
+     "2023": {
+      "n": 1068,
+      "loss_rate": 0.036,
+      "auc_loss": null,
+      "rho_down": 0.217,
+      "rho_R3": 0.273
+     }
+    },
+    "chosen": false,
+    "coverage": 0.933
+   },
+   "VOL": {
+    "by_year": {
+     "2013": {
+      "n": 195,
+      "loss_rate": 0.082,
+      "auc_loss": null,
+      "rho_down": 0.197,
+      "rho_R3": 0.199
+     },
+     "2014": {
+      "n": 228,
+      "loss_rate": 0.228,
+      "auc_loss": 0.476,
+      "rho_down": -0.031,
+      "rho_R3": -0.001
+     },
+     "2015": {
+      "n": 224,
+      "loss_rate": 0.348,
+      "auc_loss": 0.367,
+      "rho_down": 0.159,
+      "rho_R3": 0.177
+     },
+     "2016": {
+      "n": 249,
+      "loss_rate": 0.635,
+      "auc_loss": 0.497,
+      "rho_down": -0.003,
+      "rho_R3": 0.066
+     },
+     "2017": {
+      "n": 296,
+      "loss_rate": 0.801,
+      "auc_loss": 0.517,
+      "rho_down": -0.014,
+      "rho_R3": 0.027
+     },
+     "2018": {
+      "n": 386,
+      "loss_rate": 0.505,
+      "auc_loss": 0.473,
+      "rho_down": 0.059,
+      "rho_R3": 0.115
+     },
+     "2019": {
+      "n": 444,
+      "loss_rate": 0.095,
+      "auc_loss": null,
+      "rho_down": -0.059,
+      "rho_R3": 0.025
+     },
+     "2020": {
+      "n": 475,
+      "loss_rate": 0.027,
+      "auc_loss": null,
+      "rho_down": -0.113,
+      "rho_R3": -0.012
+     },
+     "2021": {
+      "n": 664,
+      "loss_rate": 0.008,
+      "auc_loss": null,
+      "rho_down": 0.301,
+      "rho_R3": 0.325
+     },
+     "2022": {
+      "n": 827,
+      "loss_rate": 0.005,
+      "auc_loss": null,
+      "rho_down": 0.154,
+      "rho_R3": 0.149
+     },
+     "2023": {
+      "n": 1031,
+      "loss_rate": 0.036,
+      "auc_loss": null,
+      "rho_down": 0.078,
+      "rho_R3": 0.089
+     }
+    },
+    "chosen": false,
+    "coverage": 0.873
+   },
+   "BETA": {
+    "by_year": {
+     "2014": {
+      "n": 221,
+      "loss_rate": 0.235,
+      "auc_loss": 0.567,
+      "rho_down": -0.151,
+      "rho_R3": -0.168
+     },
+     "2015": {
+      "n": 224,
+      "loss_rate": 0.348,
+      "auc_loss": 0.493,
+      "rho_down": 0.056,
+      "rho_R3": -0.025
+     },
+     "2016": {
+      "n": 239,
+      "loss_rate": 0.644,
+      "auc_loss": 0.533,
+      "rho_down": 0.005,
+      "rho_R3": -0.009
+     },
+     "2017": {
+      "n": 251,
+      "loss_rate": 0.813,
+      "auc_loss": 0.53,
+      "rho_down": -0.008,
+      "rho_R3": -0.069
+     },
+     "2018": {
+      "n": 370,
+      "loss_rate": 0.522,
+      "auc_loss": 0.48,
+      "rho_down": 0.068,
+      "rho_R3": 0.083
+     },
+     "2019": {
+      "n": 406,
+      "loss_rate": 0.094,
+      "auc_loss": null,
+      "rho_down": 0.21,
+      "rho_R3": 0.184
+     },
+     "2020": {
+      "n": 435,
+      "loss_rate": 0.028,
+      "auc_loss": null,
+      "rho_down": 0.193,
+      "rho_R3": 0.187
+     },
+     "2021": {
+      "n": 602,
+      "loss_rate": 0.008,
+      "auc_loss": null,
+      "rho_down": 0.113,
+      "rho_R3": 0.112
+     },
+     "2022": {
+      "n": 822,
+      "loss_rate": 0.005,
+      "auc_loss": null,
+      "rho_down": 0.143,
+      "rho_R3": 0.15
+     },
+     "2023": {
+      "n": 1014,
+      "loss_rate": 0.036,
+      "auc_loss": null,
+      "rho_down": 0.036,
+      "rho_R3": 0.031
+     }
+    },
+    "chosen": false,
+    "coverage": 0.83
+   },
+   "RUNUP": {
+    "by_year": {
+     "2013": {
+      "n": 195,
+      "loss_rate": 0.082,
+      "auc_loss": null,
+      "rho_down": 0.13,
+      "rho_R3": 0.106
+     },
+     "2014": {
+      "n": 228,
+      "loss_rate": 0.228,
+      "auc_loss": 0.608,
+      "rho_down": -0.202,
+      "rho_R3": -0.271
+     },
+     "2015": {
+      "n": 224,
+      "loss_rate": 0.348,
+      "auc_loss": 0.512,
+      "rho_down": 0.033,
+      "rho_R3": -0.062
+     },
+     "2016": {
+      "n": 253,
+      "loss_rate": 0.632,
+      "auc_loss": 0.53,
+      "rho_down": -0.034,
+      "rho_R3": -0.031
+     },
+     "2017": {
+      "n": 296,
+      "loss_rate": 0.801,
+      "auc_loss": 0.464,
+      "rho_down": -0.044,
+      "rho_R3": 0.035
+     },
+     "2018": {
+      "n": 386,
+      "loss_rate": 0.505,
+      "auc_loss": 0.461,
+      "rho_down": 0.018,
+      "rho_R3": 0.055
+     },
+     "2019": {
+      "n": 444,
+      "loss_rate": 0.095,
+      "auc_loss": null,
+      "rho_down": 0.012,
+      "rho_R3": -0.068
+     },
+     "2020": {
+      "n": 475,
+      "loss_rate": 0.027,
+      "auc_loss": null,
+      "rho_down": -0.034,
+      "rho_R3": -0.153
+     },
+     "2021": {
+      "n": 664,
+      "loss_rate": 0.008,
+      "auc_loss": null,
+      "rho_down": 0.008,
+      "rho_R3": -0.099
+     },
+     "2022": {
+      "n": 834,
+      "loss_rate": 0.005,
+      "auc_loss": null,
+      "rho_down": -0.086,
+      "rho_R3": -0.158
+     },
+     "2023": {
+      "n": 1040,
+      "loss_rate": 0.036,
+      "auc_loss": null,
+      "rho_down": -0.082,
+      "rho_R3": -0.148
+     }
+    },
+    "chosen": false,
+    "coverage": 0.878
+   },
+   "PIPE": {
+    "by_year": {
+     "2011": {
+      "n": 50,
+      "loss_rate": 0.0,
+      "auc_loss": null,
+      "rho_down": 0.317,
+      "rho_R3": 0.445
+     },
+     "2012": {
+      "n": 138,
+      "loss_rate": 0.043,
+      "auc_loss": null,
+      "rho_down": -0.231,
+      "rho_R3": -0.274
+     },
+     "2013": {
+      "n": 197,
+      "loss_rate": 0.086,
+      "auc_loss": null,
+      "rho_down": -0.193,
+      "rho_R3": -0.222
+     },
+     "2014": {
+      "n": 248,
+      "loss_rate": 0.21,
+      "auc_loss": 0.534,
+      "rho_down": -0.022,
+      "rho_R3": -0.028
+     },
+     "2015": {
+      "n": 261,
+      "loss_rate": 0.345,
+      "auc_loss": 0.613,
+      "rho_down": -0.143,
+      "rho_R3": -0.245
+     },
+     "2016": {
+      "n": 278,
+      "loss_rate": 0.601,
+      "auc_loss": 0.522,
+      "rho_down": 0.076,
+      "rho_R3": -0.101
+     },
+     "2017": {
+      "n": 326,
+      "loss_rate": 0.788,
+      "auc_loss": 0.413,
+      "rho_down": 0.193,
+      "rho_R3": 0.074
+     },
+     "2018": {
+      "n": 420,
+      "loss_rate": 0.514,
+      "auc_loss": 0.462,
+      "rho_down": 0.147,
+      "rho_R3": 0.033
+     },
+     "2019": {
+      "n": 513,
+      "loss_rate": 0.113,
+      "auc_loss": 0.622,
+      "rho_down": 0.067,
+      "rho_R3": -0.217
+     },
+     "2020": {
+      "n": 517,
+      "loss_rate": 0.027,
+      "auc_loss": null,
+      "rho_down": -0.135,
+      "rho_R3": -0.238
+     },
+     "2021": {
+      "n": 674,
+      "loss_rate": 0.007,
+      "auc_loss": null,
+      "rho_down": -0.258,
+      "rho_R3": -0.303
+     },
+     "2022": {
+      "n": 848,
+      "loss_rate": 0.005,
+      "auc_loss": null,
+      "rho_down": -0.258,
+      "rho_R3": -0.296
+     },
+     "2023": {
+      "n": 1052,
+      "loss_rate": 0.041,
+      "auc_loss": null,
+      "rho_down": -0.201,
+      "rho_R3": -0.194
+     }
+    },
+    "chosen": true,
+    "coverage": 0.953
+   },
+   "OFFSHARE": {
+    "by_year": {
+     "2011": {
+      "n": 50,
+      "loss_rate": 0.0,
+      "auc_loss": null,
+      "rho_down": -0.163,
+      "rho_R3": -0.275
+     },
+     "2012": {
+      "n": 154,
+      "loss_rate": 0.039,
+      "auc_loss": null,
+      "rho_down": -0.054,
+      "rho_R3": -0.129
+     },
+     "2013": {
+      "n": 218,
+      "loss_rate": 0.078,
+      "auc_loss": null,
+      "rho_down": -0.207,
+      "rho_R3": -0.292
+     },
+     "2014": {
+      "n": 277,
+      "loss_rate": 0.224,
+      "auc_loss": 0.614,
+      "rho_down": -0.164,
+      "rho_R3": -0.243
+     },
+     "2015": {
+      "n": 284,
+      "loss_rate": 0.342,
+      "auc_loss": 0.675,
+      "rho_down": -0.152,
+      "rho_R3": -0.326
+     },
+     "2016": {
+      "n": 309,
+      "loss_rate": 0.605,
+      "auc_loss": 0.472,
+      "rho_down": 0.123,
+      "rho_R3": -0.009
+     },
+     "2017": {
+      "n": 348,
+      "loss_rate": 0.79,
+      "auc_loss": 0.384,
+      "rho_down": 0.213,
+      "rho_R3": 0.092
+     },
+     "2018": {
+      "n": 440,
+      "loss_rate": 0.5,
+      "auc_loss": 0.488,
+      "rho_down": 0.037,
+      "rho_R3": -0.048
+     },
+     "2019": {
+      "n": 545,
+      "loss_rate": 0.112,
+      "auc_loss": 0.573,
+      "rho_down": 0.025,
+      "rho_R3": -0.25
+     },
+     "2020": {
+      "n": 552,
+      "loss_rate": 0.025,
+      "auc_loss": null,
+      "rho_down": -0.212,
+      "rho_R3": -0.313
+     },
+     "2021": {
+      "n": 710,
+      "loss_rate": 0.007,
+      "auc_loss": null,
+      "rho_down": -0.123,
+      "rho_R3": -0.161
+     },
+     "2022": {
+      "n": 885,
+      "loss_rate": 0.005,
+      "auc_loss": null,
+      "rho_down": -0.267,
+      "rho_R3": -0.339
+     },
+     "2023": {
+      "n": 1083,
+      "loss_rate": 0.04,
+      "auc_loss": null,
+      "rho_down": -0.226,
+      "rho_R3": -0.239
+     }
+    },
+    "chosen": true,
+    "coverage": 1.0
+   },
+   "THIN": {
+    "by_year": {
+     "2011": {
+      "n": 50,
+      "loss_rate": 0.0,
+      "auc_loss": null,
+      "rho_down": 0.373,
+      "rho_R3": 0.332
+     },
+     "2012": {
+      "n": 154,
+      "loss_rate": 0.039,
+      "auc_loss": null,
+      "rho_down": 0.047,
+      "rho_R3": 0.014
+     },
+     "2013": {
+      "n": 218,
+      "loss_rate": 0.078,
+      "auc_loss": null,
+      "rho_down": -0.051,
+      "rho_R3": -0.064
+     },
+     "2014": {
+      "n": 277,
+      "loss_rate": 0.224,
+      "auc_loss": 0.489,
+      "rho_down": -0.011,
+      "rho_R3": -0.011
+     },
+     "2015": {
+      "n": 284,
+      "loss_rate": 0.342,
+      "auc_loss": 0.482,
+      "rho_down": -0.01,
+      "rho_R3": 0.015
+     },
+     "2016": {
+      "n": 309,
+      "loss_rate": 0.605,
+      "auc_loss": 0.523,
+      "rho_down": -0.138,
+      "rho_R3": -0.043
+     },
+     "2017": {
+      "n": 348,
+      "loss_rate": 0.79,
+      "auc_loss": 0.529,
+      "rho_down": -0.193,
+      "rho_R3": -0.121
+     },
+     "2018": {
+      "n": 440,
+      "loss_rate": 0.5,
+      "auc_loss": 0.523,
+      "rho_down": -0.163,
+      "rho_R3": -0.027
+     },
+     "2019": {
+      "n": 545,
+      "loss_rate": 0.112,
+      "auc_loss": 0.484,
+      "rho_down": -0.131,
+      "rho_R3": 0.076
+     },
+     "2020": {
+      "n": 552,
+      "loss_rate": 0.025,
+      "auc_loss": null,
+      "rho_down": 0.028,
+      "rho_R3": 0.1
+     },
+     "2021": {
+      "n": 710,
+      "loss_rate": 0.007,
+      "auc_loss": null,
+      "rho_down": 0.0,
+      "rho_R3": 0.053
+     },
+     "2022": {
+      "n": 885,
+      "loss_rate": 0.005,
+      "auc_loss": null,
+      "rho_down": 0.219,
+      "rho_R3": 0.298
+     },
+     "2023": {
+      "n": 1083,
+      "loss_rate": 0.04,
+      "auc_loss": null,
+      "rho_down": 0.266,
+      "rho_R3": 0.335
+     }
+    },
+    "chosen": false,
+    "coverage": 1.0
+   },
+   "LOW_RET": {
+    "by_year": {
+     "2011": {
+      "n": 50,
+      "loss_rate": 0.0,
+      "auc_loss": null,
+      "rho_down": -0.508,
+      "rho_R3": -0.589
+     },
+     "2012": {
+      "n": 154,
+      "loss_rate": 0.039,
+      "auc_loss": null,
+      "rho_down": -0.661,
+      "rho_R3": -0.731
+     },
+     "2013": {
+      "n": 218,
+      "loss_rate": 0.078,
+      "auc_loss": null,
+      "rho_down": -0.685,
+      "rho_R3": -0.748
+     },
+     "2014": {
+      "n": 277,
+      "loss_rate": 0.224,
+      "auc_loss": 0.729,
+      "rho_down": -0.501,
+      "rho_R3": -0.624
+     },
+     "2015": {
+      "n": 284,
+      "loss_rate": 0.342,
+      "auc_loss": 0.727,
+      "rho_down": -0.27,
+      "rho_R3": -0.513
+     },
+     "2016": {
+      "n": 309,
+      "loss_rate": 0.605,
+      "auc_loss": 0.664,
+      "rho_down": -0.093,
+      "rho_R3": -0.346
+     },
+     "2017": {
+      "n": 348,
+      "loss_rate": 0.79,
+      "auc_loss": 0.496,
+      "rho_down": 0.19,
+      "rho_R3": -0.01
+     },
+     "2018": {
+      "n": 440,
+      "loss_rate": 0.5,
+      "auc_loss": 0.471,
+      "rho_down": 0.22,
+      "rho_R3": -0.019
+     },
+     "2019": {
+      "n": 545,
+      "loss_rate": 0.112,
+      "auc_loss": 0.668,
+      "rho_down": 0.11,
+      "rho_R3": -0.236
+     },
+     "2020": {
+      "n": 552,
+      "loss_rate": 0.025,
+      "auc_loss": null,
+      "rho_down": -0.202,
+      "rho_R3": -0.37
+     },
+     "2021": {
+      "n": 710,
+      "loss_rate": 0.007,
+      "auc_loss": null,
+      "rho_down": -0.356,
+      "rho_R3": -0.47
+     },
+     "2022": {
+      "n": 885,
+      "loss_rate": 0.005,
+      "auc_loss": null,
+      "rho_down": -0.358,
+      "rho_R3": -0.477
+     },
+     "2023": {
+      "n": 1083,
+      "loss_rate": 0.04,
+      "auc_loss": null,
+      "rho_down": -0.374,
+      "rho_R3": -0.489
+     }
+    },
+    "chosen": false,
+    "coverage": 1.0
+   }
+  },
+  "chosen": [
+   "PIPE",
+   "OFFSHARE"
+  ],
+  "risk_by_year": {
+   "2011": {
+    "n": 50,
+    "loss_rate": 0.0,
+    "auc_loss": null,
+    "rho_down": 0.198,
+    "rho_R3": 0.219
+   },
+   "2012": {
+    "n": 154,
+    "loss_rate": 0.039,
+    "auc_loss": null,
+    "rho_down": -0.164,
+    "rho_R3": -0.235
+   },
+   "2013": {
+    "n": 218,
+    "loss_rate": 0.078,
+    "auc_loss": null,
+    "rho_down": -0.21,
+    "rho_R3": -0.271
+   },
+   "2014": {
+    "n": 277,
+    "loss_rate": 0.224,
+    "auc_loss": 0.588,
+    "rho_down": -0.1,
+    "rho_R3": -0.148
+   },
+   "2015": {
+    "n": 284,
+    "loss_rate": 0.342,
+    "auc_loss": 0.685,
+    "rho_down": -0.168,
+    "rho_R3": -0.346
+   },
+   "2016": {
+    "n": 309,
+    "loss_rate": 0.605,
+    "auc_loss": 0.487,
+    "rho_down": 0.127,
+    "rho_R3": -0.029
+   },
+   "2017": {
+    "n": 348,
+    "loss_rate": 0.79,
+    "auc_loss": 0.402,
+    "rho_down": 0.177,
+    "rho_R3": 0.06
+   },
+   "2018": {
+    "n": 440,
+    "loss_rate": 0.5,
+    "auc_loss": 0.48,
+    "rho_down": 0.095,
+    "rho_R3": -0.023
+   },
+   "2019": {
+    "n": 545,
+    "loss_rate": 0.112,
+    "auc_loss": 0.594,
+    "rho_down": 0.009,
+    "rho_R3": -0.262
+   },
+   "2020": {
+    "n": 552,
+    "loss_rate": 0.025,
+    "auc_loss": null,
+    "rho_down": -0.221,
+    "rho_R3": -0.328
+   },
+   "2021": {
+    "n": 710,
+    "loss_rate": 0.007,
+    "auc_loss": null,
+    "rho_down": -0.202,
+    "rho_R3": -0.25
+   },
+   "2022": {
+    "n": 885,
+    "loss_rate": 0.005,
+    "auc_loss": null,
+    "rho_down": -0.269,
+    "rho_R3": -0.324
+   },
+   "2023": {
+    "n": 1083,
+    "loss_rate": 0.04,
+    "auc_loss": null,
+    "rho_down": -0.24,
+    "rho_R3": -0.242
+   }
+  },
+  "pass_test_years": false,
+  "adds_to_return": {
+   "2014": {
+    "top_half_high_risk_loss": 0.111,
+    "n_hi": 45,
+    "top_half_rest_loss": 0.096,
+    "n_rest": 94,
+    "high_risk_median_R3": 0.19,
+    "rest_median_R3": 0.209
+   },
+   "2015": {
+    "top_half_high_risk_loss": 0.2,
+    "n_hi": 30,
+    "top_half_rest_loss": 0.161,
+    "n_rest": 112,
+    "high_risk_median_R3": 0.099,
+    "rest_median_R3": 0.121
+   },
+   "2016": {
+    "top_half_high_risk_loss": 0.522,
+    "n_hi": 23,
+    "top_half_rest_loss": 0.515,
+    "n_rest": 132,
+    "high_risk_median_R3": -0.0,
+    "rest_median_R3": -0.004
+   },
+   "2017": {
+    "top_half_high_risk_loss": 0.779,
+    "n_hi": 68,
+    "top_half_rest_loss": 0.811,
+    "n_rest": 106,
+    "high_risk_median_R3": -0.107,
+    "rest_median_R3": -0.133
+   },
+   "2018": {
+    "top_half_high_risk_loss": 0.543,
+    "n_hi": 81,
+    "top_half_rest_loss": 0.54,
+    "n_rest": 139,
+    "high_risk_median_R3": -0.012,
+    "rest_median_R3": -0.014
+   }
+  },
+  "falling_market_by_level": {
+   "Low": {
+    "n": 543,
+    "loss_rate": 0.506,
+    "median_P3": -0.219,
+    "worst_tenth_P3": -0.41
+   },
+   "Medium": {
+    "n": 555,
+    "loss_rate": 0.488,
+    "median_P3": -0.195,
+    "worst_tenth_P3": -0.372
+   },
+   "High": {
+    "n": 560,
+    "loss_rate": 0.527,
+    "median_P3": -0.17,
+    "worst_tenth_P3": -0.407
+   }
+  },
+  "rising_market_by_level": {
+   "Low": {
+    "n": 1276,
+    "median_R3": 0.609,
+    "loss_rate": 0.027
+   },
+   "Medium": {
+    "n": 1211,
+    "median_R3": 0.53,
+    "loss_rate": 0.029
+   },
+   "High": {
+    "n": 1288,
+    "median_R3": 0.419,
+    "loss_rate": 0.045
+   }
+  }
+ },
+ "offplan": {
+  "signals": {
+   "AREA_FALL": {
+    "by_year": {
+     "2013": {
+      "n": 66,
+      "loss_rate": 0.091,
+      "auc_loss": null,
+      "rho_down": 0.514,
+      "rho_R3": 0.464
+     },
+     "2014": {
+      "n": 74,
+      "loss_rate": 0.392,
+      "auc_loss": 0.367,
+      "rho_down": 0.383,
+      "rho_R3": 0.372
+     },
+     "2015": {
+      "n": 76,
+      "loss_rate": 0.513,
+      "auc_loss": 0.308,
+      "rho_down": 0.062,
+      "rho_R3": 0.25
+     },
+     "2016": {
+      "n": 96,
+      "loss_rate": 0.573,
+      "auc_loss": 0.492,
+      "rho_down": -0.022,
+      "rho_R3": 0.079
+     },
+     "2017": {
+      "n": 117,
+      "loss_rate": 0.718,
+      "auc_loss": 0.554,
+      "rho_down": 0.013,
+      "rho_R3": 0.023
+     },
+     "2018": {
+      "n": 136,
+      "loss_rate": 0.515,
+      "auc_loss": 0.453,
+      "rho_down": 0.121,
+      "rho_R3": 0.124
+     },
+     "2019": {
+      "n": 166,
+      "loss_rate": 0.181,
+      "auc_loss": 0.54,
+      "rho_down": -0.022,
+      "rho_R3": -0.02
+     },
+     "2020": {
+      "n": 169,
+      "loss_rate": 0.041,
+      "auc_loss": null,
+      "rho_down": 0.091,
+      "rho_R3": 0.152
+     },
+     "2021": {
+      "n": 218,
+      "loss_rate": 0.014,
+      "auc_loss": null,
+      "rho_down": 0.35,
+      "rho_R3": 0.358
+     },
+     "2022": {
+      "n": 296,
+      "loss_rate": 0.01,
+      "auc_loss": null,
+      "rho_down": 0.193,
+      "rho_R3": 0.131
+     },
+     "2023": {
+      "n": 440,
+      "loss_rate": 0.08,
+      "auc_loss": null,
+      "rho_down": -0.059,
+      "rho_R3": -0.133
+     }
+    },
+    "chosen": false,
+    "coverage": 0.717
+   },
+   "PROJ_FALL": {
+    "by_year": {
+     "2011": {
+      "n": 40,
+      "loss_rate": 0.025,
+      "auc_loss": null,
+      "rho_down": 0.387,
+      "rho_R3": 0.37
+     },
+     "2012": {
+      "n": 30,
+      "loss_rate": 0.067,
+      "auc_loss": null,
+      "rho_down": 0.36,
+      "rho_R3": 0.387
+     },
+     "2013": {
+      "n": 70,
+      "loss_rate": 0.114,
+      "auc_loss": 0.369,
+      "rho_down": 0.39,
+      "rho_R3": 0.403
+     },
+     "2014": {
+      "n": 82,
+      "loss_rate": 0.39,
+      "auc_loss": 0.351,
+      "rho_down": 0.308,
+      "rho_R3": 0.314
+     },
+     "2015": {
+      "n": 87,
+      "loss_rate": 0.483,
+      "auc_loss": 0.298,
+      "rho_down": 0.125,
+      "rho_R3": 0.284
+     },
+     "2016": {
+      "n": 116,
+      "loss_rate": 0.578,
+      "auc_loss": 0.447,
+      "rho_down": 0.002,
+      "rho_R3": 0.155
+     },
+     "2017": {
+      "n": 134,
+      "loss_rate": 0.724,
+      "auc_loss": 0.531,
+      "rho_down": -0.029,
+      "rho_R3": -0.013
+     },
+     "2018": {
+      "n": 158,
+      "loss_rate": 0.513,
+      "auc_loss": 0.487,
+      "rho_down": 0.061,
+      "rho_R3": 0.063
+     },
+     "2019": {
+      "n": 197,
+      "loss_rate": 0.173,
+      "auc_loss": 0.549,
+      "rho_down": -0.015,
+      "rho_R3": 0.028
+     },
+     "2020": {
+      "n": 200,
+      "loss_rate": 0.035,
+      "auc_loss": null,
+      "rho_down": 0.143,
+      "rho_R3": 0.248
+     },
+     "2021": {
+      "n": 233,
+      "loss_rate": 0.013,
+      "auc_loss": null,
+      "rho_down": 0.217,
+      "rho_R3": 0.24
+     },
+     "2022": {
+      "n": 307,
+      "loss_rate": 0.01,
+      "auc_loss": null,
+      "rho_down": 0.12,
+      "rho_R3": 0.048
+     },
+     "2023": {
+      "n": 447,
+      "loss_rate": 0.078,
+      "auc_loss": null,
+      "rho_down": -0.112,
+      "rho_R3": -0.206
+     }
+    },
+    "chosen": false,
+    "coverage": 0.773
+   },
+   "VOL": {
+    "by_year": {
+     "2013": {
+      "n": 66,
+      "loss_rate": 0.091,
+      "auc_loss": null,
+      "rho_down": 0.378,
+      "rho_R3": 0.234
+     },
+     "2014": {
+      "n": 74,
+      "loss_rate": 0.392,
+      "auc_loss": 0.488,
+      "rho_down": 0.146,
+      "rho_R3": 0.055
+     },
+     "2015": {
+      "n": 76,
+      "loss_rate": 0.513,
+      "auc_loss": 0.45,
+      "rho_down": 0.173,
+      "rho_R3": 0.118
+     },
+     "2016": {
+      "n": 95,
+      "loss_rate": 0.579,
+      "auc_loss": 0.53,
+      "rho_down": -0.013,
+      "rho_R3": 0.047
+     },
+     "2017": {
+      "n": 117,
+      "loss_rate": 0.718,
+      "auc_loss": 0.478,
+      "rho_down": 0.116,
+      "rho_R3": 0.154
+     },
+     "2018": {
+      "n": 136,
+      "loss_rate": 0.515,
+      "auc_loss": 0.351,
+      "rho_down": 0.254,
+      "rho_R3": 0.277
+     },
+     "2019": {
+      "n": 166,
+      "loss_rate": 0.181,
+      "auc_loss": 0.527,
+      "rho_down": 0.006,
+      "rho_R3": -0.009
+     },
+     "2020": {
+      "n": 169,
+      "loss_rate": 0.041,
+      "auc_loss": null,
+      "rho_down": -0.177,
+      "rho_R3": -0.08
+     },
+     "2021": {
+      "n": 218,
+      "loss_rate": 0.014,
+      "auc_loss": null,
+      "rho_down": 0.413,
+      "rho_R3": 0.428
+     },
+     "2022": {
+      "n": 293,
+      "loss_rate": 0.01,
+      "auc_loss": null,
+      "rho_down": 0.19,
+      "rho_R3": 0.076
+     },
+     "2023": {
+      "n": 430,
+      "loss_rate": 0.081,
+      "auc_loss": null,
+      "rho_down": -0.061,
+      "rho_R3": -0.159
+     }
+    },
+    "chosen": false,
+    "coverage": 0.709
+   },
+   "BETA": {
+    "by_year": {
+     "2014": {
+      "n": 73,
+      "loss_rate": 0.397,
+      "auc_loss": 0.617,
+      "rho_down": -0.076,
+      "rho_R3": -0.223
+     },
+     "2015": {
+      "n": 76,
+      "loss_rate": 0.513,
+      "auc_loss": 0.57,
+      "rho_down": 0.087,
+      "rho_R3": -0.097
+     },
+     "2016": {
+      "n": 91,
+      "loss_rate": 0.56,
+      "auc_loss": 0.52,
+      "rho_down": 0.014,
+      "rho_R3": 0.022
+     },
+     "2017": {
+      "n": 97,
+      "loss_rate": 0.722,
+      "auc_loss": 0.432,
+      "rho_down": 0.263,
+      "rho_R3": 0.24
+     },
+     "2018": {
+      "n": 130,
+      "loss_rate": 0.523,
+      "auc_loss": 0.327,
+      "rho_down": 0.3,
+      "rho_R3": 0.318
+     },
+     "2019": {
+      "n": 140,
+      "loss_rate": 0.2,
+      "auc_loss": 0.415,
+      "rho_down": 0.345,
+      "rho_R3": 0.25
+     },
+     "2020": {
+      "n": 141,
+      "loss_rate": 0.043,
+      "auc_loss": null,
+      "rho_down": 0.259,
+      "rho_R3": 0.2
+     },
+     "2021": {
+      "n": 164,
+      "loss_rate": 0.018,
+      "auc_loss": null,
+      "rho_down": 0.097,
+      "rho_R3": 0.053
+     },
+     "2022": {
+      "n": 293,
+      "loss_rate": 0.01,
+      "auc_loss": null,
+      "rho_down": 0.217,
+      "rho_R3": 0.116
+     },
+     "2023": {
+      "n": 420,
+      "loss_rate": 0.081,
+      "auc_loss": null,
+      "rho_down": -0.012,
+      "rho_R3": -0.113
+     }
+    },
+    "chosen": false,
+    "coverage": 0.667
+   },
+   "RUNUP": {
+    "by_year": {
+     "2013": {
+      "n": 66,
+      "loss_rate": 0.091,
+      "auc_loss": null,
+      "rho_down": -0.053,
+      "rho_R3": -0.214
+     },
+     "2014": {
+      "n": 74,
+      "loss_rate": 0.392,
+      "auc_loss": 0.685,
+      "rho_down": -0.224,
+      "rho_R3": -0.411
+     },
+     "2015": {
+      "n": 76,
+      "loss_rate": 0.513,
+      "auc_loss": 0.622,
+      "rho_down": 0.063,
+      "rho_R3": -0.17
+     },
+     "2016": {
+      "n": 96,
+      "loss_rate": 0.573,
+      "auc_loss": 0.507,
+      "rho_down": 0.141,
+      "rho_R3": 0.097
+     },
+     "2017": {
+      "n": 117,
+      "loss_rate": 0.718,
+      "auc_loss": 0.454,
+      "rho_down": 0.006,
+      "rho_R3": 0.065
+     },
+     "2018": {
+      "n": 136,
+      "loss_rate": 0.515,
+      "auc_loss": 0.513,
+      "rho_down": -0.087,
+      "rho_R3": -0.067
+     },
+     "2019": {
+      "n": 166,
+      "loss_rate": 0.181,
+      "auc_loss": 0.481,
+      "rho_down": -0.06,
+      "rho_R3": -0.031
+     },
+     "2020": {
+      "n": 169,
+      "loss_rate": 0.041,
+      "auc_loss": null,
+      "rho_down": -0.045,
+      "rho_R3": -0.133
+     },
+     "2021": {
+      "n": 218,
+      "loss_rate": 0.014,
+      "auc_loss": null,
+      "rho_down": -0.185,
+      "rho_R3": -0.22
+     },
+     "2022": {
+      "n": 296,
+      "loss_rate": 0.01,
+      "auc_loss": null,
+      "rho_down": -0.074,
+      "rho_R3": -0.105
+     },
+     "2023": {
+      "n": 440,
+      "loss_rate": 0.08,
+      "auc_loss": null,
+      "rho_down": -0.025,
+      "rho_R3": -0.143
+     }
+    },
+    "chosen": false,
+    "coverage": 0.717
+   },
+   "PIPE": {
+    "by_year": {
+     "2009": {
+      "n": 65,
+      "loss_rate": 0.492,
+      "auc_loss": 0.549,
+      "rho_down": 0.066,
+      "rho_R3": 0.052
+     },
+     "2010": {
+      "n": 74,
+      "loss_rate": 0.338,
+      "auc_loss": 0.674,
+      "rho_down": -0.379,
+      "rho_R3": -0.438
+     },
+     "2011": {
+      "n": 60,
+      "loss_rate": 0.117,
+      "auc_loss": 0.817,
+      "rho_down": -0.255,
+      "rho_R3": -0.245
+     },
+     "2012": {
+      "n": 59,
+      "loss_rate": 0.085,
+      "auc_loss": null,
+      "rho_down": -0.334,
+      "rho_R3": -0.33
+     },
+     "2013": {
+      "n": 71,
+      "loss_rate": 0.085,
+      "auc_loss": null,
+      "rho_down": -0.205,
+      "rho_R3": -0.14
+     },
+     "2014": {
+      "n": 98,
+      "loss_rate": 0.398,
+      "auc_loss": 0.672,
+      "rho_down": -0.315,
+      "rho_R3": -0.278
+     },
+     "2015": {
+      "n": 94,
+      "loss_rate": 0.479,
+      "auc_loss": 0.614,
+      "rho_down": -0.141,
+      "rho_R3": -0.246
+     },
+     "2016": {
+      "n": 129,
+      "loss_rate": 0.543,
+      "auc_loss": 0.472,
+      "rho_down": 0.177,
+      "rho_R3": -0.028
+     },
+     "2017": {
+      "n": 160,
+      "loss_rate": 0.706,
+      "auc_loss": 0.412,
+      "rho_down": 0.175,
+      "rho_R3": 0.06
+     },
+     "2018": {
+      "n": 208,
+      "loss_rate": 0.519,
+      "auc_loss": 0.568,
+      "rho_down": 0.113,
+      "rho_R3": -0.049
+     },
+     "2019": {
+      "n": 240,
+      "loss_rate": 0.196,
+      "auc_loss": 0.555,
+      "rho_down": -0.038,
+      "rho_R3": -0.23
+     },
+     "2020": {
+      "n": 212,
+      "loss_rate": 0.033,
+      "auc_loss": null,
+      "rho_down": -0.159,
+      "rho_R3": -0.261
+     },
+     "2021": {
+      "n": 230,
+      "loss_rate": 0.013,
+      "auc_loss": null,
+      "rho_down": -0.419,
+      "rho_R3": -0.445
+     },
+     "2022": {
+      "n": 320,
+      "loss_rate": 0.009,
+      "auc_loss": null,
+      "rho_down": -0.259,
+      "rho_R3": -0.22
+     },
+     "2023": {
+      "n": 463,
+      "loss_rate": 0.086,
+      "auc_loss": null,
+      "rho_down": -0.048,
+      "rho_R3": -0.005
+     }
+    },
+    "chosen": true,
+    "coverage": 0.884
+   },
+   "OFFSHARE": {
+    "by_year": {
+     "2009": {
+      "n": 108,
+      "loss_rate": 0.556,
+      "auc_loss": 0.566,
+      "rho_down": -0.05,
+      "rho_R3": -0.059
+     },
+     "2010": {
+      "n": 102,
+      "loss_rate": 0.353,
+      "auc_loss": 0.419,
+      "rho_down": 0.088,
+      "rho_R3": 0.055
+     },
+     "2011": {
+      "n": 69,
+      "loss_rate": 0.174,
+      "auc_loss": 0.839,
+      "rho_down": -0.384,
+      "rho_R3": -0.388
+     },
+     "2012": {
+      "n": 67,
+      "loss_rate": 0.119,
+      "auc_loss": 0.629,
+      "rho_down": -0.382,
+      "rho_R3": -0.403
+     },
+     "2013": {
+      "n": 98,
+      "loss_rate": 0.102,
+      "auc_loss": 0.499,
+      "rho_down": -0.073,
+      "rho_R3": -0.143
+     },
+     "2014": {
+      "n": 124,
+      "loss_rate": 0.419,
+      "auc_loss": 0.674,
+      "rho_down": -0.206,
+      "rho_R3": -0.276
+     },
+     "2015": {
+      "n": 126,
+      "loss_rate": 0.5,
+      "auc_loss": 0.638,
+      "rho_down": -0.003,
+      "rho_R3": -0.21
+     },
+     "2016": {
+      "n": 158,
+      "loss_rate": 0.57,
+      "auc_loss": 0.489,
+      "rho_down": 0.165,
+      "rho_R3": -0.004
+     },
+     "2017": {
+      "n": 187,
+      "loss_rate": 0.701,
+      "auc_loss": 0.421,
+      "rho_down": 0.325,
+      "rho_R3": 0.205
+     },
+     "2018": {
+      "n": 228,
+      "loss_rate": 0.496,
+      "auc_loss": 0.515,
+      "rho_down": 0.223,
+      "rho_R3": 0.043
+     },
+     "2019": {
+      "n": 258,
+      "loss_rate": 0.19,
+      "auc_loss": 0.509,
+      "rho_down": 0.068,
+      "rho_R3": -0.161
+     },
+     "2020": {
+      "n": 227,
+      "loss_rate": 0.031,
+      "auc_loss": null,
+      "rho_down": 0.08,
+      "rho_R3": -0.077
+     },
+     "2021": {
+      "n": 241,
+      "loss_rate": 0.012,
+      "auc_loss": null,
+      "rho_down": -0.135,
+      "rho_R3": -0.206
+     },
+     "2022": {
+      "n": 328,
+      "loss_rate": 0.012,
+      "auc_loss": null,
+      "rho_down": -0.118,
+      "rho_R3": -0.126
+     },
+     "2023": {
+      "n": 471,
+      "loss_rate": 0.087,
+      "auc_loss": null,
+      "rho_down": -0.029,
+      "rho_R3": -0.001
+     }
+    },
+    "chosen": true,
+    "coverage": 1.0
+   },
+   "THIN": {
+    "by_year": {
+     "2009": {
+      "n": 108,
+      "loss_rate": 0.556,
+      "auc_loss": 0.512,
+      "rho_down": 0.018,
+      "rho_R3": -0.006
+     },
+     "2010": {
+      "n": 102,
+      "loss_rate": 0.353,
+      "auc_loss": 0.649,
+      "rho_down": -0.269,
+      "rho_R3": -0.291
+     },
+     "2011": {
+      "n": 69,
+      "loss_rate": 0.174,
+      "auc_loss": 0.695,
+      "rho_down": -0.208,
+      "rho_R3": -0.231
+     },
+     "2012": {
+      "n": 67,
+      "loss_rate": 0.119,
+      "auc_loss": 0.688,
+      "rho_down": -0.051,
+      "rho_R3": -0.105
+     },
+     "2013": {
+      "n": 98,
+      "loss_rate": 0.102,
+      "auc_loss": 0.557,
+      "rho_down": 0.068,
+      "rho_R3": 0.125
+     },
+     "2014": {
+      "n": 124,
+      "loss_rate": 0.419,
+      "auc_loss": 0.307,
+      "rho_down": 0.128,
+      "rho_R3": 0.266
+     },
+     "2015": {
+      "n": 126,
+      "loss_rate": 0.5,
+      "auc_loss": 0.466,
+      "rho_down": -0.202,
+      "rho_R3": 0.008
+     },
+     "2016": {
+      "n": 158,
+      "loss_rate": 0.57,
+      "auc_loss": 0.538,
+      "rho_down": -0.214,
+      "rho_R3": -0.088
+     },
+     "2017": {
+      "n": 187,
+      "loss_rate": 0.701,
+      "auc_loss": 0.507,
+      "rho_down": -0.135,
+      "rho_R3": -0.1
+     },
+     "2018": {
+      "n": 228,
+      "loss_rate": 0.496,
+      "auc_loss": 0.492,
+      "rho_down": -0.149,
+      "rho_R3": -0.066
+     },
+     "2019": {
+      "n": 258,
+      "loss_rate": 0.19,
+      "auc_loss": 0.635,
+      "rho_down": -0.221,
+      "rho_R3": -0.17
+     },
+     "2020": {
+      "n": 227,
+      "loss_rate": 0.031,
+      "auc_loss": null,
+      "rho_down": -0.084,
+      "rho_R3": -0.102
+     },
+     "2021": {
+      "n": 241,
+      "loss_rate": 0.012,
+      "auc_loss": null,
+      "rho_down": -0.258,
+      "rho_R3": -0.208
+     },
+     "2022": {
+      "n": 328,
+      "loss_rate": 0.012,
+      "auc_loss": null,
+      "rho_down": 0.063,
+      "rho_R3": 0.213
+     },
+     "2023": {
+      "n": 471,
+      "loss_rate": 0.087,
+      "auc_loss": null,
+      "rho_down": 0.193,
+      "rho_R3": 0.259
+     }
+    },
+    "chosen": false,
+    "coverage": 1.0
+   },
+   "DEV_NEW": {
+    "by_year": {
+     "2009": {
+      "n": 108,
+      "loss_rate": 0.556,
+      "auc_loss": 0.5,
+      "rho_down": 0.014,
+      "rho_R3": 0.04
+     },
+     "2010": {
+      "n": 102,
+      "loss_rate": 0.353,
+      "auc_loss": 0.489,
+      "rho_down": 0.198,
+      "rho_R3": 0.171
+     },
+     "2011": {
+      "n": 69,
+      "loss_rate": 0.174,
+      "auc_loss": 0.607,
+      "rho_down": -0.182,
+      "rho_R3": -0.196
+     },
+     "2012": {
+      "n": 67,
+      "loss_rate": 0.119,
+      "auc_loss": 0.573,
+      "rho_down": -0.027,
+      "rho_R3": -0.124
+     },
+     "2013": {
+      "n": 98,
+      "loss_rate": 0.102,
+      "auc_loss": 0.631,
+      "rho_down": -0.244,
+      "rho_R3": -0.317
+     },
+     "2014": {
+      "n": 124,
+      "loss_rate": 0.419,
+      "auc_loss": 0.427,
+      "rho_down": 0.168,
+      "rho_R3": 0.096
+     },
+     "2015": {
+      "n": 126,
+      "loss_rate": 0.5,
+      "auc_loss": 0.548,
+      "rho_down": 0.077,
+      "rho_R3": -0.088
+     },
+     "2016": {
+      "n": 158,
+      "loss_rate": 0.57,
+      "auc_loss": 0.488,
+      "rho_down": 0.086,
+      "rho_R3": 0.034
+     },
+     "2017": {
+      "n": 187,
+      "loss_rate": 0.701,
+      "auc_loss": 0.527,
+      "rho_down": -0.098,
+      "rho_R3": -0.094
+     },
+     "2018": {
+      "n": 228,
+      "loss_rate": 0.496,
+      "auc_loss": 0.456,
+      "rho_down": -0.022,
+      "rho_R3": 0.075
+     },
+     "2019": {
+      "n": 258,
+      "loss_rate": 0.19,
+      "auc_loss": 0.447,
+      "rho_down": 0.204,
+      "rho_R3": 0.224
+     },
+     "2020": {
+      "n": 227,
+      "loss_rate": 0.031,
+      "auc_loss": null,
+      "rho_down": 0.199,
+      "rho_R3": 0.201
+     },
+     "2021": {
+      "n": 241,
+      "loss_rate": 0.012,
+      "auc_loss": null,
+      "rho_down": 0.137,
+      "rho_R3": 0.135
+     },
+     "2022": {
+      "n": 328,
+      "loss_rate": 0.012,
+      "auc_loss": null,
+      "rho_down": -0.068,
+      "rho_R3": -0.088
+     },
+     "2023": {
+      "n": 471,
+      "loss_rate": 0.087,
+      "auc_loss": null,
+      "rho_down": -0.139,
+      "rho_R3": -0.186
+     }
+    },
+    "chosen": false,
+    "coverage": 1.0
+   },
+   "LOW_RET": {
+    "by_year": {
+     "2009": {
+      "n": 108,
+      "loss_rate": 0.556,
+      "auc_loss": 0.607,
+      "rho_down": -0.228,
+      "rho_R3": -0.191
+     },
+     "2010": {
+      "n": 102,
+      "loss_rate": 0.353,
+      "auc_loss": 0.802,
+      "rho_down": -0.525,
+      "rho_R3": -0.537
+     },
+     "2011": {
+      "n": 69,
+      "loss_rate": 0.174,
+      "auc_loss": 0.775,
+      "rho_down": -0.683,
+      "rho_R3": -0.679
+     },
+     "2012": {
+      "n": 67,
+      "loss_rate": 0.119,
+      "auc_loss": 0.854,
+      "rho_down": -0.693,
+      "rho_R3": -0.697
+     },
+     "2013": {
+      "n": 98,
+      "loss_rate": 0.102,
+      "auc_loss": 0.645,
+      "rho_down": -0.604,
+      "rho_R3": -0.603
+     },
+     "2014": {
+      "n": 124,
+      "loss_rate": 0.419,
+      "auc_loss": 0.744,
+      "rho_down": -0.578,
+      "rho_R3": -0.514
+     },
+     "2015": {
+      "n": 126,
+      "loss_rate": 0.5,
+      "auc_loss": 0.693,
+      "rho_down": -0.346,
+      "rho_R3": -0.422
+     },
+     "2016": {
+      "n": 158,
+      "loss_rate": 0.57,
+      "auc_loss": 0.606,
+      "rho_down": -0.109,
+      "rho_R3": -0.295
+     },
+     "2017": {
+      "n": 187,
+      "loss_rate": 0.701,
+      "auc_loss": 0.517,
+      "rho_down": 0.015,
+      "rho_R3": -0.094
+     },
+     "2018": {
+      "n": 228,
+      "loss_rate": 0.496,
+      "auc_loss": 0.554,
+      "rho_down": -0.046,
+      "rho_R3": -0.119
+     },
+     "2019": {
+      "n": 258,
+      "loss_rate": 0.19,
+      "auc_loss": 0.591,
+      "rho_down": -0.184,
+      "rho_R3": -0.226
+     },
+     "2020": {
+      "n": 227,
+      "loss_rate": 0.031,
+      "auc_loss": null,
+      "rho_down": -0.14,
+      "rho_R3": -0.119
+     },
+     "2021": {
+      "n": 241,
+      "loss_rate": 0.012,
+      "auc_loss": null,
+      "rho_down": -0.157,
+      "rho_R3": -0.209
+     },
+     "2022": {
+      "n": 328,
+      "loss_rate": 0.012,
+      "auc_loss": null,
+      "rho_down": -0.419,
+      "rho_R3": -0.46
+     },
+     "2023": {
+      "n": 471,
+      "loss_rate": 0.087,
+      "auc_loss": null,
+      "rho_down": -0.44,
+      "rho_R3": -0.5
+     }
+    },
+    "chosen": false,
+    "coverage": 1.0
+   }
+  },
+  "chosen": [
+   "PIPE",
+   "OFFSHARE"
+  ],
+  "risk_by_year": {
+   "2009": {
+    "n": 108,
+    "loss_rate": 0.556,
+    "auc_loss": 0.54,
+    "rho_down": 0.017,
+    "rho_R3": 0.007
+   },
+   "2010": {
+    "n": 102,
+    "loss_rate": 0.353,
+    "auc_loss": 0.476,
+    "rho_down": -0.045,
+    "rho_R3": -0.099
+   },
+   "2011": {
+    "n": 69,
+    "loss_rate": 0.174,
+    "auc_loss": 0.845,
+    "rho_down": -0.366,
+    "rho_R3": -0.37
+   },
+   "2012": {
+    "n": 67,
+    "loss_rate": 0.119,
+    "auc_loss": 0.64,
+    "rho_down": -0.351,
+    "rho_R3": -0.37
+   },
+   "2013": {
+    "n": 98,
+    "loss_rate": 0.102,
+    "auc_loss": 0.473,
+    "rho_down": -0.108,
+    "rho_R3": -0.14
+   },
+   "2014": {
+    "n": 124,
+    "loss_rate": 0.419,
+    "auc_loss": 0.678,
+    "rho_down": -0.196,
+    "rho_R3": -0.254
+   },
+   "2015": {
+    "n": 126,
+    "loss_rate": 0.5,
+    "auc_loss": 0.643,
+    "rho_down": -0.012,
+    "rho_R3": -0.222
+   },
+   "2016": {
+    "n": 158,
+    "loss_rate": 0.57,
+    "auc_loss": 0.492,
+    "rho_down": 0.173,
+    "rho_R3": -0.011
+   },
+   "2017": {
+    "n": 187,
+    "loss_rate": 0.701,
+    "auc_loss": 0.412,
+    "rho_down": 0.308,
+    "rho_R3": 0.185
+   },
+   "2018": {
+    "n": 228,
+    "loss_rate": 0.496,
+    "auc_loss": 0.519,
+    "rho_down": 0.223,
+    "rho_R3": 0.047
+   },
+   "2019": {
+    "n": 258,
+    "loss_rate": 0.19,
+    "auc_loss": 0.527,
+    "rho_down": 0.028,
+    "rho_R3": -0.183
+   },
+   "2020": {
+    "n": 227,
+    "loss_rate": 0.031,
+    "auc_loss": null,
+    "rho_down": 0.001,
+    "rho_R3": -0.137
+   },
+   "2021": {
+    "n": 241,
+    "loss_rate": 0.012,
+    "auc_loss": null,
+    "rho_down": -0.26,
+    "rho_R3": -0.329
+   },
+   "2022": {
+    "n": 328,
+    "loss_rate": 0.012,
+    "auc_loss": null,
+    "rho_down": -0.181,
+    "rho_R3": -0.159
+   },
+   "2023": {
+    "n": 471,
+    "loss_rate": 0.087,
+    "auc_loss": null,
+    "rho_down": -0.056,
+    "rho_R3": -0.024
+   }
+  },
+  "pass_test_years": false,
+  "adds_to_return": {
+   "2014": {
+    "top_half_high_risk_loss": 0.6,
+    "n_hi": 10,
+    "top_half_rest_loss": 0.192,
+    "n_rest": 52,
+    "high_risk_median_R3": -0.004,
+    "rest_median_R3": 0.174
+   },
+   "2015": {
+    "top_half_high_risk_loss": 0.632,
+    "n_hi": 19,
+    "top_half_rest_loss": 0.25,
+    "n_rest": 44,
+    "high_risk_median_R3": -0.043,
+    "rest_median_R3": 0.13
+   },
+   "2016": {
+    "top_half_high_risk_loss": 0.588,
+    "n_hi": 17,
+    "top_half_rest_loss": 0.484,
+    "n_rest": 62,
+    "high_risk_median_R3": -0.025,
+    "rest_median_R3": 0.007
+   },
+   "2017": {
+    "top_half_high_risk_loss": 0.641,
+    "n_hi": 39,
+    "top_half_rest_loss": 0.691,
+    "n_rest": 55,
+    "high_risk_median_R3": -0.036,
+    "rest_median_R3": -0.087
+   },
+   "2018": {
+    "top_half_high_risk_loss": 0.471,
+    "n_hi": 34,
+    "top_half_rest_loss": 0.425,
+    "n_rest": 80,
+    "high_risk_median_R3": 0.001,
+    "rest_median_R3": 0.025
+   }
+  },
+  "falling_market_by_level": {
+   "Low": {
+    "n": 250,
+    "loss_rate": 0.536,
+    "median_P3": -0.117,
+    "worst_tenth_P3": -0.368
+   },
+   "Medium": {
+    "n": 311,
+    "loss_rate": 0.514,
+    "median_P3": -0.102,
+    "worst_tenth_P3": -0.338
+   },
+   "High": {
+    "n": 262,
+    "loss_rate": 0.592,
+    "median_P3": -0.065,
+    "worst_tenth_P3": -0.278
+   }
+  },
+  "rising_market_by_level": {
+   "Low": {
+    "n": 519,
+    "median_R3": 0.41,
+    "loss_rate": 0.071
+   },
+   "Medium": {
+    "n": 498,
+    "median_R3": 0.385,
+    "loss_rate": 0.076
+   },
+   "High": {
+    "n": 508,
+    "median_R3": 0.314,
+    "loss_rate": 0.057
+   }
+  }
+ },
+ "periods": {
+  "choose": [
+   2014,
+   2015
+  ],
+  "test": [
+   2016,
+   2017,
+   2018
+  ],
+  "cost": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ]
+ },
+ "area_signal_rows": 377
+}
