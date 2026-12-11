@@ -7,6 +7,12 @@
   "High": 486
  },
  "median_yield": 0.0674,
+ "median_net_yield": 0.0565,
+ "charges": {
+  "area median (estimated)": 1625,
+  "building's OA budget": 790,
+  "Dubai median (estimated)": 150
+ },
  "calibration": {
   "0": {
    "25%": -0.336,

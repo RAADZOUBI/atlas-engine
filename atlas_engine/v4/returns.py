@@ -12,7 +12,10 @@ For each project, the last 12 months to the data date:
   edge        the score's decile turned into the Return it has delivered against the year's middle project
               (median and the middle half of the outcomes, 2010-2023), so it reads in % and with a range;
   confidence  High: own yield with 20+ sales and 30+ new leases; Medium: own yield; Low: yield borrowed from the area.
-Not taken off yet: service charges (net yield is the next step). Not a market forecast: edges are against Dubai's middle.
+Service charges: the building's OA budget (latest year), else its area's median, else Dubai's (flagged as estimated);
+net yield = gross yield - charge per m2 / sale price per m2; rent_part_net = net yield x rent years. The score stays the
+tested model (gross yield): in 2021-2023 the net-yield version was only slightly better on Return net of price level and
+momentum (2 of 3 years) and worse on raw (studies/net_return_2026-12-11). Not a market forecast: edges are against Dubai's middle.
 """
 import json, os, numpy as np, pandas as pd
 
@@ -68,6 +71,18 @@ def build(B, cfg, out="out/v4"):
     p["years_to_handover"] = yrs_to
     p["rent_years"] = (3 - yrs_to).clip(0, 3).fillna(0.0)          # no lease, no handover date: no rent counted
     p["rent_part"] = p["yield"] * p.rent_years
+    # service charges (OA budgets, latest year per building); buildings without their own: the area's median, then Dubai's
+    C = pd.read_parquet(f"{B}/data/v4/store/charges.parquet").sort_values("budget_year").drop_duplicates("project_number", keep="last").set_index("project_number")
+    p["charge_aed_m2"] = C.charge_aed_m2.reindex(p.index)
+    p["charge_year"] = C.budget_year.reindex(p.index)
+    area_ch = p.dropna(subset=["charge_aed_m2"]).groupby("area").charge_aed_m2.median()
+    own_ch = p.charge_aed_m2.notna()
+    p["charge_aed_m2"] = p.charge_aed_m2.fillna(p.area.map(area_ch)).fillna(float(C.charge_aed_m2.median()))
+    p["charge_source"] = np.select([own_ch, p.area.isin(area_ch.index)], ["building's OA budget", "area median (estimated)"], "Dubai median (estimated)")
+    price_for = p.sp.fillna(p.area_sp)
+    p["charge_drag"] = p.charge_aed_m2 / price_for
+    p["net_yield"] = p["yield"] - p.charge_drag
+    p["rent_part_net"] = p.net_yield * p.rent_years
     # the area's phase reading now
     from .. import phase as PH
     fa, ph, _ = PH.panel(B, end)
@@ -101,14 +116,15 @@ def build(B, cfg, out="out/v4"):
     keep = p[(p.ns.fillna(0) >= 3) | (p.nr.fillna(0) >= 10)].copy()
     keep = keep[keep["yield"].notna()]
     cols = ["area", "building", "project_name", "developer", "status", "handover", "years_to_handover", "ns", "sp", "nr", "rp", "y_own", "y_area",
-            "yield", "rent_years", "rent_part", "premium", "reading_v", "return_score", "edge_3y", "edge_low", "edge_high", "confidence", "note", "offplan_share"]
+            "yield", "charge_aed_m2", "charge_year", "charge_source", "charge_drag", "net_yield", "rent_years", "rent_part", "rent_part_net", "premium", "reading_v", "return_score", "edge_3y", "edge_low", "edge_high", "confidence", "note", "offplan_share"]
     keep = keep[cols].rename(columns=dict(ns="sales_12m", sp="sale_aed_m2", nr="new_leases_12m", rp="rent_aed_m2_yr", y_own="yield_own",
                                          y_area="yield_area", reading_v="area_reading"))
     keep.index.name = "project_number"
     os.makedirs(f"{B}/{out}", exist_ok=True)
     keep.sort_values("return_score", ascending=False).to_csv(f"{B}/{out}/return_projects.csv", float_format="%.4f")
     summ = dict(as_of=str(end.date()), projects=int(len(keep)), confidence=keep.confidence.value_counts().to_dict(),
-                median_yield=round(float(keep["yield"].median()), 4), calibration={int(k): {c: round(float(v), 3) for c, v in r.items()} for k, r in cal.iterrows()},
+                median_yield=round(float(keep["yield"].median()), 4), median_net_yield=round(float(keep["net_yield"].median()), 4),
+                charges=keep.charge_source.value_counts().to_dict(), calibration={int(k): {c: round(float(v), 3) for c, v in r.items()} for k, r in cal.iterrows()},
                 weights=W, phase=str(ph.loc[end.year].phase))
     json.dump(summ, open(f"{B}/{out}/return_summary.json", "w"), indent=1, default=str)
     return keep, summ
