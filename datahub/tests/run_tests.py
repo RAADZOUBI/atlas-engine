@@ -292,6 +292,21 @@ def run(home, delivery, tmp):
     req("POST", API + "/_slow?from_page=0")
     check("a timeout while measuring doesn't stop the pull", d["last_status"] == "ok" and d["rows_total"] == 12345, (d["last_status"], d["rows_total"]))
 
+    print("speed test")
+    req("POST", API + "/_slow?order=1")
+    r = hub("/api/speedtest", {"key": "dld_transactions"})
+    t0 = time.time()
+    while time.time() - t0 < 120 and (not state().get("speedtest") or state()["speedtest"].get("running")):
+        time.sleep(0.3)
+    req("POST", API + "/_slow?order=0")
+    sp = state()["speedtest"]
+    res = {x["name"]: x for x in sp["results"]}
+    check("speed test times every kind of call", r.get("ok") and len(sp["results"]) >= 7, sp)
+    check("…plain pages work, slow newest-first calls show as timed out", res["1,000 records"]["ok"] and
+          not res["1,000 newest by instance_date"]["ok"] and "timed out" in res["1,000 newest by instance_date"]["error"], res)
+    dg = req("GET", HUB + "/api/diagnostics")[1].decode()
+    check("speed test results are in the diagnostics", "Speed test (Real Estate Transactions" in dg and "1,000 newest by instance_date" in dg)
+
     print("failures, alerts, diagnostics")
     req("POST", API + "/_fail?n=20")
     hub("/api/run", {"key": "stats_population_community"})

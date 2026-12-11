@@ -195,6 +195,12 @@ function vConn(){
    <div class="bar" style="margin-top:14px"><button class="b" ${k._mode?"":"disabled"} onclick="connect(true)">Test again</button>
     <button class="b dang" ${k.bearer_token.set?"":"disabled"} onclick="rmKey('bearer_token')">Remove token</button><span class="sp"></span>
     <label class="f" style="margin:0;width:260px"><select id="env" onchange="setEnv(this.value)"><option value="prod" ${S.settings.env==="prod"?"selected":""}>Production · apis.data.dubai</option><option value="staging" ${S.settings.env==="staging"?"selected":""}>Staging · stg-apis.data.dubai</option></select></label></div></div>
+  <div class="card"><div class="bar"><h2 style="margin:0">Speed test</h2><span class="sp"></span>
+    <select id="sp_key" style="width:260px">${S.datasets.map(d=>`<option value="${d.key}" ${d.key==="dld_transactions"?"selected":""}>${esc(d.title)}</option>`).join("")}</select>
+    <button class="b pri" ${(S.speedtest&&S.speedtest.running)||!connected()?"disabled":""} onclick="speed()">${S.speedtest&&S.speedtest.running?"Testing…":"Run speed test"}</button></div>
+   <div class="mut sm">Tries about 8 kinds of call (small and big pages, deep pages, newest first, by date) and times each one, so big pulls can use a way data.dubai answers in time. Takes 1 to 6 minutes. Then press Copy diagnostics and paste it to Claude.</div>
+   ${S.speedtest?`<table style="margin-top:10px"><tr><th>Call</th><th class="num">Seconds</th><th>Result</th></tr>${S.speedtest.results.map(r=>`<tr><td>${esc(r.name)}</td><td class="num">${r.secs}</td><td>${r.ok?`<span class="pill ok">${fmt(r.rows)} rows</span> <span class="mut sm">${esc(r.dates||"")}</span>`:`<span class="pill bad">failed</span> <span class="sm" style="color:#FF8A8A">${esc(r.error)}</span>`}</td></tr>`).join("")}${S.speedtest.running?`<tr><td colspan="3"><div class="prog ind"><b></b></div></td></tr>`:""}</table>
+   <div class="bar" style="margin-top:10px"><span class="mut sm">${esc(S.speedtest.title)} · ${esc(S.speedtest.started||"")}</span><span class="sp"></span><button class="b" onclick="diag()">Copy diagnostics</button></div>`:""}</div>
   <details class="card" id="adv"><summary>Advanced: client credentials (only if data.dubai's team sent you these)</summary>
    <div class="mut sm" style="margin:10px 0">When all three are saved they're used instead of the access token. Kept in ${esc(k._backend)}.</div>
    ${CK.map(([id,l,h])=>{const s=k[id]||{};return `<div class="krow"><div><b>${l}</b>${h?`<div class="dim sm">${h}</div>`:""}</div>
@@ -215,6 +221,7 @@ async function connect(again){
 async function saveKey(id){const v=$("#k_"+id).value.trim();if(!v)return;const r=await post("/api/keys",{set:{[id]:v}});
   note.keys=r.ok?["ok","Saved."]:["bad",r.error];await load();render(true)}
 async function rmKey(id){if(!confirm("Remove this key from the hub?"))return;await post("/api/keys",{remove:[id]});note.conn=null;await load();render(true)}
+async function speed(){const r=await post("/api/speedtest",{key:$("#sp_key").value});if(r.ok===false)toast(r.error);await load();render(true)}
 async function setEnv(v){await post("/api/settings",{env:v});load()}
 
 /* ---------- datasets ---------- */

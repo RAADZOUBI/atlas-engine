@@ -12,7 +12,7 @@ from urllib.parse import urlparse
 from . import client as api, secrets_store as keys
 from .store import SCHEMA, Store, Puller, preview, read_manifest, write_hub_manifest, now
 
-VERSION = "2.1.2"
+VERSION = "2.2.0"
 HERE = os.path.dirname(os.path.abspath(__file__))
 HOME = os.environ.get("ATLAS_HUB_HOME") or os.path.expanduser("~/Library/Application Support/Atlas Data Hub")
 PORT = int(os.environ.get("ATLAS_HUB_PORT", "8765"))
@@ -92,6 +92,7 @@ class Hub:
         self.lock = threading.Lock()
         self._client = None
         self.last_connect = None
+        self.speed = None
 
     def migrate(self):
         """v1 loaded 33 datasets with guessed API names; v2 keeps only confirmed names and anything that has run or checked
@@ -202,6 +203,41 @@ class Hub:
             self.s.set_setting("auth_ok", False)
         self.last_connect = {"at": now(), "ok": ok, "mode": m, "message": msg, "results": out}
         return self.last_connect
+
+    # -- speed test: which kinds of call data.dubai answers in time, so big pulls use a way that works ------------------
+    def speedtest(self, key):
+        d = self.s.dataset(key)
+        st = {"running": True, "dataset": key, "title": d["title"], "started": now(), "results": []}
+        self.speed = st
+        c = self.client()                     # shared client: shares the one-call-a-second pace with any running pull
+        date = d.get("sort") or ""
+        since = (dt.datetime.now() - dt.timedelta(days=10)).strftime("%Y-%m-%d")
+        tests = [("10 records", dict(page=1, size=10)),
+                 ("1,000 records", dict(page=1, size=1000)),
+                 ("100 records, page 50", dict(page=50, size=100)),
+                 ("1,000 records, page 50", dict(page=50, size=1000))]
+        if date:
+            tests += [(f"100 newest by {date}", dict(page=1, size=100, order_by=date, order_dir="desc")),
+                      (f"1,000 newest by {date}", dict(page=1, size=1000, order_by=date, order_dir="desc")),
+                      (f"{date} since {since} (filter)", dict(page=1, size=1000, flt=f"{date}>='{since}'"))]
+        for k in d.get("keys") or []:
+            tests.append((f"1,000 newest by {k}", dict(page=1, size=1000, order_by=k, order_dir="desc")))
+            break
+        for name, kw in tests:
+            t = time.time()
+            r = {"name": name}
+            try:
+                rows = c.page(d["entity"], d["name"], **kw)
+                r.update(ok=True, rows=len(rows))
+                if date and rows and date in rows[0]:
+                    vals = [str(x.get(date, ""))[:19] for x in rows]
+                    r["dates"] = f"{min(vals)} → {max(vals)}"
+            except api.ApiError as e:
+                r.update(ok=False, error=str(e)[:160])
+            r["secs"] = round(time.time() - t, 1)
+            st["results"].append(r)
+        st.update(running=False, finished=now())
+        self.s.set_setting("speedtest", st)
 
     def detect_paging(self, d):
         """pages 1 and 2 must differ; if the API ignores page/pageSize, switch to limit/offset and check again"""
@@ -416,7 +452,8 @@ class Hub:
                     settings={k: self.s.setting(k) for k in ("delivery", "run_time", "env", "notify", "connected_at", "delivery_check", "auth_ok", "paging")},
                     drive_folders=drive_folders(), keys=ks, datasets=ds, runs=runs, suggestions=self.suggestions(),
                     alerts=self.s.alerts(), queue=list(self.queued), running=self.running, home=self.home,
-                    setup=self.setup(ds, ks, runs), last_connect=self.last_connect)
+                    setup=self.setup(ds, ks, runs), last_connect=self.last_connect,
+                    speedtest=self.speed or self.s.setting("speedtest"))
 
     def diagnostics(self):
         ks = keys.status(self.home)
@@ -444,6 +481,11 @@ class Hub:
         for r in st["runs"][:15]:
             L.append(f"  {r['started']} {r['dataset']} {r['status']} read {r['rows_seen']} new {r['rows_new']} pages {r['pages']}"
                      f"{' · ' + r['error'][:200] if r['error'] else ''}")
+        sp = self.speed or self.s.setting("speedtest")
+        if sp:
+            L.append(f"Speed test ({sp['title']}, {sp.get('started')}{', still running' if sp.get('running') else ''}):")
+            L += [f"  {r['name']}: {r['secs']} s · " + (f"{r['rows']} rows{' · ' + r['dates'] if r.get('dates') else ''}" if r.get("ok") else r.get("error", ""))
+                  for r in sp["results"]]
         if self.errors:
             L.append("Errors:")
             L += ["  " + e for e in list(self.errors)[-15:]]
@@ -518,6 +560,10 @@ class Handler(BaseHTTPRequestHandler):
             HUB.log_error(p, e)
             traceback.print_exc()
             return self._send(500, {"ok": False, "error": str(e)[:300]})
+
+    @staticmethod
+    def speed_running():
+        return bool(HUB.speed and HUB.speed.get("running"))
 
     def route(self, p, b):
         s = HUB.s
@@ -611,6 +657,14 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError("Connect first: paste the Access Token on the Connection page.")
             keys_ = b.get("keys") or ([b["key"]] if b.get("key") else HUB.due(unfinished=True))
             return {"ok": True, "queued": [k for k in keys_ if HUB.enqueue(k, b.get("trigger", "manual"))]}
+        if p == "/api/speedtest":
+            if self.speed_running():
+                raise ValueError("A speed test is already running.")
+            d = s.dataset(b.get("key") or "dld_transactions")
+            if not d:
+                raise ValueError("Pick a dataset.")
+            threading.Thread(target=HUB.speedtest, args=(d["key"],), daemon=True).start()
+            return {"ok": True}
         if p == "/api/pause":
             HUB.pause(b["key"])
             return {"ok": True}
