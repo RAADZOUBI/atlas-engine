@@ -1,0 +1,37 @@
+{
+ "as_of": "2026-11-30",
+ "register_date": "2026-06-15",
+ "projects": 2625,
+ "rating": {
+  "ready": {
+   "AAA": 171,
+   "AA": 153,
+   "A": 138,
+   "BBB": 127,
+   "BB": 145,
+   "B": 125,
+   "C": 559
+  },
+  "off-plan": {
+   "AAA": 106,
+   "AA": 108,
+   "A": 111,
+   "BBB": 116,
+   "BB": 113,
+   "B": 177,
+   "C": 476
+  }
+ },
+ "capped": 60,
+ "late_flag": {
+  "none": 1103,
+  "Severe": 99,
+  "High": 5
+ },
+ "with_area_fall": 1913,
+ "with_building_fall": 332,
+ "typical_area_fall_2014_21": 0.287,
+ "dubai_supply_ratio": 0.87,
+ "with_developer": 2386,
+ "study": "studies/risk_2026-12-11.json (the Risk score failed its test; Risk is shown as facts)"
+}

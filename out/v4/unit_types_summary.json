@@ -1,0 +1,37 @@
+{
+ "as_of": "2026-11-30",
+ "rows": 6534,
+ "projects": 2196,
+ "types": {
+  "1BR": 2102,
+  "2BR": 2009,
+  "3BR+": 1252,
+  "Studio": 1171
+ },
+ "price_basis": {
+  "own sales": 4700,
+  "estimated: building's 3-year type ratio": 1381,
+  "estimated: area type ratio": 424,
+  "none": 22,
+  "estimated: Dubai type ratio": 7
+ },
+ "with_value_reading": 5514,
+ "estimate_median_error": {
+  "building_3y": 0.0178,
+  "area": 0.0552,
+  "dubai": 0.0544
+ },
+ "ready_median_net_yield_by_type": {
+  "1BR": 0.057,
+  "2BR": 0.0526,
+  "3BR+": 0.0478,
+  "Studio": 0.065
+ },
+ "ready_median_gross_yield_by_type": {
+  "1BR": 0.0706,
+  "2BR": 0.0667,
+  "3BR+": 0.06,
+  "Studio": 0.0773
+ },
+ "study": "studies/unit_types_2026-12-11.json (no type signal passed: price outlook is the building's)"
+}
