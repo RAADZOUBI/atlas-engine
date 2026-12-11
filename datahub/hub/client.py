@@ -5,7 +5,9 @@
           body    {"grant_type": "client_credentials", "client_id": ..., "client_secret": ...}  -> access_token, 1 hour
   health  GET  {base}/secure/ddads/healthcheck/1.0.0/health
   data    GET  {base}/open/{entity}/{dataset_name}?page=&pageSize=&order_by=&order_dir=&filter=&column=
-          Authorization: Bearer <token>; up to 1,000 records a page; 60 requests a minute; 30-second timeout;
+          Authorization: Bearer <token> (client credentials), or x-gateway-apikey: <Access Token> (the token from a
+          dataset's API Access popup, per the dataset page's "How to use?"; it doesn't expire);
+          up to 1,000 records a page; 60 requests a minute; 30-second timeout;
           reachable only from inside the UAE.
 Standard library only, so the hub installs without extra packages.
 """
@@ -32,6 +34,7 @@ class Client:
         self._tok, self._exp, self._last = None, 0.0, 0.0
         self._lock = threading.Lock()
         self.calls = 0
+        self.paging = "page"
 
     # -- plumbing ---------------------------------------------------------------------------------------------------
     def _wait(self):                                  # stay under 60 requests a minute, across all datasets
@@ -87,7 +90,9 @@ class Client:
 
     def _auth_get(self, url):
         for attempt in range(4):
-            st, j = self._http("GET", url, {"Authorization": "Bearer " + self.token()})
+            tok = self.token()
+            hdr = {"x-gateway-apikey": tok} if self.mode() == "token" else {"Authorization": "Bearer " + tok}
+            st, j = self._http("GET", url, hdr)
             if st == 401 and attempt == 0:
                 self.token(force=True)
                 continue
@@ -104,7 +109,10 @@ class Client:
         return j
 
     def page(self, entity, name, page=1, size=PAGE, order_by=None, order_dir=None, flt=None, columns=None):
-        q = {"page": page, "pageSize": size}
+        if self.paging == "offset":                  # some gateways ignore page/pageSize; the hub detects it on Connect
+            q = {"limit": size, "offset": (page - 1) * size}
+        else:
+            q = {"page": page, "pageSize": size}
         if order_by:
             q["order_by"], q["order_dir"] = order_by, order_dir or "asc"
         if flt:

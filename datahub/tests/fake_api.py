@@ -1,7 +1,7 @@
 """A stand-in for apis.data.dubai, for tests: the same token, health and /open/<entity>/<name> calls and answers.
 
   python3 tests/fake_api.py 8901
-Keys it accepts: the portal access token 11111111-2222-4333-8444-555555555555 (used directly as the Bearer token), or
+Keys it accepts: the portal access token 11111111-2222-4333-8444-555555555555 in the x-gateway-apikey header, or
 application identifier TESTAPP + client ID cid + client secret sec (for a 1-hour gateway token).
 POST /_add?ds=dld/dld_transactions-open-api&n=50 adds new records; /_fail?n=3 makes the next n data calls fail with 503.
 """
@@ -12,7 +12,8 @@ from urllib.parse import urlparse, parse_qs
 random.seed(7)
 LOCK = threading.Lock()
 PORTAL = "11111111-2222-4333-8444-555555555555"
-TOKENS = {PORTAL}
+TOKENS = set()
+PAGING = {"mode": "page"}
 FAIL = {"n": 0, "after": 0}
 CALLS = {"data": 0}
 
@@ -82,6 +83,9 @@ class H(BaseHTTPRequestHandler):
             FAIL["n"] = int(q["n"][0])
             FAIL["after"] = int(q.get("after", ["0"])[0])
             return self.j(200, {})
+        if u.path == "/_paging":
+            PAGING["mode"] = q["mode"][0]
+            return self.j(200, PAGING)
         if u.path == "/_calls":
             return self.j(200, CALLS)
         self.j(404, {"message": "not found"})
@@ -89,7 +93,8 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         u = urlparse(self.path)
         auth = self.headers.get("Authorization", "")
-        if not auth.startswith("Bearer ") or auth[7:] not in TOKENS:
+        portal = self.headers.get("x-gateway-apikey") == PORTAL       # the portal token goes in x-gateway-apikey, not Bearer
+        if not portal and not (auth.startswith("Bearer ") and auth[7:] in TOKENS):
             return self.j(401, {"message": "Invalid Credentials"})
         if u.path == "/secure/ddads/healthcheck/1.0.0/health":
             return self.j(200, {"status": "UP"})
@@ -106,10 +111,13 @@ class H(BaseHTTPRequestHandler):
             if ds not in DATA:
                 return self.j(404, {"status": "error", "status_code": 404, "message": f"Dataset '{name}' for entity '{ent}' not found."})
             q = parse_qs(u.query)
-            page, size = int(q.get("page", ["1"])[0]), int(q.get("pageSize", ["1000"])[0])
             rows = list(DATA[ds])
             if "order_by" in q:
                 rows.sort(key=lambda r: str(r.get(q["order_by"][0], "")), reverse=q.get("order_dir", ["asc"])[0] == "desc")
+            if PAGING["mode"] == "offset":                               # a gateway that ignores page/pageSize
+                lim, off = int(q.get("limit", ["1000"])[0]), int(q.get("offset", ["0"])[0])
+                return self.j(200, {"results": rows[off: off + min(lim, 1000)]})
+            page, size = int(q.get("page", ["1"])[0]), int(q.get("pageSize", ["1000"])[0])
             return self.j(200, {"results": rows[(page - 1) * size: page * size]})
         self.j(404, {"message": "not found"})
 

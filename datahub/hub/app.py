@@ -12,7 +12,7 @@ from urllib.parse import urlparse
 from . import client as api, secrets_store as keys
 from .store import SCHEMA, Store, Puller, preview, read_manifest, write_hub_manifest, now
 
-VERSION = "2.0.0"
+VERSION = "2.1.0"
 HERE = os.path.dirname(os.path.abspath(__file__))
 HOME = os.environ.get("ATLAS_HUB_HOME") or os.path.expanduser("~/Library/Application Support/Atlas Data Hub")
 PORT = int(os.environ.get("ATLAS_HUB_PORT", "8765"))
@@ -100,6 +100,8 @@ class Hub:
                 elif not d.get("last_run_at") and d.get("check_status") != "ok":
                     self.s.delete_dataset(d["key"])
             self.s.set_setting("schema", SCHEMA)
+        with self.s.lock, self.s.db() as c:            # v1 ran every dataset with no keys; those alerts are noise now
+            c.execute("update alerts set seen=1 where msg like '%Keys missing%' or msg like '%No access token yet%'")
         have = {d["key"] for d in self.s.datasets()}
         if not self.s.setting("seeded"):
             for c in self.catalog:
@@ -127,6 +129,7 @@ class Hub:
             self._client = api.Client(base, lambda n: keys.get(self.home, n),
                                       min_interval=float(os.environ.get("ATLAS_HUB_MIN_INTERVAL", "1.05")),
                                       retry_wait=float(os.environ.get("ATLAS_HUB_RETRY_WAIT", "5")))
+        self._client.paging = self.s.setting("paging") or "page"
         return self._client
 
     def on_progress(self, key, **kw):
@@ -165,7 +168,12 @@ class Hub:
         ok = any(r["ok"] for r in out)
         if ok:
             self.s.set_setting("connected_at", now())
+            self.s.set_setting("auth_ok", True)
             msg = "Connected: data.dubai answered with real records."
+            try:
+                msg += " " + self.detect_paging(next(d for d in ds if d["key"] == next(r["key"] for r in out if r["ok"])))
+            except api.ApiError as e:
+                msg += f" (Couldn't check paging: {e})"
         elif "network" in kinds:
             msg = out[0]["msg"]
         elif "auth" in kinds and m == "client":
@@ -178,8 +186,24 @@ class Hub:
             msg = "Add a dataset first (Datasets → paste its API Endpoint link)."
         else:
             msg = "The token was accepted, but the dataset names failed: " + "; ".join(r["msg"] for r in out)
+        if not ok and kinds & {"auth", "keys"}:
+            self.s.set_setting("auth_ok", False)
         self.last_connect = {"at": now(), "ok": ok, "mode": m, "message": msg, "results": out}
         return self.last_connect
+
+    def detect_paging(self, d):
+        """pages 1 and 2 must differ; if the API ignores page/pageSize, switch to limit/offset and check again"""
+        c = self.client()
+        for mode in ("page", "offset"):
+            c.paging = mode
+            a = c.page(d["entity"], d["name"], page=1, size=3)
+            b = c.page(d["entity"], d["name"], page=2, size=3)
+            if len(a) < 3 or (b and a != b) or not b:
+                self.s.set_setting("paging", mode)
+                return "Paging works" + (" (limit/offset)." if mode == "offset" else ".")
+        c.paging = "page"
+        self.s.set_setting("paging", "page")
+        return "Warning: pages 1 and 2 came back the same both ways; big pulls may repeat records."
 
     # -- adding datasets by their API Endpoint links -------------------------------------------------------------------
     def add_links(self, text, for_key=None):
@@ -271,6 +295,8 @@ class Hub:
                     self.puller().run(key, trigger)
             except Exception as e:
                 self.log_error(key, e)
+                if isinstance(e, api.ApiError) and e.kind in ("auth", "keys"):
+                    self.s.set_setting("auth_ok", False)
                 if self.s.setting("notify"):
                     notify("Atlas Data Hub", f"{key}: {e}")
             finally:
@@ -326,7 +352,7 @@ class Hub:
     def scheduler(self):
         while True:
             try:
-                if keys.status(self.home)["_mode"]:
+                if keys.status(self.home)["_mode"] and self.s.setting("auth_ok"):
                     for k in self.due():
                         self.enqueue(k, "schedule")
             except Exception as e:
@@ -352,7 +378,7 @@ class Hub:
         dv = self.s.setting("delivery")
         fc = self.s.setting("delivery_check") or {}
         return [
-            {"id": "connect", "done": bool(ks["_mode"] and self.s.setting("connected_at")), "title": "Connect to data.dubai"},
+            {"id": "connect", "done": bool(ks["_mode"] and self.s.setting("connected_at") and self.s.setting("auth_ok")), "title": "Connect to data.dubai"},
             {"id": "folder", "done": bool(fc.get("ok") and fc.get("path") == dv), "title": "Choose where files go"},
             {"id": "datasets", "done": any(d["enabled"] and d["check_status"] == "ok" for d in ds), "title": "Pick datasets"},
             {"id": "run", "done": any(r["status"] == "ok" for r in runs) or any(d.get("last_status") == "ok" for d in ds),
@@ -368,7 +394,7 @@ class Hub:
             d["live"] = self.live(d["key"]) if d["running"] else None
             d["next_slot"] = self.next_slot(d)
         return dict(version=VERSION, now=now(),
-                    settings={k: self.s.setting(k) for k in ("delivery", "run_time", "env", "notify", "connected_at", "delivery_check")},
+                    settings={k: self.s.setting(k) for k in ("delivery", "run_time", "env", "notify", "connected_at", "delivery_check", "auth_ok", "paging")},
                     drive_folders=drive_folders(), keys=ks, datasets=ds, runs=runs, suggestions=self.suggestions(),
                     alerts=self.s.alerts(), queue=list(self.queued), running=self.running, home=self.home,
                     setup=self.setup(ds, ks, runs), last_connect=self.last_connect)
@@ -381,7 +407,8 @@ class Hub:
              f"Connection: {ks['_mode'] or 'none'} · token {'set' if ks['bearer_token']['set'] else 'not set'} · client ID "
              f"{'set' if ks['client_id']['set'] else 'not set'} · secret {'set' if ks['client_secret']['set'] else 'not set'} · "
              f"identifier {'set' if ks['app_identifier']['set'] else 'not set'} · keys in {ks['_backend']}",
-             f"Server: {self.s.setting('env')} ({self.client().base}) · last connected {self.s.setting('connected_at') or 'never'}"]
+             f"Server: {self.s.setting('env')} ({self.client().base}) · last connected {self.s.setting('connected_at') or 'never'} · "
+             f"auth {'ok' if self.s.setting('auth_ok') else 'not ok'} · paging {self.s.setting('paging') or 'page'}"]
         if self.last_connect:
             L.append(f"Last Connect: {self.last_connect['message']}")
             L += [f"  {'ok ' if r['ok'] else 'ERR'} {r['title']}: {r['msg']}" for r in self.last_connect["results"]]

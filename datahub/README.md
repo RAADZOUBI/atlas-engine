@@ -63,7 +63,7 @@ Add `--all` to also remove the history and the token. Files already in Drive are
 
 Run `python3 tests/run_tests.py --shots` to:
 
-- run 63 checks against a stand-in for data.dubai (`tests/fake_api.py`);
+- run 67 checks against a stand-in for data.dubai (`tests/fake_api.py`);
 - screenshot every tab.
 
 The hub uses only Python's standard library and runs on Python 3.7 or later.

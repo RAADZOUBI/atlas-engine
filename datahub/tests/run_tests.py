@@ -142,6 +142,7 @@ def run(home, delivery, tmp):
     check("the portal token connects with real records from 2 datasets",
           r.get("ok") is True and len(r["results"]) == 2 and all(x["ok"] for x in r["results"]), r)
     s = state()
+    check("Connect checks paging", "Paging works" in r["message"], r["message"])
     check("the page sees 'token' mode and only the last 4", s["keys"]["_mode"] == "token" and s["keys"]["bearer_token"]["tail"] == "5555"
           and PORTAL not in json.dumps(s), s["keys"])
     check("setup step 1 done", s["setup"][0]["done"])
@@ -261,6 +262,19 @@ def run(home, delivery, tmp):
     hm = json.load(open(os.path.join(delivery, "hub-manifest.json")))
     check("hub-manifest.json lists every dataset", len(hm["datasets"]) == len(s["datasets"]))
     check("setup: all 4 steps done", all(x["done"] for x in s["setup"]), s["setup"])
+
+    print("paging detection")
+    req("POST", API + "/_paging?mode=offset")
+    r = hub("/api/connect", {})
+    check("a gateway that ignores page numbers is detected (limit/offset)", r.get("ok") and "limit/offset" in r["message"]
+          and state()["settings"]["paging"] == "offset", r.get("message"))
+    hub("/api/run", {"key": "stats_population_community"})
+    wait_idle()
+    rows = rows_of(p)
+    check("…and a pull in that mode gets every row once", len(rows) == 320 and len({(r["community_name"], r["year"]) for r in rows}) == 320, len(rows))
+    req("POST", API + "/_paging?mode=page")
+    r = hub("/api/connect", {})
+    check("back to page numbers when they work", state()["settings"]["paging"] == "page", r.get("message"))
 
     print("failures, alerts, diagnostics")
     req("POST", API + "/_fail?n=20")

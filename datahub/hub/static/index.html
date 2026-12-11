@@ -97,7 +97,7 @@ async function post(p,b){try{const r=await fetch(p,{method:"POST",headers:{"Cont
 async function load(){try{S=await (await fetch("/api/state")).json();render()}catch(e){$("#stat").innerHTML='<span><i class="dot bad"></i>hub not answering</span>'}}
 function go(t){tab=t;location.hash=t;render(true)}
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),3500)}
-const connected=()=>!!(S.keys._mode&&S.settings.connected_at);
+const connected=()=>!!(S.keys._mode&&S.settings.connected_at&&S.settings.auth_ok);
 
 function paint(html,fresh){
   const m=$("#main"),vals={},a=document.activeElement;
