@@ -14,6 +14,7 @@ LOCK = threading.Lock()
 PORTAL = "11111111-2222-4333-8444-555555555555"
 TOKENS = set()
 PAGING = {"mode": "page"}
+SLOW = {"from_page": 0}
 FAIL = {"n": 0, "after": 0}
 CALLS = {"data": 0}
 
@@ -83,6 +84,9 @@ class H(BaseHTTPRequestHandler):
             FAIL["n"] = int(q["n"][0])
             FAIL["after"] = int(q.get("after", ["0"])[0])
             return self.j(200, {})
+        if u.path == "/_slow":
+            SLOW["from_page"] = int(q["from_page"][0])
+            return self.j(200, SLOW)
         if u.path == "/_paging":
             PAGING["mode"] = q["mode"][0]
             return self.j(200, PAGING)
@@ -111,6 +115,8 @@ class H(BaseHTTPRequestHandler):
             if ds not in DATA:
                 return self.j(404, {"status": "error", "status_code": 404, "message": f"Dataset '{name}' for entity '{ent}' not found."})
             q = parse_qs(u.query)
+            if SLOW["from_page"] and int(q.get("page", ["1"])[0]) >= SLOW["from_page"]:
+                import time; time.sleep(2.5)                              # deep pages slower than the client waits
             rows = list(DATA[ds])
             if "order_by" in q:
                 rows.sort(key=lambda r: str(r.get(q["order_by"][0], "")), reverse=q.get("order_dir", ["asc"])[0] == "desc")

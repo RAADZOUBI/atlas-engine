@@ -12,7 +12,7 @@ from urllib.parse import urlparse
 from . import client as api, secrets_store as keys
 from .store import SCHEMA, Store, Puller, preview, read_manifest, write_hub_manifest, now
 
-VERSION = "2.1.0"
+VERSION = "2.1.1"
 HERE = os.path.dirname(os.path.abspath(__file__))
 HOME = os.environ.get("ATLAS_HUB_HOME") or os.path.expanduser("~/Library/Application Support/Atlas Data Hub")
 PORT = int(os.environ.get("ATLAS_HUB_PORT", "8765"))
@@ -128,7 +128,8 @@ class Hub:
         if self._client is None or self._client.base != base:
             self._client = api.Client(base, lambda n: keys.get(self.home, n),
                                       min_interval=float(os.environ.get("ATLAS_HUB_MIN_INTERVAL", "1.05")),
-                                      retry_wait=float(os.environ.get("ATLAS_HUB_RETRY_WAIT", "5")))
+                                      retry_wait=float(os.environ.get("ATLAS_HUB_RETRY_WAIT", "5")),
+                                      timeout=float(os.environ.get("ATLAS_HUB_TIMEOUT", "60")))
         self._client.paging = self.s.setting("paging") or "page"
         return self._client
 

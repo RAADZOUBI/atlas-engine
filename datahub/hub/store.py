@@ -368,8 +368,10 @@ class Puller:
         self.progress(d["key"], phase="measuring", seen=0, base=base)
         try:
             exp = self.count(d)
-        except api.ApiError:
-            raise
+        except api.ApiError as e:
+            if e.kind != "network":          # refused token or wrong name: stop; a slow deep page: pull without a size
+                raise
+            exp = None
         except Exception:
             exp = None
         if exp is not None:

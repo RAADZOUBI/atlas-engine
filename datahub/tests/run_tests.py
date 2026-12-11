@@ -95,7 +95,7 @@ def main():
     home, delivery = os.path.join(tmp, "home"), os.path.join(tmp, "Atlas Data")
     seed_v1(home)
     env = {**os.environ, "ATLAS_HUB_HOME": home, "ATLAS_HUB_PORT": str(HUB_PORT), "ATLAS_HUB_API_BASE": API,
-           "ATLAS_HUB_MIN_INTERVAL": "0.04", "ATLAS_HUB_NO_SCHEDULE": "1", "ATLAS_HUB_RETRY_WAIT": "0", "HOME": tmp}
+           "ATLAS_HUB_MIN_INTERVAL": "0.04", "ATLAS_HUB_TIMEOUT": "2", "ATLAS_HUB_NO_SCHEDULE": "1", "ATLAS_HUB_RETRY_WAIT": "0", "HOME": tmp}
     fake = subprocess.Popen([sys.executable, os.path.join(ROOT, "tests", "fake_api.py"), str(API_PORT)])
     app = subprocess.Popen([sys.executable, "-m", "hub"], cwd=ROOT, env=env)
     try:
@@ -275,6 +275,13 @@ def run(home, delivery, tmp):
     req("POST", API + "/_paging?mode=page")
     r = hub("/api/connect", {})
     check("back to page numbers when they work", state()["settings"]["paging"] == "page", r.get("message"))
+
+    print("slow deep pages while measuring")
+    req("POST", API + "/_slow?from_page=16")
+    hub("/api/run", {"key": "dm_communities"})
+    d = ds(wait_idle(), "dm_communities")
+    req("POST", API + "/_slow?from_page=0")
+    check("a timeout while measuring doesn't stop the pull", d["last_status"] == "ok" and d["rows_total"] == 12345, (d["last_status"], d["rows_total"]))
 
     print("failures, alerts, diagnostics")
     req("POST", API + "/_fail?n=20")
