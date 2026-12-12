@@ -36,7 +36,7 @@ def words(s):
 
 
 def build(cfg, out="out/v4"):
-    P = pd.read_csv(f"{B}/{out}/projects_v4.csv", usecols=["project_number", "building", "project_name", "developer", "dld_developer_no"])
+    P = pd.read_csv(f"{B}/{out}/projects_v4.csv", usecols=["project_number", "building", "project_name", "developer", "dld_developer_no", "area", "model"])
     P["project_number"] = P.project_number.astype(int)
     idx = {}
     for pn, b in zip(P.project_number, P.building):
@@ -114,6 +114,8 @@ def build(cfg, out="out/v4"):
     stat["lens_list"] = int(len(t))
     for k in photos:
         photos[k] = photos[k][:6]
+    from atlas_engine.v4 import sites4
+    sites, site_stat = sites4.build(P, match)
 
     # developer logos: the icon of each developer's own site
     devs = json.load(open(f"{B}/data/dld/developers_2026-12-01.json"))
@@ -143,9 +145,13 @@ def build(cfg, out="out/v4"):
                           "icon service. Initials where a site has no icon.",
                projects={str(k): v for k, v in sorted(photos.items())},
                developers={str(k): v for k, v in sorted(D.items())},
+               sites_note=sites4.NOTE,
+               sites={str(k): v for k, v in sorted(sites.items())},
                pdev={str(int(pn)): int(no) for pn, no in zip(P.project_number, P.dld_developer_no) if pd.notna(no)},
                counts=dict(projects_with_photos=len(photos), photos=sum(len(v) for v in photos.values()),
-                           developers=len(D), developers_with_site=sum(1 for v in D.values() if v[1]), **stat))
+                           developers=len(D), developers_with_site=sum(1 for v in D.values() if v[1]),
+                           sites=len(sites), sites_high=sum(1 for v in sites.values() if v[2] == "High"),
+                           projects_with_photo_or_site=len(set(photos) | set(sites)), **stat, sites_check=site_stat))
     json.dump(doc, open(f"{B}/{out}/media_v4.json", "w"), indent=0, ensure_ascii=False)
     return doc
 
