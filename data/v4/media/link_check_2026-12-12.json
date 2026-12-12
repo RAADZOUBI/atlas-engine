@@ -1,0 +1,17 @@
+{
+ "checked": "2026-12-12",
+ "how": "Each photo link loaded as an image in the built-in browser on Raed's Mac (no referrer, 20 s limit).",
+ "hosts_down": {
+  "images.joinoliva.com": "The host did not answer at all (the image and a direct visit both failed). Oliva also scores off-plan projects itself, so its images are not used."
+ },
+ "checked_links": 148,
+ "loaded": 142,
+ "dead": [
+  "https://d3ob0s3rxbjyep.cloudfront.net/content/DAMAC_Canal_Heights_Cover_29032023_8f876b4c5e_6f3016d3f4.jpg",
+  "https://d3ob0s3rxbjyep.cloudfront.net/content/Jumeirah_Living_Business_Bay_23112022_1_549da1a27f_2e8986a3a1.jpg",
+  "https://d3ob0s3rxbjyep.cloudfront.net/content/Peninsula_Three_cover_29_9_22_555bc08c7f_9cc363a7fc.jpg",
+  "https://d3ob0s3rxbjyep.cloudfront.net/content/Peninsula_Two_02102022_3a3cbef213_a5d4a30531.jpg",
+  "https://d3ob0s3rxbjyep.cloudfront.net/content/Regalia_by_Deyaar_Cover_25_7_22_08d802c46d_8a7a4504e8_9a0de7adde.jpg",
+  "https://d3ob0s3rxbjyep.cloudfront.net/content/The_Crestmark_17052023_6a4e01bbb5_2a34b97c1b.jpg"
+ ]
+}

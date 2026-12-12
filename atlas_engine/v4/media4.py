@@ -5,7 +5,8 @@ Photos: the developers' own marketing images as Raed's scrapes found them (data/
   Oliva project pages (up to 8 photos a project), DXB Interact / FAM Properties hero images (the combined project list),
   Bayut building photos (Business Bay), and the Lens repo's Business Bay and JVC broker images (tools/photos, by DLD number).
   They are linked where they are hosted, not copied: fine for a private preview; the developers' permission (or our own
-  photography) is needed before Atlas is sold. Each photo carries its source.
+  photography) is needed before Atlas is sold. Each photo carries its source. Links are checked in a browser
+  (data/v4/media/link_check_*.json); Oliva's images are left out since its image host stopped answering (12 Dec 2026).
 Matching to DLD project numbers: by name. A name is lower-cased, "by <developer>" and anything after ":" or "(" dropped,
   punctuation and filler words (the, tower, residences, building, apartments, dubai) removed. A source project is matched
   only when its name points to exactly one engine project, or to several of which exactly one shares a word with the
@@ -58,13 +59,19 @@ def build(cfg, out="out/v4"):
         return None
 
     photos = {}
+    # Link check (12 Dec 2026, data/v4/media/link_check_2026-12-12.json): Oliva's image host did not answer, and Oliva
+    # scores off-plan projects itself, so its images are left out; links that failed to load are left out too.
+    chk = json.load(open(f"{B}/data/v4/media/link_check_2026-12-12.json"))
+    down, dead = set(chk["hosts_down"]), set(chk["dead"])
 
     def add(pn, urls, src):
         if pn is None:
             return
-        L = photos.setdefault(int(pn), [])
         for u in urls:
-            if u and isinstance(u, str) and u.startswith("http") and u not in [x[0] for x in L]:
+            if not (u and isinstance(u, str) and u.startswith("http")) or u in dead or u.split("/")[2] in down:
+                continue
+            L = photos.setdefault(int(pn), [])
+            if u not in [x[0] for x in L]:
                 L.append([u, src])
 
     M = f"{B}/data/v4/media"
@@ -128,9 +135,10 @@ def build(cfg, out="out/v4"):
     asof = str(cfg["data"]["complete_to"])
     doc = dict(engine="v4-preview", data_as_of=asof, published=str(pd.Timestamp.today().date()),
                what="Photos for projects and buildings and a logo for each developer, for the Desk.",
-               photos_note="The developers' own marketing images as published on Oliva, Bayut, DXB Interact / FAM Properties and broker sites, "
-                           "linked where they are hosted. Fine for a private preview; the developers' permission, or our own photography, "
-                           "is needed before Atlas is sold.",
+               photos_note="The developers' own marketing images as published on Bayut, DXB Interact / FAM Properties and broker sites, "
+                           "linked where they are hosted; every link was checked on 12 Dec 2026 and the dead ones left out. Oliva's images "
+                           "are not used (its image host did not answer). Fine for a private preview; the developers' permission, or our "
+                           "own photography, is needed before Atlas is sold.",
                logos_note="The icon of each developer's own website (from the DLD developer register's web page), through Google's site "
                           "icon service. Initials where a site has no icon.",
                projects={str(k): v for k, v in sorted(photos.items())},
