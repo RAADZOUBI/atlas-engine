@@ -100,11 +100,14 @@ def build(cfg):
              limit="Days to sell or let cannot be measured (no listings data; only 28% of leases name their building). "
              "Off-plan projects show their area's figure.", figures=ls),
         dict(id="risk", name="Risk", question="What could go wrong?", status="Shown as facts",
-             how="Late handover (register of 15 Jun 2026), the area's and building's fall in 2014-2021, homes under construction "
+             how="Late handover (DLD project register of June 2026 brought up to date with DLD's 2026 project searches of 15 Dec "
+             "2026), the area's and building's fall in 2014-2021, homes under construction "
              "per completed home in the area, and the developer's record.",
              proof="A Risk score was tested on the 2014-2020 fall and failed: Low, Medium and High lost money 51%, 49% and 53% of "
              "the time. Only late handover changes the rating (capped at BBB when High, B when Severe).",
-             limit="The project register is from June 2026: newer launches have no late-handover check.", figures=rs),
+             limit="data.dubai's full register did not load in December, so DLD's 2026 searches were used: every 2026 handover is "
+             "known, and % built is current for projects due in 2026; for handovers due in 2027 or later it is from June 2026.",
+             figures=rs),
         dict(id="unit_types", name="Unit types", question="Which type in the building?", status="Facts",
              how="Studio, 1-bed, 2-bed, 3-bed+: price, rent yield after charges and Value per type; thin types borrow from the "
              "building's last 3 years, then the area, then Dubai.",

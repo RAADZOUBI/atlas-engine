@@ -34,7 +34,7 @@ def build(B, cfg, out="out/v4"):
     sell = t[(t.proc == "Sell") & (t.reg == "Existing Properties")]
     bulk = sell.groupby([sell.pn.fillna(-1), sell.date]).date.transform("size") >= 10   # portfolio / stock transfers
     sell = sell[~(bulk & sell.pn.notna())]
-    reg = pd.read_csv(f"{B}/data/dld/projects.csv", dtype=str, low_memory=False)
+    reg = pd.read_csv(f"{B}/" + cfg["data"].get("projects_register_v4", "data/dld/projects.csv"), dtype=str, low_memory=False)
     reg["pn"] = pd.to_numeric(reg.project_number, errors="coerce")
     reg = reg.dropna(subset=["pn"]).drop_duplicates("pn")
     reg["pn"] = reg.pn.astype("int64")

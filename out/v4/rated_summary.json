@@ -1,6 +1,6 @@
 {
  "as_of": "2026-11-30",
- "register_date": "2026-06-15",
+ "register_date": "2026-12-15",
  "projects": 2625,
  "rating": {
   "ready": {
@@ -13,25 +13,27 @@
    "C": 559
   },
   "off-plan": {
-   "AAA": 106,
-   "AA": 108,
-   "A": 111,
-   "BBB": 116,
-   "BB": 113,
-   "B": 177,
+   "AAA": 109,
+   "AA": 109,
+   "A": 113,
+   "BBB": 121,
+   "BB": 115,
+   "B": 164,
    "C": 476
   }
  },
- "capped": 60,
+ "capped": 50,
  "late_flag": {
-  "none": 1103,
-  "Severe": 99,
-  "High": 5
+  "none": 1117,
+  "Severe": 79,
+  "High": 11
  },
  "with_area_fall": 1913,
  "with_building_fall": 332,
  "typical_area_fall_2014_21": 0.287,
- "dubai_supply_ratio": 0.87,
- "with_developer": 2386,
+ "dubai_supply_ratio": 0.95,
+ "with_developer": 2584,
+ "register_file": "data/dld/projects_2026-12-15.csv",
+ "register_note": "June register (15 Jun 2026) brought up to date with four DLD gateway searches for 2026 (15 Dec 2026): start, approval, planned handover and completion dates. Every 2026 handover is in the completion file, so a project open in June and absent from it is still open; its % built stays at June unless its handover is planned for 2026.",
  "study": "studies/risk_2026-12-11.json (the Risk score failed its test; Risk is shown as facts)"
 }

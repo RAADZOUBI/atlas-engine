@@ -18,7 +18,7 @@ Facts per project (as of the data date):
 Rating: return_score / 10 on the agreed bands (AAA 9+ ... C under 4), so it reads as the project's place among its own
 group (ready against ready, off-plan against off-plan); capped at BBB by High and at B by Severe; Low confidence is marked.
 """
-import json, numpy as np, pandas as pd
+import json, os, numpy as np, pandas as pd
 
 ORDER = ["AAA", "AA", "A", "BBB", "BB", "B", "C"]
 
@@ -54,7 +54,7 @@ def build(B, cfg, out="out/v4"):
     S["pn"] = S.pn.astype("int64")
     S["off"] = S.reg.astype(str) == "Off-Plan Properties"
 
-    reg = pd.read_csv(f"{B}/data/dld/projects.csv", dtype=str, low_memory=False)
+    reg = pd.read_csv(f"{B}/" + cfg["data"].get("projects_register_v4", "data/dld/projects.csv"), dtype=str, low_memory=False)
     reg["pn"] = pd.to_numeric(reg.project_number, errors="coerce")
     reg = reg.dropna(subset=["pn"]).drop_duplicates("pn")
     reg["pn"] = reg.pn.astype("int64")
@@ -178,6 +178,9 @@ def build(B, cfg, out="out/v4"):
         with_area_fall=int(R.area_fall_2014_21.notna().sum()), with_building_fall=int(R.building_fall_2014_21.notna().sum()),
         typical_area_fall_2014_21=round(typical_fall, 3), dubai_supply_ratio=round(dubai_pipe, 2),
         with_developer=int(R.dld_developer_no.notna().sum()),
+        register_file=cfg["data"].get("projects_register_v4", "data/dld/projects.csv"),
+        register_note=(json.load(open(f"{B}/{out}/register_summary.json"))["note"]
+                       if "projects_register_v4" in cfg["data"] and os.path.exists(f"{B}/{out}/register_summary.json") else ""),
         study="studies/risk_2026-12-11.json (the Risk score failed its test; Risk is shown as facts)")
     json.dump(summ, open(f"{B}/{out}/rated_summary.json", "w"), indent=1, default=str)
     return R, summ
